@@ -33,7 +33,8 @@ const before = [
 ] as const;
 
 describe('V4.5 immutable Batch 5 evidence', () => {
-  it('keeps all six production BEFORE PNG hashes unchanged', () => {
+  // The evidence PNGs live in the git-ignored audit-artifacts folder of a local checkout.
+  it.skipIf(!existsSync(root))('keeps all six production BEFORE PNG hashes unchanged', () => {
     for (const [file, expected] of before) {
       const path = join(root, file);
       expect(existsSync(path)).toBe(true);
