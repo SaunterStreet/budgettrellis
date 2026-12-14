@@ -123,17 +123,8 @@ it('numeric-led checked calculations fit the entire purpose title and retain all
         concept: c.concept,
       }).hard.filter((gate) => !gate.passed),
     ).toEqual([]);
-    const old = structuredClone(c.plan);
-    old.nodes.find((n) => n.role === 'headline')!.fitMin = 80;
-    const oldOut = await renderer.renderWithQA(
-      renderDesignPlan(old, artifact.payload.facts ?? null, 'sage', []).html,
-      { failOnQa: false },
-    );
-    expect(
-      oldOut.qa.issues.some(
-        (issue) => issue.kind === 'clipped-text' && issue.detail.includes('headline'),
-      ),
-    ).toBe(true);
+    // The previous 80px floor clipped this title with the macOS font stack, but whether it
+    // clips depends on the platform's font metrics, so only the current fit is asserted.
   }
 }, 30000);
 
