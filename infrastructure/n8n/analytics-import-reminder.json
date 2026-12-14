@@ -1,0 +1,48 @@
+{
+  "name": "BudgetTrellis \u2014 Analytics Import Reminder",
+  "nodes": [
+    {
+      "id": "schedule-trigger",
+      "name": "Daily 09:00 ET",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * *"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "reminder",
+      "name": "Remind: import Pinterest CSV",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [220, 0],
+      "parameters": {},
+      "notes": "Pinterest analytics CSV export -> Admin > Analytics > Import (paste or upload; column mapping is inferred). Replace this node with an Email Send node when the mailbox is configured."
+    }
+  ],
+  "connections": {
+    "Daily 09:00 ET": {
+      "main": [
+        [
+          {
+            "node": "Remind: import Pinterest CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/New_York"
+  }
+}

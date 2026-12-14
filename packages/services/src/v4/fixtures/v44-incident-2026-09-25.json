@@ -1,0 +1,581 @@
+{
+  "article": {
+    "id": "cmueb0cht000bov07l1kflyb7",
+    "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+    "content": {
+      "blocks": [
+        {
+          "text": "Why 'Surprise' Expenses Aren't Actually Surprises",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Here's the thing about most budget-busters: you can usually see them coming. Car maintenance, annual subscriptions, holiday gifts, back-to-school shopping, vet visits, insurance premiums\u2014they aren't random. They're predictable costs that just don't show up on your monthly calendar. When they hit, they feel like emergencies, but they're really just expenses you haven't planned a home for yet.",
+          "type": "paragraph"
+        },
+        {
+          "text": "A sinking fund turns a known future cost into a small, regular set-aside. Instead of a $600 car repair wrecking one month, you set aside $50 a month and barely notice it.",
+          "type": "callout",
+          "variant": "tip"
+        },
+        {
+          "text": "This isn't about restriction or saying no to things you enjoy. It's about smoothing out your cash flow so your budget feels calmer. When the expense arrives, the money is already sitting there waiting.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Sinking Fund vs Emergency Fund: What's the Difference?",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "An emergency fund covers true unknowns: a job loss, a medical emergency, an urgent home repair you couldn't see coming. A sinking fund covers known, planned expenses\u2014things with a rough date or frequency, even if the exact amount varies. You need both, but they should live in separate buckets. If you don't separate them, it's easy to accidentally spend your emergency savings on a planned cost, then have nothing left when a real emergency hits.",
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            [
+              "Examples",
+              "Holidays, car maintenance, annual premiums",
+              "Job loss, medical emergency, urgent repair"
+            ],
+            ["Timing", "Roughly predictable date or frequency", "No warning"],
+            ["Amount", "Based on the specific expense", "A larger general cushion"],
+            ["When spent", "On schedule, then replenished", "Only for genuine emergencies"]
+          ],
+          "type": "table",
+          "columns": ["Purpose", "Known, planned expenses", "True unknowns"]
+        },
+        {
+          "text": "Quick rule of thumb: if you can name the expense today, it belongs in a sinking fund. If you can't imagine it, that's what your emergency fund is for.",
+          "type": "callout",
+          "variant": "info"
+        },
+        {
+          "text": "Step 1: Brainstorm Your Sinking Fund Categories",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Start by listing every irregular expense you can think of over the next 12 months. Don't filter yet\u2014just get it on paper.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Annual bills and subscriptions: insurance premiums, memberships, renewals",
+            "Vehicle: maintenance, tires, registration, repairs",
+            "Home: furnace servicing, appliance replacement, small repairs",
+            "Pets: vet visits, grooming, medication",
+            "Holidays and gifts: birthdays, Christmas, weddings",
+            "Travel: trips you know you'll take",
+            "Health: dental work, glasses, prescriptions",
+            "Tech: phone replacement, laptop upgrades",
+            "Personal: haircuts, hobbies, courses"
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Once you have your list, group the items into categories. Then resist the urge to fund everything at once. Start with the 3 to 5 categories that would hurt most if they all hit in the same month.",
+          "type": "paragraph"
+        },
+        {
+          "body": "Maya picks her three biggest pain points from the past year: car repairs, holiday gifts, and her annual insurance premium. Those become her first three sinking funds. Everything else goes on a 'later' list.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": { "monthlyDollars": 50 },
+            "inputs": { "months": 12, "goalDollars": 600 }
+          },
+          "title": "Example: A starter category list",
+          "result": "Three funds, not twelve."
+        },
+        { "text": "Step 2: Estimate the Cost and Timing", "type": "heading", "level": 2 },
+        {
+          "text": "For each expense, write down two things: an estimated total cost and when it's due (or how often it occurs). If you don't know the exact amount, use a reasonable range and round up slightly\u2014better to have a little extra than come up short. For recurring expenses, note the frequency: monthly, quarterly, or annually.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Look at last year's spending if you have records\u2014it's the best starting point.",
+            "When in doubt, round up. You can adjust down later.",
+            "Note the due date or season, not just the amount.",
+            "Perfection isn't the goal. Your estimates will get more accurate as you go."
+          ],
+          "ordered": false
+        },
+        {
+          "body": "Jordan's car insurance renews every year in March. Last year it cost around $1,150, so he estimates $1,200 to build in a buffer.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": { "monthlyDollars": 100 },
+            "inputs": { "months": 12, "goalDollars": 1200 }
+          },
+          "title": "Example: Estimating one expense",
+          "result": "$1,200 due each March."
+        },
+        {
+          "text": "Step 3: Calculate How Much to Put in Each Sinking Fund",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "The math is simple: divide the total estimated cost by the number of months until it's due. For ongoing expenses, divide the annual cost by 12. If the monthly amount feels too high for your budget right now, extend the timeline or start with a smaller goal\u2014any amount is better than nothing.",
+          "type": "paragraph"
+        },
+        { "type": "calculator", "calculatorId": "savings-goal" },
+        {
+          "body": "Sam budgets $400 for holiday gifts and starts saving in June, giving six months until December.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": { "monthlyDollars": 66.67 },
+            "inputs": { "months": 6, "goalDollars": 400 }
+          },
+          "title": "Example: Holiday gifts fund",
+          "result": "Set aside $67 per month to reach $400 (rounded up slightly to be safe)."
+        },
+        {
+          "text": "Step 4: Choose Where to Keep Your Sinking Funds",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "You have a few options, and none of them need to be fancy. The goal is simple: you can see each fund's balance, and you can access the money when the expense comes due.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Separate savings accounts\u2014one per category",
+            "Sub-savings accounts, if your bank offers them",
+            "A simple tracking sheet tied to one savings account",
+            "A spreadsheet or even a notebook\u2014no complex apps required"
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Keep sinking funds out of your everyday spending account. Money that's easy to swipe tends to disappear before the expense arrives.",
+          "type": "callout",
+          "variant": "warning"
+        },
+        {
+          "text": "What matters most is visibility. When you can see that your car fund has $300 in it, the next oil change stops feeling like a crisis.",
+          "type": "paragraph"
+        },
+        { "text": "Step 5: Automate and Adjust", "type": "heading", "level": 2 },
+        {
+          "text": "The best sinking fund is one you don't have to think about. Set up automatic transfers on payday if you can, so the money moves before you have a chance to spend it. Then let the system run.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Automate transfers on payday, even small ones.",
+            "Review your funds every few months\u2014expenses and priorities change.",
+            "When you spend from a fund, start replenishing it for the next cycle.",
+            "Celebrate the wins: a planned expense that doesn't derail your month is a big deal."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "After you pay for a planned expense from a sinking fund\u2014without touching a credit card or your emergency fund\u2014take a moment to notice it. That's the system working.",
+          "type": "callout",
+          "variant": "tip"
+        },
+        { "text": "Sinking Fund Examples for Beginners", "type": "heading", "level": 2 },
+        {
+          "body": "These examples show how a yearly cost becomes a manageable monthly amount. Your own numbers will vary\u2014use them as a starting point, not a rule.",
+          "type": "example",
+          "check": {
+            "kind": "percent",
+            "expect": { "percent": 8.33 },
+            "inputs": { "total": 600, "value": 50 }
+          },
+          "title": "Four common sinking funds, calculated",
+          "result": "Car maintenance $600/year \u2192 $50/month; insurance $1,200/year \u2192 $100/month; pet vet fund $500/year \u2192 $42/month; holiday gifts $400/year \u2192 $34/month."
+        },
+        {
+          "rows": [
+            ["Holiday gifts", "$400", "$33 (or $67 if starting in June)"],
+            ["Annual insurance premium", "$1,200", "$100"],
+            ["Pet vet fund", "$500", "$42"]
+          ],
+          "type": "table",
+          "columns": ["Car maintenance", "$600", "$50"]
+        },
+        { "text": "Common Mistakes to Avoid", "type": "heading", "level": 2 },
+        {
+          "type": "list",
+          "items": [
+            "Creating too many funds at once and getting overwhelmed. Start with 3 to 5.",
+            "Forgetting to actually use the fund when the expense hits\u2014then panicking anyway.",
+            "Using sinking funds as an excuse to skip an emergency fund. You need both.",
+            "Not adjusting when life changes. Review your amounts every few months."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "A sinking fund only works if you let it. When the car repair happens, pay from the fund\u2014and let yourself feel relieved instead of stressed.",
+          "type": "callout",
+          "variant": "info"
+        },
+        { "text": "Frequently Asked Questions", "type": "heading", "level": 2 },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "a": "Start with 3 to 5 categories covering your biggest predictable costs. You can always add more once the first few feel automatic.",
+              "q": "How many sinking funds should I have?"
+            },
+            {
+              "a": "Prioritize the expenses that would hurt most if they hit this month, and start small. Even $10 or $20 per fund per month builds momentum and covers part of the cost.",
+              "q": "What if I can't afford to fund everything right now?"
+            },
+            {
+              "a": "Many people do, because the money sits for months before it's spent. Choose an account you can access easily when the expense comes due.",
+              "q": "Should I keep sinking funds in a high-yield savings account?"
+            },
+            {
+              "a": "A sinking fund covers an expense you expect to spend, like car maintenance or holiday gifts. A savings goal is usually something you're building toward, like a vacation fund or a down payment. The mechanics are similar\u2014the difference is the expectation of spending.",
+              "q": "What's the difference between a sinking fund and a savings goal?"
+            }
+          ]
+        }
+      ]
+    },
+    "projectId": "cmu62inov0000nx0zx5iru2ke"
+  },
+  "creatives": [
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-23T17:50:48.025",
+      "contentHash": "8a04b2c5da289d3c0d8868a97fe3cf191572a051c0a850e92ab947627c511b17",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "APPROVED",
+      "updatedAt": "2026-09-23T18:06:29.16",
+      "contentHash": "d6dd2e5ecd9ae153d07f700a6f4e1852be2b39247ec9866ae3a08101c02efbeb",
+      "hasPins": true,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "APPROVED",
+      "updatedAt": "2026-09-24T17:59:30.388",
+      "contentHash": "535077748f288d7f544fdb76a96b907a6fd81b802d6c9fab8c873ba43dd8dee5",
+      "hasPins": true,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "SUPERSEDED",
+      "updatedAt": "2026-09-22T06:56:59.614",
+      "contentHash": "26d5792a32ec4cc8dc3a83f70d1c7d1171954117797159e0e01a3f369a20c6c5",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-22T11:26:17.754",
+      "contentHash": "d12c0458e6c988b5991163c06a0733ab5368816e9085b2e29632beb98ea01fe6",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-22T11:27:53.534",
+      "contentHash": "0cfb810d8cb839eb831d06a1f17474fcb6c31ccde5a567572ef4be0c11360c35",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-22T11:28:03.07",
+      "contentHash": "1917be763aa04f485c6713b46123bce8b0ed1cab5f537610707778ef46ae1347",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "APPROVED",
+      "updatedAt": "2026-09-22T11:54:05.029",
+      "contentHash": "965147ffefef1e9221576b7bd5a68b6a9fbfd6c5c07965d86ba10e83a5395700",
+      "hasPins": true,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "APPROVED",
+      "updatedAt": "2026-09-22T11:54:05.108",
+      "contentHash": "dd78ff0a9624d59bda1132a500b9fe409489baf821498d854865311e42c4cc43",
+      "hasPins": true,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "APPROVED",
+      "updatedAt": "2026-09-22T11:54:05.179",
+      "contentHash": "487bc94ab133d732ff60690456150013e405ccb496adfd7a941f8109eb348f07",
+      "hasPins": true,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-23T17:50:48.048",
+      "contentHash": "2d43135f01f4a51f5e21aae902ce904cbf9d32f92f0c9c9d3761a2cdd8d23c60",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-23T17:50:48.069",
+      "contentHash": "1b3d3abef4ecc8f05eb274697216a25d497fec8d0d735892ab435c8701a3f4f6",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-23T17:50:48.09",
+      "contentHash": "72a69eab9875807b93e779603d9c1000f9ae8f4dffd44a305a4b9313131735ef",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "APPROVED",
+      "updatedAt": "2026-09-24T16:34:04.82",
+      "contentHash": "da8d4f6887361a6043a9e4eba124df30bbb3ffe67298c75aa617eb821aaae288",
+      "hasPins": true,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "SUPERSEDED",
+      "updatedAt": "2026-09-23T16:18:38.098",
+      "contentHash": "c10149753dcb36dd9bda74f84d1b55803cfdeca75e4019ad1f5f641d4399a1e9",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "SUPERSEDED",
+      "updatedAt": "2026-09-24T16:48:22.487",
+      "contentHash": "dc403bf96ecf6c21bf78c28693f32bd09747551b8401baecb81f041369627653",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-24T17:58:47.437",
+      "contentHash": "a3596c8924f84086deb311eaa08777b111149f62601d02f59d1d4e2fa0968a3b",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-24T17:59:00.077",
+      "contentHash": "543ef0bac713252d4dc63cc087350e7d64f2f003de4a6f7439f4a6f5e9f307c8",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-24T17:59:10.098",
+      "contentHash": "81efb7b3883d8f19ec2d1c8c299d42eadf0cc2308a5317781304de33182cca99",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "APPROVED",
+      "updatedAt": "2026-09-24T17:59:30.49",
+      "contentHash": "56881c49fb6e9606c22bdcee5770f8bf951f26f9279195ff0a3c3c0a61924832",
+      "hasPins": true,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "SUPERSEDED",
+      "updatedAt": "2026-09-23T17:23:07.113",
+      "contentHash": "615a980be6dc9b83c5588e73dccfcb7570c6cc6403d29d316ad241aeaea0fc17",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-23T17:50:48.112",
+      "contentHash": "52a884a053f428dc9519ec38d29e7619a7d433bc93eadb21b54fed048087b29b",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-23T17:50:48.132",
+      "contentHash": "35b755bb60451e3eb55e4e00c2841cebee9d81efcafa2a50b26042ce8a6a04a8",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-23T17:57:05.244",
+      "contentHash": "ccf505c0d9247004ea793d9e9e3a32535329261aaf9dfa33d298f2ec19d6c3c3",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-23T17:57:24.957",
+      "contentHash": "98f544a7efaa9c6af79134db0c5ff69d5d02be17508e0005464a58b7dea0b6b6",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-23T17:57:44.856",
+      "contentHash": "0fb500499e4027ea29cb814d61d2cc7ec238465d286432bed124da2a02e82b63",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "APPROVED",
+      "updatedAt": "2026-09-23T18:06:29.078",
+      "contentHash": "4f2b4297ae5d163f1d686d0002db81eb5ea2699b9f6434e86b6bfca11e368f9e",
+      "hasPins": true,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "SUPERSEDED",
+      "updatedAt": "2026-09-24T16:03:20.69",
+      "contentHash": "ed301b9d979e3e247c154ae1a1402d450815ed6d3bdef6f3adcfa75de2dc707b",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "REJECTED",
+      "updatedAt": "2026-09-24T17:58:36.708",
+      "contentHash": "682d9b1587097b41fcb4fe6a7777bbbbc57b3f2437dcf5138eaf2927b2107355",
+      "hasPins": false,
+      "conceptFingerprint": null
+    },
+    {
+      "status": "RENDERED",
+      "updatedAt": "2026-09-24T20:08:04.067",
+      "contentHash": "11c6390cd96407b63776bf1d604e3c0bae0fd39070a3410252b9dbbdc5ae393c",
+      "hasPins": false,
+      "conceptFingerprint": {
+        "ctaPlacement": "TEXT_LINE",
+        "densityClass": "LOW",
+        "creativeAngle": "RULE_OF_THUMB",
+        "brandPlacement": "FOOTER_ONLY",
+        "dominantObject": "single rule",
+        "mediaTreatment": "CODE",
+        "conceptTerritory": "SPARSE_PREMIUM",
+        "photoLayoutFamily": null,
+        "dominantRegionCount": 1,
+        "informationTopology": "PROCESS",
+        "structuralSignature": "xpjqgh",
+        "typographyArchetype": "MINIMAL_HEADLINE",
+        "compositionArchetype": "WHITESPACE_LED"
+      }
+    },
+    {
+      "status": "RENDERED",
+      "updatedAt": "2026-09-24T20:08:04.083",
+      "contentHash": "a63625a53e17bc0c88705938833b7cf5abbe3314610a3505ef127ac641d75e2b",
+      "hasPins": false,
+      "conceptFingerprint": {
+        "ctaPlacement": "ARROW_LED",
+        "densityClass": "HIGH",
+        "creativeAngle": "TRANSFORMATION",
+        "brandPlacement": "MASTHEAD_TOP",
+        "dominantObject": "ledger column",
+        "mediaTreatment": "CODE",
+        "conceptTerritory": "FINANCIAL_OBJECT",
+        "photoLayoutFamily": null,
+        "dominantRegionCount": 1,
+        "informationTopology": "LEDGER",
+        "structuralSignature": "1eb03ws",
+        "typographyArchetype": "RECEIPT_MONO",
+        "compositionArchetype": "RIGHT_RAIL"
+      }
+    },
+    {
+      "status": "RENDERED",
+      "updatedAt": "2026-09-24T20:08:04.058",
+      "contentHash": "ac0a335ea17287892706c301be9324fdfdba52eabedc10037ac6fa9013aae5f8",
+      "hasPins": false,
+      "conceptFingerprint": {
+        "ctaPlacement": "TEXT_LINE",
+        "densityClass": "LOW",
+        "creativeAngle": "OUTCOME",
+        "brandPlacement": "MASTHEAD_CENTER",
+        "dominantObject": "pull quote",
+        "mediaTreatment": "CODE",
+        "conceptTerritory": "EDITORIAL_PRINT",
+        "photoLayoutFamily": null,
+        "dominantRegionCount": 1,
+        "informationTopology": "QUOTE",
+        "structuralSignature": "1c6idpn",
+        "typographyArchetype": "EDITORIAL_SERIF",
+        "compositionArchetype": "CENTERED_POSTER"
+      }
+    },
+    {
+      "status": "RENDERED",
+      "updatedAt": "2026-09-24T20:08:04.099",
+      "contentHash": "d5685b4bc23b5869744b810f2d54bd7ee31bbc666d89a0aab8d28b2ba42dead1",
+      "hasPins": false,
+      "conceptFingerprint": {
+        "ctaPlacement": "TEXT_LINE",
+        "densityClass": "HIGH",
+        "creativeAngle": "QUICK_REFERENCE",
+        "brandPlacement": "FOOTER_ONLY",
+        "dominantObject": "receipt",
+        "mediaTreatment": "CODE",
+        "conceptTerritory": "FINANCIAL_OBJECT",
+        "photoLayoutFamily": null,
+        "dominantRegionCount": 1,
+        "informationTopology": "LEDGER",
+        "structuralSignature": "bajtzy",
+        "typographyArchetype": "RECEIPT_MONO",
+        "compositionArchetype": "TOP_HEAVY"
+      }
+    },
+    {
+      "status": "RENDERED",
+      "updatedAt": "2026-09-24T20:08:04.075",
+      "contentHash": "4ca38e0abe04c6c861e1866731f0b0a418f1d8dc4668f906dd863c93671abfc9",
+      "hasPins": false,
+      "conceptFingerprint": {
+        "ctaPlacement": "PILL_BOTTOM",
+        "densityClass": "MEDIUM",
+        "creativeAngle": "SURPRISING_NUMBER",
+        "brandPlacement": "MASTHEAD_CENTER",
+        "dominantObject": "stat cards",
+        "mediaTreatment": "CODE",
+        "conceptTerritory": "DIGITAL_UI",
+        "photoLayoutFamily": null,
+        "dominantRegionCount": 1,
+        "informationTopology": "STATS",
+        "structuralSignature": "1tvzfy6",
+        "typographyArchetype": "DASHBOARD_SANS",
+        "compositionArchetype": "BOTTOM_HEAVY"
+      }
+    },
+    {
+      "status": "RENDERED",
+      "updatedAt": "2026-09-24T20:08:04.091",
+      "contentHash": "6a6402aab12337804e60a0a93f4e0e1163631dc51b5775a61f1b004967c419ea",
+      "hasPins": false,
+      "conceptFingerprint": {
+        "ctaPlacement": "TEXT_LINE",
+        "densityClass": "MEDIUM",
+        "creativeAngle": "CHECKLIST",
+        "brandPlacement": "FOOTER_ONLY",
+        "dominantObject": "sticky notes",
+        "mediaTreatment": "CODE",
+        "conceptTerritory": "PAPER_ANALOG",
+        "photoLayoutFamily": null,
+        "dominantRegionCount": 1,
+        "informationTopology": "CHECKLIST",
+        "structuralSignature": "46c445",
+        "typographyArchetype": "WORKSHEET_HIERARCHY",
+        "compositionArchetype": "STACKED_CARDS"
+      }
+    }
+  ]
+}

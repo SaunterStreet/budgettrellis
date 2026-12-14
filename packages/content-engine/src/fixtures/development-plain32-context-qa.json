@@ -1,0 +1,1521 @@
+{
+  "cases": [
+    {
+      "id": "ar2-holdout-02",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-02",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-02",
+          "briefId": "canary-brief-ar2-holdout-02",
+          "briefIdentity": "bdeda2182c6a5201f5903bc9a025dd91262c372f764025d01e028cd94371500c"
+        },
+        "topicTitle": "6 Receipts to File in a Wedding Outfit Expense List",
+        "briefSnapshot": {
+          "angle": "Use 6 Receipts for Wedding Outfit Expense List for the reader task: 6 Receipts to File in a Wedding Outfit Expense List.",
+          "outline": [
+            {
+              "heading": "Read the suggested scope and uses",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "6 Receipts to File in a Wedding Outfit Expense List",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Apply it to your own records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["6 receipts to file in a wedding outfit expense list"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "f598d429d37a037288f7c9cc5d65701660fd75f3c954892e654f9cd0599d5821",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@32",
+            "promiseId": "f598d429d37a037288f7c9cc5d65701660fd75f3c954892e654f9cd0599d5821",
+            "topicInputHash": "3b3c35037ece6186eae4379c370b0d1cf1c7db2493f62b49dece1aeb7589f2d6",
+            "readerIntent": "Use 6 Receipts for Wedding Outfit Expense List to address 6 Receipts to File in a Wedding Outfit Expense List.",
+            "centralUtilityName": "6 Receipts for Wedding Outfit Expense List",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Dress or suit purchase receipt",
+                  "Alterations and tailoring receipt",
+                  "Shoes purchase receipt",
+                  "Accessory purchase receipt",
+                  "Outfit rental receipt",
+                  "Jewelry or headpiece receipt"
+                ]
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 0,
+                "block": {
+                  "type": "table",
+                  "columns": ["Member", "Suggested use"],
+                  "rows": [
+                    [
+                      "Dress or suit purchase receipt",
+                      "Note the vendor, item description, and amount if shown to match the expense entry."
+                    ],
+                    [
+                      "Alterations and tailoring receipt",
+                      "Record the alteration or tailoring cost shown and the date if present for later reference."
+                    ],
+                    [
+                      "Shoes purchase receipt",
+                      "Use the shoe description, size, and price if shown to identify the expense line."
+                    ],
+                    [
+                      "Accessory purchase receipt",
+                      "Note the accessory item name and amount if shown for the matching expense line."
+                    ],
+                    [
+                      "Outfit rental receipt",
+                      "Record the rental period and fee if shown to match the outfit expense entry."
+                    ],
+                    [
+                      "Jewelry or headpiece receipt",
+                      "Note the jewelry or headpiece description and price if shown for the expense list."
+                    ]
+                  ],
+                  "caption": "Optional examples and uses for the complete named set."
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "SECONDARY",
+                "explanationGoal": "Prepare the reader-owned information needed by the exact displayed object."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Read the complete source object as displayed without repeating its members in prose."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Apply the displayed object using reader-owned records and keep unknown details open for checking."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "3e2381cffc6db0866ce7569da8686112a2d78a1f1eaee10f5c84ae9cdb84e6d3",
+            "name": "Canonical COUNTED_LIST: 6 Receipts to File in a Wedding Outfit Expense List",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Dress or suit purchase receipt",
+                "Alterations and tailoring receipt",
+                "Shoes purchase receipt",
+                "Accessory purchase receipt",
+                "Outfit rental receipt",
+                "Jewelry or headpiece receipt"
+              ]
+            }
+          },
+          {
+            "id": "430b7496cee16a6ba9aa88da1cd8a6e580eb6c3519f532a882f2ec11f5a1e1e4",
+            "name": "Secondary reader utility: Read the suggested scope and uses",
+            "sourceSections": [0],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Optional examples and uses for the complete named set.",
+              "columns": ["Member", "Suggested use"],
+              "rows": [
+                [
+                  "Dress or suit purchase receipt",
+                  "Note the vendor, item description, and amount if shown to match the expense entry."
+                ],
+                [
+                  "Alterations and tailoring receipt",
+                  "Record the alteration or tailoring cost shown and the date if present for later reference."
+                ],
+                [
+                  "Shoes purchase receipt",
+                  "Use the shoe description, size, and price if shown to identify the expense line."
+                ],
+                [
+                  "Accessory purchase receipt",
+                  "Note the accessory item name and amount if shown for the matching expense line."
+                ],
+                [
+                  "Outfit rental receipt",
+                  "Record the rental period and fee if shown to match the outfit expense entry."
+                ],
+                [
+                  "Jewelry or headpiece receipt",
+                  "Note the jewelry or headpiece description and price if shown for the expense list."
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "3b3c35037ece6186eae4379c370b0d1cf1c7db2493f62b49dece1aeb7589f2d6",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "6 Receipts to File in a Wedding Outfit Expense List",
+            "primaryKeyword": "6 receipts to file in a wedding outfit expense list",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COUNTED_LIST",
+          "subject": "6 receipts to file in a wedding outfit expense list",
+          "cardinality": 6,
+          "memberUnit": "receipts",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "List",
+              "start": 47,
+              "end": 51,
+              "kind": "REFERENCE",
+              "weight": 6
+            },
+            {
+              "field": "title",
+              "quote": "6 Receipts",
+              "start": 0,
+              "end": 10,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "list",
+              "start": 47,
+              "end": 51,
+              "kind": "REFERENCE",
+              "weight": 4
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "6 receipts",
+              "start": 0,
+              "end": 10,
+              "kind": "COUNTED_LIST",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "f598d429d37a037288f7c9cc5d65701660fd75f3c954892e654f9cd0599d5821"
+        },
+        "selection": {
+          "objectIds": [
+            "9239de7f6defafaaf74530f395394cdfe7e681afd2e4fbe144515f00c19d95b7",
+            "3889885d37837198bb09d03892fd0b719cad4b617605903d5b62cf804359a16c"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "7ed3f8163a0332840359bc5961efd0daf8568c6a4ad609594ae0f02647f5eecf"
+      },
+      "candidate": {
+        "section-2": [
+          "Once the shoes receipt is matched to its expense line, decide where that receipt will physically live so the list and the paper stay connected. If you keep a folder for wedding expenses, the shoes receipt can sit with the other outfit receipts in the order you filed them. Should the shoes be returned or exchanged later, that same receipt is the one you would reach for. Will you store it in a folder, an envelope, or a shoebox with the other wedding paperwork?"
+        ]
+      },
+      "failed": {
+        "section-2": {
+          "boundary": "NARRATIVE",
+          "reasons": ["Independent source prompts do not establish a required sequence."]
+        }
+      }
+    },
+    {
+      "id": "ar2-holdout-05",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-05",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-05",
+          "briefId": "canary-brief-ar2-holdout-05",
+          "briefIdentity": "fba44618893973f983bca2c5d6e92fa9b508fdfe4b69bbeb613f909b6ab267de"
+        },
+        "topicTitle": "7 School Club Fundraiser Cost Categories",
+        "briefSnapshot": {
+          "angle": "Use 7 School Club Fundraiser Cost Categories for the reader task: 7 School Club Fundraiser Cost Categories.",
+          "outline": [
+            {
+              "heading": "Read the suggested scope and uses",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "7 School Club Fundraiser Cost Categories",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Apply it to your own records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["7 school club fundraiser cost categories"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "d6cab1a6da847ac628135ace494104d458fadfd15683c7972d5fb90a9ac08b37",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@32",
+            "promiseId": "d6cab1a6da847ac628135ace494104d458fadfd15683c7972d5fb90a9ac08b37",
+            "topicInputHash": "e8047a7bf254119ee713979e4a8a4b9234881291c2f786777edc6a5ad2142401",
+            "readerIntent": "Use 7 School Club Fundraiser Cost Categories to address 7 School Club Fundraiser Cost Categories.",
+            "centralUtilityName": "7 School Club Fundraiser Cost Categories",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Venue or space rental",
+                  "Supplies and materials",
+                  "Food and beverages",
+                  "Printing and promotion",
+                  "Equipment rental",
+                  "Prizes and awards",
+                  "Permits and fees"
+                ]
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 0,
+                "block": {
+                  "type": "table",
+                  "columns": ["Member", "Example costs"],
+                  "rows": [
+                    [
+                      "Venue or space rental",
+                      "Example costs for room booking, facility use, and setup or cleanup charges."
+                    ],
+                    [
+                      "Supplies and materials",
+                      "Example costs for craft supplies, table coverings, signage materials, and disposable goods."
+                    ],
+                    [
+                      "Food and beverages",
+                      "Example costs for ingredients, packaged snacks, drinks, ice, and serving supplies."
+                    ],
+                    [
+                      "Printing and promotion",
+                      "Example costs for flyers, posters, tickets, banners, and online ad graphics."
+                    ],
+                    [
+                      "Equipment rental",
+                      "Example costs for tables, chairs, tents, sound systems, and lighting gear."
+                    ],
+                    [
+                      "Prizes and awards",
+                      "Example costs for ribbons, trophies, gift cards, and small participant tokens."
+                    ],
+                    [
+                      "Permits and fees",
+                      "Example costs for permits, applications, and municipal paperwork charges if such fees apply."
+                    ]
+                  ],
+                  "caption": "Optional examples and uses for the complete named set."
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "SECONDARY",
+                "explanationGoal": "Prepare the reader-owned information needed by the exact displayed object."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Read the complete source object as displayed without repeating its members in prose."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Apply the displayed object using reader-owned records and keep unknown details open for checking."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "07ff03023910d90dc888dc5bb735f5d2ad3f0c0054998d79b4799d4189007e3c",
+            "name": "Canonical CATEGORY_SET: 7 School Club Fundraiser Cost Categories",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Venue or space rental",
+                "Supplies and materials",
+                "Food and beverages",
+                "Printing and promotion",
+                "Equipment rental",
+                "Prizes and awards",
+                "Permits and fees"
+              ]
+            }
+          },
+          {
+            "id": "e98d5e39c1a82c29083d6859e71ed69eef82dd0fe334d0b1f1f1a9f5aba69f05",
+            "name": "Secondary reader utility: Read the suggested scope and uses",
+            "sourceSections": [0],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Optional examples and uses for the complete named set.",
+              "columns": ["Member", "Example costs"],
+              "rows": [
+                [
+                  "Venue or space rental",
+                  "Example costs for room booking, facility use, and setup or cleanup charges."
+                ],
+                [
+                  "Supplies and materials",
+                  "Example costs for craft supplies, table coverings, signage materials, and disposable goods."
+                ],
+                [
+                  "Food and beverages",
+                  "Example costs for ingredients, packaged snacks, drinks, ice, and serving supplies."
+                ],
+                [
+                  "Printing and promotion",
+                  "Example costs for flyers, posters, tickets, banners, and online ad graphics."
+                ],
+                [
+                  "Equipment rental",
+                  "Example costs for tables, chairs, tents, sound systems, and lighting gear."
+                ],
+                [
+                  "Prizes and awards",
+                  "Example costs for ribbons, trophies, gift cards, and small participant tokens."
+                ],
+                [
+                  "Permits and fees",
+                  "Example costs for permits, applications, and municipal paperwork charges if such fees apply."
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "e8047a7bf254119ee713979e4a8a4b9234881291c2f786777edc6a5ad2142401",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "7 School Club Fundraiser Cost Categories",
+            "primaryKeyword": "7 school club fundraiser cost categories",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CATEGORY_SET",
+          "subject": "7 school club fundraiser cost categories",
+          "cardinality": 7,
+          "memberUnit": "categories",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Categories",
+              "start": 30,
+              "end": 40,
+              "kind": "CATEGORY_SET",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "7 School Club Fundraiser Cost Categories",
+              "start": 0,
+              "end": 40,
+              "kind": "CATEGORY_SET",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "categories",
+              "start": 30,
+              "end": 40,
+              "kind": "CATEGORY_SET",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "7 school club fundraiser cost categories",
+              "start": 0,
+              "end": 40,
+              "kind": "CATEGORY_SET",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "d6cab1a6da847ac628135ace494104d458fadfd15683c7972d5fb90a9ac08b37"
+        },
+        "selection": {
+          "objectIds": [
+            "2d9b360a067031c2765c250516f5d82c757c1c9cc64d148686c4045b4626f097",
+            "5b6678a4efe472e9882f1d0bc28bcf9b91f994cf396738c08881f063da6b41d2"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "37375f20cfaa2dc5ecdaedcb611c722b2898d9248caefb22abb2b2d604d8703a"
+      },
+      "candidate": {
+        "section-0": [
+          "If you have a club fundraiser record that includes a venue or space rental line, check the wording attached to that entry before you rely on it. Look at whether the description names room booking, facility use, or setup and cleanup charges, since those are the example costs listed for this category. When the record shows only a single lump sum, the wording may not identify which portion belongs to the venue or space rental category. In that case, a precise question such as what the payment covered can clarify the scope of the charge."
+        ]
+      },
+      "failed": {
+        "section-0": {
+          "boundary": "NARRATIVE",
+          "reasons": [
+            "Narrative refers to a displayed worked example that the sealed source does not contain. Explain the actual object; personal tools must stay separate."
+          ]
+        }
+      }
+    },
+    {
+      "id": "ar2-holdout-06",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-06",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-06",
+          "briefId": "canary-brief-ar2-holdout-06",
+          "briefIdentity": "d4a4a167f1c5bfd1ba59783e7e2d5fb7af235807b1ed8e3b1eb3723b8380f23b"
+        },
+        "topicTitle": "9 Community Garden Project Spending Categories",
+        "briefSnapshot": {
+          "angle": "Use 9 Community Garden Project Spending Categories for the reader task: 9 Community Garden Project Spending Categories.",
+          "outline": [
+            {
+              "heading": "Read the suggested scope and uses",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "9 Community Garden Project Spending Categories",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Apply it to your own records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["9 community garden project spending categories"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@32",
+            "promiseId": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5",
+            "topicInputHash": "00933976379f91e139fbecc2ebea69d36066982f241ea5219cf4e863f2da30c0",
+            "readerIntent": "Use 9 Community Garden Project Spending Categories to address 9 Community Garden Project Spending Categories.",
+            "centralUtilityName": "9 Community Garden Project Spending Categories",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Seeds and Transplants",
+                  "Soil and Compost",
+                  "Fertilizers and Amendments",
+                  "Hand Tools and Implements",
+                  "Watering and Irrigation",
+                  "Raised Bed and Edging",
+                  "Fencing and Trellis Materials",
+                  "Mulch and Path Materials",
+                  "Garden Signage Supplies"
+                ]
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 0,
+                "block": {
+                  "type": "table",
+                  "columns": ["Member", "Example costs"],
+                  "rows": [
+                    [
+                      "Seeds and Transplants",
+                      "Packet seeds, seed potatoes, onion sets, and nursery transplants for planned garden beds."
+                    ],
+                    [
+                      "Soil and Compost",
+                      "Bagged topsoil, garden soil, compost, and potting mix for filling beds and containers."
+                    ],
+                    [
+                      "Fertilizers and Amendments",
+                      "Organic fertilizers, lime, rock dust, and other soil amendments used during the growing season."
+                    ],
+                    [
+                      "Hand Tools and Implements",
+                      "Trowels, hand cultivators, pruners, hoes, rakes, and shovels for routine garden tasks."
+                    ],
+                    [
+                      "Watering and Irrigation",
+                      "Hoses, watering cans, sprinklers, drip lines, and timers for supplying water to garden beds."
+                    ],
+                    [
+                      "Raised Bed and Edging",
+                      "Lumber, corner brackets, stone, brick, or composite boards for building raised beds and edging."
+                    ],
+                    [
+                      "Fencing and Trellis Materials",
+                      "Posts, wire mesh, deer netting, wood lattice, and trellis netting for garden boundaries and plant support."
+                    ],
+                    [
+                      "Mulch and Path Materials",
+                      "Straw, wood chips, bark mulch, gravel, and stepping stones for bed covering and garden pathways."
+                    ],
+                    [
+                      "Garden Signage Supplies",
+                      "Plastic markers, wooden stakes, metal signs, labels, and paint for identifying plots and plants."
+                    ]
+                  ],
+                  "caption": "Optional examples and uses for the complete named set."
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "SECONDARY",
+                "explanationGoal": "Prepare the reader-owned information needed by the exact displayed object."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Read the complete source object as displayed without repeating its members in prose."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Apply the displayed object using reader-owned records and keep unknown details open for checking."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "17a7756c6b0bc99f87bf81ecce234b4763ff1bbc35b70de35c0cbbfc2d778305",
+            "name": "Canonical CATEGORY_SET: 9 Community Garden Project Spending Categories",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Seeds and Transplants",
+                "Soil and Compost",
+                "Fertilizers and Amendments",
+                "Hand Tools and Implements",
+                "Watering and Irrigation",
+                "Raised Bed and Edging",
+                "Fencing and Trellis Materials",
+                "Mulch and Path Materials",
+                "Garden Signage Supplies"
+              ]
+            }
+          },
+          {
+            "id": "5403b426ae64127c4a0bdc61652f97b6ed86bc9c4eeed28e2a9251106320516f",
+            "name": "Secondary reader utility: Read the suggested scope and uses",
+            "sourceSections": [0],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Optional examples and uses for the complete named set.",
+              "columns": ["Member", "Example costs"],
+              "rows": [
+                [
+                  "Seeds and Transplants",
+                  "Packet seeds, seed potatoes, onion sets, and nursery transplants for planned garden beds."
+                ],
+                [
+                  "Soil and Compost",
+                  "Bagged topsoil, garden soil, compost, and potting mix for filling beds and containers."
+                ],
+                [
+                  "Fertilizers and Amendments",
+                  "Organic fertilizers, lime, rock dust, and other soil amendments used during the growing season."
+                ],
+                [
+                  "Hand Tools and Implements",
+                  "Trowels, hand cultivators, pruners, hoes, rakes, and shovels for routine garden tasks."
+                ],
+                [
+                  "Watering and Irrigation",
+                  "Hoses, watering cans, sprinklers, drip lines, and timers for supplying water to garden beds."
+                ],
+                [
+                  "Raised Bed and Edging",
+                  "Lumber, corner brackets, stone, brick, or composite boards for building raised beds and edging."
+                ],
+                [
+                  "Fencing and Trellis Materials",
+                  "Posts, wire mesh, deer netting, wood lattice, and trellis netting for garden boundaries and plant support."
+                ],
+                [
+                  "Mulch and Path Materials",
+                  "Straw, wood chips, bark mulch, gravel, and stepping stones for bed covering and garden pathways."
+                ],
+                [
+                  "Garden Signage Supplies",
+                  "Plastic markers, wooden stakes, metal signs, labels, and paint for identifying plots and plants."
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "00933976379f91e139fbecc2ebea69d36066982f241ea5219cf4e863f2da30c0",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "9 Community Garden Project Spending Categories",
+            "primaryKeyword": "9 community garden project spending categories",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CATEGORY_SET",
+          "subject": "9 community garden project spending categories",
+          "cardinality": 9,
+          "memberUnit": "categories",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Categories",
+              "start": 36,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "9 Community Garden Project Spending Categories",
+              "start": 0,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "categories",
+              "start": 36,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "9 community garden project spending categories",
+              "start": 0,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5"
+        },
+        "selection": {
+          "objectIds": [
+            "9719932ec513efedcfe49b8a2a630099ff14eff9c36b11768ba1e0068737d0ac",
+            "ae7c063aa9b7c85504fa13f1202985e1352c5d4b964cfe289b9e51f80c770a74"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "2b2e6215f647ba7b24607c11aee1b1366e83f91cd0f6f2254f0486a3c99044ac"
+      },
+      "candidate": {
+        "section-2": [
+          "If you keep a shared plot ledger, you might assign a drip line receipt to Watering and Irrigation because that is where you want the water-supplying equipment to sit. Perhaps a neighbor bought the timer and you are recording it under your own copy of the category. If the receipt bundles a hose with seeds, you may need to decide which part belongs in this category before you enter it."
+        ]
+      },
+      "failed": {
+        "section-2": {
+          "boundary": "NARRATIVE",
+          "reasons": [
+            "Source review REPETITION: \"If the receipt bundles a hose with seeds, you may need to decide which part belongs in this category before you enter it.\" \u2014 The accepted Watering and Irrigation explanation already tells the reader to check a receipt or note listing several items and decide whether the water-supplying equipment belongs in that category. This sentence repeats the same bundled-record check under the application heading without adding a distinct personal result or context."
+          ]
+        }
+      },
+      "accepted": {
+        "section-0": [
+          "If you already keep a garden cost record, look for the line or entry that describes what was actually bought for your beds. Check whether its wording names packet seeds, seed potatoes, onion sets, or nursery transplants. That wording is what tells you the entry concerns Seeds and Transplants rather than another category. If the description is vague, a precise question about what was bought can settle which entry it belongs to."
+        ],
+        "section-1": [
+          "If your record includes a line for Watering and Irrigation, it may cover hoses, watering cans, sprinklers, drip lines, or timers used to supply water to your beds. You might have grouped a hose purchase there after deciding it belonged with watering rather than another garden expense. When a receipt or note lists several items together, check whether the water-supplying equipment is what you meant that category to hold. If you are unsure how to treat a particular purchase, a precise question about what the item was used for can clarify where it fits in your own record."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-09",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-09",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-09",
+          "briefId": "canary-brief-ar2-holdout-09",
+          "briefIdentity": "d8df76c865ca8526e31726e4be41618ba15677d43b5965e28c0bb7c2ac89992b"
+        },
+        "topicTitle": "5 Checks Before Sharing the Cost of a New Refrigerator",
+        "briefSnapshot": {
+          "angle": "Use 5 Checks Before Sharing New Refrigerator Cost for the reader task: 5 Checks Before Sharing the Cost of a New Refrigerator.",
+          "outline": [
+            {
+              "heading": "Choose the situation you want to review",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use 5 Checks Before Sharing the Cost of a New Refrigerator",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Keep the context of your checks",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["5 checks before sharing the cost of a new refrigerator"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "d1c740f6883d4c961e27f178ae8d0893dec16e2b4251858295f91fd31a56d6c9",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@32",
+            "promiseId": "d1c740f6883d4c961e27f178ae8d0893dec16e2b4251858295f91fd31a56d6c9",
+            "topicInputHash": "0bb2692c53f077a609d88c52c0840f3887f25e76b6b93d668c65c2d742cc2e52",
+            "readerIntent": "Use 5 Checks Before Sharing New Refrigerator Cost to address 5 Checks Before Sharing the Cost of a New Refrigerator.",
+            "centralUtilityName": "5 Checks Before Sharing New Refrigerator Cost",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Confirm a new refrigerator is needed.",
+                  "Gather and sum all quoted refrigerator costs.",
+                  "Set an overall spending limit before sharing costs.",
+                  "Agree each person's contribution share of the sum.",
+                  "Compare summed cost with the set spending limit."
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain the personal occasion for using the full routine. Preserve its complete coverage and leave gathering, reading and verification to the displayed action; do not select a narrower subset or perform that action here."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain using the independent displayed checks without imposing an order or repeating the complete list."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["ORDERED_ACTIONS", "COMPLETE_LIST"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "61e47907f5f0602652fd246abaa0d65913945d3f3122592c585cbcd159813478",
+            "name": "Canonical CHECKLIST: Use 5 Checks Before Sharing the Cost of a New Refrigerator",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Confirm a new refrigerator is needed.",
+                "Gather and sum all quoted refrigerator costs.",
+                "Set an overall spending limit before sharing costs.",
+                "Agree each person's contribution share of the sum.",
+                "Compare summed cost with the set spending limit."
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "0bb2692c53f077a609d88c52c0840f3887f25e76b6b93d668c65c2d742cc2e52",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "5 Checks Before Sharing the Cost of a New Refrigerator",
+            "primaryKeyword": "5 checks before sharing the cost of a new refrigerator",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CHECKLIST",
+          "subject": "5 checks before sharing the cost of a new refrigerator",
+          "cardinality": 5,
+          "memberUnit": "checks",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Checks",
+              "start": 2,
+              "end": 8,
+              "kind": "CHECKLIST",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "5 Checks",
+              "start": 0,
+              "end": 8,
+              "kind": "CHECKLIST",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "checks",
+              "start": 2,
+              "end": 8,
+              "kind": "CHECKLIST",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "5 checks",
+              "start": 0,
+              "end": 8,
+              "kind": "CHECKLIST",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "d1c740f6883d4c961e27f178ae8d0893dec16e2b4251858295f91fd31a56d6c9"
+        },
+        "selection": {
+          "objectIds": ["e4508d8ec2d1acd2e413be3fc19d4e5e1440e0678b20220daf1cbfea436182a1"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "9875071f243740a2350a90b6b36f38fbbe48d467269b389c1c289fe6c07771ee"
+      },
+      "candidate": {
+        "section-0": [
+          "You reach this routine when you need to confirm a new refrigerator is actually needed, not simply wanted. Perhaps the old unit still runs but no longer fits how your household uses it. Maybe you are the person who would organize the purchase and the sharing of its cost. The routine applies to every check, not a chosen subset."
+        ]
+      },
+      "failed": {
+        "section-0": {
+          "boundary": "NARRATIVE",
+          "reasons": [
+            "Source review UNSUPPORTED_CLAIM: \"not simply wanted\" \u2014 The source only says to confirm a new refrigerator is needed; it does not define that criterion by contrast with wanted or supply that qualification."
+          ]
+        }
+      },
+      "accepted": {}
+    }
+  ]
+}

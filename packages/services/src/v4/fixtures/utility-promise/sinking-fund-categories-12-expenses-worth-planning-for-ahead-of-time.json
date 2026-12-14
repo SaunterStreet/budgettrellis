@@ -1,0 +1,1027 @@
+{
+  "id": "981d2e95-2727-4109-b2c3-570b59378b3e",
+  "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+  "content": {
+    "blocks": [
+      {
+        "text": "Most budgets break for the same reason: they only account for what's due this month. The car registration, the dentist visit, the holiday gifts, the laptop that dies right before a deadline \u2014 none of these are surprises, really. You knew they were coming. You just didn't have a place to put them.",
+        "type": "paragraph"
+      },
+      {
+        "text": "That's what a sinking fund is for. It's a savings bucket for a specific expense you can see on the horizon. You add a little each month, and when the bill arrives, the money is already there. No panic, no credit card, no guilt.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Below are twelve categories worth planning for ahead of time, grouped by how often they tend to hit. You don't need all twelve. Start with the two or three that have stung you most recently, and build from there.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Why Sinking Funds Beat Willpower",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add a 'Not Sure Yet' row for expenses you can name but can't yet size, and revisit it at your next payday.",
+          "Set a monthly review date to update the Months Until Due column as each due date gets closer."
+        ],
+        "ordered": true,
+        "sourceObjectId": "88f16e104c8b38affb1d95a8fbab71f44ad71a031fe2c3b236339a8a7cb48937"
+      },
+      {
+        "type": "list",
+        "items": ["Keep the tracker in one place and update it on payday, not daily."],
+        "ordered": true,
+        "sourceObjectId": "cb1b639f48d6fcd1cd0699b613920fcd24adfdb0d04d75ae0563d78bf9c26034"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 600; months = 6.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": {
+            "monthlyDollars": 100
+          },
+          "inputs": {
+            "months": 6,
+            "goalDollars": 600
+          },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 6,
+            "amountDollars": 100
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$600 \u00f7 6 = $100.00 per month (rounded to cents).",
+        "sourceObjectId": "c3e2c977944aaf30b46d8af16eb883b5a879d20cc060317fbe7d17396cbe11a4"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 480; months = 12.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": {
+            "monthlyDollars": 40
+          },
+          "inputs": {
+            "months": 12,
+            "goalDollars": 480
+          },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 12,
+            "amountDollars": 40
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$480 \u00f7 12 = $40.00 per month (rounded to cents).",
+        "sourceObjectId": "61bda17049ce3fb54eb404e9d5077e9327ff01d957384c2a6043df9477949a3a"
+      },
+      {
+        "text": "A sinking fund works because it separates the decision from the moment. When you decide in advance how much to set aside, you're not relying on discipline when the bill shows up. The decision is already made.",
+        "type": "paragraph"
+      },
+      {
+        "text": "It also makes the amount feel smaller. A large future expense, divided by the months you have to prepare, becomes a line item you can actually fit into a paycheck. That's the whole trick.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A fund called \"Car Stuff\" is easy to raid. A fund called \"New Tires \u2014 March\" is not. Specific names make it harder to borrow from yourself.",
+        "type": "callout",
+        "title": "Name the fund after the expense",
+        "variant": "tip"
+      },
+      {
+        "text": "If you're new to this, our guide on how to start a sinking fund walks through the setup step by step. The categories below are the what; that article is the how.",
+        "type": "paragraph"
+      },
+      {
+        "text": "How to Size Any Sinking Fund",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Every sinking fund comes down to three numbers: the total cost, the number of months until you need it, and the monthly amount that falls out of those two. You don't need a spreadsheet. You need a rough cost and a due date.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Here's a simple illustrative example. Say you expect a future expense to cost six hundred dollars and you have six months to prepare. Divide the goal by the months, and you get your monthly contribution.",
+        "type": "paragraph"
+      },
+      {
+        "text": "In this illustrative plan, $600.00 divided across 6 contributions is $100.00 per month, rounded to cents.",
+        "type": "paragraph",
+        "quantitativeFactId": "d22b8e740886b514a1f8dc1bc69ecc1a8a687d50fe7d28c3d7d13a0899ff82a0"
+      },
+      {
+        "text": "In this illustrative plan, $480.00 divided across 12 contributions is $40.00 per month, rounded to cents.",
+        "type": "paragraph",
+        "quantitativeFactId": "92c89b7d1ccaa5af708a2a9c834563a7c1dc48c1c56c8c713e1e4be530890b7f"
+      },
+      {
+        "text": "They're meant to show the method, not to suggest what your expenses should cost. Your real numbers will come from your own bills, quotes, and past receipts.",
+        "type": "callout",
+        "title": "The numbers above are examples",
+        "variant": "info"
+      },
+      {
+        "text": "If you want a deeper walkthrough of turning a cost and a due date into a monthly number, see how much should you put in a sinking fund. It covers what to do when the due date is fuzzy or the cost is a range.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The 12 Categories Worth Planning For",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "These are grouped by how often they tend to land. Annual expenses are the easiest wins because the due date is usually fixed. Irregular expenses are the ones that feel random but aren't. Replacement expenses are the long game.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Annual Expenses With a Fixed Date",
+        "type": "heading",
+        "level": 3
+      },
+      {
+        "text": "These are the easiest sinking funds because the calendar does the planning for you. You know roughly when they hit, so you know how many months you have.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Insurance premiums paid outside your paycheck \u2014 auto, renters, or life. Even if you pay monthly now, a lump-sum option often costs less.",
+          "Vehicle registration and inspection. The date is on your paperwork, which makes this one of the simplest funds to start.",
+          "Professional dues and licenses. If your job requires a renewal, treat it as a bill, not a surprise.",
+          "Annual subscriptions and memberships. Software, streaming bundles, warehouse clubs, and anything billed once a year instead of monthly."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "If your annual bills feel scattered, an annual bills calendar is worth building. Once they're on one page, the sinking funds almost write themselves.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Irregular but Predictable Expenses",
+        "type": "heading",
+        "level": 3
+      },
+      {
+        "text": "These don't have a fixed date, but they show up on a rhythm. You can't predict the exact month, but you can predict that they'll happen.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Medical and dental costs not fully covered by insurance. Copays, fillings, glasses, and prescriptions add up across a year.",
+          "Pet care. Vet visits, vaccinations, flea and tick prevention, and the occasional unexpected lump.",
+          "Holidays and gifts. Birthdays, weddings, and year-end giving tend to cluster. A fund smooths the cluster.",
+          "Travel. Even a modest trip has a predictable shape: transport, lodging, food, and a little buffer."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "Your bank and card statements from the past twelve months are the most honest estimate you'll ever get. Scan for anything that repeated, and turn it into a fund.",
+        "type": "callout",
+        "title": "Look at last year's receipts",
+        "variant": "tip"
+      },
+      {
+        "text": "Home, Car, and Tech Replacements",
+        "type": "heading",
+        "level": 3
+      },
+      {
+        "text": "These are the funds that save you from a bad month. The expense isn't a question of if \u2014 only when.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Home maintenance and repairs. Appliances, plumbing, roofing, and the small fixes that never feel small.",
+          "Car maintenance and repairs. Tires, brakes, batteries, and the service intervals in your owner's manual.",
+          "Tech replacement. Phones, laptops, and the accessories that die quietly in the middle of a workweek.",
+          "Clothing and shoes. Workwear, seasonal items, and the replacements you'd rather buy on your own schedule."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "When a replacement is on the horizon, it helps to have a rule for the decision itself. Repair it or replace it walks through how to think about that trade-off without agonizing over it.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A Simple Way to Track All of Them",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "You don't need an app. A single table with a few columns will do. The point is to see every fund in one place so nothing quietly falls off your radar.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["Car registration", "\u2014", "\u2014", "\u2014", "Date is on the renewal notice"],
+          ["Holiday gifts", "\u2014", "\u2014", "\u2014", "Rough estimate from last year"],
+          ["New tires", "\u2014", "\u2014", "\u2014", "Check tread depth at next service"],
+          [
+            "Laptop replacement",
+            "\u2014",
+            "\u2014",
+            "\u2014",
+            "Add a 'Not Sure Yet' row if the cost is unclear"
+          ]
+        ],
+        "type": "table",
+        "caption": "A simple sinking fund tracker",
+        "columns": ["Fund name", "Target amount", "Months until due", "Monthly set-aside", "Notes"]
+      },
+      {
+        "text": "The table is deliberately blank. Fill in what you know, leave the rest, and update it as you learn more.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add a 'Not Sure Yet' row for expenses you can name but can't yet size, and revisit it at your next payday.",
+          "Set a monthly review date to update the Months Until Due column as each due date gets closer."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "Keep the tracker in one place and update it on payday, not daily. Daily updates turn a simple tool into a chore.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Where Sinking Funds Fit in Your Paycheck",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "A sinking fund isn't a separate budget. It's a line inside the one you already have. The cleanest way to run it is to move money on payday, before it has a chance to become spending money.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you get paid on a regular schedule, a biweekly paycheck budget can help you line up contributions with the months that have extra paydays. If your income changes from check to check, how to plan your bills when your paycheck changes every time is the better starting point.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Some people like to split each paycheck into a few buckets: bills, spending, and savings. That's the idea behind the 3-bucket payday plan, and sinking funds live in the savings bucket. If you prefer a checklist approach, paycheck budgeting without percentages walks through how to divide a check without doing math you'll forget by Tuesday.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A recurring transfer on payday removes the decision entirely. If your bank lets you label the transfer, use the fund name so you can see it in your statement.",
+        "type": "callout",
+        "title": "Automate the transfer",
+        "variant": "tip"
+      },
+      {
+        "text": "Sinking Funds vs. an Emergency Fund",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "These two get confused a lot, and the confusion costs people money. A sinking fund is for something you can name and roughly date. An emergency fund is for the thing you can't.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If your car needs new tires and you knew it was coming, that's a sinking fund. If your car won't start on a Tuesday morning, that's an emergency fund. Keeping them separate means you don't drain one to cover the other.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you don't have an emergency fund yet, start there \u2014 even a small one changes how a bad week feels. Our guide on how to build an emergency fund without feeling broke is a good place to begin. Once that's in place, sinking funds are the natural next step.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Common Mistakes to Avoid",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "list",
+        "items": [
+          "Opening too many funds at once. Start with two or three, then add as the habit sticks.",
+          "Naming funds vaguely. \"Miscellaneous\" is where money goes to disappear.",
+          "Forgetting to update the due date. A fund that's still set for last March isn't doing its job.",
+          "Treating the fund as spendable. If it's in your checking account, it's not really set aside.",
+          "Skipping the review. A short monthly check-in keeps the whole system honest."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "The whole point is that the money is already spoken for. If you borrow from it, you're just moving the surprise to a later date.",
+        "type": "callout",
+        "title": "Don't raid a sinking fund for a want",
+        "variant": "warning"
+      },
+      {
+        "text": "Building the Habit Without Overthinking It",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The first month is the hardest because you're setting up funds without seeing the payoff. By month three, the pattern starts to feel normal. By month six, you'll notice something odd: fewer bad weeks.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you want a broader reset before you start, a no-spend week can free up a little breathing room and make the first contributions easier. And if you're saving toward a bigger goal alongside your sinking funds, a twelve-month savings challenge gives you a structure to hang it on.",
+        "type": "paragraph"
+      },
+      {
+        "text": "None of this requires a perfect month. It requires a plan you can repeat on an ordinary one.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Frequently Asked Questions",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "Start with two or three. Pick the expenses that have caused the most stress in the past year. Once those feel automatic, add more. A long list of funds you can't keep up with is worse than a short list you can.",
+            "q": "How many sinking funds should I have?"
+          },
+          {
+            "a": "Somewhere separate from your everyday spending account. A dedicated savings account, or a labeled sub-account if your bank offers them, works well. The friction of moving money back is a feature, not a bug.",
+            "q": "Where should I keep my sinking fund money?"
+          },
+          {
+            "a": "Fund the ones with the nearest due dates first. A registration renewal next month matters more than a laptop you'll replace in two years. You can always add the slower funds later.",
+            "q": "What if I can't afford to fund everything right now?"
+          },
+          {
+            "a": "That's normal. Use what you've saved, cover the gap however you can, and then adjust the monthly amount for next time. The fund isn't a failure if it doesn't cover everything \u2014 it's a failure only if you don't update it.",
+            "q": "What if the expense costs more than I expected?"
+          },
+          {
+            "a": "No. They cover different things. Sinking funds handle expenses you can name and roughly date. An emergency fund handles the ones you can't. Keep both, even if one is small at first.",
+            "q": "Do sinking funds replace an emergency fund?"
+          },
+          {
+            "a": "Fund sinking funds on the paydays you do have, and prioritize by due date. A plan for variable paychecks helps you decide which check covers which fund without guessing.",
+            "q": "What if I have irregular income?"
+          }
+        ]
+      },
+      {
+        "text": "The Bottom Line",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Sinking funds don't make expenses disappear. They make them boring. A boring expense is one you saw coming, planned for, and paid without drama.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Pick one category from this list. Size it with a rough cost and a due date. Move a small amount on your next payday. Then do it again next month. That's the whole system, and it works.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This article is for general educational purposes and isn't financial advice. Your situation is unique \u2014 consider your own goals and, if needed, talk to a qualified professional.",
+        "type": "callout",
+        "variant": "disclaimer"
+      }
+    ],
+    "contentPlan": {
+      "id": "f977a0cef8f48a25c64ceef0768b91c0ea2936ed20be97fbe7a28dc919c542c6",
+      "owner": {
+        "briefId": "cmuot38he000up6070dyar0n4",
+        "topicId": "cmuot2u38000cpf012e27hwli",
+        "articleId": "981d2e95-2727-4109-b2c3-570b59378b3e",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "a28a71ab72dec4c50d12aa6e65f2a7e2ee7fa3866b82388b5f00343850ac106f"
+      },
+      "claims": [
+        {
+          "claim": "Savings calculation: $600 \u00f7 6 = $100.00 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        },
+        {
+          "claim": "Savings calculation: $480 \u00f7 12 = $40.00 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        }
+      ],
+      "objects": [
+        {
+          "id": "88f16e104c8b38affb1d95a8fbab71f44ad71a031fe2c3b236339a8a7cb48937",
+          "name": "Suggested steps 4",
+          "block": {
+            "type": "list",
+            "items": [
+              "Add a 'Not Sure Yet' row for expenses you can name but can't yet size, and revisit it at your next payday.",
+              "Set a monthly review date to update the Months Until Due column as each due date gets closer."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "cb1b639f48d6fcd1cd0699b613920fcd24adfdb0d04d75ae0563d78bf9c26034",
+          "name": "Suggested steps 7",
+          "block": {
+            "type": "list",
+            "items": ["Keep the tracker in one place and update it on payday, not daily."],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [6]
+        },
+        {
+          "id": "c3e2c977944aaf30b46d8af16eb883b5a879d20cc060317fbe7d17396cbe11a4",
+          "name": "Illustrative calculation 1",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 600; months = 6.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 100
+              },
+              "inputs": {
+                "months": 6,
+                "goalDollars": 600
+              },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 6,
+                "amountDollars": 100
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$600 \u00f7 6 = $100.00 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "61bda17049ce3fb54eb404e9d5077e9327ff01d957384c2a6043df9477949a3a",
+          "name": "Illustrative calculation 2",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 480; months = 12.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 40
+              },
+              "inputs": {
+                "months": 12,
+                "goalDollars": 480
+              },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 12,
+                "amountDollars": 40
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$480 \u00f7 12 = $40.00 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [3]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "107b2275b434efe6d17cc945a94f92054a66e9bba5dbbdf1cd90bddd47393d1e",
+          "16babaad8dc0afc3ee1dbdb152b68521b602185b715eb982ee607d2f79982766",
+          "b90a96d35e0fab090f63b40f94bffcdec7852d21128a403ac68aa67295875b72",
+          "46c22a8780952cd6afc31967dbaa93ef290ad79a927503aabae5e5e2aa56bcea"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+      "wordTarget": 2000,
+      "briefSnapshot": {
+        "angle": "Treat sinking funds as a named set of buckets you set up once, not a vague habit. This article gives readers 12 concrete sinking fund categories (car, home, medical, annual bills, holidays, travel, pets, tech, gifts, taxes/fees, back-to-school, self-employment costs) and turns each into a one-line rule they can copy: what the category covers, how to size it from cost and due date, and where to keep the money. The payoff is a fill-in tracking table readers can save and reuse, plus decision rules for the two questions that stall people: which category gets funded first, and what to do when a category is already overdue.",
+        "claims": [
+          {
+            "claim": "A sinking fund is money set aside on purpose for a known, non-monthly expense, while an emergency fund is money for the unexpected; the two serve different jobs and shouldn't compete for the same dollars.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Sorting rule: if you can name the expense and roughly when it's due, it belongs in a sinking fund; if you can't, it belongs in emergency-fund territory.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Monthly set-aside for a sinking fund = total cost divided by the number of months until the expense is due.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "The 12 categories to cover are car, home and rent, medical, annual and quarterly bills, holidays, travel, pets, tech and devices, gifts and occasions, taxes and fees, back-to-school and kids' activities, and self-employment costs.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Each category entry should follow the same three-line format: what it covers, how to size it, and where to keep the money.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Priority rule: fund a category with a fixed due date inside the next 90 days first; fund an open-ended but hard-to-absorb expense second at a smaller amount; fund optional and far-off expenses last.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Tie-break rule: if two categories are both due inside 90 days, fund the one with the larger shortfall relative to its due date first.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If a category is due inside 30 days and short, split the remaining amount across your next two paychecks instead of one.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If a due date has passed and the bill can be paid in installments, set the installment amount as the new monthly set-aside for that category.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If an expense can be delayed without penalty, push the due date out and keep the original monthly set-aside.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If an expense can't be delayed and can't be split, treat it as a one-time hit and rebuild the category starting the following month.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Cap the number of categories you actively fund at once and rotate the rest in as earlier ones get funded.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Name each fund after the expense rather than the amount so its purpose stays obvious.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Keep the tracker in one place and update it on payday rather than daily.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Worked-example assumption for the tracker table: a car registration and maintenance category with a total cost of $600 due in 6 months produces a monthly set-aside of $100.",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "Worked-example assumption for the tracker table: a holiday category with a total cost of $480 due in 12 months produces a monthly set-aside of $40.",
+            "claimType": "EXAMPLE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Define a sinking fund in one sentence: money set aside on purpose for a known, non-monthly expense.",
+              "Define an emergency fund as money for the unexpected, and note that the two serve different jobs so they shouldn't compete for the same dollars.",
+              "Give the sorting rule: if you can name the expense and roughly when it's due, it's a sinking fund; if you can't, it's emergency-fund territory.",
+              "Point readers to /article/how-to-build-a-1000-emergency-fund-without-feeling-broke for the emergency-fund side, and /article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming for the mechanics of opening and naming funds."
+            ],
+            "heading": "Sinking Funds vs. an Emergency Fund: What Belongs in Each",
+            "blockTypes": ["heading", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "Walk through the two inputs every category needs: the total cost and the number of months until it's due.",
+              "Show the division step: monthly set-aside = total cost \u00f7 months until due.",
+              "Note the two adjustments that change the number: a fixed due date (annual insurance, registration) versus an open-ended replacement fund (a laptop or tires).",
+              "Point readers to /article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date for the full sizing walkthrough."
+            ],
+            "heading": "How to Size Any Sinking Fund From Cost and Due Date",
+            "blockTypes": ["heading", "paragraph", "list", "example"]
+          },
+          {
+            "points": [
+              "Car: registration, tires, routine maintenance, and a repair buffer.",
+              "Home and rent: move-in or move-out costs, small repairs, seasonal upkeep.",
+              "Medical: deductibles, dental and vision, prescriptions, and any recurring treatment.",
+              "Annual and quarterly bills: insurance premiums, memberships, subscriptions billed yearly.",
+              "Holidays: gifts, travel, hosting, and decorations.",
+              "Travel: flights, lodging, and the daily spending money that always gets forgotten.",
+              "Pets: vet visits, vaccines, grooming, and a pet-specific emergency buffer.",
+              "Tech and devices: phone replacement, laptop, chargers, and repair costs.",
+              "Gifts and occasions: birthdays, weddings, showers, and graduations.",
+              "Taxes and fees: self-employment tax, license renewals, passport fees, professional dues.",
+              "Back-to-school and kids' activities: supplies, fees, uniforms, and seasonal sign-ups.",
+              "Self-employment and side-hustle costs: software, equipment, contractor payments, and slow-month income smoothing.",
+              "For each category, give the same three-line format: what it covers, how to size it, and where to keep the money."
+            ],
+            "heading": "The 12 Sinking Fund Categories",
+            "blockTypes": ["heading", "paragraph", "list", "table"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for Category, Total Cost, Months Until Due, Monthly Set-Aside, Due Date or Trigger, and Where the Money Lives.",
+              "Fill in two rows as a worked example so readers can see the format before they copy it.",
+              "List every non-monthly expense you can name in the last 12 months, then assign each one to a category row.",
+              "Add a 'Not Sure Yet' row for expenses you can name but can't yet size, and revisit it at your next payday.",
+              "Set a monthly review date to update the Months Until Due column as each due date gets closer."
+            ],
+            "heading": "Build Your Category Tracker: A Fill-In Table You Can Save",
+            "blockTypes": ["heading", "table", "list", "callout"]
+          },
+          {
+            "points": [
+              "If the expense has a fixed due date inside the next 90 days, fund it first.",
+              "If the expense is open-ended but would be hard to absorb in one month, fund it second, at a smaller amount.",
+              "If the expense is optional and far off, fund it last, or pause it while a nearer category is short.",
+              "If two categories are both due inside 90 days, fund the one with the larger shortfall relative to its due date first."
+            ],
+            "heading": "Which Category Gets Funded First",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "If the due date is inside 30 days and the fund is short, split the remaining amount across your next two paychecks rather than one.",
+              "If the due date has already passed and the bill is payable in installments, set the installment amount as the new monthly set-aside for that category.",
+              "If the expense can be delayed without penalty, push the due date out and keep the original monthly set-aside.",
+              "If the expense can't be delayed and can't be split, treat it as a one-time hit and rebuild the category starting the following month."
+            ],
+            "heading": "When a Category Is Already Overdue",
+            "blockTypes": ["heading", "list"]
+          },
+          {
+            "points": [
+              "Cap the number of categories you actively fund at once and rotate the rest in as earlier ones get funded.",
+              "Name each fund after the expense, not the amount, so the purpose stays obvious.",
+              "Keep the tracker in one place and update it on payday, not daily.",
+              "Point readers to /article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid for a short payday routine that includes moving sinking-fund money.",
+              "Point readers to /article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you for laying the categories onto a 12-month calendar."
+            ],
+            "heading": "Keeping 12 Categories From Becoming 12 Headaches",
+            "blockTypes": ["heading", "list", "paragraph"]
+          },
+          {
+            "points": [
+              "How many sinking funds should I have?",
+              "Should sinking funds be in a separate bank account?",
+              "What if I can only fund one category right now?",
+              "Do subscriptions belong in a sinking fund or a monthly budget?"
+            ],
+            "heading": "Frequently Asked Questions",
+            "blockTypes": ["heading", "faq"]
+          }
+        ],
+        "keywords": [
+          "sinking fund categories",
+          "sinking fund examples",
+          "sinking fund ideas",
+          "irregular expenses",
+          "expenses to save for",
+          "sinking fund list",
+          "non-monthly expenses",
+          "sinking fund tracker",
+          "sinking fund categories list",
+          "what to save for"
+        ],
+        "wordTarget": 2000,
+        "calculationRequests": [
+          {
+            "kind": "savings-goal",
+            "inputs": {
+              "months": 6,
+              "goalDollars": 600
+            },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 3
+          },
+          {
+            "kind": "savings-goal",
+            "inputs": {
+              "months": 12,
+              "goalDollars": 480
+            },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 3
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+          "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+          "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months"
+        },
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings",
+          "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+          "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        },
+        {
+          "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived"
+        },
+        {
+          "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade"
+        },
+        {
+          "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish"
+        },
+        {
+          "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You"
+        },
+        {
+          "path": "/article/how-to-build-a-one-page-monthly-money-map",
+          "slug": "how-to-build-a-one-page-monthly-money-map",
+          "title": "How to Build a One-Page Monthly Money Map"
+        },
+        {
+          "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+          "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+          "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For"
+        },
+        {
+          "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide",
+          "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+          "title": "Repair It or Replace It? A Simple Money Decision Guide"
+        },
+        {
+          "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for",
+          "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+          "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.7",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.8",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.9",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.10",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.11",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.12",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.8",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.9",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.10",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.11",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.12",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.13",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.14",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.15",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

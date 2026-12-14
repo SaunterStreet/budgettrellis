@@ -1,0 +1,1598 @@
+{
+  "job": {
+    "id": "cmukv0ei10000p701wzwhw691",
+    "type": "GENERATE_ARTICLE",
+    "status": "FAILED",
+    "payload": {
+      "topicId": "cmuk61oq4000js001vt6opxcc",
+      "articleValidationFailure": {
+        "input": {
+          "plan": {
+            "id": "eb60538b552640ee0cae322ae9e490bb9210f3899c733bf05e46e15d5c6be7e7",
+            "owner": {
+              "briefId": "cmukbmgsh0004o007jrhc35kb",
+              "topicId": "cmuk61oq4000js001vt6opxcc",
+              "articleId": "80a796f3-728a-4c29-ada7-078e5d528155",
+              "projectId": "cmu62inov0000nx0zx5iru2ke",
+              "briefIdentity": "290bd6161bc59f4d5622a352baae2eb0e12767485d14a6b06b6d968709d12a46"
+            },
+            "claims": [],
+            "objects": [
+              {
+                "id": "b272bd4d3ee402e5e19e3f3bf564571e645edb4fb02719a631c0dcb36f44e868",
+                "name": "Suggested steps 3",
+                "block": {
+                  "type": "list",
+                  "items": [
+                    "Mark which bills fall before your next payday and which fall after.",
+                    "Group into three buckets: fixed bills (rent, insurance), variable essentials (groceries, gas, utilities), and everything else."
+                  ],
+                  "ordered": true
+                },
+                "verification": "SOURCE_AUTHORED",
+                "sourceSections": [2]
+              },
+              {
+                "id": "0fd1d21e29b609ed61e58629325240518e764d4996de338dafa75f6e2e7a866d",
+                "name": "Suggested steps 4",
+                "block": {
+                  "type": "list",
+                  "items": [
+                    "Create a simple table with one row per paycheck and one column per spending bucket."
+                  ],
+                  "ordered": true
+                },
+                "verification": "SOURCE_AUTHORED",
+                "sourceSections": [3]
+              },
+              {
+                "id": "9e877c6101d21bc1a4e39aa73f189ba495da4c6ef4801c5579a1724b8c2c5a93",
+                "name": "Suggested steps 6",
+                "block": {
+                  "type": "list",
+                  "items": [
+                    "On deposit day: confirm the amount landed, then open your paycheck template.",
+                    "Pay or schedule the bills due before your next check.",
+                    "Move the savings amount to a separate account immediately.",
+                    "Transfer flexible spending to a spending account or leave it in checking with a mental (or written) cap."
+                  ],
+                  "ordered": true
+                },
+                "verification": "SOURCE_AUTHORED",
+                "sourceSections": [5]
+              },
+              {
+                "id": "8c02903540f1b15495a6a95987ce4bccd09b266fd94490e4b0889ed82640a342",
+                "name": "Suggested steps 10",
+                "block": {
+                  "type": "list",
+                  "items": [
+                    "Write down your next payday and the amount you expect.",
+                    "List every bill due before the following payday.",
+                    "Subtract those bills from the paycheck amount.",
+                    "Assign a fixed dollar amount to savings from what's left."
+                  ],
+                  "ordered": true
+                },
+                "verification": "SOURCE_AUTHORED",
+                "sourceSections": [9]
+              }
+            ],
+            "version": "content-plan@2",
+            "selection": {
+              "objectIds": [
+                "c4039d5e6f7bf02c7ea22a4842969abc6ce29abd0fdd092a0e93d60eaa02af73",
+                "0113539a113a3c4b914f95b4de1595f603bf79f8ed0c5906cee35f3730323919",
+                "7b0294846bcf64740ae9ab805765cbb5b78ca88e390542e6e0bab8a2cb27da49",
+                "7946a9afaff1ba0b25a20da632d8fa5e41d2caee67f028e4be4bcfe8e6ba0aed"
+              ]
+            },
+            "topicTitle": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "wordTarget": 2000,
+            "briefSnapshot": {
+              "angle": "Most paycheck budgeting advice starts with percentages, which assumes your income and bills scale together\u2014they don't. This article teaches a fixed-dollar, order-of-operations approach: assign every dollar a job the moment your paycheck lands, using a simple 'bills first, then goals, then guilt-free spending' sequence that works whether you're paid weekly, biweekly, or monthly. The outcome is a repeatable payday routine you can run in under 15 minutes, with a worked example showing exactly how a biweekly paycheck gets split.",
+              "claims": [
+                {
+                  "claim": "Assign every dollar a job within 24 hours of your paycheck landing, because unassigned money tends to get spent on small untracked purchases.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "Use fixed dollar amounts instead of percentages when your income and bills don't scale together.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "Worked-example assumptions: biweekly net pay of $1,800; rent $900 due the 1st; car insurance $120 due the 15th; phone $60 due the 22nd; groceries about $400/month; gas about $120/month; minimum debt payment $75 due the 10th. These numbers are illustrative only and are not typical or recommended figures.",
+                  "claimType": "EXAMPLE"
+                },
+                {
+                  "claim": "Using the worked-example assumptions, check 1 allocates $1,160 (rent $900, half groceries $200, half gas $60) and check 2 covers the remaining bills plus $260 for groceries and gas, with any remainder split between savings and flexible spending.",
+                  "claimType": "EXAMPLE"
+                },
+                {
+                  "claim": "Order of operations for each paycheck: bills due before the next payday, then minimum debt payments, then savings goals, then flexible spending.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "If your paycheck cannot cover all four tiers, stop after covering bills and minimum debt payments\u2014that is still a functioning paycheck budget.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "Run a 15-minute payday routine: confirm the deposit, pay or schedule bills due before the next check, move savings to a separate account, and transfer flexible spending to a spending account or cap it in checking.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "For biweekly pay, treat a third paycheck in a month as a bonus for savings or a sinking fund rather than lifestyle spending.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "For weekly pay, keep a one-week float in checking so a late deposit doesn't cause a bill to bounce.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "For monthly pay, split bills into first-half and second-half so you're not paying everything on day one.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "If your income varies, use your lowest recent paycheck as the template baseline and send anything above that to savings or the next priority.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "If a bill is due before your next paycheck and this check is tight, pay the minimum on the least urgent bill and catch up next check, prioritizing housing, utilities, and food.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "The frequency of biweekly pay schedules and the resulting two or three paychecks per month is a factual claim about pay schedules that would need a source if stated as a statistic.",
+                  "claimType": "SOURCE_REQUIRED_FACT"
+                },
+                {
+                  "claim": "Any statement about typical or average bill amounts, income levels, or savings rates would require a cited source and is not included in the worked example.",
+                  "claimType": "SOURCE_REQUIRED_FACT"
+                }
+              ],
+              "outline": [
+                {
+                  "points": [
+                    "Percentages assume your rent, groceries, and debt payments move in proportion to your income\u2014they don't. A 50/30/20 split on a $2,000 paycheck leaves $400 for needs, which is often less than rent alone.",
+                    "When you're paid biweekly, a single month can contain two or three paychecks, so percentage targets get distorted depending on the calendar.",
+                    "Fixed-dollar budgeting starts from what you actually owe and when, not from an abstract ratio.",
+                    "Frame the shift: you're not bad at budgeting, the framework was mismatched to your pay schedule."
+                  ],
+                  "heading": "Why Percentage-Based Budgeting Fails Paycheck-to-Paycheck",
+                  "blockTypes": ["heading", "paragraph", "callout"]
+                },
+                {
+                  "points": [
+                    "Paycheck budgeting means you allocate money when it arrives, not once a month on the 1st.",
+                    "The core rule: money that isn't assigned within 24 hours of deposit tends to disappear into small, untracked spending.",
+                    "You are not forecasting the whole month\u2014you are covering the bills due before your next paycheck, then funding what's left.",
+                    "This reduces decision fatigue because you only plan for the next 14 (or 7, or 30) days.",
+                    "Non-judgmental framing: if you overspend in one category, you adjust the next paycheck\u2014no restart, no shame."
+                  ],
+                  "heading": "The Paycheck Budgeting Mindset: Every Dollar Gets a Job on Payday",
+                  "blockTypes": ["heading", "paragraph", "list"]
+                },
+                {
+                  "points": [
+                    "Open your bank account and list every bill with its due date and amount for the next 30 days.",
+                    "Mark which bills fall before your next payday and which fall after.",
+                    "Group into three buckets: fixed bills (rent, insurance), variable essentials (groceries, gas, utilities), and everything else.",
+                    "This due-date sort is the backbone of splitting a paycheck\u2014it tells you the minimum each check must cover.",
+                    "Worked-example assumptions: biweekly pay of $1,800 net; rent $900 due the 1st; car insurance $120 due the 15th; phone $60 due the 22nd; groceries ~$400/month; gas ~$120/month; minimum debt payment $75 due the 10th. These are illustrative inputs, not typical or recommended figures."
+                  ],
+                  "heading": "Step 1: List Your Bills by Due Date, Not by Category",
+                  "blockTypes": ["heading", "paragraph", "list", "table", "example"]
+                },
+                {
+                  "points": [
+                    "Create a simple table with one row per paycheck and one column per spending bucket.",
+                    "Use fixed dollar amounts, not percentages, so the template stays stable even if your hours fluctuate.",
+                    "For the worked example: check 1 covers rent ($900) plus half of groceries ($200) and gas ($60) = $1,160 allocated; check 2 covers car insurance ($120), phone ($60), debt minimum ($75), the other half of groceries/gas ($260), and leaves the remainder for savings and flexible spending.",
+                    "If a bill is larger than one paycheck, split it: set aside half from each check into a dedicated holding category.",
+                    "This is where a sinking fund concept helps for irregular bills\u2014link to the sinking fund article where the topic genuinely matches."
+                  ],
+                  "heading": "Step 2: Build a Fixed-Dollar Template for Each Paycheck",
+                  "blockTypes": ["heading", "paragraph", "table", "example", "callout"]
+                },
+                {
+                  "points": [
+                    "Order of operations: (1) bills due before next payday, (2) minimum debt payments, (3) savings goals, (4) flexible spending.",
+                    "Savings does not have to be a percentage\u2014pick a fixed dollar amount you can hit every paycheck, even $20.",
+                    "For the worked example, if $150 remains after bills on check 2, split it as $75 to savings and $75 to flexible spending. These are illustrative assumptions.",
+                    "Automate the transfers on payday so the decision is made once, not repeatedly.",
+                    "If your paycheck is too small to cover all four tiers, stop at tier 1 and 2\u2014that is still a functioning paycheck budget."
+                  ],
+                  "heading": "Step 3: Fund Bills First, Then Goals, Then Guilt-Free Spending",
+                  "blockTypes": ["heading", "list", "example", "paragraph"]
+                },
+                {
+                  "points": [
+                    "On deposit day: confirm the amount landed, then open your paycheck template.",
+                    "Pay or schedule the bills due before your next check.",
+                    "Move the savings amount to a separate account immediately.",
+                    "Transfer flexible spending to a spending account or leave it in checking with a mental (or written) cap.",
+                    "Log any bill that changed amount so next paycheck's template is more accurate.",
+                    "This routine is the habit that makes paycheck budgeting stick\u2014the template does the thinking, you just execute."
+                  ],
+                  "heading": "Step 4: Run Your 15-Minute Payday Routine",
+                  "blockTypes": ["heading", "list", "paragraph"]
+                },
+                {
+                  "points": [
+                    "Biweekly: two checks per month is the norm, but twice a year you get a third check\u2014treat it as a bonus for savings or a sinking fund, not lifestyle creep.",
+                    "Weekly: smaller checks mean smaller buffers; keep a one-week float in checking so a late deposit doesn't bounce a bill.",
+                    "Monthly: you're essentially doing a paycheck budget once, but split bills into first-half and second-half so you're not paying everything on day one.",
+                    "Semi-monthly (1st and 15th): align your template to those two dates and split large bills across both.",
+                    "Whichever schedule: the template changes, the order of operations doesn't."
+                  ],
+                  "heading": "Step 5: Adjust for Biweekly, Weekly, and Monthly Pay Schedules",
+                  "blockTypes": ["heading", "paragraph", "list", "table"]
+                },
+                {
+                  "points": [
+                    "Mistake: budgeting the whole month at once, then running out by the 20th. Fix: budget one paycheck at a time.",
+                    "Mistake: using percentages that don't match your actual bills. Fix: switch to fixed dollar amounts.",
+                    "Mistake: forgetting irregular expenses like car registration or annual subscriptions. Fix: a sinking fund for known-but-irregular costs.",
+                    "Mistake: treating a third paycheck as free money. Fix: assign it before it arrives.",
+                    "Mistake: no buffer for a bill that's slightly higher. Fix: build a small cushion into each paycheck template\u2014even $10\u2013$20."
+                  ],
+                  "heading": "Common Paycheck Budgeting Mistakes (and Simple Fixes)",
+                  "blockTypes": ["heading", "list", "callout"]
+                },
+                {
+                  "points": [
+                    "What if my income varies? Use your lowest recent paycheck as the template baseline; anything above that goes to savings or the next priority.",
+                    "Do I need an app? No\u2014a notes app or spreadsheet works. The template matters more than the tool.",
+                    "How do I handle a bill due before my next paycheck if this check is already tight? Pay the minimum on the least urgent bill and catch up next check; prioritize housing, utilities, and food.",
+                    "Should I save before or after bills? After bills are covered, but before flexible spending\u2014savings gets assigned, not left over.",
+                    "What if I get paid monthly? Split your bills into two halves and treat each half like a paycheck."
+                  ],
+                  "heading": "Paycheck Budgeting FAQ",
+                  "blockTypes": ["heading", "faq", "paragraph"]
+                },
+                {
+                  "points": [
+                    "Write down your next payday and the amount you expect.",
+                    "List every bill due before the following payday.",
+                    "Subtract those bills from the paycheck amount.",
+                    "Assign a fixed dollar amount to savings from what's left.",
+                    "The remainder is your flexible spending until the next check.",
+                    "Repeat on every payday\u2014after two cycles, the template is mostly reusable.",
+                    "If you need a starter savings target, the $1,000 emergency fund guide walks through a fixed-dollar approach that pairs well with paycheck budgeting."
+                  ],
+                  "heading": "Your First Paycheck Budget: A 10-Minute Quick Start",
+                  "blockTypes": ["heading", "list", "paragraph", "callout"]
+                }
+              ],
+              "keywords": [
+                "how to budget your paycheck",
+                "paycheck budgeting",
+                "paycheck budget",
+                "how to split paycheck",
+                "budget by paycheck",
+                "biweekly budget",
+                "payday routine",
+                "paycheck savings"
+              ],
+              "wordTarget": 2000
+            },
+            "internalLinks": [
+              {
+                "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+                "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+                "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+              },
+              {
+                "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+                "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+                "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+              },
+              {
+                "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+                "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+                "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+              }
+            ],
+            "excludedSources": [
+              {
+                "path": "outline.0.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.0.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.0.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.0.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.1.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.1.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.1.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.1.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.1.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.2.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.2.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.2.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.3.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.3.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.3.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.3.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.4.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.4.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.4.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.4.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.4.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.5.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.5.points.5",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.6.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.6.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.6.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.6.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.6.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.7.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.7.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.7.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.7.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.7.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.8.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.8.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.8.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.8.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.8.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.9.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.9.points.5",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.9.points.6",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "claims.0",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.1",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.2",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.3",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.4",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.5",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.6",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.7",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.8",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.9",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.10",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.11",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.12",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.13",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              }
+            ]
+          },
+          "planId": "eb60538b552640ee0cae322ae9e490bb9210f3899c733bf05e46e15d5c6be7e7",
+          "briefId": "cmukbmgsh0004o007jrhc35kb"
+        },
+        "issues": [
+          {
+            "code": "custom",
+            "path": ["contentPlan"],
+            "message": "ContentPlanError: CONTENT_PLAN: Prose introduces an unbound quantitative statement at text 1: \"every dollar\" in \"Skip the math and the pressure. Learn a straightforward way to assign every dollar of your paycheck a job, using real bills, real categories, and plain dollar amounts.\""
+          }
+        ],
+        "output": {
+          "data": {
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "blocks": [
+              {
+                "text": "If you have ever looked up budgeting advice and immediately hit a wall of percentages, you are not alone. A lot of popular budgeting methods start by telling you to divide your income into slices based on ratios, targets, and rules of thumb. For many people, that is exactly where budgeting stops feeling helpful and starts feeling like a math test you did not study for.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Here is the good news: you do not need percentages to budget well. In fact, paycheck budgeting \u2014 sometimes called assigning dollars to jobs \u2014 works beautifully with plain dollar amounts. You look at what actually comes in, look at what actually needs to go out, and decide where the rest goes. No formulas, no ratios, no feeling like you failed because your life does not match somebody else's ideal split.",
+                "type": "paragraph"
+              },
+              {
+                "text": "This guide walks through the whole approach in a friendly, practical way. By the end, you will have a repeatable payday routine you can run in a few minutes, and a template you can reuse every single time money lands in your account.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Why percentage-based budgets often fall apart",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "Percentage budgets sound tidy in theory. In real life, they tend to break down for reasons that have nothing to do with your discipline.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Your bills do not come in tidy proportions. Rent, transportation, utilities, and debt payments vary enormously depending on where you live, what you drive, and what you owe. A guideline built for somebody else's cost of living can be wildly off for yours. When the prescribed slice for housing is obviously wrong for your situation, the whole framework feels broken, even though the framework was never designed around your actual life.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Your paychecks may not arrive in even amounts. If you are paid hourly, work variable shifts, earn tips or commissions, or juggle side income, the same percentage applied to different checks produces different dollar amounts \u2014 and bills do not shrink just because this check was smaller. Anchoring your plan to percentages means your plan wobbles every time your income does.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Percentages hide the real question. The useful question in budgeting is never \"what share of my income should go here?\" It is \"what does this area of my life actually cost, and is that what I want it to cost?\" Dollar amounts force you to answer that directly. Percentages let you postpone it.",
+                "type": "paragraph"
+              },
+              {
+                "text": "And finally, percentage rules can carry a quiet layer of judgment. If your numbers do not match the template, it can feel like evidence that you are doing life wrong. You are not. Budgeting is a tool for your goals, not a report card against someone else's averages.",
+                "type": "paragraph"
+              },
+              {
+                "text": "The core idea: give every dollar a job, in dollars",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "Paycheck budgeting flips the usual order of operations. Instead of starting with categories and ratios and hoping your income fits, you start with the money in front of you \u2014 the check you just got or are about to get \u2014 and assign it, in actual dollars, to the things it needs to cover before the next check arrives.",
+                "type": "paragraph"
+              },
+              {
+                "text": "That mental shift matters. A percentage budget asks \"what should my spending look like overall?\" A paycheck budget asks \"what does this money need to do right now?\" The second question is easier to answer, easier to act on, and much easier to stick with when you are tired at the end of a workday.",
+                "type": "paragraph"
+              },
+              {
+                "text": "It also works whether you are paid weekly, biweekly, twice a month, monthly, or on an unpredictable schedule. The rhythm changes; the method does not. Each time money arrives, you run the same routine.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Before your next payday: build the picture",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "The prep work for paycheck budgeting happens before the money shows up. Set aside a little quiet time with your bank statements, your bills, and something to write on \u2014 paper, a notes app, or a simple spreadsheet all work. No special tools required.",
+                "type": "paragraph"
+              },
+              {
+                "type": "source-object",
+                "objectId": "8c02903540f1b15495a6a95987ce4bccd09b266fd94490e4b0889ed82640a342"
+              },
+              {
+                "text": "That is the whole skeleton: money coming in, money already promised, and a deliberate decision about savings. Everything else in this article is just making that skeleton sturdy enough to rely on.",
+                "type": "paragraph"
+              },
+              {
+                "text": "A note on savings before we go further: the amount you assign to savings does not have to be impressive to be meaningful. If money is tight and the honest number is small, that is still a real number doing real work. Consistency beats size, especially early on. If building up a cushion feels daunting, our guide on how to build a starter emergency fund without feeling broke breaks the process into gentle, doable pieces.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Map your bills to your paydays",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "Here is where paycheck budgeting gets its power. Most budget stress does not come from spending too much in a month \u2014 it comes from timing. You have enough income overall, but a big bill lands before the money to cover it has arrived. Mapping bills to paydays solves this by matching every bill to the check that will pay it.",
+                "type": "paragraph"
+              },
+              {
+                "type": "source-object",
+                "objectId": "b272bd4d3ee402e5e19e3f3bf564571e645edb4fb02719a631c0dcb36f44e868"
+              },
+              {
+                "text": "That grouping does the heavy lifting for every future decision. Fixed bills are non-negotiable and predictable, so they get paid first, automatically, with zero deliberation. Variable essentials flex a little from check to check, so they get a deliberate dollar amount with some honest wiggle room. Everything else \u2014 the fun stuff, the little luxuries, the odds and ends \u2014 comes out of what remains, and because it comes out last, it can never quietly crowd out rent or groceries.",
+                "type": "paragraph"
+              },
+              {
+                "text": "As you do this, watch for a common pattern: if a lot of big bills cluster right after one paycheck and almost nothing lines up with the other, you may feel squeezed in a way that has nothing to do with overspending. Some people smooth this out by contacting providers to shift a due date \u2014 many companies will move a billing date if you ask. It is a small administrative task that can make your whole budget breathe easier.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Build your paycheck template",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "Once your bills are mapped, turn that map into a reusable template. This is the piece that turns budgeting from a recurring project into a quick routine.",
+                "type": "paragraph"
+              },
+              {
+                "type": "source-object",
+                "objectId": "0fd1d21e29b609ed61e58629325240518e764d4996de338dafa75f6e2e7a866d"
+              },
+              {
+                "text": "Concretely, that table might have rows for each of your paydays across the month, and columns for fixed bills, variable essentials, savings, and flexible spending. Each cell holds a plain dollar amount. When a check arrives, you read down its row and execute. There is nothing to calculate in the moment \u2014 the thinking is already done.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Keep the template somewhere you will actually see it: pinned in a notes app, taped inside a planner, saved as the top document in your budgeting folder. The best template is not the most elaborate one; it is the one you will look at on payday without friction.",
+                "type": "paragraph"
+              },
+              {
+                "text": "When you fill in amounts for flexible categories, use what you actually spend, not what you wish you spent. A template built on real habits works immediately; one built on aspirations creates a sense of failure every payday. You can adjust downward later, gradually, once the system itself feels steady.",
+                "type": "callout",
+                "title": "Make the template honest, not optimistic",
+                "variant": "tip"
+              },
+              {
+                "text": "Your payday routine, step by step",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "With the template in hand, payday becomes a short checklist rather than a session of decisions. Here is the routine in order:",
+                "type": "paragraph"
+              },
+              {
+                "type": "source-object",
+                "objectId": "9e877c6101d21bc1a4e39aa73f189ba495da4c6ef4801c5579a1724b8c2c5a93"
+              },
+              {
+                "text": "Notice the sequence: bills, then savings, then flexible spending. Savings sits ahead of flexible spending on purpose. Whatever tends to get skipped when money gets tight \u2014 for most people that is savings \u2014 gets moved out of the spending account before it can be quietly absorbed. Moving it to a separate account adds just enough friction to protect it from impulse purchases while keeping it reachable for genuine emergencies.",
+                "type": "paragraph"
+              },
+              {
+                "text": "The mental-or-written cap on flexible spending is doing more work than it might appear to. Knowing \"this is what is left for everything else until next payday\" turns endless micro-decisions into a simple glance. Do I have room for takeout tonight? Look at the cap. Is there enough left for a friend's birthday gift? Look at the cap. No guilt spiral, no opening your banking app to decode a balance that mixes bills with spending money.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Making irregular expenses stop wrecking your plan",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "Even a well-built paycheck budget gets ambushed by expenses that do not arrive monthly: car maintenance, holiday gifts, annual subscriptions, pet checkups, back-to-school costs. These are not surprises \u2014 you know they are coming \u2014 but because they do not show up on a monthly bill list, they often get treated as emergencies. They do not have to be.",
+                "type": "paragraph"
+              },
+              {
+                "text": "The fix is a sinking fund: a small pot of money you add to every paycheck for a specific future expense. Instead of being hit with the full cost all at once, you spread it across many paychecks, in plain dollar amounts. Car repairs become a modest line in your template rather than a crisis. If you have not set one up before, our guide to starting a sinking fund walks through the whole system simply.",
+                "type": "paragraph"
+              },
+              {
+                "text": "In your template, a sinking fund is just another column or row receiving a fixed dollar amount each payday. Treat it with the same seriousness as a bill \u2014 because in every way that matters, it is one, just one you are paying to your future self.",
+                "type": "paragraph"
+              },
+              {
+                "text": "What to do when income is uneven",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "If your paychecks vary, paycheck budgeting is arguably even more valuable \u2014 but the template needs a slight adjustment. Rather than fixed dollar amounts for every cell, build your template around your lower typical paycheck. Assign that amount to fixed bills, essentials, and a modest savings transfer. Then decide in advance where any extra goes when a bigger check lands: extra debt payment, a savings boost, a sinking fund top-up, or planned spending. The order matters more than the amounts, because the order means the important things get covered before the optional things.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Some people with irregular income also like to run the month slightly behind \u2014 covering this month's bills with last month's income. It takes time to build that buffer, but it removes almost all paycheck-to-paycheck stress, because you are never budgeting with money that has not arrived yet. A dedicated savings effort, like the plans in our guide to saving a larger sum over the course of a year, can help you build that cushion steadily without white-knuckling it.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Common pitfalls and gentle fixes",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "Forgetting to check the template on payday",
+                "type": "heading",
+                "level": 3
+              },
+              {
+                "text": "The routine only works if you run it. Attach it to something that already happens on payday \u2014 your morning coffee, checking the deposit notification, lunch. The habit trigger matters more than willpower.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Making the categories too granular",
+                "type": "heading",
+                "level": 3
+              },
+              {
+                "text": "You do not need dozens of categories. Three buckets \u2014 fixed bills, variable essentials, everything else \u2014 plus savings is genuinely enough for most people. Complexity feels productive but creates maintenance work, and maintenance work is where budgets go to die. Start simple; add detail only if a specific category keeps causing trouble.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Treating the flexible amount as a suggestion",
+                "type": "heading",
+                "level": 3
+              },
+              {
+                "text": "The cap on flexible spending is the boundary that protects everything else. If you blow past it regularly, the fix is not more discipline \u2014 it is usually an honest look at whether the amount was realistic to begin with, or whether something in the essentials column was underfunded. Adjust the template, not your self-respect.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Abandoning the system after a bad month",
+                "type": "heading",
+                "level": 3
+              },
+              {
+                "text": "Every budget gets blown sometimes \u2014 a repair, an illness, a wedding, life. A bad month is information, not verdict. Look at where the plan and reality diverged, adjust the amounts, and pick the routine back up on the next payday. The method's whole strength is that it resets every paycheck. You are never more than a few days from a fresh start.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Your payday template does not need to be perfect, complete, or impressive. It needs to be used. A rough system you follow beats a beautiful system you abandon \u2014 and every payday you run the routine, it gets a little more accurate to your real life.",
+                "type": "callout",
+                "title": "Progress over polish",
+                "variant": "info"
+              },
+              {
+                "text": "How this connects to bigger money goals",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "Paycheck budgeting is the operating system; your goals are the apps running on it. Once the payday routine feels automatic, you can point parts of it at whatever matters most to you right now \u2014 building a starter emergency fund, saving toward a specific target, chipping away at debt, or setting up sinking funds for the expenses you can see coming.",
+                "type": "paragraph"
+              },
+              {
+                "text": "The connection is direct: because savings transfers happen immediately on deposit day, ahead of flexible spending, your goals get funded by default rather than by leftover willpower. That single structural choice \u2014 savings before spending \u2014 is what separates budgets that quietly work from budgets that quietly do not.",
+                "type": "paragraph"
+              },
+              {
+                "text": "And because the whole system runs on plain dollar amounts, it scales with you. As your income grows, you update numbers. As bills change, you update rows. The percentages never needed to be there in the first place.",
+                "type": "paragraph"
+              },
+              {
+                "text": "Your quick-start summary",
+                "type": "heading",
+                "level": 2
+              },
+              {
+                "text": "Write down your next payday and what you expect to receive. List the bills due before the following payday. Subtract those bills from what is coming in. Assign a plain dollar amount to savings from what remains. Group the rest into fixed bills, variable essentials, and everything else. Turn it all into a simple table with a row per paycheck and a column per bucket. Then, on payday itself: confirm the deposit, pay or schedule the bills due before next payday, move savings out immediately, and cap your flexible spending with what is left.",
+                "type": "paragraph"
+              },
+              {
+                "text": "That is the entire method. No ratios, no rules of thumb, no math anxiety \u2014 just your money, your bills, and a clear plan for the days between now and next payday. Start with the next check you receive and let the template sharpen itself with use. You have got this.",
+                "type": "paragraph"
+              },
+              {
+                "type": "faq",
+                "items": [
+                  {
+                    "a": "No. A notes app, a piece of paper, or a basic spreadsheet works fine. The system runs on a simple table with a row per paycheck and a column per bucket \u2014 tools are optional.",
+                    "q": "Do I need a budgeting app to do paycheck budgeting?"
+                  },
+                  {
+                    "a": "Build your template around your lower typical paycheck to cover bills, essentials, and a modest savings transfer, then decide in advance where extra from bigger checks goes. The routine stays the same; only the amounts flex.",
+                    "q": "What if my paycheck is different every time?"
+                  },
+                  {
+                    "a": "Whatever honest dollar amount you can assign consistently \u2014 even a small one. Consistency matters more than size, and you can increase the amount gradually as the system feels steady.",
+                    "q": "How much should I save from each paycheck?"
+                  },
+                  {
+                    "a": "A sinking fund covers expenses you know are coming, like car maintenance or holiday gifts, by saving for them in advance across many paychecks. An emergency fund covers true surprises. Both slot into your paycheck template as fixed dollar amounts.",
+                    "q": "What's the difference between a sinking fund and an emergency fund?"
+                  },
+                  {
+                    "a": "Treat it as information, not failure. Check whether the flexible amount was realistic or whether an essential category was underfunded, adjust the template, and restart the routine on the next payday. The system resets every paycheck.",
+                    "q": "What should I do if I overspend my flexible amount?"
+                  }
+                ]
+              }
+            ],
+            "claims": [],
+            "excerpt": "Skip the math and the pressure. Learn a straightforward way to assign every dollar of your paycheck a job, using real bills, real categories, and plain dollar amounts.",
+            "seoTitle": "Paycheck Budgeting Without Percentages: A Simple Split-Your-Paycheck Method",
+            "seoDescription": "A friendly, judgment-free guide to paycheck budgeting with plain dollar amounts instead of percentage rules. Includes a step-by-step payday routine."
+          },
+          "meta": {
+            "model": "glm-5.3-flash",
+            "provider": "zai",
+            "latencyMs": 125094,
+            "timestamp": "2026-09-28T06:23:39.000Z",
+            "inputTokens": 1647,
+            "totalTokens": 6277,
+            "outputTokens": 4630,
+            "promptVersion": "article-from-plan@3",
+            "thinkingTokens": 169,
+            "imageEvaluations": 0,
+            "tokenUsageSource": "provider"
+          }
+        },
+        "version": 1
+      }
+    },
+    "topicId": "cmuk61oq4000js001vt6opxcc",
+    "attempts": 1,
+    "maxAttempts": 3,
+    "error": "GenerationContractError: Planned article failed validation: contentPlan: ContentPlanError: CONTENT_PLAN: Prose introduces an unbound quantitative statement at text 1: \"every dollar\" in \"Skip the math and the pressure. Learn a straightforward way to assign every dollar of your paycheck a job, using real bills, real categories, and plain dollar amounts.\"",
+    "runAt": "2026-09-28T06:21:30.599Z",
+    "lockedAt": null,
+    "lockedBy": null,
+    "createdAt": "2026-09-28T06:21:30.601Z",
+    "startedAt": "2026-09-28T06:21:33.762Z",
+    "completedAt": "2026-09-28T06:23:39.051Z"
+  },
+  "brief": {
+    "id": "cmukbmgsh0004o007jrhc35kb",
+    "topicId": "cmuk61oq4000js001vt6opxcc",
+    "angle": "Most paycheck budgeting advice starts with percentages, which assumes your income and bills scale together\u2014they don't. This article teaches a fixed-dollar, order-of-operations approach: assign every dollar a job the moment your paycheck lands, using a simple 'bills first, then goals, then guilt-free spending' sequence that works whether you're paid weekly, biweekly, or monthly. The outcome is a repeatable payday routine you can run in under 15 minutes, with a worked example showing exactly how a biweekly paycheck gets split.",
+    "outline": [
+      {
+        "points": [
+          "Percentages assume your rent, groceries, and debt payments move in proportion to your income\u2014they don't. A 50/30/20 split on a $2,000 paycheck leaves $400 for needs, which is often less than rent alone.",
+          "When you're paid biweekly, a single month can contain two or three paychecks, so percentage targets get distorted depending on the calendar.",
+          "Fixed-dollar budgeting starts from what you actually owe and when, not from an abstract ratio.",
+          "Frame the shift: you're not bad at budgeting, the framework was mismatched to your pay schedule."
+        ],
+        "heading": "Why Percentage-Based Budgeting Fails Paycheck-to-Paycheck",
+        "blockTypes": ["heading", "paragraph", "callout"]
+      },
+      {
+        "points": [
+          "Paycheck budgeting means you allocate money when it arrives, not once a month on the 1st.",
+          "The core rule: money that isn't assigned within 24 hours of deposit tends to disappear into small, untracked spending.",
+          "You are not forecasting the whole month\u2014you are covering the bills due before your next paycheck, then funding what's left.",
+          "This reduces decision fatigue because you only plan for the next 14 (or 7, or 30) days.",
+          "Non-judgmental framing: if you overspend in one category, you adjust the next paycheck\u2014no restart, no shame."
+        ],
+        "heading": "The Paycheck Budgeting Mindset: Every Dollar Gets a Job on Payday",
+        "blockTypes": ["heading", "paragraph", "list"]
+      },
+      {
+        "points": [
+          "Open your bank account and list every bill with its due date and amount for the next 30 days.",
+          "Mark which bills fall before your next payday and which fall after.",
+          "Group into three buckets: fixed bills (rent, insurance), variable essentials (groceries, gas, utilities), and everything else.",
+          "This due-date sort is the backbone of splitting a paycheck\u2014it tells you the minimum each check must cover.",
+          "Worked-example assumptions: biweekly pay of $1,800 net; rent $900 due the 1st; car insurance $120 due the 15th; phone $60 due the 22nd; groceries ~$400/month; gas ~$120/month; minimum debt payment $75 due the 10th. These are illustrative inputs, not typical or recommended figures."
+        ],
+        "heading": "Step 1: List Your Bills by Due Date, Not by Category",
+        "blockTypes": ["heading", "paragraph", "list", "table", "example"]
+      },
+      {
+        "points": [
+          "Create a simple table with one row per paycheck and one column per spending bucket.",
+          "Use fixed dollar amounts, not percentages, so the template stays stable even if your hours fluctuate.",
+          "For the worked example: check 1 covers rent ($900) plus half of groceries ($200) and gas ($60) = $1,160 allocated; check 2 covers car insurance ($120), phone ($60), debt minimum ($75), the other half of groceries/gas ($260), and leaves the remainder for savings and flexible spending.",
+          "If a bill is larger than one paycheck, split it: set aside half from each check into a dedicated holding category.",
+          "This is where a sinking fund concept helps for irregular bills\u2014link to the sinking fund article where the topic genuinely matches."
+        ],
+        "heading": "Step 2: Build a Fixed-Dollar Template for Each Paycheck",
+        "blockTypes": ["heading", "paragraph", "table", "example", "callout"]
+      },
+      {
+        "points": [
+          "Order of operations: (1) bills due before next payday, (2) minimum debt payments, (3) savings goals, (4) flexible spending.",
+          "Savings does not have to be a percentage\u2014pick a fixed dollar amount you can hit every paycheck, even $20.",
+          "For the worked example, if $150 remains after bills on check 2, split it as $75 to savings and $75 to flexible spending. These are illustrative assumptions.",
+          "Automate the transfers on payday so the decision is made once, not repeatedly.",
+          "If your paycheck is too small to cover all four tiers, stop at tier 1 and 2\u2014that is still a functioning paycheck budget."
+        ],
+        "heading": "Step 3: Fund Bills First, Then Goals, Then Guilt-Free Spending",
+        "blockTypes": ["heading", "list", "example", "paragraph"]
+      },
+      {
+        "points": [
+          "On deposit day: confirm the amount landed, then open your paycheck template.",
+          "Pay or schedule the bills due before your next check.",
+          "Move the savings amount to a separate account immediately.",
+          "Transfer flexible spending to a spending account or leave it in checking with a mental (or written) cap.",
+          "Log any bill that changed amount so next paycheck's template is more accurate.",
+          "This routine is the habit that makes paycheck budgeting stick\u2014the template does the thinking, you just execute."
+        ],
+        "heading": "Step 4: Run Your 15-Minute Payday Routine",
+        "blockTypes": ["heading", "list", "paragraph"]
+      },
+      {
+        "points": [
+          "Biweekly: two checks per month is the norm, but twice a year you get a third check\u2014treat it as a bonus for savings or a sinking fund, not lifestyle creep.",
+          "Weekly: smaller checks mean smaller buffers; keep a one-week float in checking so a late deposit doesn't bounce a bill.",
+          "Monthly: you're essentially doing a paycheck budget once, but split bills into first-half and second-half so you're not paying everything on day one.",
+          "Semi-monthly (1st and 15th): align your template to those two dates and split large bills across both.",
+          "Whichever schedule: the template changes, the order of operations doesn't."
+        ],
+        "heading": "Step 5: Adjust for Biweekly, Weekly, and Monthly Pay Schedules",
+        "blockTypes": ["heading", "paragraph", "list", "table"]
+      },
+      {
+        "points": [
+          "Mistake: budgeting the whole month at once, then running out by the 20th. Fix: budget one paycheck at a time.",
+          "Mistake: using percentages that don't match your actual bills. Fix: switch to fixed dollar amounts.",
+          "Mistake: forgetting irregular expenses like car registration or annual subscriptions. Fix: a sinking fund for known-but-irregular costs.",
+          "Mistake: treating a third paycheck as free money. Fix: assign it before it arrives.",
+          "Mistake: no buffer for a bill that's slightly higher. Fix: build a small cushion into each paycheck template\u2014even $10\u2013$20."
+        ],
+        "heading": "Common Paycheck Budgeting Mistakes (and Simple Fixes)",
+        "blockTypes": ["heading", "list", "callout"]
+      },
+      {
+        "points": [
+          "What if my income varies? Use your lowest recent paycheck as the template baseline; anything above that goes to savings or the next priority.",
+          "Do I need an app? No\u2014a notes app or spreadsheet works. The template matters more than the tool.",
+          "How do I handle a bill due before my next paycheck if this check is already tight? Pay the minimum on the least urgent bill and catch up next check; prioritize housing, utilities, and food.",
+          "Should I save before or after bills? After bills are covered, but before flexible spending\u2014savings gets assigned, not left over.",
+          "What if I get paid monthly? Split your bills into two halves and treat each half like a paycheck."
+        ],
+        "heading": "Paycheck Budgeting FAQ",
+        "blockTypes": ["heading", "faq", "paragraph"]
+      },
+      {
+        "points": [
+          "Write down your next payday and the amount you expect.",
+          "List every bill due before the following payday.",
+          "Subtract those bills from the paycheck amount.",
+          "Assign a fixed dollar amount to savings from what's left.",
+          "The remainder is your flexible spending until the next check.",
+          "Repeat on every payday\u2014after two cycles, the template is mostly reusable.",
+          "If you need a starter savings target, the $1,000 emergency fund guide walks through a fixed-dollar approach that pairs well with paycheck budgeting."
+        ],
+        "heading": "Your First Paycheck Budget: A 10-Minute Quick Start",
+        "blockTypes": ["heading", "list", "paragraph", "callout"]
+      }
+    ],
+    "keywords": [
+      "how to budget your paycheck",
+      "paycheck budgeting",
+      "paycheck budget",
+      "how to split paycheck",
+      "budget by paycheck",
+      "biweekly budget",
+      "payday routine",
+      "paycheck savings"
+    ],
+    "wordTarget": 2000,
+    "status": "READY",
+    "promptVersion": "brief@v4",
+    "generationMeta": {
+      "model": "deepseek-flash",
+      "claims": [
+        {
+          "claim": "Assign every dollar a job within 24 hours of your paycheck landing, because unassigned money tends to get spent on small untracked purchases.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "Use fixed dollar amounts instead of percentages when your income and bills don't scale together.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "Worked-example assumptions: biweekly net pay of $1,800; rent $900 due the 1st; car insurance $120 due the 15th; phone $60 due the 22nd; groceries about $400/month; gas about $120/month; minimum debt payment $75 due the 10th. These numbers are illustrative only and are not typical or recommended figures.",
+          "claimType": "EXAMPLE"
+        },
+        {
+          "claim": "Using the worked-example assumptions, check 1 allocates $1,160 (rent $900, half groceries $200, half gas $60) and check 2 covers the remaining bills plus $260 for groceries and gas, with any remainder split between savings and flexible spending.",
+          "claimType": "EXAMPLE"
+        },
+        {
+          "claim": "Order of operations for each paycheck: bills due before the next payday, then minimum debt payments, then savings goals, then flexible spending.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "If your paycheck cannot cover all four tiers, stop after covering bills and minimum debt payments\u2014that is still a functioning paycheck budget.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "Run a 15-minute payday routine: confirm the deposit, pay or schedule bills due before the next check, move savings to a separate account, and transfer flexible spending to a spending account or cap it in checking.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "For biweekly pay, treat a third paycheck in a month as a bonus for savings or a sinking fund rather than lifestyle spending.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "For weekly pay, keep a one-week float in checking so a late deposit doesn't cause a bill to bounce.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "For monthly pay, split bills into first-half and second-half so you're not paying everything on day one.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "If your income varies, use your lowest recent paycheck as the template baseline and send anything above that to savings or the next priority.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "If a bill is due before your next paycheck and this check is tight, pay the minimum on the least urgent bill and catch up next check, prioritizing housing, utilities, and food.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "The frequency of biweekly pay schedules and the resulting two or three paychecks per month is a factual claim about pay schedules that would need a source if stated as a statistic.",
+          "claimType": "SOURCE_REQUIRED_FACT"
+        },
+        {
+          "claim": "Any statement about typical or average bill amounts, income levels, or savings rates would require a cited source and is not included in the worked example.",
+          "claimType": "SOURCE_REQUIRED_FACT"
+        }
+      ],
+      "provider": "deepseek",
+      "latencyMs": 694,
+      "timestamp": "2026-09-27T21:18:47.660Z",
+      "inputTokens": 862,
+      "totalTokens": 3699,
+      "outputTokens": 2837,
+      "promptVersion": "brief@v4",
+      "estimatedCostUsd": 0.003663,
+      "imageEvaluations": 0,
+      "tokenUsageSource": "provider",
+      "contentPlanCheckpoint": {
+        "meta": {
+          "model": "glm-5.3-flash",
+          "provider": "zai",
+          "latencyMs": 5640,
+          "timestamp": "2026-09-28T05:47:51.401Z",
+          "inputTokens": 719,
+          "totalTokens": 912,
+          "outputTokens": 193,
+          "promptVersion": "content-plan@2",
+          "thinkingTokens": 6,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider"
+        },
+        "plan": {
+          "id": "eb60538b552640ee0cae322ae9e490bb9210f3899c733bf05e46e15d5c6be7e7",
+          "owner": {
+            "briefId": "cmukbmgsh0004o007jrhc35kb",
+            "topicId": "cmuk61oq4000js001vt6opxcc",
+            "articleId": "80a796f3-728a-4c29-ada7-078e5d528155",
+            "projectId": "cmu62inov0000nx0zx5iru2ke",
+            "briefIdentity": "290bd6161bc59f4d5622a352baae2eb0e12767485d14a6b06b6d968709d12a46"
+          },
+          "claims": [],
+          "objects": [
+            {
+              "id": "b272bd4d3ee402e5e19e3f3bf564571e645edb4fb02719a631c0dcb36f44e868",
+              "name": "Suggested steps 3",
+              "block": {
+                "type": "list",
+                "items": [
+                  "Mark which bills fall before your next payday and which fall after.",
+                  "Group into three buckets: fixed bills (rent, insurance), variable essentials (groceries, gas, utilities), and everything else."
+                ],
+                "ordered": true
+              },
+              "verification": "SOURCE_AUTHORED",
+              "sourceSections": [2]
+            },
+            {
+              "id": "0fd1d21e29b609ed61e58629325240518e764d4996de338dafa75f6e2e7a866d",
+              "name": "Suggested steps 4",
+              "block": {
+                "type": "list",
+                "items": [
+                  "Create a simple table with one row per paycheck and one column per spending bucket."
+                ],
+                "ordered": true
+              },
+              "verification": "SOURCE_AUTHORED",
+              "sourceSections": [3]
+            },
+            {
+              "id": "9e877c6101d21bc1a4e39aa73f189ba495da4c6ef4801c5579a1724b8c2c5a93",
+              "name": "Suggested steps 6",
+              "block": {
+                "type": "list",
+                "items": [
+                  "On deposit day: confirm the amount landed, then open your paycheck template.",
+                  "Pay or schedule the bills due before your next check.",
+                  "Move the savings amount to a separate account immediately.",
+                  "Transfer flexible spending to a spending account or leave it in checking with a mental (or written) cap."
+                ],
+                "ordered": true
+              },
+              "verification": "SOURCE_AUTHORED",
+              "sourceSections": [5]
+            },
+            {
+              "id": "8c02903540f1b15495a6a95987ce4bccd09b266fd94490e4b0889ed82640a342",
+              "name": "Suggested steps 10",
+              "block": {
+                "type": "list",
+                "items": [
+                  "Write down your next payday and the amount you expect.",
+                  "List every bill due before the following payday.",
+                  "Subtract those bills from the paycheck amount.",
+                  "Assign a fixed dollar amount to savings from what's left."
+                ],
+                "ordered": true
+              },
+              "verification": "SOURCE_AUTHORED",
+              "sourceSections": [9]
+            }
+          ],
+          "version": "content-plan@2",
+          "selection": {
+            "objectIds": [
+              "c4039d5e6f7bf02c7ea22a4842969abc6ce29abd0fdd092a0e93d60eaa02af73",
+              "0113539a113a3c4b914f95b4de1595f603bf79f8ed0c5906cee35f3730323919",
+              "7b0294846bcf64740ae9ab805765cbb5b78ca88e390542e6e0bab8a2cb27da49",
+              "7946a9afaff1ba0b25a20da632d8fa5e41d2caee67f028e4be4bcfe8e6ba0aed"
+            ]
+          },
+          "topicTitle": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+          "wordTarget": 2000,
+          "briefSnapshot": {
+            "angle": "Most paycheck budgeting advice starts with percentages, which assumes your income and bills scale together\u2014they don't. This article teaches a fixed-dollar, order-of-operations approach: assign every dollar a job the moment your paycheck lands, using a simple 'bills first, then goals, then guilt-free spending' sequence that works whether you're paid weekly, biweekly, or monthly. The outcome is a repeatable payday routine you can run in under 15 minutes, with a worked example showing exactly how a biweekly paycheck gets split.",
+            "claims": [
+              {
+                "claim": "Assign every dollar a job within 24 hours of your paycheck landing, because unassigned money tends to get spent on small untracked purchases.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "Use fixed dollar amounts instead of percentages when your income and bills don't scale together.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "Worked-example assumptions: biweekly net pay of $1,800; rent $900 due the 1st; car insurance $120 due the 15th; phone $60 due the 22nd; groceries about $400/month; gas about $120/month; minimum debt payment $75 due the 10th. These numbers are illustrative only and are not typical or recommended figures.",
+                "claimType": "EXAMPLE"
+              },
+              {
+                "claim": "Using the worked-example assumptions, check 1 allocates $1,160 (rent $900, half groceries $200, half gas $60) and check 2 covers the remaining bills plus $260 for groceries and gas, with any remainder split between savings and flexible spending.",
+                "claimType": "EXAMPLE"
+              },
+              {
+                "claim": "Order of operations for each paycheck: bills due before the next payday, then minimum debt payments, then savings goals, then flexible spending.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "If your paycheck cannot cover all four tiers, stop after covering bills and minimum debt payments\u2014that is still a functioning paycheck budget.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "Run a 15-minute payday routine: confirm the deposit, pay or schedule bills due before the next check, move savings to a separate account, and transfer flexible spending to a spending account or cap it in checking.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "For biweekly pay, treat a third paycheck in a month as a bonus for savings or a sinking fund rather than lifestyle spending.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "For weekly pay, keep a one-week float in checking so a late deposit doesn't cause a bill to bounce.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "For monthly pay, split bills into first-half and second-half so you're not paying everything on day one.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "If your income varies, use your lowest recent paycheck as the template baseline and send anything above that to savings or the next priority.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "If a bill is due before your next paycheck and this check is tight, pay the minimum on the least urgent bill and catch up next check, prioritizing housing, utilities, and food.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "The frequency of biweekly pay schedules and the resulting two or three paychecks per month is a factual claim about pay schedules that would need a source if stated as a statistic.",
+                "claimType": "SOURCE_REQUIRED_FACT"
+              },
+              {
+                "claim": "Any statement about typical or average bill amounts, income levels, or savings rates would require a cited source and is not included in the worked example.",
+                "claimType": "SOURCE_REQUIRED_FACT"
+              }
+            ],
+            "outline": [
+              {
+                "points": [
+                  "Percentages assume your rent, groceries, and debt payments move in proportion to your income\u2014they don't. A 50/30/20 split on a $2,000 paycheck leaves $400 for needs, which is often less than rent alone.",
+                  "When you're paid biweekly, a single month can contain two or three paychecks, so percentage targets get distorted depending on the calendar.",
+                  "Fixed-dollar budgeting starts from what you actually owe and when, not from an abstract ratio.",
+                  "Frame the shift: you're not bad at budgeting, the framework was mismatched to your pay schedule."
+                ],
+                "heading": "Why Percentage-Based Budgeting Fails Paycheck-to-Paycheck",
+                "blockTypes": ["heading", "paragraph", "callout"]
+              },
+              {
+                "points": [
+                  "Paycheck budgeting means you allocate money when it arrives, not once a month on the 1st.",
+                  "The core rule: money that isn't assigned within 24 hours of deposit tends to disappear into small, untracked spending.",
+                  "You are not forecasting the whole month\u2014you are covering the bills due before your next paycheck, then funding what's left.",
+                  "This reduces decision fatigue because you only plan for the next 14 (or 7, or 30) days.",
+                  "Non-judgmental framing: if you overspend in one category, you adjust the next paycheck\u2014no restart, no shame."
+                ],
+                "heading": "The Paycheck Budgeting Mindset: Every Dollar Gets a Job on Payday",
+                "blockTypes": ["heading", "paragraph", "list"]
+              },
+              {
+                "points": [
+                  "Open your bank account and list every bill with its due date and amount for the next 30 days.",
+                  "Mark which bills fall before your next payday and which fall after.",
+                  "Group into three buckets: fixed bills (rent, insurance), variable essentials (groceries, gas, utilities), and everything else.",
+                  "This due-date sort is the backbone of splitting a paycheck\u2014it tells you the minimum each check must cover.",
+                  "Worked-example assumptions: biweekly pay of $1,800 net; rent $900 due the 1st; car insurance $120 due the 15th; phone $60 due the 22nd; groceries ~$400/month; gas ~$120/month; minimum debt payment $75 due the 10th. These are illustrative inputs, not typical or recommended figures."
+                ],
+                "heading": "Step 1: List Your Bills by Due Date, Not by Category",
+                "blockTypes": ["heading", "paragraph", "list", "table", "example"]
+              },
+              {
+                "points": [
+                  "Create a simple table with one row per paycheck and one column per spending bucket.",
+                  "Use fixed dollar amounts, not percentages, so the template stays stable even if your hours fluctuate.",
+                  "For the worked example: check 1 covers rent ($900) plus half of groceries ($200) and gas ($60) = $1,160 allocated; check 2 covers car insurance ($120), phone ($60), debt minimum ($75), the other half of groceries/gas ($260), and leaves the remainder for savings and flexible spending.",
+                  "If a bill is larger than one paycheck, split it: set aside half from each check into a dedicated holding category.",
+                  "This is where a sinking fund concept helps for irregular bills\u2014link to the sinking fund article where the topic genuinely matches."
+                ],
+                "heading": "Step 2: Build a Fixed-Dollar Template for Each Paycheck",
+                "blockTypes": ["heading", "paragraph", "table", "example", "callout"]
+              },
+              {
+                "points": [
+                  "Order of operations: (1) bills due before next payday, (2) minimum debt payments, (3) savings goals, (4) flexible spending.",
+                  "Savings does not have to be a percentage\u2014pick a fixed dollar amount you can hit every paycheck, even $20.",
+                  "For the worked example, if $150 remains after bills on check 2, split it as $75 to savings and $75 to flexible spending. These are illustrative assumptions.",
+                  "Automate the transfers on payday so the decision is made once, not repeatedly.",
+                  "If your paycheck is too small to cover all four tiers, stop at tier 1 and 2\u2014that is still a functioning paycheck budget."
+                ],
+                "heading": "Step 3: Fund Bills First, Then Goals, Then Guilt-Free Spending",
+                "blockTypes": ["heading", "list", "example", "paragraph"]
+              },
+              {
+                "points": [
+                  "On deposit day: confirm the amount landed, then open your paycheck template.",
+                  "Pay or schedule the bills due before your next check.",
+                  "Move the savings amount to a separate account immediately.",
+                  "Transfer flexible spending to a spending account or leave it in checking with a mental (or written) cap.",
+                  "Log any bill that changed amount so next paycheck's template is more accurate.",
+                  "This routine is the habit that makes paycheck budgeting stick\u2014the template does the thinking, you just execute."
+                ],
+                "heading": "Step 4: Run Your 15-Minute Payday Routine",
+                "blockTypes": ["heading", "list", "paragraph"]
+              },
+              {
+                "points": [
+                  "Biweekly: two checks per month is the norm, but twice a year you get a third check\u2014treat it as a bonus for savings or a sinking fund, not lifestyle creep.",
+                  "Weekly: smaller checks mean smaller buffers; keep a one-week float in checking so a late deposit doesn't bounce a bill.",
+                  "Monthly: you're essentially doing a paycheck budget once, but split bills into first-half and second-half so you're not paying everything on day one.",
+                  "Semi-monthly (1st and 15th): align your template to those two dates and split large bills across both.",
+                  "Whichever schedule: the template changes, the order of operations doesn't."
+                ],
+                "heading": "Step 5: Adjust for Biweekly, Weekly, and Monthly Pay Schedules",
+                "blockTypes": ["heading", "paragraph", "list", "table"]
+              },
+              {
+                "points": [
+                  "Mistake: budgeting the whole month at once, then running out by the 20th. Fix: budget one paycheck at a time.",
+                  "Mistake: using percentages that don't match your actual bills. Fix: switch to fixed dollar amounts.",
+                  "Mistake: forgetting irregular expenses like car registration or annual subscriptions. Fix: a sinking fund for known-but-irregular costs.",
+                  "Mistake: treating a third paycheck as free money. Fix: assign it before it arrives.",
+                  "Mistake: no buffer for a bill that's slightly higher. Fix: build a small cushion into each paycheck template\u2014even $10\u2013$20."
+                ],
+                "heading": "Common Paycheck Budgeting Mistakes (and Simple Fixes)",
+                "blockTypes": ["heading", "list", "callout"]
+              },
+              {
+                "points": [
+                  "What if my income varies? Use your lowest recent paycheck as the template baseline; anything above that goes to savings or the next priority.",
+                  "Do I need an app? No\u2014a notes app or spreadsheet works. The template matters more than the tool.",
+                  "How do I handle a bill due before my next paycheck if this check is already tight? Pay the minimum on the least urgent bill and catch up next check; prioritize housing, utilities, and food.",
+                  "Should I save before or after bills? After bills are covered, but before flexible spending\u2014savings gets assigned, not left over.",
+                  "What if I get paid monthly? Split your bills into two halves and treat each half like a paycheck."
+                ],
+                "heading": "Paycheck Budgeting FAQ",
+                "blockTypes": ["heading", "faq", "paragraph"]
+              },
+              {
+                "points": [
+                  "Write down your next payday and the amount you expect.",
+                  "List every bill due before the following payday.",
+                  "Subtract those bills from the paycheck amount.",
+                  "Assign a fixed dollar amount to savings from what's left.",
+                  "The remainder is your flexible spending until the next check.",
+                  "Repeat on every payday\u2014after two cycles, the template is mostly reusable.",
+                  "If you need a starter savings target, the $1,000 emergency fund guide walks through a fixed-dollar approach that pairs well with paycheck budgeting."
+                ],
+                "heading": "Your First Paycheck Budget: A 10-Minute Quick Start",
+                "blockTypes": ["heading", "list", "paragraph", "callout"]
+              }
+            ],
+            "keywords": [
+              "how to budget your paycheck",
+              "paycheck budgeting",
+              "paycheck budget",
+              "how to split paycheck",
+              "budget by paycheck",
+              "biweekly budget",
+              "payday routine",
+              "paycheck savings"
+            ],
+            "wordTarget": 2000
+          },
+          "internalLinks": [
+            {
+              "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+              "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+              "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+            },
+            {
+              "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+              "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+              "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+            },
+            {
+              "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+              "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+              "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+            }
+          ],
+          "excludedSources": [
+            {
+              "path": "outline.0.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.0.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.0.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.0.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.2.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.2.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.2.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.3.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.3.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.3.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.3.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.4.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.4.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.4.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.4.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.4.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.5.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.5.points.5",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.6.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.6.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.6.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.6.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.6.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.7.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.7.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.7.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.7.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.7.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.8.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.8.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.8.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.8.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.8.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.9.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.9.points.5",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.9.points.6",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "claims.0",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.1",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.2",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.3",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.4",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.5",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.6",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.7",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.8",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.9",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.10",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.11",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.12",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.13",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            }
+          ]
+        },
+        "costIds": ["cmuktt4hp0002o307adhyfyk3"]
+      }
+    },
+    "createdAt": "2026-09-27T21:18:47.680Z",
+    "updatedAt": "2026-09-28T05:47:51.434Z"
+  },
+  "article": null,
+  "costs": [
+    {
+      "idempotencyKey": null,
+      "imageTokens": null,
+      "imageEvaluations": null,
+      "promptVersion": "article-from-plan@3",
+      "id": "cmukv35lg0002qu07yudgawjs",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "provider": "zai",
+      "model": "glm-5.3-flash",
+      "operation": "article.from-plan.failed",
+      "articleId": null,
+      "creativeId": null,
+      "inputTokens": 1647,
+      "outputTokens": 4630,
+      "credits": null,
+      "estimatedCostUsd": null,
+      "tokenUsageSource": "provider",
+      "costSource": "estimated",
+      "latencyMs": 125094,
+      "success": false,
+      "fallbackReason": null,
+      "createdAt": "2026-09-28T06:23:39.029Z"
+    }
+  ]
+}

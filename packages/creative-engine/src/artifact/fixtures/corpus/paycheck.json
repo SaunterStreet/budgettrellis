@@ -1,0 +1,104 @@
+{
+  "id": "repository-fixture:paycheck",
+  "title": "How to Budget When Paid Every Two Weeks",
+  "content": {
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Biweekly pay is a budget trap: twice a year you get a \"magic\" third paycheck in a month, and twice a year your bills stack up awkwardly against only two. The fix is to stop budgeting by calendar month and start budgeting by payday."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why months lie"
+      },
+      {
+        "type": "paragraph",
+        "text": "A year has 26 biweekly paychecks but only 24 \"two-paycheck months\". Those 2 extra paychecks are exactly why some months feel rich and others feel broke. Plan for them on purpose and they become your savings engine."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "Take a $39,000 take-home salary — a deliberately round worked example, not a claim about typical income:"
+      },
+      {
+        "type": "example",
+        "title": "Per-paycheck budget",
+        "body": "$39,000 ÷ 26 paychecks = $1,500 per paycheck.",
+        "result": "Average per month: $3,250 (2.17 paychecks).",
+        "check": {
+          "kind": "savings-goal",
+          "inputs": {
+            "goalDollars": 39000,
+            "months": 12
+          },
+          "expect": {
+            "monthlyDollars": 3250
+          }
+        }
+      },
+      {
+        "type": "table",
+        "caption": "50/30/20 applied per paycheck",
+        "columns": ["Bucket", "Share", "Per paycheck"],
+        "rows": [
+          ["Needs", "50%", "$750"],
+          ["Wants", "30%", "$450"],
+          ["Savings & goals", "20%", "$300"]
+        ]
+      },
+      {
+        "type": "calculator",
+        "calculatorId": "fifty-thirty-twenty",
+        "title": "Split your own paycheck"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Give every paycheck a job"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Pay fixed bills (rent, insurance, subscriptions) from the first paycheck of each month.",
+          "Pay variable bills (groceries, transport, fun) from the second.",
+          "Transfer savings the day pay lands — not \"what's left at month end\".",
+          "In three-paycheck months, send the entire third check to a goal before lifestyle finds it."
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "The two bonus checks",
+        "text": "Two months per year you're paid three times. Decide now what those checks fund — an emergency fund starter, a sinking fund, one planned splurge — and you'll never \"accidentally\" spend them."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A simple starting template"
+      },
+      {
+        "type": "paragraph",
+        "text": "On payday one, pay the fixed bills and transfer savings ($300 in this example). On payday two, cover groceries, transport, and fun — and move anything left to the same goal. Three-paycheck months follow the identical script with one addition: the entire extra check goes to the goal you named in advance. Review the plan on the last day of each month for five minutes; adjust the numbers, never the habit."
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "My bills aren't split evenly across paydays. Now what?",
+            "a": "Keep one small buffer (half a paycheck) in checking so either payday can cover whichever bills arrive. You're smoothing timing, not changing totals."
+          },
+          {
+            "q": "Does this work for weekly pay?",
+            "a": "Yes — the same idea scales: budget per payday, and expect four months per year with a fifth check."
+          }
+        ]
+      }
+    ]
+  }
+}

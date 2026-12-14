@@ -1,0 +1,1104 @@
+{
+  "purpose": "Exact V24 terminal calculation paragraph repetition from the full real-provider pipeline",
+  "revision": "756a26b",
+  "cases": [
+    {
+      "id": "ar2-holdout-33",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-33",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-33",
+          "briefId": "canary-brief-ar2-holdout-33",
+          "briefIdentity": "deb9d60b37cc2f53e4819d399bfad302a9ff14d425184360eb8286a9e2367eb9"
+        },
+        "topicTitle": "Calculate a Monthly Telescope Purchase Savings Goal",
+        "briefSnapshot": {
+          "angle": "Use Monthly Telescope Savings Goal Calculation for the reader task: Calculate a Monthly Telescope Purchase Savings Goal.",
+          "outline": [
+            {
+              "heading": "Check your calculation inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Calculate a Monthly Telescope Purchase Savings Goal",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record your calculation context",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["calculate a monthly telescope purchase savings goal"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@24",
+            "promiseId": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd",
+            "topicInputHash": "4f4c95b35217606da8e866c97ee8f9c86432f8ca81e869277804615773c96100",
+            "readerIntent": "Use Monthly Telescope Savings Goal Calculation to address Calculate a Monthly Telescope Purchase Savings Goal.",
+            "centralUtilityName": "Monthly Telescope Savings Goal Calculation",
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the named inputs and checked result qualitatively, without recomputing or adding arithmetic."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["CHECKED_CALCULATION"],
+            "authoringVersion": "article-skeleton@3"
+          },
+          "calculationRequests": [
+            {
+              "kind": "savings-goal",
+              "purpose": "ILLUSTRATIVE_ASSUMPTION",
+              "sourceSection": 1,
+              "inputs": {
+                "goalDollars": 720,
+                "months": 9
+              }
+            }
+          ]
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "5205c556d92f66710e5018002f5549954d42afb11b4155c70ec5794fa3757198",
+            "name": "Illustrative calculation 1",
+            "sourceSections": [1],
+            "verification": "MATH_VERIFIED",
+            "block": {
+              "type": "example",
+              "title": "Illustrative calculation",
+              "body": "Illustrative assumptions, not typical or recommended figures: goal = 720; months = 9.",
+              "result": "$720 \u00f7 9 = $80.00 per month (rounded to cents).",
+              "check": {
+                "kind": "savings-goal",
+                "inputs": {
+                  "goalDollars": 720,
+                  "months": 9
+                },
+                "expect": {
+                  "monthlyDollars": 80
+                },
+                "operation": {
+                  "name": "Illustrative savings goal",
+                  "cadence": "MONTHLY",
+                  "periods": 9,
+                  "amountDollars": 80
+                }
+              }
+            }
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Savings calculation: $720 \u00f7 9 = $80.00 per month (rounded to cents).",
+            "title": "Checked calculation"
+          }
+        ],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "4f4c95b35217606da8e866c97ee8f9c86432f8ca81e869277804615773c96100",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Calculate a Monthly Telescope Purchase Savings Goal",
+            "primaryKeyword": "calculate a monthly telescope purchase savings goal",
+            "secondaryKeywords": [],
+            "notes": "Use one code-checked illustrative assumption: goalDollars=720, months=9. Do not invent additional inputs, typical figures, rates or recommendations.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CALCULATION",
+          "subject": "calculate a monthly telescope purchase savings goal",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd"
+        },
+        "selection": {
+          "objectIds": ["bc26bac34334e1ca55e56dcf37fbd692bd608088c2d6b2f91ce058b14409c006"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "825c5609586d50a122c6238e05aac083e9ce47e79ecf5632a25a49a146f0293d"
+      },
+      "narrativeCheckpoint": {
+        "version": "narrative-checkpoint@3",
+        "skeletonId": "ac29a76cd74ccec0ce093b911546946c5908e491fc85e01d913ee2eb0677e926",
+        "planIdentity": "1448cf30c58b995904c173ab412b70b0ede1ec9a1b4e38312d80b0fc6ae5db3b",
+        "valid": {
+          "section-0": [
+            "Before using the worked example, gather the two personal figures it mirrors: your total telescope savings goal in dollars and the number of months you plan to save. If you keep a budget, wishlist, or savings plan, open it and check that the goal amount covers only the telescope purchase you intend, not unrelated spending. Check the month count against your actual target date, counting whole months from now until then. If your goal or timeframe is still unsettled, ask yourself which single telescope price and which deadline you mean, so the two figures match one plan."
+          ]
+        },
+        "rejected": {
+          "section-1": [
+            "The displayed goal amount represents your total telescope savings target, while the month count represents the timeframe you chose for reaching it. Together they define the two personal figures the worked example mirrors, so treat them as one matched pair for a single purchase. If your goal figure includes accessories, shipping, or other spending, it no longer stands for the telescope alone. If your month count reflects a deadline that has shifted, it no longer matches the timeframe you actually plan to save within. Checking that both figures describe the same purchase and the same target date keeps your own goal and timeframe aligned."
+          ]
+        },
+        "attempts": {
+          "section-0": 1,
+          "section-1": 3
+        },
+        "failed": {
+          "section-1": {
+            "boundary": "NARRATIVE",
+            "reasons": [
+              "Source review REPETITION: \"Checking that both figures describe the same purchase and the same target date keeps your own goal and timeframe aligned.\" \u2014 This repeats the preparation paragraph's inspection that the goal covers only the telescope purchase and the month count matches the actual target date; under AFTER_OBJECT it restates the same check and asserts alignment without adding a distinct source-supported explanation."
+            ]
+          }
+        },
+        "calls": [
+          {
+            "id": "bad6097eaa14117c4886f2aafe2e97797c86e048712663f36a020344eba80cc9",
+            "slotIds": ["section-0"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Before using the worked example, gather the two personal figures it mirrors: your total telescope savings goal in dollars and the number of months you plan to save. If you keep a budget, wishlist, or savings plan, open it and check that the goal amount covers only the telescope purchase you intend, not unrelated spending. Check the month count against your actual target date, counting whole months from now until then. If your goal or timeframe is still unsettled, ask yourself which single telescope price and which deadline you mean, so the two figures match one plan.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@24",
+              "timestamp": "2026-10-07T17:50:20.619Z",
+              "inputTokens": 1273,
+              "outputTokens": 112,
+              "totalTokens": 1385,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000516,
+              "latencyMs": 1306
+            }
+          },
+          {
+            "id": "6fa706a78eb11dc31e5424e413a688b23a50ec3091db2f3f3e646416bffb2521",
+            "slotIds": ["section-0"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0": "c3a954e4462274cc5fe9385e560b9153e0bad2eeeb945759c220f3125a749bbe"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@26",
+              "timestamp": "2026-10-07T17:50:47.501Z",
+              "inputTokens": 2258,
+              "outputTokens": 5815,
+              "totalTokens": 8073,
+              "thinkingTokens": 5809,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.007655,
+              "latencyMs": 26817
+            }
+          },
+          {
+            "id": "d45dd54a9a2ad2cadf044308ccff95c970a4fa0fb26f1e4a738d8552739305b3",
+            "slotIds": ["section-1"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "The displayed goal amount represents the total telescope purchase you choose to save for, while the month count represents your own deadline. Read them together to see how a single savings target and a single timeframe pair up. If your goal covers only the telescope and your months match your target date, the displayed inputs mirror your plan. If your goal mixes in unrelated spending or your months reflect a different deadline, the pairing no longer describes your situation. Does your month count run to the same deadline you set for the telescope?",
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review UNSUPPORTED_CLAIM: \"If your goal covers only the telescope and your months match your target date, the displayed inputs mirror your plan.\" \u2014 The static example's displayed inputs are illustrative values (720 and 9); matching the reader's scope and deadline does not make those displayed inputs mirror the reader's plan. The source does not support that conclusion."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@24",
+              "timestamp": "2026-10-07T17:50:48.959Z",
+              "inputTokens": 1775,
+              "outputTokens": 101,
+              "totalTokens": 1876,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000654,
+              "latencyMs": 1394
+            }
+          },
+          {
+            "id": "7980f16be7bbebbf3f4d700412e513fc4c274261b187f361d4ffbf5977fd8c1f",
+            "slotIds": ["section-1"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-1": "34d5251320103e8274e7cc165bce82666be9a75891d77673b43d98ecdee4c0a4"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review UNSUPPORTED_CLAIM: \"If your goal covers only the telescope and your months match your target date, the displayed inputs mirror your plan.\" \u2014 The static example's displayed inputs are illustrative values (720 and 9); matching the reader's scope and deadline does not make those displayed inputs mirror the reader's plan. The source does not support that conclusion."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@26",
+              "timestamp": "2026-10-07T17:51:14.144Z",
+              "inputTokens": 2574,
+              "outputTokens": 5276,
+              "totalTokens": 7850,
+              "thinkingTokens": 5190,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.007103,
+              "latencyMs": 25111
+            }
+          },
+          {
+            "id": "416387ecc6a6c81502adafe851e841ef40032ed8401ffa5ff6d1256d9e4bbc08",
+            "slotIds": ["section-1"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "The displayed goal amount shows where a single telescope savings target sits in the worked example, while the month count shows the timeframe paired with it. Treat those two inputs as one matched pair for one purchase, not as a price tag or a general budget line. If you are saving for one telescope by a set date, your own goal and month count play the same roles in your plan. If your figure includes accessories or other spending, it no longer stands for the telescope alone. Which single telescope price and deadline do you mean to pair?",
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review REPETITION: \"Which single telescope price and deadline do you mean to pair?\" \u2014 This repeats the preparation paragraph's clarification question about the single telescope price and deadline without adding a distinct explanation or use."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@24",
+              "timestamp": "2026-10-07T17:51:15.741Z",
+              "inputTokens": 1953,
+              "outputTokens": 107,
+              "totalTokens": 2060,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000714,
+              "latencyMs": 1529
+            }
+          },
+          {
+            "id": "a94800cbbb4f352f69855a6f5fc3860a137da72884177c6a7579dfd0355db11b",
+            "slotIds": ["section-1"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-1": "6b4e7e192563a45a0c5f4bec7f95236e066ad94bdba0b666805509366be585a4"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review REPETITION: \"Which single telescope price and deadline do you mean to pair?\" \u2014 This repeats the preparation paragraph's clarification question about the single telescope price and deadline without adding a distinct explanation or use."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@26",
+              "timestamp": "2026-10-07T17:51:48.013Z",
+              "inputTokens": 2580,
+              "outputTokens": 7014,
+              "totalTokens": 9594,
+              "thinkingTokens": 6961,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.009191,
+              "latencyMs": 32196
+            }
+          },
+          {
+            "id": "3058669c21fd142ebcc6737431c49fd47ceb2764abe87dc3e86c3653a6cfc3d6",
+            "slotIds": ["section-1"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "The displayed goal amount represents your total telescope savings target, while the month count represents the timeframe you chose for reaching it. Together they define the two personal figures the worked example mirrors, so treat them as one matched pair for a single purchase. If your goal figure includes accessories, shipping, or other spending, it no longer stands for the telescope alone. If your month count reflects a deadline that has shifted, it no longer matches the timeframe you actually plan to save within. Checking that both figures describe the same purchase and the same target date keeps your own goal and timeframe aligned.",
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review REPETITION: \"Checking that both figures describe the same purchase and the same target date keeps your own goal and timeframe aligned.\" \u2014 This repeats the preparation paragraph's inspection that the goal covers only the telescope purchase and the month count matches the actual target date; under AFTER_OBJECT it restates the same check and asserts alignment without adding a distinct source-supported explanation."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@24",
+              "timestamp": "2026-10-07T17:51:49.744Z",
+              "inputTokens": 1926,
+              "outputTokens": 115,
+              "totalTokens": 2041,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000716,
+              "latencyMs": 1670
+            }
+          },
+          {
+            "id": "e97752c17f6772998067b10a2b8cd5e29b6b878e286f4f2d0e59fff292326e8e",
+            "kind": "SOURCE_REVIEW",
+            "slotIds": ["section-1"],
+            "reviewedCopy": {
+              "section-1": "d9e084b8316bc1289a4be13cb828347044e310eeee4202a57a696a04e1c1303f"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@26",
+              "timestamp": "2026-10-07T17:52:25.129Z",
+              "inputTokens": 2588,
+              "outputTokens": 7313,
+              "totalTokens": 9901,
+              "thinkingTokens": 7228,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.009552,
+              "latencyMs": 35308
+            },
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review REPETITION: \"Checking that both figures describe the same purchase and the same target date keeps your own goal and timeframe aligned.\" \u2014 This repeats the preparation paragraph's inspection that the goal covers only the telescope purchase and the month count matches the actual target date; under AFTER_OBJECT it restates the same check and asserts alignment without adding a distinct source-supported explanation."
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-34",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-34",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-34",
+          "briefId": "canary-brief-ar2-holdout-34",
+          "briefIdentity": "55eedebefebf77a1a72dd23ae73b719266643d9c5b4711a893edc71ade14d9cc"
+        },
+        "topicTitle": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+        "briefSnapshot": {
+          "angle": "Use Monthly Sewing Machine Replacement Savings Goal Calculation for the reader task: Calculate a Monthly Sewing Machine Replacement Savings Goal.",
+          "outline": [
+            {
+              "heading": "Check your calculation inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record your calculation context",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["calculate a monthly sewing machine replacement savings goal"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "9144b2ddf197469425526eae9cc824b38c5530cb9617e6aca0bde898c063e323",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@24",
+            "promiseId": "9144b2ddf197469425526eae9cc824b38c5530cb9617e6aca0bde898c063e323",
+            "topicInputHash": "4b62764a07516d2a93612b9d24533b1b4cc82d55e983702728d7bd11e68d36c0",
+            "readerIntent": "Use Monthly Sewing Machine Replacement Savings Goal Calculation to address Calculate a Monthly Sewing Machine Replacement Savings Goal.",
+            "centralUtilityName": "Monthly Sewing Machine Replacement Savings Goal Calculation",
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the named inputs and checked result qualitatively, without recomputing or adding arithmetic."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["CHECKED_CALCULATION"],
+            "authoringVersion": "article-skeleton@3"
+          },
+          "calculationRequests": [
+            {
+              "kind": "savings-goal",
+              "purpose": "ILLUSTRATIVE_ASSUMPTION",
+              "sourceSection": 1,
+              "inputs": {
+                "goalDollars": 560,
+                "months": 8
+              }
+            }
+          ]
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "9fcfa7d1e92fc24e056b9a786575d775e17c436930232035fed227fd0827b777",
+            "name": "Illustrative calculation 1",
+            "sourceSections": [1],
+            "verification": "MATH_VERIFIED",
+            "block": {
+              "type": "example",
+              "title": "Illustrative calculation",
+              "body": "Illustrative assumptions, not typical or recommended figures: goal = 560; months = 8.",
+              "result": "$560 \u00f7 8 = $70.00 per month (rounded to cents).",
+              "check": {
+                "kind": "savings-goal",
+                "inputs": {
+                  "goalDollars": 560,
+                  "months": 8
+                },
+                "expect": {
+                  "monthlyDollars": 70
+                },
+                "operation": {
+                  "name": "Illustrative savings goal",
+                  "cadence": "MONTHLY",
+                  "periods": 8,
+                  "amountDollars": 70
+                }
+              }
+            }
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Savings calculation: $560 \u00f7 8 = $70.00 per month (rounded to cents).",
+            "title": "Checked calculation"
+          }
+        ],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "4b62764a07516d2a93612b9d24533b1b4cc82d55e983702728d7bd11e68d36c0",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+            "primaryKeyword": "calculate a monthly sewing machine replacement savings goal",
+            "secondaryKeywords": [],
+            "notes": "Use one code-checked illustrative assumption: goalDollars=560, months=8. Do not invent additional inputs, typical figures, rates or recommendations.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CALCULATION",
+          "subject": "calculate a monthly sewing machine replacement savings goal",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "9144b2ddf197469425526eae9cc824b38c5530cb9617e6aca0bde898c063e323"
+        },
+        "selection": {
+          "objectIds": ["72b0ce6c7ee277993ea102616e0593d872e7b2123c987e1bbd9134eef4bcea30"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "3cafc93abf7a4394bde8fe5d0a8d92f36238c87f80843e720767b4457939ded5"
+      },
+      "narrativeCheckpoint": {
+        "version": "narrative-checkpoint@3",
+        "skeletonId": "c43be89896e3c1929410ca4b3621100745c75ad1f1ca46a6c0e966f87e2df97a",
+        "planIdentity": "05c9a4b51b880602ba9755d85acf704678cfb0196063561e59f36bf033d9353e",
+        "valid": {
+          "section-0": [
+            "Before using the worked example, gather the two personal figures it mirrors: your replacement goal in dollars and your chosen number of months. If you keep a household budget, savings plan, or repair-versus-replace note, inspect the line stating the total amount you intend to set aside and the timeframe wording beside it. Check that the amount covers the full replacement cost you have in mind, not a single repair or an unrelated purchase. Check that the months count matches the period you actually plan to save over, whether that is a deadline or an open-ended horizon. If a record labels the amount as a monthly figure rather than a total goal, that wording changes which input it belongs to. Does your note distinguish the total goal from any monthly amount already listed?"
+          ]
+        },
+        "rejected": {
+          "section-1": [
+            "In the worked example, the displayed goal input stands for the full replacement amount that the calculation divides across the displayed months. That goal figure is the total you intend to set aside for the machine, not a repair price, a different purchase, or a general budget line. The months input is the timeframe attached to that same goal, so the checked result describes only that pairing. If your own goal is a fixed replacement cost and your timeframe is a deadline, the result reflects that combination. A different goal or a different number of months would describe a different situation. Does your own goal figure represent the full replacement cost rather than a partial amount?"
+          ]
+        },
+        "attempts": {
+          "section-0": 1,
+          "section-1": 3
+        },
+        "failed": {
+          "section-1": {
+            "boundary": "NARRATIVE",
+            "reasons": [
+              "Source review REPETITION: \"Does your own goal figure represent the full replacement cost rather than a partial amount?\" \u2014 This repeats the preparation check already in section-0, which asks whether the amount covers the full replacement cost rather than a repair or unrelated purchase, adding no distinct explanation of the displayed goal input."
+            ]
+          }
+        },
+        "calls": [
+          {
+            "id": "ca90214716c054ac1ba42a10d0c114b592f3c6a70d1a6031be0af1beb1a3f411",
+            "slotIds": ["section-0"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Before using the worked example, gather the two personal figures it mirrors: your replacement goal in dollars and your chosen number of months. If you keep a household budget, savings plan, or repair-versus-replace note, inspect the line stating the total amount you intend to set aside and the timeframe wording beside it. Check that the amount covers the full replacement cost you have in mind, not a single repair or an unrelated purchase. Check that the months count matches the period you actually plan to save over, whether that is a deadline or an open-ended horizon. If a record labels the amount as a monthly figure rather than a total goal, that wording changes which input it belongs to. Does your note distinguish the total goal from any monthly amount already listed?",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@24",
+              "timestamp": "2026-10-07T17:52:32.325Z",
+              "inputTokens": 1287,
+              "outputTokens": 151,
+              "totalTokens": 1438,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000567,
+              "latencyMs": 1949
+            }
+          },
+          {
+            "id": "ec8c718846c04a344ff69c7f1e5b78c687f85b98e179314c378ec4f90d6beb7a",
+            "slotIds": ["section-0"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0": "e332993ad51878ef5c7b375cd8ab424d509ec1040ebb7dd3215d1651b0907c29"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@26",
+              "timestamp": "2026-10-07T17:52:42.065Z",
+              "inputTokens": 2303,
+              "outputTokens": 1960,
+              "totalTokens": 4263,
+              "thinkingTokens": 1954,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.003043,
+              "latencyMs": 9678
+            }
+          },
+          {
+            "id": "78af6c6f616ac3ade2d68c32a482a1c15cd8c28aa589835c62c1dc22284bfaaf",
+            "slotIds": ["section-1"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "The displayed goal input represents the full replacement amount you intend to set aside, while the months input represents the timeframe you chose for reaching it. Together they define the scope of the example's checked result, which shows what setting aside an equal amount each month would look like across that period. Your own savings goal is the total replacement cost you named, not a repair price, an unrelated purchase, or a general budget line. If your chosen timeframe is a fixed deadline, the months input reflects that deadline; if it is open-ended, the input reflects the horizon you selected. The checked result then corresponds only to that goal-and-timeframe pairing, so a different goal or a different number of months would describe a different situation entirely. Does your own goal figure represent the full replacement cost rather than a partial amount?",
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review REPETITION: \"Your own savings goal is the total replacement cost you named, not a repair price, an unrelated purchase, or a general budget line.\" \u2014 This repeats the accepted preparation paragraph's check that the amount covers the full replacement cost rather than a repair or unrelated purchase; the paragraph then repeats the deadline/open-ended timeframe check as a question, so it does not develop a distinct AFTER_OBJECT explanation."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@24",
+              "timestamp": "2026-10-07T17:52:43.756Z",
+              "inputTokens": 1863,
+              "outputTokens": 161,
+              "totalTokens": 2024,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000752,
+              "latencyMs": 1621
+            }
+          },
+          {
+            "id": "1386da632c5fea9c782a915ed6cc09801edb1788ea4d682c0357bb6f5e9d47c3",
+            "slotIds": ["section-1"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-1": "de0ec54c59814285ff2f200615d7ced4c97c90bb1b600a690e8ae1bbc05e57e2"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review REPETITION: \"Your own savings goal is the total replacement cost you named, not a repair price, an unrelated purchase, or a general budget line.\" \u2014 This repeats the accepted preparation paragraph's check that the amount covers the full replacement cost rather than a repair or unrelated purchase; the paragraph then repeats the deadline/open-ended timeframe check as a question, so it does not develop a distinct AFTER_OBJECT explanation."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@26",
+              "timestamp": "2026-10-07T17:52:57.657Z",
+              "inputTokens": 2720,
+              "outputTokens": 2913,
+              "totalTokens": 5633,
+              "thinkingTokens": 2818,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.004312,
+              "latencyMs": 13819
+            }
+          },
+          {
+            "id": "1611db887bda185630e5528a5f9625a0c913bd888e453f69625fdf40018693d4",
+            "slotIds": ["section-1"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "In the worked example, the displayed goal input is the full replacement amount you intend to set aside, and the months input is the timeframe you chose for reaching it. Those two inputs define the scope of the checked result, which shows what setting aside an equal amount each month would look like across that period. Your own goal figure plays the same role: it is the total replacement cost you named, not a repair price, an unrelated purchase, or a general budget line. If your timeframe is a fixed deadline, the months input reflects that deadline; if it is open-ended, the input reflects the horizon you selected. The checked result corresponds only to that goal-and-timeframe pairing, so a different goal or a different number of months would describe a different situation. Does your own goal figure represent the full replacement cost rather than a partial amount?",
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review SOURCE_SCOPE: \"In the worked example, the displayed goal input is the full replacement amount you intend to set aside, and the months input is the timeframe you chose for reaching it.\" \u2014 The canonical source is a static illustrative example with goal=560 and months=8; those displayed inputs are not the reader's personal intended amount or chosen timeframe. The sentence conflates the static example with live personal inputs."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@24",
+              "timestamp": "2026-10-07T17:52:59.195Z",
+              "inputTokens": 2110,
+              "outputTokens": 168,
+              "totalTokens": 2278,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000835,
+              "latencyMs": 1470
+            }
+          },
+          {
+            "id": "5b841e280a0c7c73857b3eb1f7887a612c233f1f3cad862420c50e3f3172b7c1",
+            "slotIds": ["section-1"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-1": "30f54b4a42a7e377d169bafb7818fc7eca12420c7d382ddab0273a9b0277c93b"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review SOURCE_SCOPE: \"In the worked example, the displayed goal input is the full replacement amount you intend to set aside, and the months input is the timeframe you chose for reaching it.\" \u2014 The canonical source is a static illustrative example with goal=560 and months=8; those displayed inputs are not the reader's personal intended amount or chosen timeframe. The sentence conflates the static example with live personal inputs."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@26",
+              "timestamp": "2026-10-07T17:53:30.838Z",
+              "inputTokens": 2727,
+              "outputTokens": 6579,
+              "totalTokens": 9306,
+              "thinkingTokens": 6483,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.008713,
+              "latencyMs": 31566
+            }
+          },
+          {
+            "id": "a7c5c5ac3e297598498c9f5fd29b04cf08c4d41620c1d7766ef67d6b6c07a5a7",
+            "slotIds": ["section-1"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "In the worked example, the displayed goal input stands for the full replacement amount that the calculation divides across the displayed months. That goal figure is the total you intend to set aside for the machine, not a repair price, a different purchase, or a general budget line. The months input is the timeframe attached to that same goal, so the checked result describes only that pairing. If your own goal is a fixed replacement cost and your timeframe is a deadline, the result reflects that combination. A different goal or a different number of months would describe a different situation. Does your own goal figure represent the full replacement cost rather than a partial amount?",
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review REPETITION: \"Does your own goal figure represent the full replacement cost rather than a partial amount?\" \u2014 This repeats the preparation check already in section-0, which asks whether the amount covers the full replacement cost rather than a repair or unrelated purchase, adding no distinct explanation of the displayed goal input."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@24",
+              "timestamp": "2026-10-07T17:53:32.105Z",
+              "inputTokens": 2119,
+              "outputTokens": 128,
+              "totalTokens": 2247,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000789,
+              "latencyMs": 1198
+            }
+          },
+          {
+            "id": "ba5e0d40bf748303b3a867f50c7c950683dcad8ca93cda96c908d7656a0c1229",
+            "kind": "SOURCE_REVIEW",
+            "slotIds": ["section-1"],
+            "reviewedCopy": {
+              "section-1": "4edc270923742e5664ef1e090f38ded2535bfd5402459269896fff6fdfffa368"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@26",
+              "timestamp": "2026-10-07T17:53:46.833Z",
+              "inputTokens": 2687,
+              "outputTokens": 3008,
+              "totalTokens": 5695,
+              "thinkingTokens": 2935,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.004416,
+              "latencyMs": 14655
+            },
+            "failures": {
+              "section-1": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review REPETITION: \"Does your own goal figure represent the full replacement cost rather than a partial amount?\" \u2014 This repeats the preparation check already in section-0, which asks whether the amount covers the full replacement cost rather than a repair or unrelated purchase, adding no distinct explanation of the displayed goal input."
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

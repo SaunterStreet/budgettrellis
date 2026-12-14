@@ -1,0 +1,293 @@
+{
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-25",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-25",
+      "briefId": "canary-brief-ar2-holdout-25",
+      "briefIdentity": "3c81dce1605e67f89679bc83f3c41745595b7791c296a73e8da0c82622f8b6e6"
+    },
+    "topicTitle": "A 4-Week Pottery Supply Spending Tracker",
+    "briefSnapshot": {
+      "angle": "Use A 4-Week Pottery Supply Spending Tracker for the reader task: A 4-Week Pottery Supply Spending Tracker.",
+      "outline": [
+        {
+          "heading": "Gather the information you will record",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use A 4-Week Pottery Supply Spending Tracker",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Keep context beside your recorded entry",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": ["a 4-week pottery supply spending tracker"],
+      "wordTarget": 800,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "10c19620c2e231e7eb8c6391423c416e6a407b1071261d746e407343eec3c806",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "narrativeOutput": "plain-slot@32",
+        "promiseId": "10c19620c2e231e7eb8c6391423c416e6a407b1071261d746e407343eec3c806",
+        "topicInputHash": "96b73123114827225ad08fbc93df7aa2ef83dbed8ebfd4cc575923fc0de2f6de",
+        "readerIntent": "Use A 4-Week Pottery Supply Spending Tracker to address A 4-Week Pottery Supply Spending Tracker.",
+        "centralUtilityName": "A 4-Week Pottery Supply Spending Tracker",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "table",
+            "columns": ["Week", "Supply", "Cost", "Notes"],
+            "rows": [
+              ["Week 1", "", "", ""],
+              ["Week 2", "", "", ""],
+              ["Week 3", "", "", ""],
+              ["Week 4", "", "", ""]
+            ],
+            "caption": "Blank weekly pottery supply spending record."
+          }
+        },
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Explain using the displayed periods and recording fields without inventing transaction cardinality or values."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+          }
+        ],
+        "creativeRepresentations": ["PERIOD_ACTIONS"],
+        "authoringVersion": "article-skeleton@3"
+      }
+    },
+    "wordTarget": 800,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "89eabe54244cf483430f55faeae4eca73c47dd6b8a9572e100fbbf549999833c",
+        "name": "Canonical TRACKER: Use A 4-Week Pottery Supply Spending Tracker",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "table",
+          "caption": "Blank weekly pottery supply spending record.",
+          "columns": ["Week", "Supply", "Cost", "Notes"],
+          "rows": [
+            ["Week 1", "", "", ""],
+            ["Week 2", "", "", ""],
+            ["Week 3", "", "", ""],
+            ["Week 4", "", "", ""]
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "96b73123114827225ad08fbc93df7aa2ef83dbed8ebfd4cc575923fc0de2f6de",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "A 4-Week Pottery Supply Spending Tracker",
+        "primaryKeyword": "a 4-week pottery supply spending tracker",
+        "secondaryKeywords": [],
+        "notes": "A blank record with exactly one row per named period. Recording fields: Supply | Cost | Notes. Keep all entry cells blank and preserve writing space.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "TRACKER",
+      "subject": "a 4-week pottery supply spending tracker",
+      "cardinality": null,
+      "memberUnit": null,
+      "periodRequirement": {
+        "unit": "WEEK",
+        "count": 4
+      },
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": [],
+      "requiredOutcomeSubjects": [],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "Tracker",
+          "start": 33,
+          "end": 40,
+          "kind": "TRACKER",
+          "weight": 12
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "tracker",
+          "start": 33,
+          "end": 40,
+          "kind": "TRACKER",
+          "weight": 8
+        }
+      ],
+      "reasons": [],
+      "id": "10c19620c2e231e7eb8c6391423c416e6a407b1071261d746e407343eec3c806"
+    },
+    "selection": {
+      "objectIds": ["c1123e32a02f74b5af80a1fe5440b518d124b05a30da45914a07bafd4e73d9b2"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "4034b19aebee56f48655c5dbdd4d300e80f18a7ff19b90208f1ad8a04ab4fd33"
+  },
+  "narrative": {
+    "section-0": [
+      "Before you record anything, identify the pottery supply amount you intend to enter for the period you are tracking. If you have a relevant record, such as an order confirmation, invoice, or studio log, look there for the figure and check what it actually covers. Does the amount refer to one item, a combined purchase, or a shared studio order? Check the wording around the figure to see whether it is an estimate, a quoted price, or an amount already paid. If the scope is unclear, a precise question to the supplier or studio may resolve it."
+    ],
+    "section-1": [
+      "For the week you are recording, the Supply field holds the name of the pottery material or item you are entering for that period. If you are logging a purchase you have already made, write the specific supply in the Supply column of that week's row. If you are noting something you plan to obtain, the field still holds the name of that item. What supply are you recording for the current week?"
+    ],
+    "section-2": [
+      "The Notes column is where you can keep the personal context that explains a recorded entry, such as where you bought the supply, what project it was for, or who shared the order with you. If you are tracking a glaze you mixed for a specific commission, note the piece it was intended for. If a purchase was a gift for a studio mate, you might record that recipient. If the entry relates to a class you are teaching, note the session."
+    ]
+  }
+}

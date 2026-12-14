@@ -1,0 +1,78 @@
+{
+  "baseline": "0811caa",
+  "sourceSha256": "98779d2ff61934da9cd166d5120af48e3abb6f6868da99d10a20a5230bfcc6b2",
+  "rows": [
+    {
+      "layout": "PHOTO_FLOW",
+      "treatment": "classic",
+      "htmlSha": "2e6372549b03b97d094fb32e32ff140582bee8f5003fa603cbdd6e6e2232d0d2",
+      "pngSha": "a5f0266fc0a6450e5cc11ad682f860b70b9f428a62ae8ad4aa6d06ade92b8c30"
+    },
+    {
+      "layout": "PHOTO_FLOW",
+      "treatment": "scrim",
+      "htmlSha": "c5252593d13753bd2898ac191e5d7087c6bed2e133517ca67a3720c90831122b",
+      "pngSha": "6a343bbf6622b98d85719207ac50a8c39c7a1d6eee4fc912a296a07f89594490"
+    },
+    {
+      "layout": "PHOTO_FLOW",
+      "treatment": "feed",
+      "htmlSha": "be588c124033b20b985e8fbcb11bdf8b0497297c4a5b2824f3a6ff24998e8036",
+      "pngSha": "0d6e0d12a774d5ed67fc2e3f66b7624c9d2b10f609f942767ee3f34c1860d4a3"
+    },
+    {
+      "layout": "PHOTO_LEDGER",
+      "treatment": "classic",
+      "htmlSha": "b3a2c764daf12472b3b535378acc52366af0ba5dae856bff6b2bf7f017a65170",
+      "pngSha": "bed8cab8f7daf48500eff35ee4122d591470ffc306ad37a68941df29acde79f3"
+    },
+    {
+      "layout": "PHOTO_LEDGER",
+      "treatment": "scrim",
+      "htmlSha": "ec96a77a663d6934ccdb6d4c34acea631f4a2742adde94a29cf890c6de6bbe44",
+      "pngSha": "94629c97467797fe3821584e9a716aac4ab2ae8491d3e426b36e8b91ff045074"
+    },
+    {
+      "layout": "PHOTO_LEDGER",
+      "treatment": "feed",
+      "htmlSha": "0c71d923ec5d02e15bf4ebc477e1860cd67c705610a88951f9ea778a2ffda995",
+      "pngSha": "4311aa7a8ff23e8a381f436228c4a01cdd4144e4d57278d69dbe61aa26910f8f"
+    },
+    {
+      "layout": "PHOTO_COMPARISON",
+      "treatment": "classic",
+      "htmlSha": "e5044bae325d9a78bfdeec788ebbb48d4f37e84e5dd78717b16a8ca627847812",
+      "pngSha": "e9a61fb0fcef078e472b2d86fef41e908bd6a8a308a9d722aee98d6692e791a5"
+    },
+    {
+      "layout": "PHOTO_COMPARISON",
+      "treatment": "scrim",
+      "htmlSha": "6e534ddbca3719b22e93674b50b8ce39460497685902ade5a859edf769022243",
+      "pngSha": "4e4ba2e93a9a8669d90bac963670f5e20eb8fe8b5d381713f585b933729f078f"
+    },
+    {
+      "layout": "PHOTO_COMPARISON",
+      "treatment": "feed",
+      "htmlSha": "e5302a14a46e3ea2b08bd5fad4a62760ae5c4643392dc77cdf939d0dfc134ac6",
+      "pngSha": "bdec9d7cbd1f398d81267068254e560e1db9fc9cd6dc4d943f8515487fcdbbc7"
+    },
+    {
+      "layout": "PHOTO_STEPS",
+      "treatment": "classic",
+      "htmlSha": "2aad554c3c2fb8fdd5a2a90b332d76fd68bd02b3b5062a8a33533dca6ec967c9",
+      "pngSha": "b26d257d6afdc3632d478be4aa893b73506e58629b75530b049f11b994714a3c"
+    },
+    {
+      "layout": "PHOTO_STEPS",
+      "treatment": "scrim",
+      "htmlSha": "94b5eef17b8fd6bf2384b1bf9cdca94853166d9be76b2d59918643a9f3e8d569",
+      "pngSha": "1701b2268556c86ae8a8efc6482e1c466dbd8c067693c70f5bb7b02c20a7277c"
+    },
+    {
+      "layout": "PHOTO_STEPS",
+      "treatment": "feed",
+      "htmlSha": "602cedef55aa9b3e350fae8780ee91a6df4509a5c314cbdec38b1cdaa7d11336",
+      "pngSha": "609efed4b64372d5194eec39a1194393900c125d09016b75bff1405317dd81a7"
+    }
+  ]
+}

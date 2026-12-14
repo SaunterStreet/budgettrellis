@@ -1,0 +1,920 @@
+{
+  "id": "6bd676f1-c8bc-4654-bd5d-1a328721e27c",
+  "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+  "content": {
+    "blocks": [
+      {
+        "text": "Your car needs new tires. The holidays are coming. Your annual insurance premium is due in a few months. These expenses feel like emergencies, but they're not — they're predictable. A sinking fund is simply money you set aside regularly for a known future expense. The question is: how much should you put in each month? The answer comes from two numbers: the total cost and the due date.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This article walks you through building a sinking fund plan from scratch. You'll learn how to estimate costs, count your timeline, calculate your monthly contribution, and fit it all into your budget without feeling overwhelmed.",
+        "type": "paragraph"
+      },
+      { "text": "What Is a Sinking Fund, Really?", "type": "heading", "level": 2 },
+      {
+        "type": "list",
+        "items": [
+          "Open with a relatable scenario: a car repair, holiday gifts, or annual insurance premium that feels like an emergency but is actually predictable."
+        ],
+        "ordered": true,
+        "sourceObjectId": "9971ce1f0cd52daea429b1a1184c4dc08ac67c3ad9d3f601a095f82ed54c5f0f"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Group them by category (e.g., annual bills, seasonal events, irregular but expected)."
+        ],
+        "ordered": true,
+        "sourceObjectId": "a66e03287288d9d10590a2fb7d87e1f36db1e6478d7173532b46d0c248067515"
+      },
+      {
+        "type": "list",
+        "items": ["Use a table to show cost, months, and monthly amount for each."],
+        "ordered": true,
+        "sourceObjectId": "9becc422a43f5f584f21ad194340a63be3813266ee0a2d0669b1f2bf7165ec01"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add up all the monthly sinking fund amounts to get a total monthly commitment.",
+          "Compare that total to your monthly income and existing budget categories."
+        ],
+        "ordered": true,
+        "sourceObjectId": "809c8109e0efe3bb6edfb89f9e67ec2d023a6826ee347e07a9a0e258238937e7"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 600; months = 6.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": { "monthlyDollars": 100 },
+          "inputs": { "months": 6, "goalDollars": 600 },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 6,
+            "amountDollars": 100
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$600 ÷ 6 = $100.00 per month (rounded to cents).",
+        "sourceObjectId": "9bd52da83d205b3f2419e6f8c9135d55b098bc6ef3a67292b9a1721247ad619a"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 1200; months = 10.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": { "monthlyDollars": 120 },
+          "inputs": { "months": 10, "goalDollars": 1200 },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 10,
+            "amountDollars": 120
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$1200 ÷ 10 = $120.00 per month (rounded to cents).",
+        "sourceObjectId": "2fc13ceb81e43b110089423a703f23350566ed2b8158067df10c13b1d157fea2"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 5000; months = 12.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": { "monthlyDollars": 416.67 },
+          "inputs": { "months": 12, "goalDollars": 5000 },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 12,
+            "amountDollars": 416.67
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$5000 ÷ 12 = $416.67 per month (rounded to cents).",
+        "sourceObjectId": "4a29bc185a3e67c5a7c6fcc00f80cebf3635aca19133292eb8defdff38ea6b20"
+      },
+      {
+        "text": "A sinking fund is a savings bucket for a specific, non-emergency expense. You know it's coming. You know roughly how much it will cost. You just don't know exactly when you'll need the cash — or you do, and you want to be ready.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Think of it as a pre-planned expense. Instead of scrambling when the bill arrives, you've been quietly setting aside a little each month. By the time the due date rolls around, the money is already there.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Sinking funds are different from emergency funds. An emergency fund is for the unexpected — a job loss, a medical surprise, a sudden repair you couldn't predict. A sinking fund is for the expected — the things you can see on the calendar or know will happen eventually.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Use a sinking fund for planned expenses (holidays, car maintenance, annual bills). Use an emergency fund for true surprises. If you're still building your emergency fund, start there first. Our guide on building a starter emergency fund can help.",
+        "type": "callout",
+        "title": "Sinking fund vs. emergency fund",
+        "variant": "info"
+      },
+      {
+        "text": "If you're new to sinking funds, our article on how to start a sinking fund walks through the basics of setting one up.",
+        "type": "paragraph"
+      },
+      { "text": "Step 1: List Your Predictable Expenses", "type": "heading", "level": 2 },
+      {
+        "text": "Start by brainstorming every expense you know is coming in the next year or two. Don't filter yet — just get them out of your head and onto paper or a note app.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Open with a relatable scenario: a car repair, holiday gifts, or annual insurance premium that feels like an emergency but is actually predictable.",
+          "Write down every expense you can think of that isn't a regular monthly bill.",
+          "Group them by category (e.g., annual bills, seasonal events, irregular but expected).",
+          "For each one, estimate the total cost and when you'll need the money."
+        ],
+        "ordered": true
+      },
+      { "text": "Common sinking fund categories include:", "type": "paragraph" },
+      {
+        "type": "list",
+        "items": [
+          "Annual bills: insurance premiums, subscription renewals, professional dues",
+          "Seasonal events: holidays, birthdays, back-to-school shopping",
+          "Irregular but expected: car maintenance, home repairs, vet visits",
+          "Big goals: a wedding, a vacation, a new laptop"
+        ],
+        "ordered": false
+      },
+      {
+        "text": "For more ideas, see our list of expenses you should plan for before they become emergencies.",
+        "type": "paragraph"
+      },
+      { "text": "Step 2: Estimate the Cost and Due Date", "type": "heading", "level": 2 },
+      {
+        "text": "Now go through each item and write down two things: the total cost and the month you'll need the money.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Your cost estimate doesn't have to be perfect. A rough guess is fine — you can adjust later. If you're unsure, look at what you spent last time, or search for typical prices. The goal is to get close enough to build a plan.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For the due date, think about when the bill actually hits. If your car registration is due in March, that's your target. If you're saving for holiday gifts, aim for November so you're ready before the shopping rush.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're not sure about the exact cost, round up a little. It's easier to have a small surplus than to come up short.",
+        "type": "callout",
+        "title": "Add a buffer",
+        "variant": "tip"
+      },
+      { "text": "Step 3: Calculate Your Monthly Contribution", "type": "heading", "level": 2 },
+      {
+        "text": "Here's the simple math: divide the total cost by the number of months until the due date. That's your monthly sinking fund contribution.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Let's walk through an example. Suppose you need to save for a car repair that will cost six hundred dollars, and you have six months until you need to pay it. You divide the total by the number of months.",
+        "type": "paragraph"
+      },
+      {
+        "text": "In this illustrative plan, $600.00 divided across 6 contributions is $100.00 per month, rounded to cents.",
+        "type": "paragraph",
+        "quantitativeFactId": "a56c58027f59e6bfb88699fe7a4e23e1361dc4bab882c863eba952b0ac5d09bc"
+      },
+      {
+        "text": "In this illustrative plan, $600.00 divided across 6 contributions is $100.00 per month, rounded to cents.",
+        "type": "paragraph",
+        "quantitativeFactId": "a56c58027f59e6bfb88699fe7a4e23e1361dc4bab882c863eba952b0ac5d09bc"
+      },
+      {
+        "text": "In this illustrative plan, each contribution represents approximately 16.67% of the goal before currency rounding.",
+        "type": "paragraph",
+        "quantitativeFactId": "e7d77cb86ca5cd72e52539f3ca8e990520a5c27bc20bcbedc48d50fd06e9c330"
+      },
+      {
+        "text": "Now try a bigger goal. Imagine you want to save for a vacation that costs one thousand two hundred dollars, and you have ten months to save.",
+        "type": "paragraph"
+      },
+      {
+        "text": "In this illustrative plan, $1200.00 divided across 10 contributions is $120.00 per month, rounded to cents.",
+        "type": "paragraph",
+        "quantitativeFactId": "a5d89314fcde8799a6c9592317d3d8a1ec0fb04ecd6b5110d626e1ec26a61729"
+      },
+      {
+        "text": "In this illustrative plan, the contribution is approximately $120 per month, rounded to the nearest dollar; the cents-level amount is $120.00. In this illustrative plan, each contribution represents approximately 10% of the goal before currency rounding.",
+        "type": "paragraph"
+      },
+      {
+        "text": "And one more: a five-thousand-dollar goal over twelve months.",
+        "type": "paragraph"
+      },
+      {
+        "text": "In this illustrative plan, $5000.00 divided across 12 contributions is $416.67 per month, rounded to cents.",
+        "type": "paragraph",
+        "quantitativeFactId": "9873fb2dbd72fba64b1618ceb50ae4b24839c75f86ecad7ceb438fb77ff90826"
+      },
+      {
+        "text": "In this illustrative plan, the contribution is approximately $417 per month, rounded to the nearest dollar; the cents-level amount is $416.67. In this illustrative plan, each contribution represents approximately 8.33% of the goal before currency rounding.",
+        "type": "paragraph"
+      },
+      {
+        "text": "These are just examples — your numbers will depend on your goals and timeline. The key is to divide the total by the months.",
+        "type": "paragraph"
+      },
+      { "text": "What If the Monthly Amount Feels Too High?", "type": "heading", "level": 3 },
+      {
+        "text": "If the monthly contribution is more than you can comfortably afford, you have a few options:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Extend the timeline. If you have flexibility on the due date, give yourself more months.",
+          "Reduce the goal. Can you spend less on this expense? A smaller target means smaller monthly contributions.",
+          "Start smaller and adjust. Begin with what you can afford, then increase later if your budget allows.",
+          "Combine with other savings. If you already have some money set aside, subtract that from the total."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "Remember, a sinking fund is supposed to reduce stress, not add to it. If the number feels overwhelming, change the plan — not your worth.",
+        "type": "paragraph"
+      },
+      { "text": "Step 4: Fit It Into Your Budget", "type": "heading", "level": 2 },
+      {
+        "text": "Once you've calculated the monthly amount for each sinking fund, add them up. That total is your monthly sinking fund commitment.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Now compare that total to your monthly income and your existing budget. Does it fit? If not, you'll need to adjust — either by trimming other categories, extending timelines, or prioritizing the most urgent funds.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add up all the monthly sinking fund amounts to get a total monthly commitment.",
+          "Compare that total to your monthly income and existing budget categories.",
+          "If it doesn't fit, adjust timelines or amounts until it does."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "If you can't fund everything at once, prioritize the expenses with the nearest due dates. You can add the others later.",
+        "type": "callout",
+        "title": "Start with the most urgent",
+        "variant": "tip"
+      },
+      {
+        "text": "For help fitting savings into your paycheck, see our guide on paycheck budgeting.",
+        "type": "paragraph"
+      },
+      { "text": "Step 5: Track and Adjust", "type": "heading", "level": 2 },
+      {
+        "text": "A sinking fund isn't a set-it-and-forget-it thing. Life changes. Costs change. Your plan should change too.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Check in on your sinking funds every few months. Are you on track? Has the due date shifted? Did the cost go up or down? Adjust your monthly contribution as needed.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're saving for a big goal, like a five-thousand-dollar target over a year, our article on saving five thousand in twelve months offers monthly, biweekly, and weekly plans you can adapt.",
+        "type": "paragraph"
+      },
+      { "text": "Example: A Sinking Fund Plan in Action", "type": "heading", "level": 2 },
+      { "text": "Let's say you have three sinking funds:", "type": "paragraph" },
+      {
+        "type": "list",
+        "items": [
+          "Car maintenance: six hundred dollars due in six months",
+          "Holiday gifts: one thousand two hundred dollars due in ten months",
+          "Annual insurance: five thousand dollars due in twelve months"
+        ],
+        "ordered": false
+      },
+      { "text": "Your monthly contributions would be:", "type": "paragraph" },
+      {
+        "rows": [
+          ["Car maintenance", "$600", "6", "$100"],
+          ["Holiday gifts", "$1200", "10", "$120"],
+          ["Annual insurance", "$5000", "12", "$417"]
+        ],
+        "type": "table",
+        "caption": "Monthly sinking fund contributions",
+        "columns": ["Goal", "Total Cost", "Months", "Monthly Contribution"]
+      },
+      {
+        "text": "Add those up and you get your total monthly sinking fund commitment. If that number fits your budget, great. If not, adjust.",
+        "type": "paragraph"
+      },
+      { "text": "Where to Keep Your Sinking Fund", "type": "heading", "level": 2 },
+      {
+        "text": "You don't need a complicated system. A separate savings account works well. Some people use multiple accounts — one for each fund. Others keep one account and track the balances in a spreadsheet.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The key is to keep it separate from your everyday spending so you're not tempted to dip into it. Automate the transfer if you can — that way you don't have to think about it.",
+        "type": "paragraph"
+      },
+      {
+        "text": "One account with a simple tracking method is often enough. Don't let the setup become a barrier.",
+        "type": "callout",
+        "title": "Keep it simple",
+        "variant": "info"
+      },
+      { "text": "Common Questions About Sinking Funds", "type": "heading", "level": 2 },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "As many as you need, but start with the most urgent or expensive ones. You can always add more later. Too many funds can feel overwhelming, so prioritize.",
+            "q": "How many sinking funds should I have?"
+          },
+          {
+            "a": "Adjust the plan. Extend the timeline, reduce the goal, or start with a smaller amount and increase later. The goal is progress, not perfection.",
+            "q": "What if I can't afford the monthly contribution?"
+          },
+          {
+            "a": "Yes. If your income varies, you can still set aside money when you get paid. You might need to adjust the timing, but the concept works the same.",
+            "q": "Should I use a sinking fund for irregular income?"
+          },
+          {
+            "a": "A sinking fund is a specific type of savings account with a defined purpose and timeline. A general savings account might be for anything; a sinking fund is for a known expense.",
+            "q": "How is a sinking fund different from a savings account?"
+          },
+          {
+            "a": "That's fine. You can keep it for the next time that expense comes up, or reallocate it to another goal. The money is still yours.",
+            "q": "What if I don't spend the money by the due date?"
+          }
+        ]
+      },
+      { "text": "You Can Do This", "type": "heading", "level": 2 },
+      {
+        "text": "Sinking funds are one of the simplest ways to make your budget feel less chaotic. By planning for predictable expenses, you smooth out the financial bumps that used to feel like emergencies.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Start with one expense. Estimate the cost. Count the months. Divide. That's your monthly number. Then set up a transfer and let it run.",
+        "type": "paragraph"
+      },
+      { "text": "You don't have to be perfect. You just have to start.", "type": "paragraph" }
+    ],
+    "contentPlan": {
+      "id": "89e8efa8f080597c98d6ada75eec871e082fb8e05ce4547c311af525c7e3485b",
+      "owner": {
+        "briefId": "cmun66e890006qw07hyfwzqyo",
+        "topicId": "cmun65syq000go5012dx2rvfn",
+        "articleId": "6bd676f1-c8bc-4654-bd5d-1a328721e27c",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "1e3c9c7e805f182be65efe59d0f4aaf832bb691bf9b887d8e6db4ed8de8e0410"
+      },
+      "claims": [
+        {
+          "claim": "Savings calculation: $600 ÷ 6 = $100.00 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        },
+        {
+          "claim": "Savings calculation: $1200 ÷ 10 = $120.00 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        },
+        {
+          "claim": "Savings calculation: $5000 ÷ 12 = $416.67 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        }
+      ],
+      "objects": [
+        {
+          "id": "9971ce1f0cd52daea429b1a1184c4dc08ac67c3ad9d3f601a095f82ed54c5f0f",
+          "name": "Suggested steps 1",
+          "block": {
+            "type": "list",
+            "items": [
+              "Open with a relatable scenario: a car repair, holiday gifts, or annual insurance premium that feels like an emergency but is actually predictable."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [0]
+        },
+        {
+          "id": "a66e03287288d9d10590a2fb7d87e1f36db1e6478d7173532b46d0c248067515",
+          "name": "Suggested steps 3",
+          "block": {
+            "type": "list",
+            "items": [
+              "Group them by category (e.g., annual bills, seasonal events, irregular but expected)."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [2]
+        },
+        {
+          "id": "9becc422a43f5f584f21ad194340a63be3813266ee0a2d0669b1f2bf7165ec01",
+          "name": "Suggested steps 5",
+          "block": {
+            "type": "list",
+            "items": ["Use a table to show cost, months, and monthly amount for each."],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [4]
+        },
+        {
+          "id": "809c8109e0efe3bb6edfb89f9e67ec2d023a6826ee347e07a9a0e258238937e7",
+          "name": "Suggested steps 6",
+          "block": {
+            "type": "list",
+            "items": [
+              "Add up all the monthly sinking fund amounts to get a total monthly commitment.",
+              "Compare that total to your monthly income and existing budget categories."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [5]
+        },
+        {
+          "id": "9bd52da83d205b3f2419e6f8c9135d55b098bc6ef3a67292b9a1721247ad619a",
+          "name": "Illustrative calculation 1",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 600; months = 6.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": { "monthlyDollars": 100 },
+              "inputs": { "months": 6, "goalDollars": 600 },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 6,
+                "amountDollars": 100
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$600 ÷ 6 = $100.00 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "2fc13ceb81e43b110089423a703f23350566ed2b8158067df10c13b1d157fea2",
+          "name": "Illustrative calculation 2",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 1200; months = 10.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": { "monthlyDollars": 120 },
+              "inputs": { "months": 10, "goalDollars": 1200 },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 10,
+                "amountDollars": 120
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$1200 ÷ 10 = $120.00 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "4a29bc185a3e67c5a7c6fcc00f80cebf3635aca19133292eb8defdff38ea6b20",
+          "name": "Illustrative calculation 4",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 5000; months = 12.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": { "monthlyDollars": 416.67 },
+              "inputs": { "months": 12, "goalDollars": 5000 },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 12,
+                "amountDollars": 416.67
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$5000 ÷ 12 = $416.67 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [4]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "e5b2561fa35b91752263425d892b19d76423e41b5542c9f7015f6b9d47e5e4e5",
+          "566d44700689f915ba9038cb51a43cffdf99a9c005cf4ba41396383319405144",
+          "4fe4f5f781af4b4bdf07f3431a49ed9b43b76ccf86d9c862c10b464f9ea25697",
+          "eee65a2e0ca2c55cbf81ec0a3395a395069bc870bb192444e5bede44ad3cd681",
+          "2cf1e088ee4261d103c67862c044c4a9089056ead24d7940a84c7ad3069240a0",
+          "aa4a80a8db01a3b6a8b23e657aa0e14599f6680b89f5effb103d228d6ba5b9fd",
+          "3742b0da83a01aded7f58231840477ff6057309d884392b57451e65454044580"
+        ]
+      },
+      "topicTitle": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+      "wordTarget": 1800,
+      "briefSnapshot": {
+        "angle": "A practical, worksheet-style guide that shows readers how to turn any future expense into a monthly (or per-paycheck) sinking fund amount by dividing the total cost by the number of months or pay periods until the due date, with worked examples and a simple 'set it and forget it' plan.",
+        "claims": [
+          {
+            "claim": "To find your monthly sinking fund amount, divide the total expected cost by the number of months until the due date.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If you get paid biweekly, you can divide the total cost by the number of paychecks until the due date to get a per-paycheck amount.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "List all predictable future expenses, estimate their costs and due dates, and use those to build your sinking fund plan.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Review and adjust your sinking fund contributions monthly or quarterly, especially when income or expenses change.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If you miss a contribution, divide the remaining amount needed by the remaining months to catch up.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "A $600 car insurance premium due in 6 months requires $100 per month.",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "A $1,200 holiday fund due in 10 months requires $120 per month, or about $55 per biweekly paycheck (assuming 2 paychecks per month).",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "Automating transfers to a separate savings account can help you stay consistent with sinking fund contributions.",
+            "claimType": "EDITORIAL_ADVICE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Open with a relatable scenario: a car repair, holiday gifts, or annual insurance premium that feels like an emergency but is actually predictable.",
+              "Define a sinking fund in one sentence: money you set aside regularly for a known future expense.",
+              "State the article's promise: by the end, readers will know exactly how much to put in a sinking fund each month or paycheck.",
+              "Mention that the math is simple division and that the hard part is just starting."
+            ],
+            "heading": "Introduction: Why a Sinking Fund Beats a Surprise",
+            "blockTypes": ["heading", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "Explain the core formula in plain language: total cost divided by number of months until the due date equals the monthly sinking fund amount.",
+              "Show a worked example: a $600 car insurance premium due in 6 months means $100 per month.",
+              "Note that if the due date is less than a month away, you may need to divide by weeks or paychecks instead.",
+              "Introduce the idea of a 'sinking fund calculator' as just this formula done for you.",
+              "Flag that readers should adjust for any money they already have set aside."
+            ],
+            "heading": "The Sinking Fund Formula: Cost ÷ Time = Monthly Amount",
+            "blockTypes": ["heading", "paragraph", "example", "calculator"]
+          },
+          {
+            "points": [
+              "Suggest a brain-dump of predictable costs: annual subscriptions, car registration, holidays, birthdays, travel, pet vet visits, back-to-school, etc.",
+              "Group them by category (e.g., annual bills, seasonal events, irregular but expected).",
+              "For each item, write down the estimated total cost and the month it's due.",
+              "Mention that this list becomes the foundation of a sinking fund plan.",
+              "Link to the article '15 Expenses You Should Plan for Before They Become Emergencies' for a ready-made list."
+            ],
+            "heading": "Step 1: List Every Future Expense You Can Predict",
+            "blockTypes": ["heading", "paragraph", "list", "image"]
+          },
+          {
+            "points": [
+              "Explain that the denominator in the formula is the number of months (or pay periods) between now and the due date.",
+              "If you get paid biweekly, count paychecks instead of months for a more accurate per-paycheck amount.",
+              "Show an example: a $1,200 holiday fund due in 10 months is $120/month, or about $55 per biweekly paycheck (assuming 2 paychecks per month).",
+              "Advise rounding up to the nearest dollar for simplicity.",
+              "Link to 'Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages' for readers who want to align sinking funds with paydays."
+            ],
+            "heading": "Step 2: Pick Your Timeframe (Months or Paychecks)",
+            "blockTypes": ["heading", "paragraph", "example", "list"]
+          },
+          {
+            "points": [
+              "Walk through three worked examples with different timeframes: short-term (3 months), medium-term (12 months), and long-term (24 months).",
+              "Use a table to show cost, months, and monthly amount for each.",
+              "Remind readers to subtract any money already saved for that goal.",
+              "Encourage readers to use a spreadsheet or a simple calculator.",
+              "Mention that the same math works for savings goals like a $5,000 emergency fund or a vacation."
+            ],
+            "heading": "Step 3: Do the Math for Each Expense",
+            "blockTypes": ["heading", "paragraph", "table", "example", "calculator"]
+          },
+          {
+            "points": [
+              "Add up all the monthly sinking fund amounts to get a total monthly commitment.",
+              "Compare that total to your monthly income and existing budget categories.",
+              "If the total feels too high, suggest prioritizing expenses by due date or importance, or extending the timeframe where possible.",
+              "Suggest automating transfers to a separate savings account for each fund or a single 'sinking fund' account with sub-buckets.",
+              "Link to 'How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming' for setup tips."
+            ],
+            "heading": "Step 4: Fit Sinking Funds Into Your Monthly Budget",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "Explain that sinking funds are not set in stone; review and update amounts when income, expenses, or due dates change.",
+              "Suggest a monthly or quarterly check-in to see if any fund is off track.",
+              "If you miss a month, you can divide the remaining balance by the remaining months to catch up.",
+              "Mention that some people keep a small buffer in each fund for price increases.",
+              "Encourage celebrating when a fund is fully funded and the expense is paid without stress."
+            ],
+            "heading": "Step 5: Adjust as Life Changes",
+            "blockTypes": ["heading", "paragraph", "list"]
+          },
+          {
+            "points": [
+              "Provide a simple calculator or formula box: enter total cost and months, get monthly amount.",
+              "Show the formula again: Monthly Amount = Total Cost ÷ Months.",
+              "Include a note that for biweekly paychecks, divide by the number of paychecks instead.",
+              "Offer a downloadable worksheet idea (optional).",
+              "Link to 'Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans' for a related savings plan example."
+            ],
+            "heading": "Sinking Fund Calculator: A Quick Reference",
+            "blockTypes": ["heading", "paragraph", "calculator", "callout"]
+          },
+          {
+            "points": [
+              "What if I have more than one sinking fund?",
+              "Should I use a separate bank account for each fund?",
+              "How is a sinking fund different from an emergency fund?",
+              "What if I can't afford the monthly amount right now?",
+              "Do I need to use a sinking fund calculator, or can I just do the math myself?"
+            ],
+            "heading": "Frequently Asked Questions",
+            "blockTypes": ["heading", "faq", "paragraph"]
+          }
+        ],
+        "keywords": [
+          "how much to put in a sinking fund",
+          "sinking fund calculator",
+          "sinking fund monthly amount",
+          "sinking fund formula",
+          "save for future expenses",
+          "sinking fund plan"
+        ],
+        "wordTarget": 1800,
+        "calculationRequests": [
+          {
+            "kind": "savings-goal",
+            "inputs": { "months": 6, "goalDollars": 600 },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 1
+          },
+          {
+            "kind": "savings-goal",
+            "inputs": { "months": 10, "goalDollars": 1200 },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 3
+          },
+          {
+            "kind": "savings-goal",
+            "inputs": { "months": 10, "goalDollars": 1200 },
+            "cadence": "BIWEEKLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 3
+          },
+          {
+            "kind": "savings-goal",
+            "inputs": { "months": 12, "goalDollars": 5000 },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 4
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

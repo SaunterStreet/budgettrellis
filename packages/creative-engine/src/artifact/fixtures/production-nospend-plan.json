@@ -1,0 +1,708 @@
+{
+  "id": "995ee7f9-a1c3-4a48-b79e-582c6af8a644",
+  "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+  "content": {
+    "blocks": [
+      {
+        "text": "If budgeting feels like a chore you keep putting off, a no-spend reset can be a gentler way in. Instead of building a whole system overnight, you give yourself one week to notice where your money goes and practice pausing before you buy. It is not about being perfect. It is about gathering information and proving to yourself that you can make a different choice when you want to.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This reset is designed for real life. You will still pay bills, buy groceries, and handle emergencies. The goal is to cut the optional, automatic spending that tends to slip past your attention. By the end of the week, you will have a clearer picture of your habits and a few simple tools you can keep using.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Think of this week as a science experiment. You are collecting data about your spending, not grading yourself. Any slip is just a data point, not a failure.",
+        "type": "callout",
+        "title": "A reset is not a punishment",
+        "variant": "tip"
+      },
+      { "text": "What a No-Spend Reset Is (and What It Is Not)", "type": "heading", "level": 2 },
+      {
+        "type": "list",
+        "items": [
+          "Use a friendly, non-judgmental framing: the week is an information-gathering exercise, and any slip is data, not failure."
+        ],
+        "ordered": true,
+        "sourceObjectId": "5c877a2c90056220c3a5ce3e367d2bd6facd780cb1be38f6f7564396d079e5cb"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: daily contribution = 10; days = 7.",
+        "type": "example",
+        "check": {
+          "kind": "challenge-total",
+          "expect": { "totalDollars": 70 },
+          "inputs": { "days": 7, "dailyDollars": 10 }
+        },
+        "title": "Illustrative calculation",
+        "result": "contribution total: $70.00",
+        "sourceObjectId": "9e3e7422657a124bcbc72a0f38af622d9d936c25a915bf73d16bf80426320b6f"
+      },
+      {
+        "text": "A no-spend reset is a short, defined period where you pause optional purchases. It is not a permanent ban on fun or a test of your willpower. It is a chance to separate needs from wants, notice your triggers, and build a little breathing room between an urge and a purchase.",
+        "type": "paragraph"
+      },
+      {
+        "text": "You get to define the rules for your week. Some people cut all non-essential spending. Others pick one category, like takeout or online shopping, to pause. The best reset is the one you will actually follow, so choose a level that feels doable rather than extreme.",
+        "type": "paragraph"
+      },
+      { "text": "What Counts as a No-Spend Day?", "type": "heading", "level": 3 },
+      {
+        "text": "A no-spend day is a day when you do not spend on anything optional. Bills, rent, groceries, and necessary transportation still count as allowed. The spending you pause is the kind that happens on autopilot: a coffee you did not plan for, a sale you stumbled on, a subscription you forgot about.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Allowed: rent or mortgage, utilities, insurance, groceries, necessary medical costs, basic transportation, and any emergency expense.",
+          "Paused: takeout and delivery, coffee shops, online shopping, impulse buys at checkout, subscriptions you do not use, and entertainment that is not already paid for.",
+          "Your call: gifts, social plans, and hobbies. If you can pause them for a week without hurting a relationship or your health, try it. If not, set a clear limit before the week starts."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "Write down your allowed and paused categories before day one. Having a clear list makes decisions easier when you are tired or tempted.",
+        "type": "callout",
+        "title": "Make your own rules",
+        "variant": "info"
+      },
+      {
+        "text": "Why a Short Reset Works Better Than a Big Overhaul",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Big budgeting overhauls often fail because they ask for too many changes at once. A one-week reset lowers the stakes. You are not promising to change your whole life. You are just trying something for seven days. That makes it easier to start, and starting is usually the hardest part.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A short reset also gives you useful information. You learn which purchases are truly automatic and which ones you actually miss. That knowledge makes it much easier to build a budget that fits your life instead of fighting it.",
+        "type": "paragraph"
+      },
+      { "text": "Before You Start: A Quick Setup", "type": "heading", "level": 2 },
+      {
+        "text": "You do not need much to begin. A few minutes of setup will make the week smoother and help you get more out of it.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Pick your start date. Choose a week that is relatively normal. If you know you have a big event or a stressful deadline, wait until a calmer week.",
+          "Define your rules. Write down what is allowed and what is paused. Be specific so you are not debating with yourself in the moment.",
+          "Check your subscriptions. Look at your recurring charges and pause or cancel anything you will not use this week. You can always restart later.",
+          "Plan your meals and snacks. A little planning reduces the chance that hunger makes the decision for you.",
+          "Set up a pause place. Create a note on your phone or a small piece of paper where you can write down anything you want to buy later.",
+          "Tell someone. Sharing your plan with a friend or family member makes it more real and gives you someone to check in with."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "Put your rules somewhere you will see them, like a phone wallpaper or a sticky note on your card. Out of sight really does mean out of mind.",
+        "type": "callout",
+        "title": "Keep it visible",
+        "variant": "tip"
+      },
+      { "text": "Your 7-Day Plan, Day by Day", "type": "heading", "level": 2 },
+      {
+        "text": "Each day has a small focus. You do not have to do everything perfectly. Just aim to notice more and react a little less.",
+        "type": "paragraph"
+      },
+      { "text": "Day 1: Set Your Baseline", "type": "heading", "level": 3 },
+      {
+        "text": "Start by noticing. Before you change anything, spend the day paying attention to every time you reach for your wallet or your phone. You do not have to stop yourself yet. Just observe. Write down what you noticed: what you bought, how you felt, and what triggered it.",
+        "type": "paragraph"
+      },
+      { "text": "Day 2: Pause the Easy Wins", "type": "heading", "level": 3 },
+      {
+        "text": "Pick the spending that is easiest to pause. Maybe it is the afternoon snack run or the impulse add-on at checkout. Cutting the easy stuff first builds momentum and shows you that you can do this.",
+        "type": "paragraph"
+      },
+      { "text": "Day 3: Use the 24-Hour Rule", "type": "heading", "level": 3 },
+      {
+        "text": "When you want something that is not a need, write it down and wait a day. If you still want it tomorrow, you can decide then. Most of the time, the urge fades. This simple pause is one of the most effective tools for cutting impulse spending.",
+        "type": "paragraph"
+      },
+      { "text": "Day 4: Find Your Triggers", "type": "heading", "level": 3 },
+      {
+        "text": "Pay attention to what sets off your spending. Is it boredom, stress, a notification, or a certain time of day? Naming your triggers helps you plan around them. If you always buy coffee when you are tired, maybe you pack a thermos instead.",
+        "type": "paragraph"
+      },
+      { "text": "Day 5: Swap the Habit", "type": "heading", "level": 3 },
+      {
+        "text": "Replace one spending habit with something free that gives you a similar feeling. If you shop for entertainment, try a walk, a library book, or a call with a friend. If you buy snacks out of boredom, make a snack at home. The goal is not to deny yourself, but to meet the need in a different way.",
+        "type": "paragraph"
+      },
+      { "text": "Day 6: Check In and Adjust", "type": "heading", "level": 3 },
+      {
+        "text": "Look back at your notes. What has been easier than expected? What has been harder? Adjust your rules if you need to. This is your reset, and you are allowed to make it work for you.",
+        "type": "paragraph"
+      },
+      { "text": "Day 7: Review and Plan Next Steps", "type": "heading", "level": 3 },
+      {
+        "text": "Take a few minutes to review the week. What did you learn about your spending? What do you want to keep doing? What will you go back to? Use this information to set one or two small money goals for the coming month.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you slipped up, that is okay. The point is not a perfect score. The point is to learn something you can use next time.",
+        "type": "callout",
+        "title": "A note on progress",
+        "variant": "info"
+      },
+      { "text": "What to Do When You Really Want to Buy Something", "type": "heading", "level": 2 },
+      {
+        "text": "Cravings pass, but they can feel urgent in the moment. Having a plan for those moments makes a big difference. Try one of these strategies when the urge hits.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Wait it out. Set a timer for a short period and do something else. The urge often fades.",
+          "Write it down. Add it to your pause list. You can revisit it later.",
+          "Change your environment. Go for a walk, move to a different room, or step away from your phone.",
+          "Call a friend. A quick chat can break the spell.",
+          "Remind yourself why. Read your notes about what you want to get out of this week."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "Keep a running list of things you want to buy. At the end of the week, look at it. You might find you no longer want most of it.",
+        "type": "callout",
+        "title": "The pause list is your friend",
+        "variant": "tip"
+      },
+      { "text": "Handling Social Plans and Other Awkward Moments", "type": "heading", "level": 2 },
+      {
+        "text": "You do not have to disappear from your social life for a week. You just need a few simple scripts so you can say no without feeling weird. Here are some options.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Suggest a free alternative: \"I am doing a no-spend week. Want to take a walk instead of grabbing coffee?\"",
+          "Be honest but light: \"I am taking a break from spending this week. Rain check?\"",
+          "Bring something from home: If you are meeting friends, bring your own drink or snack.",
+          "Set a limit: If you decide to spend on a social event, decide in advance how much and stick to it."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "Most people will not mind. And if they do, that is about them, not you. You are allowed to take care of your money.",
+        "type": "paragraph"
+      },
+      { "text": "What to Do With the Money You Do Not Spend", "type": "heading", "level": 2 },
+      {
+        "text": "One of the best parts of a no-spend reset is seeing how small amounts add up. Even a few dollars a day can become a meaningful sum over a week. You can use that money to jump-start a savings goal, build an emergency fund, or simply give yourself a little breathing room.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you are not sure where to put it, consider a sinking fund for expenses you know are coming. That way, the money you save now helps you avoid stress later. You can learn more in our guide on how to start a sinking fund.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For a bigger goal, like building an emergency fund, even small, consistent contributions make a difference. Our article on how to build an emergency fund without feeling broke walks through a gentle approach.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Making the Reset Stick: Turning One Week Into a Habit",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "A one-week reset is a great start, but the real win is keeping the habits that helped. Here are a few ways to carry the reset forward.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Keep the pause list. Make it a permanent note on your phone. Whenever you want something optional, add it and wait.",
+          "Schedule regular check-ins. Once a week, look at your spending and your pause list. It takes just a few minutes.",
+          "Set one small money goal. Maybe it is saving a certain amount or paying down a bill. Keep it simple and specific.",
+          "Use a paycheck plan. Deciding where your money goes before it arrives makes impulse spending less likely. Our guide on paycheck budgeting can help.",
+          "Plan for known expenses. Birthdays, holidays, and car maintenance are not surprises. Our list of expenses to plan for can help you get ahead."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "If you want a bigger target, like saving a set amount over a year, having a plan makes it feel possible. Our article on saving a larger sum over twelve months breaks it into monthly, biweekly, and weekly steps.",
+        "type": "paragraph"
+      },
+      { "text": "Common Questions About a No-Spend Reset", "type": "heading", "level": 2 },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "No. You decide what counts as essential for your week. Most people pause optional spending like takeout, impulse buys, and unused subscriptions while still paying bills and buying groceries.",
+            "q": "Do I have to cut all spending?"
+          },
+          {
+            "a": "That is completely normal. A slip is just information. Notice what happened, write it down, and move on. One purchase does not ruin the week.",
+            "q": "What if I slip up?"
+          },
+          {
+            "a": "Decide in advance how you want to handle it. You can suggest a free alternative, bring something from home, or set a clear limit for that event. It is your call.",
+            "q": "How do I handle a planned social event?"
+          },
+          {
+            "a": "Not exactly. A budget is a plan for all your money. A no-spend reset is a short experiment to help you notice your habits. Many people use it as a first step toward building a budget that works for them.",
+            "q": "Is this the same as a budget?"
+          },
+          {
+            "a": "You can put it toward a savings goal, an emergency fund, or a sinking fund for upcoming expenses. Even small amounts add up and can give you more flexibility.",
+            "q": "What should I do with the money I save?"
+          }
+        ]
+      },
+      { "text": "A Gentle Start Is Still a Start", "type": "heading", "level": 2 },
+      {
+        "text": "Budgeting does not have to be intimidating. A seven-day no-spend reset is a low-pressure way to get curious about your spending and practice a pause. You do not need to be perfect. You just need to be willing to try.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Pick your week, set your rules, and see what you learn. You might be surprised by how much you notice, and by how good it feels to have a little more control.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This article is for general education and is not financial advice. Your situation is unique, so consider what works best for you.",
+        "type": "callout",
+        "title": "This is educational information",
+        "variant": "disclaimer"
+      }
+    ],
+    "contentPlan": {
+      "id": "92aad765802588e74122b0711f2d6f26f94b9126e21480d5bd33b276c5d4b74d",
+      "owner": {
+        "briefId": "cmun68lwv000vqw07nyk573u2",
+        "topicId": "cmun66op6000jo50185hm93hi",
+        "articleId": "995ee7f9-a1c3-4a48-b79e-582c6af8a644",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "8e808bf44458f2ba1afe93bd2ad427371b660e414522deb13aa935378aa9c42f"
+      },
+      "claims": [
+        {
+          "claim": "Contribution total: total $70.00.",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        }
+      ],
+      "objects": [
+        {
+          "id": "5c877a2c90056220c3a5ce3e367d2bd6facd780cb1be38f6f7564396d079e5cb",
+          "name": "Suggested steps 1",
+          "block": {
+            "type": "list",
+            "items": [
+              "Use a friendly, non-judgmental framing: the week is an information-gathering exercise, and any slip is data, not failure."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [0]
+        },
+        {
+          "id": "9e3e7422657a124bcbc72a0f38af622d9d936c25a915bf73d16bf80426320b6f",
+          "name": "Illustrative calculation 1",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: daily contribution = 10; days = 7.",
+            "type": "example",
+            "check": {
+              "kind": "challenge-total",
+              "expect": { "totalDollars": 70 },
+              "inputs": { "days": 7, "dailyDollars": 10 }
+            },
+            "title": "Illustrative calculation",
+            "result": "contribution total: $70.00"
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [5]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "cef105978dc17be5f611cf56125c0d6e2f1024d744d632e09ef300a66b0f7b0b",
+          "c4a165a3045e7cf1861625a4a39981293dbfce804a8bc84ed4389f224995a935"
+        ]
+      },
+      "topicTitle": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+      "wordTarget": 2000,
+      "briefSnapshot": {
+        "angle": "A day-by-day 7-day no-spend reset that treats the week as a practical experiment in pausing impulse spending, not a test of willpower. The article gives readers a specific setup ritual, a simple rule for the week, daily prompts that build awareness, and a clear after-action review so the reset turns into a repeatable habit. The tone stays friendly and non-judgmental: the goal is information about your own spending patterns, not perfection.",
+        "claims": [
+          {
+            "claim": "A no-spend reset is most useful when framed as a short experiment to notice spending patterns, not as a test of willpower or a permanent restriction.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should decide in advance which spending categories are essential for their household and which categories are paused for the week.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Logging every urge to spend, even when you do not buy, helps reveal the triggers behind impulse spending.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Removing stored payment details from shopping apps and websites can make it easier to pause before an impulse purchase.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If you slip during the week, treat it as information and continue the reset rather than abandoning it.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "After the reset, choosing one habit to keep, such as a 24-hour pause before non-essential purchases over a certain amount, can help maintain the benefit.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Moving money not spent during the reset into a separate savings account can make the result visible and connect the challenge to a larger goal.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Repeating a no-spend reset monthly or quarterly can work as a regular check-in on spending habits.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Example tracking table columns: day, urge or purchase, trigger, amount not spent, and notes; the amount-not-spent column is optional and for awareness only.",
+            "claimType": "EXAMPLE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Explain the difference between a no-spend week and a permanent budget: a reset is short, bounded, and designed to reveal patterns, not to punish.",
+              "Use a friendly, non-judgmental framing: the week is an information-gathering exercise, and any slip is data, not failure.",
+              "Introduce the core idea that impulse spending often happens on autopilot, and a short reset creates a pause between wanting and buying.",
+              "Set expectations: this is not about never spending again, and it is not about deprivation; it is about noticing where money leaks out."
+            ],
+            "heading": "Why a 7-Day No-Spend Reset Works Better Than a Vague Spending Freeze",
+            "blockTypes": ["heading", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "Define a no-spend day as a day with no optional or impulse purchases, while essential bills, groceries, gas, and medical needs still count as allowed spending.",
+              "Give readers a simple rule to write down before the week starts: list the categories that are essential for their household and the categories that are paused.",
+              "Suggest a 'pause list' of common impulse categories such as takeout, online shopping, vending machines, and app purchases, while acknowledging that every household is different.",
+              "Encourage readers to decide in advance how they will handle social plans, work lunches, and kids' activities so they are not deciding in the moment.",
+              "Remind readers that the point is to reduce unplanned spending, not to eliminate all spending."
+            ],
+            "heading": "What Counts as a No-Spend Day (and What Doesn't)",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "Ask readers to pick a start date and put it on the calendar so the week has a clear beginning and end.",
+              "Suggest writing a short intention statement: one sentence about what they want to learn from the week.",
+              "Recommend a simple tracking method: a notes app, a paper list, or a notes section in their banking app where they can log every time they want to buy something non-essential.",
+              "Suggest removing stored payment details from shopping apps and websites for the week if that makes pausing easier.",
+              "Suggest planning meals and snacks for the week so hunger does not turn into an impulse purchase.",
+              "Ask readers to set a small reward for finishing the week that does not involve spending money, such as a movie night at home or a favorite free activity."
+            ],
+            "heading": "Before You Start: A 20-Minute Setup",
+            "blockTypes": ["heading", "paragraph", "list"]
+          },
+          {
+            "points": [
+              "Day 1: Set up and notice. Write your rules, log every non-essential purchase you skip, and note what you wanted to buy.",
+              "Day 2: Pause and name the trigger. When you want to buy something, write down what happened right before the urge: boredom, stress, a notification, or a social situation.",
+              "Day 3: Find a free substitute. For each common impulse, choose one free alternative such as making coffee at home, taking a walk, or texting a friend instead of browsing a store.",
+              "Day 4: Check in on your essentials. Review whether your allowed spending is still on track, and adjust your plan if something unexpected comes up.",
+              "Day 5: Notice the hardest moment. Identify the time of day or situation where impulse spending feels strongest, and plan a specific response for the next two days.",
+              "Day 6: Review your log. Count how many urges you noticed and how many you paused, without judging the number.",
+              "Day 7: Celebrate and review. Look at what you learned, what was easier than expected, and what you want to keep doing after the reset."
+            ],
+            "heading": "The 7-Day Plan: One Small Focus for Each Day",
+            "blockTypes": ["heading", "paragraph", "list", "table"]
+          },
+          {
+            "points": [
+              "Social plans: suggest telling a friend you are doing a no-spend week and choosing a free or low-cost activity together.",
+              "Workday routines: suggest bringing lunch and snacks, and keeping a running list of what you would have bought so you can review it later.",
+              "Online shopping: suggest unfollowing or muting store emails and social accounts for the week, or moving shopping apps off your home screen.",
+              "Unexpected expenses: remind readers that true emergencies are not impulse spending; the reset pauses optional purchases, not necessary ones.",
+              "If you slip: suggest writing down what happened, resetting at the next meal or the next day, and continuing the week rather than abandoning it."
+            ],
+            "heading": "How to Handle Common Friction Points Without Quitting",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "Suggest reviewing the log and circling the two or three triggers that came up most often.",
+              "Suggest picking one habit to keep, such as a 24-hour pause before any non-essential purchase over a certain dollar amount.",
+              "Suggest moving any money not spent during the week into a separate savings account so the reset has a visible result.",
+              "Connect the reset to a larger savings goal: if readers want to build a small buffer, point them to the emergency fund guide; if they want to plan for known future expenses, point them to the sinking fund guide.",
+              "Suggest repeating the reset once a month or once a quarter as a check-in, rather than treating it as a one-time challenge."
+            ],
+            "heading": "What to Do With What You Learn After the Week",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for day, urge or purchase, trigger, amount not spent, and notes.",
+              "Explain that the amount-not-spent column is optional and is only for awareness, not for pressure.",
+              "Encourage readers to keep the table somewhere visible, such as a phone note or a page in a planner.",
+              "Suggest reviewing the table at the end of each day for two minutes, not more."
+            ],
+            "heading": "A Simple Tracking Table You Can Copy",
+            "blockTypes": ["heading", "paragraph", "table", "example"]
+          },
+          {
+            "points": [
+              "Answer whether bills and groceries count as spending during a no-spend week.",
+              "Answer what to do if a birthday or holiday falls during the week.",
+              "Answer whether it is okay to buy something you genuinely forgot you needed, and how to decide.",
+              "Answer how a no-spend week is different from a budget.",
+              "Answer how often someone might repeat a no-spend reset."
+            ],
+            "heading": "Frequently Asked Questions About a 7-Day No-Spend Reset",
+            "blockTypes": ["heading", "paragraph", "faq"]
+          }
+        ],
+        "keywords": [
+          "7 day no spend challenge",
+          "no spend challenge",
+          "no spend week",
+          "stop impulse spending",
+          "save money challenge",
+          "spending reset",
+          "no spend challenge rules",
+          "no spend week plan",
+          "impulse spending triggers",
+          "7 day spending reset"
+        ],
+        "wordTarget": 2000,
+        "calculationRequests": [
+          {
+            "kind": "challenge-total",
+            "inputs": { "days": 7, "dailyDollars": 10 },
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 5
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.8",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

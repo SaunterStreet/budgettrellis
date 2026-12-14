@@ -1,0 +1,50 @@
+# BudgetTrellis worker (job queue + Playwright creative renderer).
+# Uses the official Playwright image: Chromium + system deps preinstalled,
+# version-matched to the playwright package (1.63.0 in pnpm-lock.yaml).
+#
+# Executed rehearsal evidence and limitations: docs/CODEX_AUDIT.md.
+
+FROM mcr.microsoft.com/playwright:v1.63.0-noble AS base
+ENV PNPM_HOME=/pnpm
+ENV PATH="$PNPM_HOME:$PATH"
+RUN corepack enable
+
+# ---- deps ----
+FROM base AS deps
+WORKDIR /repo
+COPY package.json pnpm-workspace.yaml pnpm-lock.yaml ./
+COPY apps/web/package.json apps/web/
+COPY apps/worker/package.json apps/worker/
+COPY packages/config/package.json packages/config/
+COPY packages/shared/package.json packages/shared/
+COPY packages/finance/package.json packages/finance/
+COPY packages/ai/package.json packages/ai/
+COPY packages/database/package.json packages/database/
+COPY packages/content-engine/package.json packages/content-engine/
+COPY packages/creative-engine/package.json packages/creative-engine/
+COPY packages/analytics/package.json packages/analytics/
+COPY packages/queue/package.json packages/queue/
+COPY packages/services/package.json packages/services/
+RUN pnpm install --frozen-lockfile
+
+# ---- build: prisma client, then compile worker to plain JS ----
+FROM deps AS build
+WORKDIR /repo
+COPY . .
+RUN pnpm --filter @budgettrellis/database generate
+# tsx runs TS directly at runtime; production image keeps it for simplicity
+# and correctness (worker is IO-bound; startup compile cost is ~1s).
+
+# ---- runtime ----
+FROM base AS runtime
+WORKDIR /repo
+ENV NODE_ENV=production
+COPY --from=build /repo ./
+COPY --from=build /repo/packages/database/src/generated ./packages/database/src/generated
+# Match the web image's UID/GID so either service can initialize the shared volume.
+# The Playwright Noble image assigns pwuser UID 1001, not 1000.
+RUN mkdir -p /data/storage && chown -R 1000:1000 /data /repo
+USER 1000:1000
+ENV STORAGE_DIR=/data/storage
+WORKDIR /repo/apps/worker
+CMD ["node", "--import", "tsx", "src/index.ts"]

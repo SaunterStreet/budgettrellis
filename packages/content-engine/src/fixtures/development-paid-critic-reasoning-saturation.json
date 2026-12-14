@@ -1,0 +1,23 @@
+{
+  "incidentRevision": "b4ff506",
+  "stage": "SOURCE_REVIEW",
+  "message": "Provider \"deepseek\" failed: incomplete completion (finish_reason=length; check max_tokens vs thinking budget)",
+  "metadata": {
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "promptVersion": "article-source-review@22",
+    "timestamp": "2026-10-07T13:23:56.677Z",
+    "inputTokens": 2458,
+    "outputTokens": 8192,
+    "totalTokens": 10650,
+    "thinkingTokens": 8192,
+    "imageEvaluations": 0,
+    "tokenUsageSource": "provider",
+    "estimatedCostUsd": 0.010568,
+    "latencyMs": 38111
+  },
+  "pendingCopy": [
+    "If you already have a shared contribution amount and payment record for the appliance, you might bring that record to the conversation when the other person wants to confirm what has been paid so far. In that situation, you could show the payment entries alongside the contribution amount you agreed to, so the group can see how the two line up. If your record separates your own payments from the shared total, decide which figure you want to present first. Would the other person need the running total or just your portion?"
+  ],
+  "reviewedCopyHash": "f0164c1655808b111da43a8f89c3fd14822527d7cd96f6ce86a60791568def6a"
+}

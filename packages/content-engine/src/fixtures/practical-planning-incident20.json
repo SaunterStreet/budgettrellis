@@ -1,0 +1,395 @@
+{
+  "sourceRun": "content-factory20-flash-02",
+  "cases": [
+    {
+      "id": "package-dev-04",
+      "topic": {
+        "title": "Close Parking or Farther Parking? A Cost Decision",
+        "primaryKeyword": "close parking or farther parking cost decision",
+        "secondaryKeywords": [],
+        "notes": "Central utility is a decision map for two available parking options. Use these reader-owned inputs: The farther route and walking time work for you; Farther parking has a lower confirmed total cost. If both are yes, outcome Choose farther parking. Otherwise, outcome Choose close parking. Unknown route, time or prices means Confirm the missing information. Compare the same planned visit and include charges the reader actually confirms; do not invent a safe route or parking price.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED"
+      },
+      "responses": [
+        {
+          "centralUtilityName": "Close vs. Farther Parking Cost Decision Map",
+          "decisionMap": {
+            "version": "decision-map@2",
+            "inputs": [
+              "The farther route and walking time work for you",
+              "Farther parking has a lower confirmed total cost for the same planned visit"
+            ],
+            "cases": [
+              {
+                "answers": [true, true],
+                "choice": "Choose farther parking"
+              },
+              {
+                "answers": [true, false],
+                "choice": "Choose close parking"
+              },
+              {
+                "answers": [false, true],
+                "choice": "Choose close parking"
+              },
+              {
+                "answers": [false, false],
+                "choice": "Choose close parking"
+              }
+            ]
+          },
+          "secondarySources": [
+            {
+              "name": "Parking Cost Decision Planning Card",
+              "block": {
+                "type": "table",
+                "columns": ["Field", "Your Entry"],
+                "rows": [
+                  ["Planned visit (date and duration)", ""],
+                  ["Close parking total charges confirmed", ""],
+                  ["Farther parking total charges confirmed", ""],
+                  ["Farther route and walking time work for you (yes/no)", ""],
+                  ["Decision map outcome", ""]
+                ],
+                "caption": "Fill in only what you actually confirm; leave unknowns blank and confirm them first."
+              }
+            },
+            {
+              "name": "Before You Choose: Parking Confirmation Checklist",
+              "block": {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                  "Fix the same planned visit for both options before comparing.",
+                  "Confirm the close parking total cost from a source you accept.",
+                  "Confirm the farther parking total cost from a source you accept.",
+                  "Check the farther route and walking time against your own plans.",
+                  "If any route, time, or price is unknown, confirm it before deciding.",
+                  "Run both answers through the decision map and act on the outcome."
+                ]
+              }
+            }
+          ],
+          "outline": [
+            {
+              "heading": "Why the Close vs. Farther Parking Choice Gets Confused",
+              "points": [
+                "Convenience and cost pull in opposite directions, so a single default answer fails.",
+                "A fair comparison only works for the same planned visit.",
+                "Only charges you actually confirm belong in the decision; estimates invite surprises."
+              ]
+            },
+            {
+              "heading": "The Parking Cost Decision Map and How to Use It",
+              "points": [
+                "Two reader-owned questions drive the outcome: does the farther route and walking time work for you, and is farther parking the lower confirmed total cost.",
+                "If both are yes, choose farther parking; otherwise choose close parking.",
+                "Unknown route, time, or prices means confirm the missing information before deciding.",
+                "Walk through the branch table with your own answers to reach one outcome."
+              ]
+            },
+            {
+              "heading": "Confirming the Route, Time, and Charges You Compare",
+              "points": [
+                "Verify the farther route is workable and the walking time fits your visit.",
+                "Confirm total parking costs for both options for the identical planned visit.",
+                "Never invent a safe route or parking price; unknown details stay unresolved."
+              ]
+            },
+            {
+              "heading": "Limits of the Decision Map",
+              "points": [
+                "The map only decides between the two available options you actually confirmed.",
+                "If a confirmed state cannot honestly choose, the outcome may remain unresolved (null).",
+                "It does not judge preferences beyond the two stated criteria or supply missing prices."
+              ]
+            }
+          ]
+        },
+        {
+          "centralUtilityName": "Close vs. Farther Parking Cost Decision Map",
+          "decisionMap": {
+            "version": "decision-map@2",
+            "inputs": [
+              "The farther walking route and its walking time work for your planned visit",
+              "Farther parking's confirmed total cost for the same planned visit is lower than close parking's"
+            ],
+            "cases": [
+              {
+                "answers": [true, true],
+                "choice": "Choose farther parking"
+              },
+              {
+                "answers": [true, false],
+                "choice": "Choose close parking"
+              },
+              {
+                "answers": [false, true],
+                "choice": "Choose close parking"
+              },
+              {
+                "answers": [false, false],
+                "choice": "Choose close parking"
+              },
+              {
+                "answers": [true, true],
+                "choice": null
+              }
+            ]
+          },
+          "secondarySources": [
+            {
+              "name": "Parking Comparison Planning Card",
+              "block": {
+                "type": "table",
+                "columns": ["Field to confirm", "Close parking", "Farther parking"],
+                "rows": [
+                  ["Same planned visit (date, arrival, duration)", "", ""],
+                  ["Confirmed total cost from your own source", "", ""],
+                  ["Route and walking time from farther spot", "", ""],
+                  ["Whether route and time work for you", "", ""],
+                  ["Decision-map outcome chosen", "", ""]
+                ],
+                "caption": "Blank card: fill only what you actually confirm; leave unknown fields blank."
+              }
+            },
+            {
+              "name": "Two-Option Parking Application Checklist",
+              "block": {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                  "Fix one planned visit so both options cover the same trip.",
+                  "Confirm the farther route and its walking time against your own schedule.",
+                  "Confirm the total cost of each option from the charges you actually see.",
+                  "Answer both decision-map inputs honestly, marking unknowns as unknown.",
+                  "Apply the outcome as printed, or confirm the missing information first."
+                ]
+              }
+            }
+          ],
+          "outline": [
+            {
+              "heading": "Why Close Parking Is Not Always the Cheaper Choice",
+              "points": [
+                "The question is a comparison between two available options, not a general rule.",
+                "Both options must be judged for the same planned visit.",
+                "Only charges you actually confirm belong in the comparison."
+              ]
+            },
+            {
+              "heading": "Using the Close vs. Farther Parking Cost Decision Map",
+              "points": [
+                "Input 1 asks whether the farther walking route and time work for you.",
+                "Input 2 asks whether farther parking's confirmed total cost is lower for the same visit.",
+                "Both yes leads to choosing farther parking; any no leads to choosing close parking.",
+                "An unknown route, time, or price keeps the decision unresolved until confirmed."
+              ]
+            },
+            {
+              "heading": "Confirming Costs and Routes Before Deciding",
+              "points": [
+                "Use the planning card to record what each option actually shows.",
+                "Treat a document or listing as covering only the details it displays.",
+                "Leave unknown prices or unknown route conditions as unknown rather than guessing."
+              ]
+            },
+            {
+              "heading": "Limits of This Decision Map",
+              "points": [
+                "The map compares exactly two options you can name; it does not invent a third.",
+                "It assumes nothing about safety, availability, or affordability beyond your confirmed inputs.",
+                "Re-run the map whenever the planned visit or confirmed charges change."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "package-dev-05",
+      "topic": {
+        "title": "Family Photos: Professional Session vs Taking Your Own",
+        "primaryKeyword": "family photos professional session vs taking your own",
+        "secondaryKeywords": [],
+        "notes": "Central utility is a cost-and-effort comparison of a Professional session and Taking your own photos. Compare how readers check cash costs, time and included output for the same photo purpose. Use their actual quotes and equipment choices. No claim that either option always costs less or produces better pictures.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED"
+      },
+      "responses": [
+        {
+          "centralUtilityName": "Professional Session vs Taking Your Own Photos: Cost-and-Effort Comparison Card",
+          "centralSource": {
+            "type": "table",
+            "columns": ["Dimension", "Professional Session", "Taking Your Own Photos"],
+            "rows": [
+              [
+                "Cash cost",
+                "Per-quote session fee plus prints",
+                "Gear you already own or choose to buy"
+              ],
+              [
+                "Time and effort",
+                "One scheduled booking plus prep",
+                "Self-directed shooting and editing time"
+              ],
+              ["Included output", "Edited images per the quote", "Whatever you shoot and process"],
+              ["What to check first", "Ask what the quote includes", "List your equipment choices"]
+            ],
+            "caption": "Professional Session vs Taking Your Own Photos"
+          },
+          "secondarySources": [
+            {
+              "name": "Blank Photo Quote-and-Kit Checklist",
+              "block": {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                  "Write down each professional quote: fee, session length, and number of edited images included.",
+                  "List the camera or phone equipment you would use to take your own photos.",
+                  "Note time you would spend booking, preparing, and attending a session.",
+                  "Note time you would spend shooting, selecting, and editing your own photos.",
+                  "Record the photo purpose both options must serve."
+                ]
+              }
+            }
+          ],
+          "outline": [
+            {
+              "heading": "Why Compare These Two Paths for the Same Photo Purpose",
+              "points": [
+                "Family photos can come from a booked professional session or from taking your own photos.",
+                "The useful comparison is cost and effort for the same purpose, not a claim that one option always wins.",
+                "Your actual quotes and your actual equipment choices are the inputs that matter."
+              ]
+            },
+            {
+              "heading": "Using the Cost-and-Effort Comparison Card",
+              "points": [
+                "Read each row as a difference to check, not a verdict on quality.",
+                "For cash cost, gather real professional quotes and list the gear you would actually use yourself.",
+                "For time and effort, compare a scheduled booking against self-directed shooting and editing.",
+                "For included output, ask exactly what each quote delivers and what you would produce on your own."
+              ]
+            },
+            {
+              "heading": "Checking Professional Session Quotes",
+              "points": [
+                "Ask each photographer what the fee covers: session length, number of edited images, and print rights.",
+                "Compare quotes side by side using the checklist card.",
+                "Keep every feasibility condition in the quote intact when you compare, such as location or scheduling terms."
+              ]
+            },
+            {
+              "heading": "Checking Your Own Setup and Limits",
+              "points": [
+                "List the equipment you already own and anything you would need to choose to buy.",
+                "Estimate the time you can realistically give to shooting, selecting, and editing.",
+                "Accept that results depend on your skill and conditions; the comparison measures cost and effort only."
+              ]
+            }
+          ]
+        },
+        {
+          "centralUtilityName": "Family photos cost-and-effort comparison: professional session vs taking your own",
+          "centralSource": {
+            "type": "table",
+            "columns": ["Dimension", "Professional session", "Taking your own photos"],
+            "rows": [
+              [
+                "Cash cost",
+                "Photographer's session quote plus any print package",
+                "Gear you already own; optional new equipment"
+              ],
+              [
+                "Time required",
+                "Scheduled session block plus booking and selection steps",
+                "Shoot on your own schedule; editing time if desired"
+              ],
+              [
+                "Included output",
+                "Deliverables defined in the photographer's quote",
+                "Images you capture and choose to keep"
+              ]
+            ],
+            "caption": "Professional session vs Taking your own photos"
+          },
+          "secondarySources": [
+            {
+              "name": "Family photo comparison planning card",
+              "block": {
+                "type": "table",
+                "columns": ["Field", "Your entry"],
+                "rows": [
+                  ["Photo purpose", ""],
+                  ["Professional quote received (before comparing)", ""],
+                  ["Own-equipment choice being considered", ""],
+                  ["Time you can set aside", ""],
+                  ["Output you want to end up with", ""]
+                ],
+                "caption": "Fill in before comparing quotes and gear"
+              }
+            },
+            {
+              "name": "Quote and equipment check checklist",
+              "block": {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                  "Ask each photographer for the full written quote, including session length and deliverables.",
+                  "List the equipment you already own that fits the photo purpose.",
+                  "Note any new equipment you would need and its listed price.",
+                  "Write the time each option would take from booking to finished pictures.",
+                  "Set the two options side by side on the same purpose before deciding."
+                ]
+              }
+            }
+          ],
+          "outline": [
+            {
+              "heading": "Why compare family photo options at all",
+              "points": [
+                "The same photo purpose can be met by a professional session or by taking your own pictures.",
+                "Neither option is presented as always cheaper or always better; the comparison depends on your inputs.",
+                "A side-by-side check keeps cash cost, time and output honest before you commit."
+              ]
+            },
+            {
+              "heading": "The cost-and-effort comparison table and how to use it",
+              "points": [
+                "Read each row as one dimension: cash cost, time required, included output.",
+                "Fill each cell with your actual figures: real quotes and your real equipment choices.",
+                "Use the planning card to record inputs before comparing, so both options are judged on the same purpose."
+              ]
+            },
+            {
+              "heading": "Checking cash costs with your actual quotes and gear",
+              "points": [
+                "Request complete written quotes from photographers covering session and deliverables.",
+                "Inventory equipment you already own before pricing anything new.",
+                "Compare the total for each option without assuming one will come out lower."
+              ]
+            },
+            {
+              "heading": "Comparing time and included output",
+              "points": [
+                "Count the professional route from booking through the session to receiving images.",
+                "Count the own-photo route from setup through shooting to any editing you choose to do.",
+                "Note what each option actually delivers; output terms come from the quote or from your own selections."
+              ]
+            },
+            {
+              "heading": "Limits of the comparison",
+              "points": [
+                "Results depend entirely on the quotes and equipment you supply; the table does not predict them.",
+                "No dimension in this comparison measures picture quality guarantees or typical outcomes.",
+                "Re-run the comparison whenever quotes or gear choices change."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

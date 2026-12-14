@@ -1,0 +1,81 @@
+{
+  "evidenceRun": "practical-live-12-02",
+  "cases": [
+    {
+      "id": "practical-dev-01",
+      "sourceObjects": [
+        {
+          "id": "582a10099d4238b2c623f151597eb2aa33d9e3f5463b675e5718b8a684a482b2",
+          "name": "Canonical CHECKLIST: Your Concert Ticket Total Cost Checklist",
+          "sourceSections": [1],
+          "verification": "SOURCE_AUTHORED",
+          "block": {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Check the ticket price",
+              "Check any booking charges",
+              "Plan your travel cost",
+              "Decide what to spend on food",
+              "Check whether overnight accommodation is needed",
+              "Add the amounts for your total"
+            ]
+          }
+        }
+      ],
+      "duplicateBlocks": [
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "The checklist at a glance",
+          "text": "Check the ticket price • Check any booking charges • Plan your travel cost • Decide what to spend on food • Check whether overnight accommodation is needed • Add the amounts for your total."
+        }
+      ]
+    },
+    {
+      "id": "practical-dev-12",
+      "sourceObjects": [
+        {
+          "id": "22cd17edc5c5b309b0e193ee54459c31ffb493e087be4fc8fba85a44d7acb9a0",
+          "name": "Canonical WORKSHEET: Your New Hobby Cost Planning Card",
+          "sourceSections": [1],
+          "verification": "SOURCE_AUTHORED",
+          "block": {
+            "type": "table",
+            "caption": "Blank worksheet — fill in your own estimates. The monthly figure is your own ongoing-cost estimate, not a claim that every hobby purchase recurs monthly.",
+            "columns": ["Field", "Your entry"],
+            "rows": [
+              ["Hobby name", ""],
+              ["Start-up estimate", ""],
+              ["Ongoing monthly estimate", ""],
+              ["Limit you choose", ""],
+              ["First cost to confirm", ""]
+            ]
+          }
+        }
+      ],
+      "duplicateBlocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Hobby name: ______ — Fill this in so the card refers to one specific plan. \"Photography\" is an interest; \"beginner film photography with one used camera\" is a plan you can cost."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Start-up estimate: ______ — Enter what you expect to spend to begin. This is your guess at the up-front cost of getting started, based on your own research."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Ongoing monthly estimate: ______ — Enter your own guess at recurring cost per month. Leave it blank if you expect no recurring spending. This is your estimate of your own pattern, not a rule that hobby costs repeat monthly."
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Limit you choose: ______ — Set a personal spending ceiling for this hobby. This is a number you decide, based on what you want the hobby to occupy in your overall spending."
+        },
+        {
+          "type": "paragraph",
+          "text": "5. First cost to confirm: ______ — List the first cost you want to verify before committing — the price of the specific item, class, or fee you would buy first. Confirming it turns a rough estimate into a known number."
+        }
+      ]
+    }
+  ]
+}

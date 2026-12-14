@@ -1,0 +1,14 @@
+{
+  "baselineRevision": "8466533d32ee4ccedebbd5e12e400bdc4ebb3f9f",
+  "frozenAtUTC": "2026-10-01T20:02:55.439313+00:00",
+  "topics": 56,
+  "development": 28,
+  "holdout": 28,
+  "sha256": {
+    "development-oracle.json": "4270fa05342df77171c5e51d377e1c64c8ed41d07864e90622e1a646c0d6e02c",
+    "development-topics.json": "77fc6614bab9f51f3f1d741f5bdb47155723d1303ee3b7aa3ff008025cbe660b",
+    "holdout-oracle.json": "6a7142c0fd6ac2eb9d74b414adca42738a3d95422ece73dc3386bfbcf0e0dbdc",
+    "holdout-topics.json": "8feba1a67e0d09968232439b98bdd1b601dc41a04330d89892ca536b45e8f22d"
+  },
+  "evaluationPolicy": "Development may guide systemic changes. Holdout is run once after implementation freeze; failures remain reported, never title-specific tuned. All source briefs and narrative are authored by configured live providers, not fixtures."
+}

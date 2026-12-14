@@ -1,0 +1,374 @@
+{
+  "id": "ar2-holdout-02",
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-02",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-02",
+      "briefId": "canary-brief-ar2-holdout-02",
+      "briefIdentity": "50ee7140531f8b19ecfa7bf6472772bb20be0767a15465792e970d846b30e4b9"
+    },
+    "topicTitle": "6 Receipts to File in a Wedding Outfit Expense List",
+    "briefSnapshot": {
+      "angle": "Use 6 Receipts to File for Wedding Outfit Expenses for the reader task: 6 Receipts to File in a Wedding Outfit Expense List.",
+      "outline": [
+        {
+          "heading": "Read the suggested scope and uses",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "6 Receipts to File in a Wedding Outfit Expense List",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Apply it to your own records",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": ["6 receipts to file in a wedding outfit expense list"],
+      "wordTarget": 800,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "f598d429d37a037288f7c9cc5d65701660fd75f3c954892e654f9cd0599d5821",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "narrativeOutput": "plain-slot@31",
+        "promiseId": "f598d429d37a037288f7c9cc5d65701660fd75f3c954892e654f9cd0599d5821",
+        "topicInputHash": "3b3c35037ece6186eae4379c370b0d1cf1c7db2493f62b49dece1aeb7589f2d6",
+        "readerIntent": "Use 6 Receipts to File for Wedding Outfit Expenses to address 6 Receipts to File in a Wedding Outfit Expense List.",
+        "centralUtilityName": "6 Receipts to File for Wedding Outfit Expenses",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Wedding outfit purchase receipt",
+              "Outfit alteration receipt",
+              "Wedding footwear receipt",
+              "Veil or headpiece receipt",
+              "Wedding jewelry receipt",
+              "Outfit rental receipt"
+            ]
+          }
+        },
+        "secondarySources": [
+          {
+            "sectionIndex": 0,
+            "block": {
+              "type": "table",
+              "columns": ["Member", "Suggested use"],
+              "rows": [
+                [
+                  "Wedding outfit purchase receipt",
+                  "File this receipt with the outfit expense list when the main wedding outfit purchase is recorded."
+                ],
+                [
+                  "Outfit alteration receipt",
+                  "Keep this receipt with the expense list if alterations are billed separately from the outfit."
+                ],
+                [
+                  "Wedding footwear receipt",
+                  "File this receipt with the outfit expense list when footwear cost is tracked as a wedding outfit expense."
+                ],
+                [
+                  "Veil or headpiece receipt",
+                  "Keep this receipt with the expense list if a veil or headpiece is purchased for the wedding outfit."
+                ],
+                [
+                  "Wedding jewelry receipt",
+                  "File this receipt with the outfit expense list when jewelry is chosen as part of the wedding outfit."
+                ],
+                [
+                  "Outfit rental receipt",
+                  "Keep this receipt with the expense list if the wedding outfit is rented rather than purchased."
+                ]
+              ],
+              "caption": "Optional examples and uses for the complete named set."
+            }
+          }
+        ],
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "SECONDARY",
+            "explanationGoal": "Prepare the reader-owned information needed by the exact displayed object."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Read the complete source object as displayed without repeating its members in prose."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Apply the displayed object using reader-owned records and keep unknown details open for checking."
+          }
+        ],
+        "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+        "authoringVersion": "article-skeleton@3"
+      }
+    },
+    "wordTarget": 800,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "043c888b1dbbbc915df41b80a8788d1c4e0eb191772a401026d5073e9b9dc091",
+        "name": "Canonical COUNTED_LIST: 6 Receipts to File in a Wedding Outfit Expense List",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Wedding outfit purchase receipt",
+            "Outfit alteration receipt",
+            "Wedding footwear receipt",
+            "Veil or headpiece receipt",
+            "Wedding jewelry receipt",
+            "Outfit rental receipt"
+          ]
+        }
+      },
+      {
+        "id": "cc8f1c3127b66182d3f00883ad886c64ddd755ae34d3036b7c6e2f28de4c7e93",
+        "name": "Secondary reader utility: Read the suggested scope and uses",
+        "sourceSections": [0],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "table",
+          "caption": "Optional examples and uses for the complete named set.",
+          "columns": ["Member", "Suggested use"],
+          "rows": [
+            [
+              "Wedding outfit purchase receipt",
+              "File this receipt with the outfit expense list when the main wedding outfit purchase is recorded."
+            ],
+            [
+              "Outfit alteration receipt",
+              "Keep this receipt with the expense list if alterations are billed separately from the outfit."
+            ],
+            [
+              "Wedding footwear receipt",
+              "File this receipt with the outfit expense list when footwear cost is tracked as a wedding outfit expense."
+            ],
+            [
+              "Veil or headpiece receipt",
+              "Keep this receipt with the expense list if a veil or headpiece is purchased for the wedding outfit."
+            ],
+            [
+              "Wedding jewelry receipt",
+              "File this receipt with the outfit expense list when jewelry is chosen as part of the wedding outfit."
+            ],
+            [
+              "Outfit rental receipt",
+              "Keep this receipt with the expense list if the wedding outfit is rented rather than purchased."
+            ]
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "3b3c35037ece6186eae4379c370b0d1cf1c7db2493f62b49dece1aeb7589f2d6",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "6 Receipts to File in a Wedding Outfit Expense List",
+        "primaryKeyword": "6 receipts to file in a wedding outfit expense list",
+        "secondaryKeywords": [],
+        "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "COUNTED_LIST",
+      "subject": "6 receipts to file in a wedding outfit expense list",
+      "cardinality": 6,
+      "memberUnit": "receipts",
+      "periodRequirement": null,
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": [],
+      "requiredOutcomeSubjects": [],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "List",
+          "start": 47,
+          "end": 51,
+          "kind": "REFERENCE",
+          "weight": 6
+        },
+        {
+          "field": "title",
+          "quote": "6 Receipts",
+          "start": 0,
+          "end": 10,
+          "kind": "COUNTED_LIST",
+          "weight": 15
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "list",
+          "start": 47,
+          "end": 51,
+          "kind": "REFERENCE",
+          "weight": 4
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "6 receipts",
+          "start": 0,
+          "end": 10,
+          "kind": "COUNTED_LIST",
+          "weight": 10
+        }
+      ],
+      "reasons": [],
+      "id": "f598d429d37a037288f7c9cc5d65701660fd75f3c954892e654f9cd0599d5821"
+    },
+    "selection": {
+      "objectIds": [
+        "bb39e86761fe9bbc9ea33e37a1ed0ea6f78766536bf77b2ed71c8325265bffd5",
+        "53ddcfc49324e0390fa9422592ba6fd355b079ee47a827af8b76aaa9f2c03fdd"
+      ],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "d1959dc6de94429f1bca2024d4a4fe81eeef52681cee77e2f6553b62c1152307"
+  }
+}

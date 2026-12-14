@@ -1,0 +1,176 @@
+[
+  {
+    "id": "aq-development-counted_list-1",
+    "kind": "COUNTED_LIST",
+    "cardinality": 6,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-counted_list-2",
+    "kind": "COUNTED_LIST",
+    "cardinality": 10,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-checklist-1",
+    "kind": "CHECKLIST",
+    "cardinality": 5,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-checklist-2",
+    "kind": "CHECKLIST",
+    "cardinality": 7,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-category_set-1",
+    "kind": "CATEGORY_SET",
+    "cardinality": 7,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-category_set-2",
+    "kind": "CATEGORY_SET",
+    "cardinality": 6,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-decision_rule-1",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "minimumOutcomes": 2
+  },
+  {
+    "id": "aq-development-decision_rule-2",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "minimumOutcomes": 3
+  },
+  {
+    "id": "aq-development-comparison-1",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-comparison-2",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-worksheet-1",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-worksheet-2",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-tracker-1",
+    "kind": "TRACKER",
+    "cardinality": 5,
+    "utilityRequired": true,
+    "requiresBlankRecord": true
+  },
+  {
+    "id": "aq-development-tracker-2",
+    "kind": "TRACKER",
+    "cardinality": 4,
+    "utilityRequired": true,
+    "requiresBlankRecord": true
+  },
+  {
+    "id": "aq-development-calculation-1",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-calculation-2",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-schedule-1",
+    "kind": "SCHEDULE",
+    "cardinality": 4,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-schedule-2",
+    "kind": "SCHEDULE",
+    "cardinality": 5,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-challenge-1",
+    "kind": "CHALLENGE",
+    "cardinality": 5,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-challenge-2",
+    "kind": "CHALLENGE",
+    "cardinality": 4,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-step_process-1",
+    "kind": "STEP_PROCESS",
+    "cardinality": 4,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-step_process-2",
+    "kind": "STEP_PROCESS",
+    "cardinality": 3,
+    "utilityRequired": true
+  },
+  {
+    "id": "aq-development-reference-1",
+    "kind": "REFERENCE",
+    "cardinality": 5,
+    "utilityRequired": true,
+    "requiresVisibleDefinitions": true
+  },
+  {
+    "id": "aq-development-reference-2",
+    "kind": "REFERENCE",
+    "cardinality": 6,
+    "utilityRequired": true,
+    "requiresVisibleDefinitions": true
+  },
+  {
+    "id": "aq-development-editorial-1",
+    "kind": "ARTIFACT_OPTIONAL",
+    "cardinality": null,
+    "utilityRequired": false
+  },
+  {
+    "id": "aq-development-editorial-2",
+    "kind": "ARTIFACT_OPTIONAL",
+    "cardinality": null,
+    "utilityRequired": false
+  },
+  {
+    "id": "aq-development-ambiguous-1",
+    "kind": "AMBIGUOUS",
+    "cardinality": null,
+    "utilityRequired": false
+  },
+  {
+    "id": "aq-development-ambiguous-2",
+    "kind": "AMBIGUOUS",
+    "cardinality": null,
+    "utilityRequired": false
+  }
+]

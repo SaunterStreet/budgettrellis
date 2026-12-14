@@ -1,0 +1,279 @@
+{
+  "job": {
+    "id": "cmukbm4h20000lm0166iy2138",
+    "type": "GENERATE_ARTICLE",
+    "status": "FAILED",
+    "payload": {
+      "topicId": "cmuk61oq4000js001vt6opxcc"
+    },
+    "topicId": "cmuk61oq4000js001vt6opxcc",
+    "attempts": 1,
+    "maxAttempts": 3,
+    "error": "ContentPlanError: CONTENT_PLAN: Model-authored factual claims need evidence; calculated ledger entries are emitted by code",
+    "runAt": "2026-09-27T21:18:31.717Z",
+    "lockedAt": null,
+    "lockedBy": null,
+    "createdAt": "2026-09-27T21:18:31.719Z",
+    "startedAt": "2026-09-27T21:18:33.370Z",
+    "completedAt": "2026-09-27T21:18:47.740Z"
+  },
+  "topic": {
+    "id": "cmuk61oq4000js001vt6opxcc",
+    "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+    "projectId": "cmu62inov0000nx0zx5iru2ke"
+  },
+  "brief": {
+    "id": "cmukbmgsh0004o007jrhc35kb",
+    "topicId": "cmuk61oq4000js001vt6opxcc",
+    "angle": "Most paycheck budgeting advice starts with percentages, which assumes your income and bills scale together\u2014they don't. This article teaches a fixed-dollar, order-of-operations approach: assign every dollar a job the moment your paycheck lands, using a simple 'bills first, then goals, then guilt-free spending' sequence that works whether you're paid weekly, biweekly, or monthly. The outcome is a repeatable payday routine you can run in under 15 minutes, with a worked example showing exactly how a biweekly paycheck gets split.",
+    "outline": [
+      {
+        "points": [
+          "Percentages assume your rent, groceries, and debt payments move in proportion to your income\u2014they don't. A 50/30/20 split on a $2,000 paycheck leaves $400 for needs, which is often less than rent alone.",
+          "When you're paid biweekly, a single month can contain two or three paychecks, so percentage targets get distorted depending on the calendar.",
+          "Fixed-dollar budgeting starts from what you actually owe and when, not from an abstract ratio.",
+          "Frame the shift: you're not bad at budgeting, the framework was mismatched to your pay schedule."
+        ],
+        "heading": "Why Percentage-Based Budgeting Fails Paycheck-to-Paycheck",
+        "blockTypes": ["heading", "paragraph", "callout"]
+      },
+      {
+        "points": [
+          "Paycheck budgeting means you allocate money when it arrives, not once a month on the 1st.",
+          "The core rule: money that isn't assigned within 24 hours of deposit tends to disappear into small, untracked spending.",
+          "You are not forecasting the whole month\u2014you are covering the bills due before your next paycheck, then funding what's left.",
+          "This reduces decision fatigue because you only plan for the next 14 (or 7, or 30) days.",
+          "Non-judgmental framing: if you overspend in one category, you adjust the next paycheck\u2014no restart, no shame."
+        ],
+        "heading": "The Paycheck Budgeting Mindset: Every Dollar Gets a Job on Payday",
+        "blockTypes": ["heading", "paragraph", "list"]
+      },
+      {
+        "points": [
+          "Open your bank account and list every bill with its due date and amount for the next 30 days.",
+          "Mark which bills fall before your next payday and which fall after.",
+          "Group into three buckets: fixed bills (rent, insurance), variable essentials (groceries, gas, utilities), and everything else.",
+          "This due-date sort is the backbone of splitting a paycheck\u2014it tells you the minimum each check must cover.",
+          "Worked-example assumptions: biweekly pay of $1,800 net; rent $900 due the 1st; car insurance $120 due the 15th; phone $60 due the 22nd; groceries ~$400/month; gas ~$120/month; minimum debt payment $75 due the 10th. These are illustrative inputs, not typical or recommended figures."
+        ],
+        "heading": "Step 1: List Your Bills by Due Date, Not by Category",
+        "blockTypes": ["heading", "paragraph", "list", "table", "example"]
+      },
+      {
+        "points": [
+          "Create a simple table with one row per paycheck and one column per spending bucket.",
+          "Use fixed dollar amounts, not percentages, so the template stays stable even if your hours fluctuate.",
+          "For the worked example: check 1 covers rent ($900) plus half of groceries ($200) and gas ($60) = $1,160 allocated; check 2 covers car insurance ($120), phone ($60), debt minimum ($75), the other half of groceries/gas ($260), and leaves the remainder for savings and flexible spending.",
+          "If a bill is larger than one paycheck, split it: set aside half from each check into a dedicated holding category.",
+          "This is where a sinking fund concept helps for irregular bills\u2014link to the sinking fund article where the topic genuinely matches."
+        ],
+        "heading": "Step 2: Build a Fixed-Dollar Template for Each Paycheck",
+        "blockTypes": ["heading", "paragraph", "table", "example", "callout"]
+      },
+      {
+        "points": [
+          "Order of operations: (1) bills due before next payday, (2) minimum debt payments, (3) savings goals, (4) flexible spending.",
+          "Savings does not have to be a percentage\u2014pick a fixed dollar amount you can hit every paycheck, even $20.",
+          "For the worked example, if $150 remains after bills on check 2, split it as $75 to savings and $75 to flexible spending. These are illustrative assumptions.",
+          "Automate the transfers on payday so the decision is made once, not repeatedly.",
+          "If your paycheck is too small to cover all four tiers, stop at tier 1 and 2\u2014that is still a functioning paycheck budget."
+        ],
+        "heading": "Step 3: Fund Bills First, Then Goals, Then Guilt-Free Spending",
+        "blockTypes": ["heading", "list", "example", "paragraph"]
+      },
+      {
+        "points": [
+          "On deposit day: confirm the amount landed, then open your paycheck template.",
+          "Pay or schedule the bills due before your next check.",
+          "Move the savings amount to a separate account immediately.",
+          "Transfer flexible spending to a spending account or leave it in checking with a mental (or written) cap.",
+          "Log any bill that changed amount so next paycheck's template is more accurate.",
+          "This routine is the habit that makes paycheck budgeting stick\u2014the template does the thinking, you just execute."
+        ],
+        "heading": "Step 4: Run Your 15-Minute Payday Routine",
+        "blockTypes": ["heading", "list", "paragraph"]
+      },
+      {
+        "points": [
+          "Biweekly: two checks per month is the norm, but twice a year you get a third check\u2014treat it as a bonus for savings or a sinking fund, not lifestyle creep.",
+          "Weekly: smaller checks mean smaller buffers; keep a one-week float in checking so a late deposit doesn't bounce a bill.",
+          "Monthly: you're essentially doing a paycheck budget once, but split bills into first-half and second-half so you're not paying everything on day one.",
+          "Semi-monthly (1st and 15th): align your template to those two dates and split large bills across both.",
+          "Whichever schedule: the template changes, the order of operations doesn't."
+        ],
+        "heading": "Step 5: Adjust for Biweekly, Weekly, and Monthly Pay Schedules",
+        "blockTypes": ["heading", "paragraph", "list", "table"]
+      },
+      {
+        "points": [
+          "Mistake: budgeting the whole month at once, then running out by the 20th. Fix: budget one paycheck at a time.",
+          "Mistake: using percentages that don't match your actual bills. Fix: switch to fixed dollar amounts.",
+          "Mistake: forgetting irregular expenses like car registration or annual subscriptions. Fix: a sinking fund for known-but-irregular costs.",
+          "Mistake: treating a third paycheck as free money. Fix: assign it before it arrives.",
+          "Mistake: no buffer for a bill that's slightly higher. Fix: build a small cushion into each paycheck template\u2014even $10\u2013$20."
+        ],
+        "heading": "Common Paycheck Budgeting Mistakes (and Simple Fixes)",
+        "blockTypes": ["heading", "list", "callout"]
+      },
+      {
+        "points": [
+          "What if my income varies? Use your lowest recent paycheck as the template baseline; anything above that goes to savings or the next priority.",
+          "Do I need an app? No\u2014a notes app or spreadsheet works. The template matters more than the tool.",
+          "How do I handle a bill due before my next paycheck if this check is already tight? Pay the minimum on the least urgent bill and catch up next check; prioritize housing, utilities, and food.",
+          "Should I save before or after bills? After bills are covered, but before flexible spending\u2014savings gets assigned, not left over.",
+          "What if I get paid monthly? Split your bills into two halves and treat each half like a paycheck."
+        ],
+        "heading": "Paycheck Budgeting FAQ",
+        "blockTypes": ["heading", "faq", "paragraph"]
+      },
+      {
+        "points": [
+          "Write down your next payday and the amount you expect.",
+          "List every bill due before the following payday.",
+          "Subtract those bills from the paycheck amount.",
+          "Assign a fixed dollar amount to savings from what's left.",
+          "The remainder is your flexible spending until the next check.",
+          "Repeat on every payday\u2014after two cycles, the template is mostly reusable.",
+          "If you need a starter savings target, the $1,000 emergency fund guide walks through a fixed-dollar approach that pairs well with paycheck budgeting."
+        ],
+        "heading": "Your First Paycheck Budget: A 10-Minute Quick Start",
+        "blockTypes": ["heading", "list", "paragraph", "callout"]
+      }
+    ],
+    "keywords": [
+      "how to budget your paycheck",
+      "paycheck budgeting",
+      "paycheck budget",
+      "how to split paycheck",
+      "budget by paycheck",
+      "biweekly budget",
+      "payday routine",
+      "paycheck savings"
+    ],
+    "wordTarget": 2000,
+    "status": "READY",
+    "promptVersion": "brief@v4",
+    "generationMeta": {
+      "model": "deepseek-flash",
+      "claims": [
+        {
+          "claim": "Assign every dollar a job within 24 hours of your paycheck landing, because unassigned money tends to get spent on small untracked purchases.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "Use fixed dollar amounts instead of percentages when your income and bills don't scale together.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "Worked-example assumptions: biweekly net pay of $1,800; rent $900 due the 1st; car insurance $120 due the 15th; phone $60 due the 22nd; groceries about $400/month; gas about $120/month; minimum debt payment $75 due the 10th. These numbers are illustrative only and are not typical or recommended figures.",
+          "claimType": "EXAMPLE"
+        },
+        {
+          "claim": "Using the worked-example assumptions, check 1 allocates $1,160 (rent $900, half groceries $200, half gas $60) and check 2 covers the remaining bills plus $260 for groceries and gas, with any remainder split between savings and flexible spending.",
+          "claimType": "EXAMPLE"
+        },
+        {
+          "claim": "Order of operations for each paycheck: bills due before the next payday, then minimum debt payments, then savings goals, then flexible spending.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "If your paycheck cannot cover all four tiers, stop after covering bills and minimum debt payments\u2014that is still a functioning paycheck budget.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "Run a 15-minute payday routine: confirm the deposit, pay or schedule bills due before the next check, move savings to a separate account, and transfer flexible spending to a spending account or cap it in checking.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "For biweekly pay, treat a third paycheck in a month as a bonus for savings or a sinking fund rather than lifestyle spending.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "For weekly pay, keep a one-week float in checking so a late deposit doesn't cause a bill to bounce.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "For monthly pay, split bills into first-half and second-half so you're not paying everything on day one.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "If your income varies, use your lowest recent paycheck as the template baseline and send anything above that to savings or the next priority.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "If a bill is due before your next paycheck and this check is tight, pay the minimum on the least urgent bill and catch up next check, prioritizing housing, utilities, and food.",
+          "claimType": "EDITORIAL_ADVICE"
+        },
+        {
+          "claim": "The frequency of biweekly pay schedules and the resulting two or three paychecks per month is a factual claim about pay schedules that would need a source if stated as a statistic.",
+          "claimType": "SOURCE_REQUIRED_FACT"
+        },
+        {
+          "claim": "Any statement about typical or average bill amounts, income levels, or savings rates would require a cited source and is not included in the worked example.",
+          "claimType": "SOURCE_REQUIRED_FACT"
+        }
+      ],
+      "provider": "deepseek",
+      "latencyMs": 694,
+      "timestamp": "2026-09-27T21:18:47.660Z",
+      "inputTokens": 862,
+      "totalTokens": 3699,
+      "outputTokens": 2837,
+      "promptVersion": "brief@v4",
+      "estimatedCostUsd": 0.003663,
+      "imageEvaluations": 0,
+      "tokenUsageSource": "provider"
+    },
+    "createdAt": "2026-09-27T21:18:47.680Z",
+    "updatedAt": "2026-09-27T21:18:47.680Z"
+  },
+  "article": null,
+  "costs": [
+    {
+      "idempotencyKey": null,
+      "imageTokens": null,
+      "imageEvaluations": null,
+      "promptVersion": null,
+      "id": "cmukbmgsx0006o0077t5bdasq",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "operation": "brief.generate",
+      "articleId": null,
+      "creativeId": null,
+      "inputTokens": 862,
+      "outputTokens": 2837,
+      "credits": null,
+      "estimatedCostUsd": 0.003663,
+      "tokenUsageSource": "estimated",
+      "costSource": "estimated",
+      "latencyMs": null,
+      "success": true,
+      "fallbackReason": null,
+      "createdAt": "2026-09-27T21:18:47.697Z"
+    },
+    {
+      "idempotencyKey": null,
+      "imageTokens": null,
+      "imageEvaluations": null,
+      "promptVersion": null,
+      "id": "cmukbmgs20002o007rexuztpa",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "operation": "brief_generation",
+      "articleId": null,
+      "creativeId": null,
+      "inputTokens": 862,
+      "outputTokens": 2837,
+      "credits": null,
+      "estimatedCostUsd": 0.003663,
+      "tokenUsageSource": "provider",
+      "costSource": "estimated",
+      "latencyMs": 694,
+      "success": true,
+      "fallbackReason": null,
+      "createdAt": "2026-09-27T21:18:47.666Z"
+    }
+  ]
+}

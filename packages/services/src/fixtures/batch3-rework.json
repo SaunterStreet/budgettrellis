@@ -1,0 +1,1013 @@
+{
+  "article": {
+    "id": "cmu7vt0k30004t907xg7nur36",
+    "title": "How to Save $5,000 in a Year: A Realistic Monthly, Biweekly, and Weekly Plan",
+    "slug": "how-to-save-5000-in-a-year-a-realistic-monthly-biweekly-and-weekly-plan",
+    "excerpt": "Pick your pay cycle and get exact per-period targets to save $5,000 in 12 months\u2014monthly, biweekly, or weekly, with a tracker you can start today.",
+    "content": {
+      "blocks": [
+        {
+          "text": "Why $5,000 a Year Is More Doable Than It Sounds",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Five thousand dollars sounds like a mountain. But nobody climbs a mountain in one leap\u2014you take it one step at a time. Saving $5,000 in a year is really just saving a modest amount over and over, on a schedule that matches how you get paid.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Here's the honest part: saving can feel intimidating, especially if money has been tight or past attempts fizzled out. That's normal. This plan is built to be flexible, not perfect. You'll pick one of three tracks based on your pay cycle, get an exact target per period, and track progress with a simple fill-in-the-blank sheet. If you miss a period, you adjust\u2014no guilt required.",
+          "type": "paragraph"
+        },
+        {
+          "text": "You don't have to choose the 'best' method\u2014only the one you'll actually stick with. All three tracks below reach the same $5,000.",
+          "type": "callout",
+          "variant": "tip"
+        },
+        {
+          "text": "Quick preview: Track 1 is for monthly budgeters, Track 2 is for biweekly paychecks, and Track 3 is for people who like small, frequent wins. Not sure which fits? There's a decision guide near the end.",
+          "type": "paragraph"
+        },
+        {
+          "text": "The Math Made Simple: How Much to Save Per Month, Paycheck, and Week",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Break the big number into pieces and it stops being scary. Divide $5,000 by the number of saving periods in a year: 12 months, roughly 26 biweekly paychecks, or 52 weeks. That gives you three starting targets.",
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            [
+              "Biweekly (26 paychecks)",
+              "$192.31",
+              "Round up to $193, or use extra paychecks to cover gaps"
+            ],
+            ["Weekly (52 weeks)", "$96.15", "Round up to $97, or use a 52-week challenge variation"]
+          ],
+          "type": "table",
+          "columns": ["Monthly", "$416.67", "Round up to $417 for a small buffer"]
+        },
+        {
+          "text": "These are starting points, not rules. You can save more some periods and less others, as long as the yearly total lands at $5,000. Rounding up by a few cents or dollars per period builds in a cushion for the periods when life happens.",
+          "type": "paragraph"
+        },
+        {
+          "type": "calculator",
+          "calculatorId": "savings-goal"
+        },
+        {
+          "text": "Track 1: The Monthly Savings Plan (Best If You Budget Once a Month)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "If you like handling money in one focused session each month, this track is for you. The move is simple: set an automatic transfer of about $417 for the same day every month\u2014ideally the day after payday, so the money leaves before you can spend it.",
+          "type": "paragraph"
+        },
+        {
+          "body": "Maya gets paid once a month on the 1st. She sets an auto-transfer of $416.67 to savings on the 2nd and never touches it manually. Twelve transfers later, she's at $5,000 without a single month of willpower.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 416.67
+            },
+            "inputs": {
+              "months": 12,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Monthly saver: Maya",
+          "result": "Save $416.67 per month to reach $5,000 in a year."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Set the transfer for the day after payday, not payday itself, in case of deposit delays.",
+            "Keep savings in a separate account so it's out of sight and out of reach for everyday spending. If you want your savings to earn interest, compare account options before picking one.",
+            "Name the account 'My $5,000' in your banking app. A labeled goal is harder to raid than a generic savings balance.",
+            "Review once a month when you budget\u2014if you can bump the amount, great; if not, stay the course."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Track 2: The Biweekly Savings Plan (Best If You Get Paid Every Two Weeks)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Paid every two weeks? You get 26 paychecks a year, which means your per-paycheck target is smaller than a monthly saver's: about $192.31. Smaller chunks hitting your account more often is easier on cash flow for a lot of people.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Here's the hidden bonus: in some months you'll receive three paychecks instead of two. Those 'extra' paychecks are a natural catch-up tool. If you save your usual $192.31 from every paycheck, you'll hit $5,000 by year's end. But if you fall behind, a three-paycheck month lets you add an extra transfer without squeezing an ordinary month.",
+          "type": "paragraph"
+        },
+        {
+          "body": "Jordan is paid every other Friday. He auto-transfers $192.31 each payday. In a three-paycheck month, he keeps the same transfer on all three Fridays, which quietly pads his running total and covers any week he had to skip.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 192.31
+            },
+            "inputs": {
+              "months": 26,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Biweekly saver: Jordan",
+          "result": "Save $192.31 per biweekly paycheck to reach $5,000 in a year."
+        },
+        {
+          "rows": [
+            ["Friday, 2nd paycheck", "$192.31", "$384.62"],
+            ["Friday, 3rd paycheck (bonus payday)", "$192.31", "$576.93"]
+          ],
+          "type": "table",
+          "columns": ["Friday, 1st paycheck", "$192.31", "$192.31"]
+        },
+        {
+          "text": "Track 3: The Weekly Savings Plan (Best If You Like Small, Frequent Wins)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Some people are motivated by momentum: small actions, repeated often. The weekly track turns $5,000 into about $96.15 a week\u2014less than many people spend on takeout in a week. Set a recurring transfer for the same day every week, like Friday, and let it run.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pick a weekly ritual: transfer day, a no-spend day, or a Sunday 'money check-in' where you move the amount manually so you feel it.",
+            "Want a gamified version? Try a 52-week money challenge. In the classic version, you increase the amount each week (for example, starting small and climbing steadily). Just make sure your weekly amounts average out to roughly $96.15 to hit $5,000.",
+            "Pair the transfer with an existing habit\u2014right after your Friday paycheck lands or your Saturday coffee\u2014so it never relies on memory."
+          ],
+          "ordered": false
+        },
+        {
+          "body": "Priya automates a $96.15 transfer every Friday, right after her paycheck deposits. She also declared Wednesdays a no-spend day, which makes the weekly amount feel painless. After 52 weeks, she's at $5,000.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 96.15
+            },
+            "inputs": {
+              "months": 52,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Weekly saver: Priya",
+          "result": "Save $96.15 per week to reach $5,000 in a year."
+        },
+        {
+          "text": "Which Track Should You Pick? A Quick Decision Guide",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Answer two questions and your track picks itself: How often do you get paid, and do you prefer one big action or many small ones?",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Paid once a month, like handling money in one sitting \u2192 Track 1, monthly.",
+            "Paid every two weeks and want your savings to match your paycheck rhythm \u2192 Track 2, biweekly.",
+            "Paid weekly, or you love frequent small wins \u2192 Track 3, weekly.",
+            "Irregular or mixed income \u2192 combine tracks: a biweekly base transfer plus small weekly top-ups whenever cash allows.",
+            "Paid weekly instead of biweekly? Just divide $5,000 by 52 and follow Track 3 exactly."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Consistency beats precision. A slightly imperfect schedule you actually follow will always outperform a perfect schedule you abandon in February.",
+          "type": "callout",
+          "variant": "tip"
+        },
+        {
+          "text": "Your Fill-in-the-Blank Savings Tracker (Copy This)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "No spreadsheets required. Copy this tracker into a notes app, a notebook page, or print it and stick it on the fridge. It works for any track\u2014just log each transfer as it happens and watch the running total climb.",
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            ["____ / ____ / ______", "$______.____", "$______.____", "________________________"],
+            ["____ / ____ / ______", "$______.____", "$______.____", "________________________"]
+          ],
+          "type": "table",
+          "columns": [
+            "____ / ____ / ______",
+            "$______.____",
+            "$______.____",
+            "________________________"
+          ]
+        },
+        {
+          "body": "Jordan (biweekly) logs: Jan 5 \u2014 $192.31 \u2014 running total $192.31 \u2014 'auto-transfer, easy.' Jan 19 \u2014 $192.31 \u2014 running total $384.62 \u2014 'skipped takeout, felt good.' Two lines, thirty seconds, full clarity on where he stands.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 192.31
+            },
+            "inputs": {
+              "months": 26,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Tracker in action",
+          "result": "$192.31 per payday \u00d7 26 paydays = $5,000 for the year."
+        },
+        {
+          "text": "Update the tracker every time money moves into savings. If you use a notes app, pin it to the top so it's the first thing you see on payday.",
+          "type": "paragraph"
+        },
+        {
+          "text": "What If You Miss a Period? (No Guilt Allowed)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "You will miss a transfer at some point. A car repair, a birthday you forgot, a week where everything cost more than expected. Missing a period doesn't mean the plan failed\u2014it means you're a person with a life.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Catching up is simple math, not punishment. Split the missed amount across the next few periods, or cover it with a three-paycheck month or a fatter week. Rounding up your targets from the start ($193 instead of $192.31) builds in a buffer that absorbs small misses automatically.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Consider a small 'flex fund'\u2014a modest cash cushion separate from your $5,000 goal\u2014for irregular expenses. It keeps surprise costs from raiding your savings and resetting your momentum.",
+          "type": "callout",
+          "variant": "info"
+        },
+        {
+          "text": "One missed week costs about $96. One abandoned plan costs $5,000. Adjust and keep going.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Frequently Asked Questions",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "a": "Use Track 3 exactly as written: $96.15 per week for 52 weeks. Weekly paychecks actually make this easier, since the amount per paycheck is the smallest of any track.",
+              "q": "What if I get paid weekly instead of biweekly?"
+            },
+            {
+              "a": "It's strongly recommended. Money sitting in your checking account tends to get spent; a separate account\u2014ideally one that earns interest and isn't connected to your debit card\u2014creates just enough friction to protect your goal.",
+              "q": "Do I need a separate savings account?"
+            },
+            {
+              "a": "Save what you can and treat the schedule as a target, not a test. Stretch the timeline, split the shortfall across future periods, or use bonus paychecks to catch up. A slower $5,000 still beats a stalled $0.",
+              "q": "What if I can't save the full amount every month?"
+            },
+            {
+              "a": "It depends entirely on your budget\u2014there's no universal answer. Map your income and essential expenses first, then choose a goal and timeline that fit. Saving $2,500 in a year on a tight budget is a real win, and you can repeat it.",
+              "q": "Is $5,000 a year realistic on a low income?"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "creatives": [
+    {
+      "id": "d4194498-1c70-4f48-868d-75d6a3f0ba1d",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "status": "RENDERED",
+      "hookType": "CHALLENGE",
+      "family": "SAVINGS_CHALLENGE",
+      "templateKey": "savings-challenge.challenge-card",
+      "layout": "challenge-card",
+      "headline": "Track Your $5,000 Goal in Quarters",
+      "subtitle": "Break the year into four 3-month sprints with a simple tracker.",
+      "cta": "Start month one",
+      "data": {
+        "density": "MEDIUM",
+        "numbers": [
+          {
+            "label": "per month",
+            "value": "$416.67"
+          },
+          {
+            "label": "or per week",
+            "value": "$96.15"
+          }
+        ],
+        "visualMode": "CODE",
+        "visualStrategy": "CODE_STEP_PLAN",
+        "scrollStopMechanism": "PROGRESS"
+      },
+      "generationMeta": {
+        "batchId": "aafe742e-6a7d-4a4a-bd89-fae4ac89d9c0",
+        "palette": "forest",
+        "batchSeq": 3,
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "metrics": {
+            "minFontPx": 20,
+            "bodyFontPx": 28,
+            "headlineChars": 33,
+            "headlineLines": 2,
+            "headlineFontPx": 74,
+            "hierarchyRatio": 2.6,
+            "contentCoveragePct": 85
+          },
+          "specHash": "d66be969e2bb0f2e0f864e0db9ae04253233485bf6011f7c90044943d8ff5eca",
+          "perceptual": {
+            "dHash": "6323230f1f1f191f",
+            "layoutFingerprint": {
+              "grid": "03ffc000001e300000000000000",
+              "textAreaRatio": 0.17,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.33
+            }
+          },
+          "mediaAssetId": "cmu9c4m3j0001pm07rfhyd8ei"
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS",
+          "checkedAt": "2026-09-20T10:13:51.168Z",
+          "assertions": [
+            {
+              "amount": 5000
+            },
+            {
+              "amount": 416.67,
+              "cadence": "MONTHLY"
+            },
+            {
+              "amount": 96.15,
+              "cadence": "WEEKLY"
+            }
+          ]
+        },
+        "similarity": {
+          "score": 0.76,
+          "state": "UNIQUE",
+          "layers": {
+            "semantic": 0.2068965517241379,
+            "layoutGrid": null,
+            "perceptual": null,
+            "structural": 0.7631578947368421
+          },
+          "reason": "no comparable creative in scope",
+          "checkedAt": "2026-09-20T10:13:51.205Z",
+          "nearestId": "348453f1-82ba-418b-b633-8ee0f787f4d5"
+        },
+        "visualMode": "CODE",
+        "visualStrategy": "CODE_STEP_PLAN",
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 1,
+          "cardCount": 2,
+          "gridColumns": 2,
+          "readingFlow": "left-right",
+          "regionCount": 2,
+          "headlineZone": "top",
+          "densityBucket": "MEDIUM",
+          "layoutGrammar": "grid/chart/table-cells",
+          "signatureHash": "uvlbgy",
+          "textAreaRatio": 0.41,
+          "backgroundMode": "tinted",
+          "dominantRegion": "chart",
+          "heroNumberZone": "table-cells",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "center",
+          "numberScaleBucket": "large",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "CHALLENGE_BOARD"
+        }
+      }
+    },
+    {
+      "id": "1e426276-f1e2-4cb3-879d-2109a327efcb",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "status": "RENDERED",
+      "hookType": "NUMBER",
+      "family": "CALCULATOR",
+      "templateKey": "calculator.stat-grid",
+      "layout": "stat-grid",
+      "headline": "The Math, Done for You",
+      "subtitle": "Monthly, weekly, and daily amounts that add up.",
+      "cta": "Try the calculator",
+      "data": {
+        "badge": "FREE CALCULATOR",
+        "density": "MEDIUM",
+        "numbers": [
+          {
+            "label": "/month",
+            "value": "$416.67"
+          },
+          {
+            "label": "/week",
+            "value": "$96.15"
+          },
+          {
+            "label": "/day",
+            "value": "$13.70"
+          },
+          {
+            "label": "goal",
+            "value": "$5K"
+          }
+        ],
+        "visualMode": "CODE"
+      },
+      "generationMeta": {
+        "batchId": "aafe742e-6a7d-4a4a-bd89-fae4ac89d9c0",
+        "palette": "slate",
+        "batchSeq": 3,
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "metrics": {
+            "minFontPx": 22,
+            "bodyFontPx": 34,
+            "headlineChars": 21,
+            "headlineLines": 2,
+            "headlineFontPx": 84,
+            "hierarchyRatio": 2.5,
+            "contentCoveragePct": 85
+          },
+          "specHash": "d4c73123b568f07d2ea3dd75f9f8f10d531d9369504855ae8bd9e63e4df29071",
+          "perceptual": {
+            "dHash": "1991810b99238961",
+            "layoutFingerprint": {
+              "grid": "03ffd648068c300000000000000",
+              "textAreaRatio": 0.22,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.44
+            }
+          },
+          "mediaAssetId": "cmu9c4ucg0005pm07pevgvso7"
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS",
+          "checkedAt": "2026-09-20T10:13:52.851Z",
+          "assertions": [
+            {
+              "amount": 416.67,
+              "cadence": "MONTHLY"
+            },
+            {
+              "amount": 96.15,
+              "cadence": "WEEKLY"
+            },
+            {
+              "amount": 13.7,
+              "cadence": "DAILY"
+            },
+            {
+              "amount": 5000
+            }
+          ]
+        },
+        "similarity": {
+          "score": 0.42,
+          "state": "UNIQUE",
+          "layers": {
+            "semantic": 0,
+            "layoutGrid": 0.9081851851851852,
+            "perceptual": 0.828125,
+            "structural": 0.4228070175438596
+          },
+          "reason": "no comparable creative in scope",
+          "checkedAt": "2026-09-20T10:13:52.869Z",
+          "nearestId": "e844e67e-6a6a-43d3-90c1-62755bc43fa5"
+        },
+        "visualMode": "CODE",
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 2,
+          "cardCount": 4,
+          "gridColumns": 3,
+          "readingFlow": "left-right",
+          "regionCount": 2,
+          "headlineZone": "top",
+          "densityBucket": "MEDIUM",
+          "layoutGrammar": "grid/number/card-row",
+          "signatureHash": "3s2cz1",
+          "textAreaRatio": 0.5700000000000001,
+          "backgroundMode": "tinted",
+          "dominantRegion": "number",
+          "heroNumberZone": "card-row",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "center",
+          "numberScaleBucket": "large",
+          "headlineScaleBucket": "short",
+          "compositionArchetype": "STAT_GRID"
+        }
+      }
+    },
+    {
+      "id": "372e95ea-5da0-49fe-98fa-fd1b4a1317ad",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "status": "RENDERED",
+      "hookType": "NUMBER",
+      "family": "NUMBER_HOOK",
+      "templateKey": "number-hook.giant-number",
+      "layout": "giant-number",
+      "headline": "A $5K year is $13.70 a day",
+      "subtitle": "Small enough to actually keep.",
+      "cta": "See the math",
+      "data": {
+        "badge": "DAILY NUMBER",
+        "caption": "$13.70 \u00d7 365 days",
+        "density": "LOW",
+        "bigValue": "$13.70",
+        "visualMode": "CODE"
+      },
+      "generationMeta": {
+        "batchId": "aafe742e-6a7d-4a4a-bd89-fae4ac89d9c0",
+        "palette": "butter",
+        "batchSeq": 3,
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "metrics": {
+            "minFontPx": 22,
+            "bodyFontPx": 224,
+            "headlineChars": 30,
+            "headlineLines": 1,
+            "headlineFontPx": 44,
+            "hierarchyRatio": 0.2,
+            "contentCoveragePct": 85
+          },
+          "specHash": "21789ba51927a228658246a10980122238dfe67c798ac6fe632d8fb81618e916",
+          "perceptual": {
+            "dHash": "0d09e9a9a9a57161",
+            "layoutFingerprint": {
+              "grid": "000780000300000000000000000",
+              "textAreaRatio": 0.05,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.11
+            }
+          },
+          "mediaAssetId": "cmu9c4yfc0007pm07351m0sn9"
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS",
+          "checkedAt": "2026-09-20T10:13:52.937Z",
+          "assertions": [
+            {
+              "amount": 5000
+            },
+            {
+              "amount": 13.7,
+              "cadence": "DAILY"
+            },
+            {
+              "amount": 13.7,
+              "cadence": "DAILY"
+            },
+            {
+              "amount": 13.7,
+              "cadence": "DAILY"
+            }
+          ]
+        },
+        "similarity": {
+          "score": 0.87,
+          "state": "SIMILAR_WARNING",
+          "layers": {
+            "semantic": 0.1538461538461539,
+            "layoutGrid": 0.7155925925925926,
+            "perceptual": 0.59375,
+            "structural": 0.8710526315789473
+          },
+          "reason": "nearest 081a22ba-780d-42b0-acc6-f4c934a578aa: semantic 0.15 / structural 0.87 / perceptual 0.59",
+          "checkedAt": "2026-09-20T10:13:52.957Z",
+          "nearestId": "081a22ba-780d-42b0-acc6-f4c934a578aa"
+        },
+        "visualMode": "CODE",
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 1,
+          "cardCount": 0,
+          "gridColumns": 1,
+          "readingFlow": "center-out",
+          "regionCount": 1,
+          "headlineZone": "top",
+          "densityBucket": "LOW",
+          "layoutGrammar": "single-hero/number/center-dominant",
+          "signatureHash": "q6k9ma",
+          "textAreaRatio": 0.25,
+          "backgroundMode": "tinted",
+          "dominantRegion": "hero-number",
+          "heroNumberZone": "center",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "center",
+          "numberScaleBucket": "dominant",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "HERO_NUMBER"
+        }
+      }
+    },
+    {
+      "id": "354618fb-1075-4a11-a784-3459e3bdcfbc",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "status": "RENDERED",
+      "hookType": "CHALLENGE",
+      "family": "SAVINGS_CHALLENGE",
+      "templateKey": "savings-challenge.calendar",
+      "layout": "calendar",
+      "headline": "The 12-Month $5K Calendar",
+      "subtitle": "One transfer a month \u2014 color it in as it fills.",
+      "cta": "Start month one",
+      "data": {
+        "density": "HIGH",
+        "progress": [
+          {
+            "label": "M3",
+            "percent": 25
+          },
+          {
+            "label": "M6",
+            "percent": 50
+          },
+          {
+            "label": "M9",
+            "percent": 75
+          },
+          {
+            "label": "M12",
+            "percent": 100
+          }
+        ],
+        "visualMode": "CODE"
+      },
+      "generationMeta": {
+        "batchId": "aafe742e-6a7d-4a4a-bd89-fae4ac89d9c0",
+        "palette": "rose",
+        "batchSeq": 3,
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "metrics": {
+            "minFontPx": 21,
+            "bodyFontPx": 44,
+            "headlineChars": 24,
+            "headlineLines": 2,
+            "headlineFontPx": 82,
+            "hierarchyRatio": 1.9,
+            "contentCoveragePct": 85
+          },
+          "specHash": "63cb5346a801ffc4e0b3f677db73f97b3f29d994e6b6dee03ad0330ab9496c52",
+          "perceptual": {
+            "dHash": "098981a1a5b18161",
+            "layoutFingerprint": {
+              "grid": "03ffc000000c300000000000000",
+              "textAreaRatio": 0.15,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.3
+            }
+          },
+          "mediaAssetId": "cmu9c56fe0009pm07sv4iqfq1"
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS",
+          "checkedAt": "2026-09-20T10:13:51.241Z",
+          "assertions": [
+            {
+              "amount": 5000
+            }
+          ]
+        },
+        "similarity": {
+          "score": 0.4,
+          "state": "UNIQUE",
+          "layers": {
+            "semantic": 0.04347826086956522,
+            "layoutGrid": 0.9810370370370369,
+            "perceptual": 0.84375,
+            "structural": 0.400438596491228
+          },
+          "reason": "no comparable creative in scope",
+          "checkedAt": "2026-09-20T10:13:51.261Z",
+          "nearestId": "e844e67e-6a6a-43d3-90c1-62755bc43fa5"
+        },
+        "visualMode": "CODE",
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 3,
+          "cardCount": 4,
+          "gridColumns": 4,
+          "readingFlow": "top-down",
+          "regionCount": 2,
+          "headlineZone": "top",
+          "densityBucket": "HIGH",
+          "layoutGrammar": "grid/table/table-cells",
+          "signatureHash": "1kqzmlm",
+          "textAreaRatio": 0.5700000000000001,
+          "backgroundMode": "tinted",
+          "dominantRegion": "table",
+          "heroNumberZone": "table-cells",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "center",
+          "numberScaleBucket": "large",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "CALENDAR"
+        }
+      }
+    },
+    {
+      "id": "cmu9ofjkd0008nt01v08ndve1",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "status": "RENDERED",
+      "hookType": "NUMBER",
+      "family": "NUMBER_HOOK",
+      "templateKey": "number-hook.hero-timeline",
+      "layout": "hero-timeline",
+      "headline": "A Year From Now, You Could Have $5000.00",
+      "subtitle": "That's $416.67 a month, $208.33 twice a month, or $13.70 a day \u2014 pick your pace.",
+      "cta": "See the plan",
+      "data": {
+        "density": "HIGH",
+        "numbers": [
+          {
+            "label": "per month",
+            "value": "$416.67"
+          },
+          {
+            "label": "per paycheck",
+            "value": "$192.31"
+          },
+          {
+            "label": "per week",
+            "value": "$96.15"
+          },
+          {
+            "label": "per day",
+            "value": "$13.70"
+          }
+        ],
+        "bigValue": "$5,000.00",
+        "visualMode": "CODE",
+        "visualStrategy": "CODE_BIG_NUMBER",
+        "scrollStopMechanism": "PROGRESS"
+      },
+      "generationMeta": {
+        "batchId": "aafe742e-6a7d-4a4a-bd89-fae4ac89d9c0",
+        "palette": "sage",
+        "batchSeq": 3,
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "metrics": {
+            "minFontPx": 21,
+            "bodyFontPx": 74,
+            "headlineChars": 39,
+            "headlineLines": 2,
+            "headlineFontPx": 70,
+            "hierarchyRatio": 0.9,
+            "contentCoveragePct": 85
+          },
+          "specHash": "0987f9698fb1ce9417281c3d0204d2df2e02e1fcd04686773d01d2fb95769fcf",
+          "perceptual": {
+            "dHash": "0991a15575b52561",
+            "layoutFingerprint": {
+              "grid": "03ffc078c00c300000000000000",
+              "textAreaRatio": 0.23,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.41
+            }
+          },
+          "mediaAssetId": "cmu9ofmxm0001n407lweeg7ck"
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS",
+          "checkedAt": "2026-09-20T10:31:55.197Z",
+          "assertions": [
+            {
+              "amount": 5000
+            },
+            {
+              "amount": 416.67,
+              "cadence": "MONTHLY"
+            },
+            {
+              "amount": 208.33,
+              "cadence": "TWICE_MONTHLY"
+            },
+            {
+              "amount": 13.7,
+              "cadence": "DAILY"
+            },
+            {
+              "amount": 5000
+            },
+            {
+              "amount": 416.67,
+              "cadence": "MONTHLY"
+            },
+            {
+              "amount": 192.31,
+              "cadence": "BIWEEKLY"
+            },
+            {
+              "amount": 96.15,
+              "cadence": "WEEKLY"
+            },
+            {
+              "amount": 13.7,
+              "cadence": "DAILY"
+            }
+          ]
+        },
+        "similarity": {
+          "score": 0.61,
+          "state": "SIMILAR_WARNING",
+          "layers": {
+            "semantic": 0.1025641025641026,
+            "layoutGrid": 0.9989999999999999,
+            "perceptual": 0.890625,
+            "structural": 0.6144736842105263
+          },
+          "reason": "nearest 9576b957-26ae-45ce-8342-6bc59119144f: semantic 0.10 / structural 0.61 / perceptual 0.89",
+          "checkedAt": "2026-09-20T10:31:56.154Z",
+          "nearestId": "9576b957-26ae-45ce-8342-6bc59119144f"
+        },
+        "visualMode": "CODE",
+        "visualStrategy": "CODE_BIG_NUMBER",
+        "parentCreativeId": "dacab6f9-4998-488c-9cde-adf1980af871",
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 1,
+          "cardCount": 4,
+          "gridColumns": 4,
+          "readingFlow": "top-down",
+          "regionCount": 2,
+          "headlineZone": "top",
+          "densityBucket": "HIGH",
+          "layoutGrammar": "hero-card-row/number/card-row",
+          "signatureHash": "11rspz6",
+          "textAreaRatio": 0.5700000000000001,
+          "backgroundMode": "tinted",
+          "dominantRegion": "hero-number",
+          "heroNumberZone": "above-cards",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "center",
+          "numberScaleBucket": "dominant",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "HERO_CARD_ROW"
+        },
+        "supersededByCreativeId": null
+      }
+    },
+    {
+      "id": "cmu9ofnxv000ent012v13xpdj",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "status": "RENDERED",
+      "hookType": "CHALLENGE",
+      "family": "NUMBER_HOOK",
+      "templateKey": "number-hook.hero-timeline",
+      "layout": "hero-timeline",
+      "headline": "What $13.70 a Day Becomes in 365 Days",
+      "subtitle": "Day by day it's small. Twelve months later, it's $5,000.",
+      "cta": "See the math",
+      "data": {
+        "density": "HIGH",
+        "numbers": [
+          {
+            "label": "per month",
+            "value": "$416.67"
+          },
+          {
+            "label": "per paycheck",
+            "value": "$192.31"
+          },
+          {
+            "label": "per week",
+            "value": "$96.15"
+          },
+          {
+            "label": "per day",
+            "value": "$13.70"
+          }
+        ],
+        "bigValue": "$5,000.00",
+        "visualMode": "CODE",
+        "visualStrategy": "CODE_BIG_NUMBER",
+        "scrollStopMechanism": "PROGRESS"
+      },
+      "generationMeta": {
+        "batchId": "aafe742e-6a7d-4a4a-bd89-fae4ac89d9c0",
+        "palette": "sage",
+        "batchSeq": 3,
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "metrics": {
+            "minFontPx": 21,
+            "bodyFontPx": 74,
+            "headlineChars": 36,
+            "headlineLines": 2,
+            "headlineFontPx": 70,
+            "hierarchyRatio": 0.9,
+            "contentCoveragePct": 85
+          },
+          "specHash": "4259c6abbfedc3509cdc6a272eeb087857ab49c4833fd12fafebe06230478450",
+          "perceptual": {
+            "dHash": "01b1315575b52561",
+            "layoutFingerprint": {
+              "grid": "03ffc078c00c300000000000000",
+              "textAreaRatio": 0.23,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.41
+            }
+          },
+          "mediaAssetId": "cmu9ofr2g0003n4074qo4ienz"
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS",
+          "checkedAt": "2026-09-20T10:32:01.183Z",
+          "assertions": [
+            {
+              "amount": 13.7,
+              "cadence": "DAILY"
+            },
+            {
+              "amount": 5000
+            },
+            {
+              "amount": 5000
+            },
+            {
+              "amount": 416.67,
+              "cadence": "MONTHLY"
+            },
+            {
+              "amount": 192.31,
+              "cadence": "BIWEEKLY"
+            },
+            {
+              "amount": 96.15,
+              "cadence": "WEEKLY"
+            },
+            {
+              "amount": 13.7,
+              "cadence": "DAILY"
+            }
+          ]
+        },
+        "similarity": {
+          "score": 0.61,
+          "state": "DUPLICATE_BLOCKED",
+          "layers": {
+            "semantic": 0.08571428571428572,
+            "layoutGrid": 1,
+            "perceptual": 0.9375,
+            "structural": 0.6144736842105263
+          },
+          "reason": "same-batch cmu9ofjkd0008nt01v08ndve1: semantic 0.09 / structural 0.61 / perceptual 0.94",
+          "checkedAt": "2026-09-20T10:32:01.504Z",
+          "nearestId": "cmu9ofjkd0008nt01v08ndve1"
+        },
+        "visualMode": "CODE",
+        "visualStrategy": "CODE_BIG_NUMBER",
+        "parentCreativeId": "45bc6f1a-4480-40d4-81c9-ce0d9f47dc49",
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 1,
+          "cardCount": 4,
+          "gridColumns": 4,
+          "readingFlow": "top-down",
+          "regionCount": 2,
+          "headlineZone": "top",
+          "densityBucket": "HIGH",
+          "layoutGrammar": "hero-card-row/number/card-row",
+          "signatureHash": "11rspz6",
+          "textAreaRatio": 0.5700000000000001,
+          "backgroundMode": "tinted",
+          "dominantRegion": "hero-number",
+          "heroNumberZone": "above-cards",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "center",
+          "numberScaleBucket": "dominant",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "HERO_CARD_ROW"
+        },
+        "supersededByCreativeId": null
+      }
+    }
+  ]
+}

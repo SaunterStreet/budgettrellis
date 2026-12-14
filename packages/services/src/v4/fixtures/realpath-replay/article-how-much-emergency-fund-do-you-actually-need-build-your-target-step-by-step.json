@@ -1,0 +1,934 @@
+{
+  "id": "a8596dac-39a7-427a-9a31-b585af671817",
+  "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+  "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+  "status": "READY",
+  "content": {
+    "blocks": [
+      {
+        "text": "You've heard you need an emergency fund. But how much? The usual advice\u2014three to six months of expenses\u2014is a decent starting point, but it's vague. Your life isn't a generic rule of thumb. Your job, your health, your housing, and your support network all shape what feels safe for you. The good news: you can build a target that actually fits, step by step. No guilt, no complicated formulas. Just a clear process you can finish in one sitting.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Why a Custom Target Beats a Generic Rule",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "rows": [
+          ["Expense", ""],
+          ["Monthly Amount", ""],
+          ["Keep/Cut If Income Stops", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Expense", "Monthly Amount", "Keep/Cut If Income Stops"],
+        "sourceObjectId": "e189c6e8ae73d3f38e6d393a81dfa9847ab6c8e3a972265f268ad3764c91f9cc"
+      },
+      {
+        "type": "list",
+        "items": [
+          "List only the bills that must be paid to keep a roof, food, utilities, transportation to work, and minimum debt payments."
+        ],
+        "ordered": true,
+        "sourceObjectId": "d4804bd12be7574c8d5ccef1e45bd46226e069ca5ddf8827f761c98dff017e85"
+      },
+      {
+        "type": "list",
+        "items": ["Write your final target range at the top of your worksheet."],
+        "ordered": true,
+        "sourceObjectId": "76a8a10b94bf7a840e3d6d5a16ef54c54232376a953ad2bcccb4e02daa0badc2"
+      },
+      {
+        "rows": [
+          ["Target Amount", ""],
+          ["Months Until You Want It", ""],
+          ["Monthly Amount Needed", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Target Amount", "Months Until You Want It", "Monthly Amount Needed"],
+        "sourceObjectId": "c0f9e63346f84cd74c79a2ff64fca73a49e60bc50e8e7b6bd37accda4b860681"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 6000; months = 24.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": {
+            "monthlyDollars": 250
+          },
+          "inputs": {
+            "months": 24,
+            "goalDollars": 6000
+          },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 24,
+            "amountDollars": 250
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$6000 \u00f7 24 = $250.00 per month (rounded to cents).",
+        "sourceObjectId": "1b0f9bc6bd7c46b889b2553e652a96d4bee895da1cc9774867b3161b60a59a0c"
+      },
+      {
+        "text": "A one-size-fits-all number ignores your reality. If you're a freelancer with variable income, you might need a bigger cushion than someone with a stable government job. If you have a partner who also earns, you might need less. If you support family members or have a chronic health condition, your target shifts upward. The point isn't to hit a perfect number\u2014it's to land on a range that helps you sleep at night and keeps you out of debt when life happens.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Think of your emergency fund as a buffer, not a finish line. It's there to absorb shocks: a layoff, a medical bill, a car repair, a broken laptop. The right size depends on how many shocks you could face at once and how quickly you could recover.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 1: List Your Must-Pay Bills",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Start by identifying what you absolutely must pay each month to keep your life running. Not everything\u2014just the essentials. This is your baseline. You'll use it to calculate your target later.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "List only the bills that must be paid to keep a roof, food, utilities, transportation to work, and minimum debt payments."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "Be honest but lean. Streaming services, gym memberships, and dining out can be paused in a crisis. Your emergency fund should cover the non-negotiables. If you're unsure, ask: \"If I lost my income tomorrow, would I still have to pay this to avoid serious consequences?\" If the answer is no, leave it out.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["Rent/Mortgage", "", "Keep"],
+          ["Utilities", "", "Keep"],
+          ["Groceries", "", "Keep"],
+          ["Transportation", "", "Keep"],
+          ["Insurance", "", "Keep"],
+          ["Minimum Debt Payments", "", "Keep"],
+          ["Phone", "", "Keep"],
+          ["Subscriptions", "", "Cut"],
+          ["Dining Out", "", "Cut"],
+          ["Hobbies", "", "Cut"]
+        ],
+        "type": "table",
+        "caption": "Essential Monthly Expenses Worksheet",
+        "columns": ["Expense", "Monthly Amount", "Keep/Cut If Income Stops"]
+      },
+      {
+        "text": "Fill in the amounts for your essentials. Add them up. That total is your monthly survival number. You'll multiply it by the number of months you want to cover.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 2: Decide How Many Months You Need",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "How long could it take you to find a new job or recover from a setback? That's your starting point. There's no single right answer, but here are some factors to consider:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Job stability: If your industry has frequent layoffs or your role is niche, lean toward more months.",
+          "Income variability: Freelancers, gig workers, and commission-based earners often need a larger cushion.",
+          "Health: Chronic conditions or family health risks may warrant a bigger buffer.",
+          "Dependents: Supporting children or aging parents means less flexibility.",
+          "Other income: A working partner or side gig can reduce how much you need to save.",
+          "Debt: High minimum payments mean you need more to cover them during a crisis."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "A common approach is to start with one month of expenses, then build up. Many people aim for three to six months, but if your situation is riskier, you might feel better with more. If you're just starting out, even a small buffer can make a big difference. The key is to pick a number that feels achievable and adjust as your life changes.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If saving several months feels overwhelming, begin with a mini goal\u2014like covering one month of essentials. Once you hit that, celebrate and keep going. Momentum matters more than perfection.",
+        "type": "callout",
+        "title": "Start Where You Are",
+        "variant": "tip"
+      },
+      {
+        "text": "Step 3: Calculate Your Target Range",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Multiply your monthly survival number by the number of months you want to cover. That gives you a target. But because life is unpredictable, it's smart to think in terms of a range: a lower bound (your minimum comfort) and an upper bound (your stretch goal).",
+        "type": "paragraph"
+      },
+      {
+        "text": "For example, if your essentials add up to a certain amount and you want to cover several months, your target range might be from a few months to several months of expenses. You can use a simple table to map it out.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["1 month", "", "Starter buffer"],
+          ["3 months", "", "Common minimum"],
+          ["6 months", "", "Solid cushion"],
+          ["9 months", "", "Extra security"],
+          ["12 months", "", "High stability"]
+        ],
+        "type": "table",
+        "caption": "Target Range Planner",
+        "columns": ["Months of Coverage", "Target Amount", "Notes"]
+      },
+      {
+        "text": "Fill in the target amounts based on your monthly essentials. The exact numbers will depend on your expenses. The goal is to see the progression and choose a range that feels right for you.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 4: Break It Into Monthly Contributions",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Once you have a target, divide it by the number of months you want to take to reach it. This turns a big scary number into a manageable monthly transfer. If you're not sure how long to give yourself, pick a timeframe that feels challenging but doable\u2014maybe a year or two.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Here's an illustrative example to show how the math works. These are not typical or recommended figures\u2014just a demonstration.",
+        "type": "paragraph"
+      },
+      {
+        "text": "In this illustrative plan, $6000.00 divided across 24 contributions is $250.00 per month, rounded to cents.",
+        "type": "paragraph",
+        "quantitativeFactId": "1e4e9d43a60016d1c94fac2999d03278a278359bd3108bf41de2781f8d958e2b"
+      },
+      {
+        "text": "That's a concrete, bite-sized amount. You can adjust the timeline or the target to fit your budget. The point is to make it real and actionable.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["", "", ""],
+          ["", "", ""],
+          ["", "", ""]
+        ],
+        "type": "table",
+        "caption": "Monthly Contribution Planner",
+        "columns": ["Target Amount", "Months Until You Want It", "Monthly Amount Needed"]
+      },
+      {
+        "text": "Use this table to play with different scenarios. What if you give yourself more months? What if you aim for a smaller target first? Seeing the monthly number can help you decide what's realistic.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 5: Automate and Track",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The best emergency fund is one you don't have to think about. Set up an automatic transfer from your checking to a separate savings account on payday. Even a small amount adds up. If your income is irregular, transfer a set amount whenever you get paid, or use a percentage of each deposit.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Keep your emergency fund in a high-yield savings account so it earns a little interest but is still easy to access. You want it liquid\u2014not tied up in investments that could lose value when you need cash.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A separate savings account at a different bank can reduce the temptation to dip in. Look for one with no monthly fees and a decent interest rate.",
+        "type": "callout",
+        "title": "Where to Keep It",
+        "variant": "info"
+      },
+      {
+        "text": "Step 6: Revisit and Adjust",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Your emergency fund isn't static. As your life changes\u2014new job, new baby, move to a new city\u2014your target may shift. Check in every few months or after any major life event. If you've built a solid cushion, you might redirect some savings toward other goals, like investing or a sinking fund for known expenses.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Remember, an emergency fund is just one piece of your financial picture. Pair it with a plan for irregular expenses, like annual insurance premiums or car maintenance. That's where a sinking fund comes in\u2014it's for expenses you know are coming, so they don't become emergencies.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For more on that, see our guide on how to start a sinking fund: a simple system for expenses you know are coming.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Common Questions",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "Start with whatever you can. Even a small automatic transfer each month builds the habit. As your income grows or expenses drop, increase it. The goal is progress, not perfection.",
+            "q": "What if I can't save much right now?"
+          },
+          {
+            "a": "It's usually wise to build a small starter emergency fund first\u2014enough to cover a minor crisis\u2014so you don't rely on credit cards. Then you can balance debt payoff and building a fuller fund. The right mix depends on your comfort level and interest rates.",
+            "q": "Should I save for emergencies before paying off debt?"
+          },
+          {
+            "a": "A separate savings account that's easily accessible but not linked to your everyday checking. High-yield savings accounts are a good choice because they earn interest while keeping your money safe and liquid.",
+            "q": "Where should I keep my emergency fund?"
+          },
+          {
+            "a": "A true emergency is unexpected, necessary, and urgent\u2014like a job loss, medical bill, or essential car repair. It's not a sale or a planned expense. If you can predict it, it belongs in a sinking fund, not your emergency fund.",
+            "q": "What counts as an emergency?"
+          },
+          {
+            "a": "Once or twice a year, or after any major life change. Your needs evolve, so your target should too.",
+            "q": "How often should I review my target?"
+          }
+        ]
+      },
+      {
+        "text": "Putting It All Together",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Building an emergency fund doesn't have to be intimidating. By following these steps\u2014listing essentials, choosing a timeframe, calculating a range, breaking it into monthly contributions, and automating\u2014you create a plan that works for you. And if you need help finding money to save, check out our article on 10 spending swaps that help you spend less without feeling deprived.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Remember, the best emergency fund is the one you actually build. Start small, stay consistent, and adjust as you go. You've got this.",
+        "type": "paragraph"
+      }
+    ],
+    "contentPlan": {
+      "id": "9aaf24c906717a41f9faaab45b87f3dfdb88e38eff3ca05a8cbf2e1455ee56df",
+      "owner": {
+        "briefId": "cmuom7qk9000pqc070r5jwe4v",
+        "topicId": "cmuom3azg00mspr01vh18w49b",
+        "articleId": "a8596dac-39a7-427a-9a31-b585af671817",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "961c0a7e56070a8c6d038a6fbb6195f38c62f4168ea22ca2e7581393225d24e8"
+      },
+      "claims": [
+        {
+          "claim": "Savings calculation: $6000 \u00f7 24 = $250.00 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        }
+      ],
+      "objects": [
+        {
+          "id": "e189c6e8ae73d3f38e6d393a81dfa9847ab6c8e3a972265f268ad3764c91f9cc",
+          "name": "Tracking table 2",
+          "block": {
+            "rows": [
+              ["Expense", ""],
+              ["Monthly Amount", ""],
+              ["Keep/Cut If Income Stops", ""]
+            ],
+            "type": "table",
+            "columns": ["Field", "Expense", "Monthly Amount", "Keep/Cut If Income Stops"]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "d4804bd12be7574c8d5ccef1e45bd46226e069ca5ddf8827f761c98dff017e85",
+          "name": "Suggested steps 2",
+          "block": {
+            "type": "list",
+            "items": [
+              "List only the bills that must be paid to keep a roof, food, utilities, transportation to work, and minimum debt payments."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "76a8a10b94bf7a840e3d6d5a16ef54c54232376a953ad2bcccb4e02daa0badc2",
+          "name": "Suggested steps 4",
+          "block": {
+            "type": "list",
+            "items": ["Write your final target range at the top of your worksheet."],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "c0f9e63346f84cd74c79a2ff64fca73a49e60bc50e8e7b6bd37accda4b860681",
+          "name": "Tracking table 6",
+          "block": {
+            "rows": [
+              ["Target Amount", ""],
+              ["Months Until You Want It", ""],
+              ["Monthly Amount Needed", ""]
+            ],
+            "type": "table",
+            "columns": [
+              "Field",
+              "Target Amount",
+              "Months Until You Want It",
+              "Monthly Amount Needed"
+            ]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [5]
+        },
+        {
+          "id": "1b0f9bc6bd7c46b889b2553e652a96d4bee895da1cc9774867b3161b60a59a0c",
+          "name": "Illustrative calculation 2",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 6000; months = 24.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 250
+              },
+              "inputs": {
+                "months": 24,
+                "goalDollars": 6000
+              },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 24,
+                "amountDollars": 250
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$6000 \u00f7 24 = $250.00 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [5]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "aac1fd7aa3dfad8797fe32d2b0d2314b7fc9a89facd24a909e03a2dbe655540a",
+          "fc2463f016459477a320fc68b2bd525c35b9fd9d9fdcb1b0b288c9c0dd1a67d0",
+          "a4d7e1b27a0d0a4e623f6916fd107973100bd0f9f2ce990e8277fa79d562817c",
+          "4c77b267a04bbd2a33165e3d595d1ee111e11e093d955b20f4832101a3d620e9",
+          "2bce8473d8954870827dfe7e2b6543029ca4146671e3461d876cfa427e0945e4"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+      "wordTarget": 2000,
+      "briefSnapshot": {
+        "angle": "Stop guessing at a generic 'three to six months' number. Walk the reader through a step-by-step process to build a personal emergency fund target from their own essential expenses, then choose a starter number they can hit fast, split the goal into monthly or per-paycheck amounts, and adjust the target for their situation \u2014 with a fill-in worksheet and a decision rule for when to pause and when to keep building.",
+        "claims": [
+          {
+            "claim": "List only the bills that must be paid to keep a roof, food, utilities, transportation to work, and minimum debt payments.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Walk through four factors: income stability, number of dependents, how hard your job would be to replace, and whether you have other savings to draw on.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If your income is steady and you have no dependents, choose a lower month count. If your income varies or you support others, choose a higher month count.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If you are the only earner in your household, choose the higher end of your range. If a second income could cover essentials, choose the lower end.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Worked example: If monthly essentials are $2,000 and you choose 3 months, the low target is $6,000; at 6 months, the high target is $12,000.",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "Define a starter emergency fund as a small, fast-to-reach first milestone that covers one urgent expense, not months of living costs.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If your target feels overwhelming, choose the starter fund first and pause the full goal. If you already have one month of essentials saved, skip straight to the full target.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Worked example: A $6,000 target over 24 months needs $250 per month.",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "Increase your target if you have a variable income, a single-income household, a job in a volatile industry, or a health condition that could limit work.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Decrease your target if you have a stable income, a second earner, low essential expenses, or other accessible savings.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If your essentials are under 50% of your take-home pay, you can aim for the lower end of your month range. If essentials are over 70%, aim for the higher end.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Keep emergency savings in a separate, easily accessible account \u2014 not invested in stocks and not tied up in a retirement account.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Define an emergency as an urgent, necessary, unexpected expense \u2014 not a sale, a vacation, or a planned purchase.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Revisit your target once a year or after any big change in income, rent, or family size.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "FAQ: Should I save for an emergency fund or pay off debt first? Answer: do both \u2014 save a starter fund while making minimum debt payments, then decide based on your comfort level.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "FAQ: What if I can't save anything right now? Answer: start with a $500 or $1,000 starter goal and build from there.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "FAQ: Should I include my rent in monthly essentials? Answer: yes \u2014 housing is an essential expense.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "FAQ: How often should I recalculate my target? Answer: at least once a year or after any major life change.",
+            "claimType": "EDITORIAL_ADVICE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Frame the problem: a copied number from the internet ignores your rent, your income stability, and who else depends on you.",
+              "State the article's promise: by the end, you'll have a written target, a starter number, and a per-month or per-paycheck amount.",
+              "Callout: this is a planning exercise, not a prediction \u2014 you can change the target later."
+            ],
+            "heading": "Why a One-Size-Fits-All Emergency Fund Number Fails You",
+            "blockTypes": ["heading", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "List only the bills that must be paid to keep a roof, food, utilities, transportation to work, and minimum debt payments.",
+              "Provide a table template with columns for Expense, Monthly Amount, and Keep/Cut If Income Stops.",
+              "Add up the Keep column \u2014 that total is your monthly essentials number.",
+              "Note that subscriptions, dining out, and hobbies are not essentials for this exercise."
+            ],
+            "heading": "Step 1: Add Up Your Monthly Essentials (Not Your Whole Budget)",
+            "blockTypes": ["heading", "paragraph", "list", "table"]
+          },
+          {
+            "points": [
+              "Walk through four factors: income stability, number of dependents, how hard your job would be to replace, and whether you have other savings to draw on.",
+              "Decision rule \u2014 If your income is steady and you have no dependents, choose a lower month count. If your income varies or you support others, choose a higher month count.",
+              "Decision rule \u2014 If you are the only earner in your household, choose the higher end of your range. If a second income could cover essentials, choose the lower end.",
+              "Tell readers to write down a range (for example, a low number and a high number) rather than forcing a single figure."
+            ],
+            "heading": "Step 2: Estimate How Many Months You Actually Need",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "Multiply your monthly essentials total by your low month count, then by your high month count.",
+              "Worked example: If monthly essentials are $2,000 and you choose 3 months, the low target is $6,000; at 6 months, the high target is $12,000. Label these as illustrative assumptions.",
+              "Calculator: emergency-fund \u2014 inputs monthlyEssentials, months, monthlyContribution.",
+              "Write your final target range at the top of your worksheet."
+            ],
+            "heading": "Step 3: Turn Essentials \u00d7 Months Into Your Target Number",
+            "blockTypes": ["heading", "paragraph", "example", "calculator"]
+          },
+          {
+            "points": [
+              "Define a starter emergency fund as a small, fast-to-reach first milestone that covers one urgent expense, not months of living costs.",
+              "Pick a starter number you can reach in a few weeks or months \u2014 for example, one month of essentials, or a round number like $500 or $1,000.",
+              "Decision rule \u2014 If your target feels overwhelming, choose the starter fund first and pause the full goal. If you already have one month of essentials saved, skip straight to the full target.",
+              "Note: the starter fund is a stepping stone, not the finish line."
+            ],
+            "heading": "Step 4: Build a Starter Emergency Fund First",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for Target Amount, Months Until You Want It, and Monthly Amount Needed.",
+              "Worked example: A $6,000 target over 24 months needs $250 per month. Label this as an illustrative assumption.",
+              "Calculator: savings-goal \u2014 inputs goalDollars, months.",
+              "If you are paid biweekly or weekly, divide the monthly amount by the number of paychecks you receive in a month to get a per-paycheck number."
+            ],
+            "heading": "Step 5: Split Your Target Into Monthly or Per-Paycheck Amounts",
+            "blockTypes": ["heading", "paragraph", "table", "example", "calculator"]
+          },
+          {
+            "points": [
+              "Increase your target if you have a variable income, a single-income household, a job in a volatile industry, or a health condition that could limit work.",
+              "Decrease your target if you have a stable income, a second earner, low essential expenses, or other accessible savings.",
+              "Decision rule \u2014 If your essentials are under 50% of your take-home pay, you can aim for the lower end of your month range. If essentials are over 70%, aim for the higher end.",
+              "Revisit your target once a year or after any big change in income, rent, or family size."
+            ],
+            "heading": "Step 6: Adjust Your Target for Real Life",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "Provide a one-page worksheet with these fields: Monthly Essentials, Low Months, High Months, Low Target, High Target, Starter Fund Amount, Monthly Savings Amount, Per-Paycheck Amount.",
+              "Fill in the worksheet using your own numbers from steps 1\u20135.",
+              "Keep the worksheet where you will see it \u2014 a notes app, a planner, or the front of your budget binder.",
+              "Set a calendar reminder to review the worksheet in 6 months."
+            ],
+            "heading": "Your Emergency Fund Worksheet: Fill It In and Save It",
+            "blockTypes": ["heading", "table", "list"]
+          },
+          {
+            "points": [
+              "Keep emergency savings in a separate, easily accessible account \u2014 not invested in stocks and not tied up in a retirement account.",
+              "Define an emergency as an urgent, necessary, unexpected expense \u2014 not a sale, a vacation, or a planned purchase.",
+              "If you are tempted to spend it, add a small friction step like a separate bank or a named account.",
+              "Link to the sinking fund article for planned expenses so the emergency fund stays for true emergencies: /article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming."
+            ],
+            "heading": "Where to Keep the Money and What Counts as an Emergency",
+            "blockTypes": ["heading", "paragraph", "list"]
+          },
+          {
+            "points": [
+              "FAQ: Should I save for an emergency fund or pay off debt first? Answer: do both \u2014 save a starter fund while making minimum debt payments, then decide based on your comfort level.",
+              "FAQ: What if I can't save anything right now? Answer: start with a $500 or $1,000 starter goal and build from there.",
+              "FAQ: Should I include my rent in monthly essentials? Answer: yes \u2014 housing is an essential expense.",
+              "FAQ: How often should I recalculate my target? Answer: at least once a year or after any major life change."
+            ],
+            "heading": "Frequently Asked Questions",
+            "blockTypes": ["heading", "faq"]
+          }
+        ],
+        "keywords": [
+          "how much emergency fund do I need",
+          "emergency fund calculator",
+          "emergency savings goal",
+          "starter emergency fund",
+          "savings target",
+          "emergency fund by income",
+          "how to calculate emergency fund",
+          "emergency fund months of expenses"
+        ],
+        "wordTarget": 2000,
+        "calculationRequests": [
+          {
+            "kind": "emergency-fund",
+            "inputs": {
+              "months": 6,
+              "monthlyEssentials": 2000,
+              "monthlyContribution": 250
+            },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 3
+          },
+          {
+            "kind": "savings-goal",
+            "inputs": {
+              "months": 24,
+              "goalDollars": 6000
+            },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 5
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        },
+        {
+          "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived"
+        },
+        {
+          "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade"
+        },
+        {
+          "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish"
+        },
+        {
+          "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You"
+        },
+        {
+          "path": "/article/how-to-build-a-one-page-monthly-money-map",
+          "slug": "how-to-build-a-one-page-monthly-money-map",
+          "title": "How to Build a One-Page Monthly Money Map"
+        },
+        {
+          "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide",
+          "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+          "title": "Repair It or Replace It? A Simple Money Decision Guide"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "calculationRequests.0",
+          "reason": "Calculation inputs could not be resolved to canonical formula keys"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.8",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.9",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.10",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.11",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.12",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.13",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.14",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.15",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.16",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.17",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

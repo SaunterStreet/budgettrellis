@@ -1,0 +1,81 @@
+{
+  "articleTitle": "How to Save $5,000 in a Year: A Realistic Monthly, Biweekly, and Weekly Plan",
+  "creatives": [
+    {
+      "spec": {
+        "family": "STEP_BY_STEP",
+        "hookType": "HOW_TO",
+        "templateKey": "v4.golden.v1.step_sequence",
+        "layout": "v4.golden.v1.step_sequence",
+        "headline": "Build a repeatable monthly savings routine",
+        "subtitle": "",
+        "cta": "See the monthly plan",
+        "data": {
+          "golden": {
+            "context": "savings",
+            "goalDollars": 5000,
+            "treatmentId": "budgettrellis@1",
+            "designVersion": "golden@1"
+          },
+          "density": "MEDIUM",
+          "recipeId": "v4.golden.v1.step_sequence",
+          "visualMode": "CODE",
+          "grammarVersion": "layout-grammar@v4",
+          "visualStrategy": "CODE_STEP_PLAN"
+        },
+        "palette": "sage"
+      },
+      "direction": {
+        "id": "monthly_track_sequence",
+        "cta": "See the monthly plan",
+        "density": "MEDIUM",
+        "hookType": "HOW_TO",
+        "backgroundMode": "CODE",
+        "creativeIntent": "make the monthly savings goal procedural",
+        "headlineTemplate": "Build a repeatable monthly savings routine",
+        "supportingFactIds": ["annual_goal", "monthly_target"],
+        "informationPattern": "sequence",
+        "preferredArchetypes": ["STEP_SEQUENCE"]
+      },
+      "expected": "PASS"
+    },
+    {
+      "spec": {
+        "family": "TABLE",
+        "hookType": "LIST",
+        "templateKey": "v4.golden.v1.receipt_breakdown",
+        "layout": "v4.golden.v1.receipt_breakdown",
+        "headline": "See the per-paycheck breakdown for the goal",
+        "subtitle": "",
+        "cta": "See the breakdown",
+        "data": {
+          "golden": {
+            "context": "savings",
+            "goalDollars": 5000,
+            "treatmentId": "budgettrellis@1",
+            "designVersion": "golden@1"
+          },
+          "density": "HIGH",
+          "recipeId": "v4.golden.v1.receipt_breakdown",
+          "visualMode": "CODE",
+          "grammarVersion": "layout-grammar@v4",
+          "visualStrategy": "CODE_CHART"
+        },
+        "palette": "sage"
+      },
+      "direction": {
+        "id": "paycheck_breakdown",
+        "cta": "See the breakdown",
+        "density": "HIGH",
+        "hookType": "LIST",
+        "backgroundMode": "CODE",
+        "creativeIntent": "break down the biweekly amount per paycheck",
+        "headlineTemplate": "See the per-paycheck breakdown for the goal",
+        "supportingFactIds": ["annual_goal", "biweekly_target"],
+        "informationPattern": "reference",
+        "preferredArchetypes": ["RECEIPT_BREAKDOWN"]
+      },
+      "expected": "BLOCKED"
+    }
+  ]
+}

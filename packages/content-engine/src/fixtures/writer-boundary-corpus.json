@@ -1,0 +1,723 @@
+{
+  "scope": {
+    "historical": {
+      "fields": 527,
+      "uniqueTexts": 228,
+      "oldFlagged": 140,
+      "newFlagged": 108
+    },
+    "fixtures": {
+      "fields": 1085,
+      "uniqueTexts": 478,
+      "oldFlagged": 291,
+      "newFlagged": 221
+    }
+  },
+  "released": [
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/production-jsonb-incident.json.creative.data.artifactArticle.content.blocks.7.items.1",
+      "text": "Use a one-in-one-out rule for non-essentials. Want a new hoodie? Something similar leaves first. This slows spending without banning it.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/production-jsonb-incident.json.creative.data.artifactArticle.content.blocks.7.items.2",
+      "text": "Try a no-spend week or month challenge. Pick a window, cover only essentials, and drop everything else into your fund. Even a single no-spend week can add up fast.",
+      "old": "single",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/production-jsonb-incident.json.creative.data.artifactArticle.content.blocks.7.items.4",
+      "text": "Ask for bill reductions. Call your phone, internet, and insurance providers and ask about discounts, promotions, or cheaper plans. One honest question \u2014 'What's the best rate available to me?' \u2014 costs nothing and often saves real money each month.",
+      "old": "each month",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/production-jsonb-incident.json.creative.data.artifactArticle.content.blocks.24.text",
+      "text": "If you dip into the fund for a genuine emergency, that's not failure \u2014 that's the fund doing exactly its job. You had the money when life happened, which is the entire point. Zero guilt. Now the only task is refilling it, and you already know how because you've done it once.",
+      "old": "once",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/production-jsonb-incident.json.creative.data.artifactArticle.content.blocks.25.items.1",
+      "text": "Add a temporary boost. Run one no-spend week or sell a couple of items to speed up the refill \u2014 then return to your normal pace.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "articles.cmubla2m3000bns07vtdptdyt.revisions.0.content.blocks.7.items.1",
+      "text": "**Use a one-in-one-out rule for non-essentials.** Want a new hoodie? Something similar leaves first. This slows spending without banning it.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "articles.cmubla2m3000bns07vtdptdyt.revisions.0.content.blocks.7.items.2",
+      "text": "**Try a no-spend week or month challenge.** Pick a window, cover only essentials, and drop everything else into your fund. Even a single no-spend week can add up fast.",
+      "old": "single",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "articles.cmubla2m3000bns07vtdptdyt.revisions.0.content.blocks.7.items.4",
+      "text": "**Ask for bill reductions.** Call your phone, internet, and insurance providers and ask about discounts, promotions, or cheaper plans. One honest question \u2014 'What's the best rate available to me?' \u2014 costs nothing and often saves real money each month.",
+      "old": "each month",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "articles.cmubla2m3000bns07vtdptdyt.revisions.0.content.blocks.25.items.1",
+      "text": "**Add a temporary boost.** Run one no-spend week or sell a couple of items to speed up the refill \u2014 then return to your normal pace.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "articles.cmueb0cht000bov07l1kflyb7.excerpt",
+      "text": "Turn predictable costs like car repairs and holidays into small monthly set-asides. A low-stress guide to starting sinking funds for beginners.",
+      "old": "monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.1.text",
+      "text": "Here's the thing about most budget-busters: you can usually see them coming. Car maintenance, annual subscriptions, holiday gifts, back-to-school shopping, vet visits, insurance premiums\u2014they aren't random. They're predictable costs that just don't show up on your monthly calendar. When they hit, they feel like emergencies, but they're really just expenses you haven't planned a home for yet.",
+      "old": "annual",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.8.text",
+      "text": "Step 1: Brainstorm Your Sinking Fund Categories",
+      "old": "1",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.10.items.0",
+      "text": "Annual bills and subscriptions: insurance premiums, memberships, renewals",
+      "old": "Annual",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.13.text",
+      "text": "Step 2: Estimate the Cost and Timing",
+      "old": "2",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.16.title",
+      "text": "Example: Estimating one expense",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.17.text",
+      "text": "Step 3: Calculate How Much to Put in Each Sinking Fund",
+      "old": "3",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.21.text",
+      "text": "Step 4: Choose Where to Keep Your Sinking Funds",
+      "old": "4",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.23.items.0",
+      "text": "Separate savings accounts\u2014one per category",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.23.items.2",
+      "text": "A simple tracking sheet tied to one savings account",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.26.text",
+      "text": "Step 5: Automate and Adjust",
+      "old": "5",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/quantifier-corpus-audit.json.reviewedQuantitative.0.text",
+      "text": "Review your funds every few months\u2014expenses and priorities change.",
+      "old": "few months",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.31.body",
+      "text": "These examples show how a yearly cost becomes a manageable monthly amount. Your own numbers will vary\u2014use them as a starting point, not a rule.",
+      "old": "yearly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/quantifier-corpus-audit.json.reviewedQuantitative.1.text",
+      "text": "Not adjusting when life changes. Review your amounts every few months.",
+      "old": "few months",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "articles.cmueb0cht000bov07l1kflyb7.seoDescription",
+      "text": "Learn how to start a sinking fund, pick categories, calculate monthly amounts, and keep them separate from emergency savings\u2014without the stress.",
+      "old": "monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/production-article-safe-repair.json.article.revisions.0.content.blocks.12.title",
+      "text": "Monthly transfer example",
+      "old": "Monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/production-article-safe-repair.json.article.revisions.0.content.blocks.19.title",
+      "text": "Biweekly deposit example",
+      "old": "Biweekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/production-article-safe-repair.json.article.revisions.0.content.blocks.25.title",
+      "text": "Weekly deposit example",
+      "old": "Weekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/production-article-safe-repair.json.article.revisions.0.content.blocks.26.title",
+      "text": "Weekly Is the Most Forgiving Cadence",
+      "old": "Weekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/production-article-safe-repair.json.article.revisions.0.content.blocks.29.title",
+      "text": "Catch-up example: missed one monthly deposit",
+      "old": "monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/production-article-safe-repair.json.article.revisions.0.content.blocks.33.items.1",
+      "text": "Look into a high-yield savings account. Rates change over time, so compare current rates at banks you trust before opening one.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/production-article-safe-repair.json.article.revisions.0.content.blocks.41.items.4",
+      "text": "Update a one-page tracker \u2014 or rerun the calculator below \u2014 so next month's number is already decided.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/production-article-safe-repair.json.article.revisions.0.content.blocks.44.items.1.q",
+      "text": "Should I save monthly, biweekly, or weekly?",
+      "old": "monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/production-article-safe-repair.json.article.revisions.0.content.blocks.44.items.3.a",
+      "text": "No \u2014 a separate regular savings account works fine and keeps the plan moving today. A high-yield account simply helps your balance grow a bit faster while it sits. Rates change, so verify current rates before opening one.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/fixtures/batch4-semantic.json.creatives.0.direction.cta",
+      "text": "See the monthly plan",
+      "old": "monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/director-live-proof-1.json.directions.1.cta",
+      "text": "See the biweekly plan",
+      "old": "biweekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/v4/fixtures/final-director-first.json.directions.9.cta",
+      "text": "See the weekly plan",
+      "old": "weekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/director-live-proof-1.json.directions.4.cta",
+      "text": "See the daily math",
+      "old": "daily",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/director-live-proof-2.json.directions.1.cta",
+      "text": "Follow the monthly steps",
+      "old": "monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/director-live-proof-2.json.directions.2.cta",
+      "text": "Track weekly progress",
+      "old": "weekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/director-live-proof-2.json.directions.7.cta",
+      "text": "Start the daily habit",
+      "old": "daily",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/director-live-proof-2.json.directions.10.cta",
+      "text": "Get the first-day steps",
+      "old": "first",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.5.text",
+      "text": "The Math Made Simple: How Much to Save Per Month, Paycheck, and Week",
+      "old": "Per Month",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.12.title",
+      "text": "Monthly saver: Maya",
+      "old": "Monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.13.items.1",
+      "text": "Keep savings in a separate account so it's out of sight and out of reach for everyday spending. If you want your savings to earn interest, compare account options before picking one.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.17.title",
+      "text": "Biweekly saver: Jordan",
+      "old": "Biweekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.21.items.0",
+      "text": "Pick a weekly ritual: transfer day, a no-spend day, or a Sunday 'money check-in' where you move the amount manually so you feel it.",
+      "old": "weekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.22.title",
+      "text": "Weekly saver: Priya",
+      "old": "Weekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.24.text",
+      "text": "Answer two questions and your track picks itself: How often do you get paid, and do you prefer one big action or many small ones?",
+      "old": "two",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.25.items.3",
+      "text": "Irregular or mixed income \u2192 combine tracks: a biweekly base transfer plus small weekly top-ups whenever cash allows.",
+      "old": "biweekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.26.text",
+      "text": "Consistency beats precision. A slightly imperfect schedule you actually follow will always outperform a perfect schedule you abandon in February.",
+      "old": "February",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.31.text",
+      "text": "Update the tracker every time money moves into savings. If you use a notes app, pin it to the top so it's the first thing you see on payday.",
+      "old": "first",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.38.items.0.q",
+      "text": "What if I get paid weekly instead of biweekly?",
+      "old": "weekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.38.items.2.q",
+      "text": "What if I can't save the full amount every month?",
+      "old": "every month",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/v4/fixtures/final-director-first.json.directions.2.cta",
+      "text": "See the monthly steps",
+      "old": "monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/fixtures/batch1/batch1.json.2.cta",
+      "text": "Start month one",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.creatives.1.subtitle",
+      "text": "Monthly, weekly, and daily amounts that add up.",
+      "old": "Monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/v4/fixtures/batch5-director-v3.json.directions.0.cta",
+      "text": "Start the yearly plan",
+      "old": "yearly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/v4/fixtures/batch5-director-v3.json.directions.6.cta",
+      "text": "Copy the monthly ledger",
+      "old": "monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/v4/fixtures/batch5-director-v31.json.directions.8.cta",
+      "text": "Compare weekly saving",
+      "old": "weekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/v4/fixtures/batch5-director-v3.json.directions.10.cta",
+      "text": "Try the daily habit",
+      "old": "daily",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/v4/fixtures/final-director-first.json.directions.6.cta",
+      "text": "See the monthly ledger",
+      "old": "monthly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/v4/fixtures/batch5-director-v31.json.directions.10.cta",
+      "text": "See the daily amount",
+      "old": "daily",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/services/src/v4/fixtures/final-director-first.json.directions.11.cta",
+      "text": "See the daily figure",
+      "old": "daily",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/savings-challenge.json.content.blocks.1.text",
+      "text": "The daily math",
+      "old": "daily",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/savings-challenge.json.content.blocks.4.text",
+      "text": "Prefer weekly check-ins?",
+      "old": "weekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/spending-swaps.json.content.blocks.6.text",
+      "text": "Adopt swaps one at a time. Habits adopted in batches tend to drop off in batches.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/paycheck.json.title",
+      "text": "How to Budget When Paid Every Two Weeks",
+      "old": "Two",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/paycheck.json.content.blocks.9.items.0",
+      "text": "Pay fixed bills (rent, insurance, subscriptions) from the first paycheck of each month.",
+      "old": "each month",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/paycheck.json.content.blocks.9.items.1",
+      "text": "Pay variable bills (groceries, transport, fun) from the second.",
+      "old": "second",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/paycheck.json.content.blocks.13.items.1.q",
+      "text": "Does this work for weekly pay?",
+      "old": "weekly",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/no-spend.json.content.blocks.2.items.0",
+      "text": "Define \"essential\" before day one. Groceries, rent, utilities, transport, medicine \u2014 write the list and stick it on the fridge.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/no-spend.json.content.blocks.2.items.2",
+      "text": "Allow one cheap \"free pass\" per week (a coffee, a snack) so one slip doesn't end the challenge.",
+      "old": "per week",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/no-spend.json.content.blocks.7.items.1.a",
+      "text": "Absolutely \u2014 one no-spend week per month is a popular easier mode.",
+      "old": "per month",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/emergency-sizing.json.content.blocks.6.items.3",
+      "text": "A gap in income \u2014 reduced hours, layoff, first month of a job search.",
+      "old": "first",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/corpus/emergency-sizing.json.content.blocks.7.title",
+      "text": "Starter fund first",
+      "old": "first",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/v4/concept/fixtures/capstone-batch11.json.specs.0.subtitle",
+      "text": "one giant figure that debunks the windfall story",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/v4/concept/fixtures/capstone-batch11.json.directions.deposit-cards.cta",
+      "text": "See every month",
+      "old": "every month",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["document-structure-or-non-assertive-language"]
+      }
+    }
+  ],
+  "newlyCaught": [
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.37.items.2.a",
+      "text": "Many people do, because the money sits for months before it's spent. Choose an account you can access easily when the expense comes due.",
+      "old": null,
+      "current": {
+        "kind": "quantitative",
+        "token": "Many people",
+        "rule": "population-claim"
+      }
+    }
+  ]
+}

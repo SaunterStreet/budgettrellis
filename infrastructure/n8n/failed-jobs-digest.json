@@ -1,0 +1,101 @@
+{
+  "name": "BudgetTrellis \u2014 Failed Jobs Digest",
+  "nodes": [
+    {
+      "id": "schedule-trigger",
+      "name": "Hourly",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 * * * *"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "health",
+      "name": "Worker health",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [220, 0],
+      "parameters": {
+        "method": "GET",
+        "url": "http://worker:3100/health",
+        "options": {}
+      }
+    },
+    {
+      "id": "if-failed",
+      "name": "Any failed jobs?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [440, 0],
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{ $json.failed ?? 0 }}",
+              "operation": "larger",
+              "value2": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "notify",
+      "name": "Notify (configure email/Slack)",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [660, 0],
+      "parameters": {},
+      "notes": "Replace with an Email Send / Slack node. At minimum check /admin/queue \u2014 failed jobs retry with backoff, then park as FAILED."
+    }
+  ],
+  "connections": {
+    "Hourly": {
+      "main": [
+        [
+          {
+            "node": "Worker health",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Worker health": {
+      "main": [
+        [
+          {
+            "node": "Any failed jobs?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Any failed jobs?": {
+      "main": [
+        [
+          {
+            "node": "Notify (configure email/Slack)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/New_York"
+  }
+}

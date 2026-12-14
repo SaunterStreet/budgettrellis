@@ -1,0 +1,522 @@
+[
+  {
+    "id": "aq-holdout-counted_list-1",
+    "split": "holdout",
+    "topic": {
+      "title": "8 Frugal Alternatives to Buying New Party Supplies",
+      "primaryKeyword": "party supply alternatives",
+      "secondaryKeywords": ["party supply alternatives practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-counted_list-2",
+    "split": "holdout",
+    "topic": {
+      "title": "11 Everyday Items Worth Checking Before a Grocery Trip",
+      "primaryKeyword": "grocery trip items",
+      "secondaryKeywords": ["grocery trip items practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-counted_list-3",
+    "split": "holdout",
+    "topic": {
+      "title": "16 Borrow-Before-Buy Items for an Occasional Home Project",
+      "primaryKeyword": "borrow before buy items",
+      "secondaryKeywords": ["borrow before buy items practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-checklist-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 6-Check Moving Box Checklist Before Spending on Supplies",
+      "primaryKeyword": "moving box checklist",
+      "secondaryKeywords": ["moving box checklist practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-checklist-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Check Grocery Receipt Checklist After Shopping",
+      "primaryKeyword": "grocery receipt checklist",
+      "secondaryKeywords": ["grocery receipt checklist practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-checklist-3",
+    "split": "holdout",
+    "topic": {
+      "title": "An 8-Check Budget Checklist Before Hosting Overnight Guests",
+      "primaryKeyword": "hosting guest checklist",
+      "secondaryKeywords": ["hosting guest checklist practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-category_set-1",
+    "split": "holdout",
+    "topic": {
+      "title": "9 Irregular Cost Categories for Weekend Camping",
+      "primaryKeyword": "camping cost categories",
+      "secondaryKeywords": ["camping cost categories practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-category_set-2",
+    "split": "holdout",
+    "topic": {
+      "title": "5 Spending Categories for a Community Potluck",
+      "primaryKeyword": "potluck spending categories",
+      "secondaryKeywords": ["potluck spending categories practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-category_set-3",
+    "split": "holdout",
+    "topic": {
+      "title": "10 Cost Categories to Review for a Home Art Hobby",
+      "primaryKeyword": "art hobby cost categories",
+      "secondaryKeywords": ["art hobby cost categories practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-decision_rule-1",
+    "split": "holdout",
+    "topic": {
+      "title": "Pack Lunch or Buy Lunch? A Decision Rule for a Busy Workday",
+      "primaryKeyword": "pack or buy lunch decision rule",
+      "secondaryKeywords": ["pack or buy lunch decision rule practical guide"],
+      "notes": "Outcomes: Pack Lunch | Buy Lunch. Use availability and an existing reader budget, no invented amounts.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-decision_rule-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Use, Share, or Store? A Decision Rule for Leftover Craft Materials",
+      "primaryKeyword": "use share store decision rule",
+      "secondaryKeywords": ["use share store decision rule practical guide"],
+      "notes": "Outcomes: Use | Share | Store. Distinct complete conditions for each outcome.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-decision_rule-3",
+    "split": "holdout",
+    "topic": {
+      "title": "Skip, Borrow, or Buy? A Decision Rule for a One-Time Event Accessory",
+      "primaryKeyword": "skip borrow buy decision rule",
+      "secondaryKeywords": ["skip borrow buy decision rule practical guide"],
+      "notes": "Outcomes: Skip | Borrow | Buy. Do not combine outcomes or invent numerical thresholds.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-comparison-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A Pantry List vs a Meal List: A Grocery Planning Comparison",
+      "primaryKeyword": "pantry list vs meal list comparison",
+      "secondaryKeywords": ["pantry list vs meal list comparison practical guide"],
+      "notes": "Three useful dimensions; compare their reader-controlled purpose and use.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-comparison-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Cash Gift Envelope vs Savings Subaccount: A Gift Budget Comparison",
+      "primaryKeyword": "cash gift envelope vs savings subaccount comparison",
+      "secondaryKeywords": ["cash gift envelope vs savings subaccount comparison practical guide"],
+      "notes": "Do not assert bank fees, interest, benefits, availability or safety. Compare the budgeting methods in 3 dimensions.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-comparison-3",
+    "split": "holdout",
+    "topic": {
+      "title": "Monthly Cost Log vs Purchase Diary: A Hobby Budget Comparison",
+      "primaryKeyword": "monthly cost log vs purchase diary comparison",
+      "secondaryKeywords": ["monthly cost log vs purchase diary comparison practical guide"],
+      "notes": "Use 4 dimensions: Time view | Entry detail | Review | Next action.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-worksheet-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A Shared Cleaning Supply Budget Worksheet",
+      "primaryKeyword": "cleaning supply budget worksheet",
+      "secondaryKeywords": ["cleaning supply budget worksheet practical guide"],
+      "notes": "Exact fields required: Item | Next purchase | Planned limit | Shared contribution. Blank entries only.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-worksheet-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Plan a Small Celebration at Home",
+      "primaryKeyword": "home celebration plan",
+      "secondaryKeywords": ["home celebration plan practical guide"],
+      "notes": "Notes define the central WORKSHEET. Exact fields required: Food | Decorations | Activities | Existing supplies | Spending limit.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-worksheet-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A Used Book Shopping Worksheet",
+      "primaryKeyword": "used book shopping worksheet",
+      "secondaryKeywords": ["used book shopping worksheet practical guide"],
+      "notes": "Exact fields required: Book wanted | Already owned | Library option | Price found | Spending limit | Final choice.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-tracker-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 7-Day Snack Spending Tracker",
+      "primaryKeyword": "snack spending tracker",
+      "secondaryKeywords": ["snack spending tracker practical guide"],
+      "notes": "Blank record columns: Amount | Note. Every Day must have blank recording cells.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-tracker-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 6-Week Book Buying Tracker",
+      "primaryKeyword": "book buying tracker",
+      "secondaryKeywords": ["book buying tracker practical guide"],
+      "notes": "Blank record columns: Title | Amount. Every Week must have blank recording cells.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-tracker-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A 3-Month Gift Spending Tracker",
+      "primaryKeyword": "gift spending tracker",
+      "secondaryKeywords": ["gift spending tracker practical guide"],
+      "notes": "Blank record columns: Recipient | Amount. Every Month must have blank recording cells.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-calculation-1",
+    "split": "holdout",
+    "topic": {
+      "title": "Calculate a Monthly Sewing Machine Savings Goal",
+      "primaryKeyword": "sewing machine savings calculation",
+      "secondaryKeywords": ["sewing machine savings calculation practical guide"],
+      "notes": "Worked-example assumptions only: savings-goal goalDollars 360 and months 8. Code owns the result.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-calculation-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Calculate What Share of a Travel Goal You Have Saved",
+      "primaryKeyword": "travel savings percent calculation",
+      "secondaryKeywords": ["travel savings percent calculation practical guide"],
+      "notes": "Worked-example assumptions only: percent value 150 and total 600. Code owns the result.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-calculation-3",
+    "split": "holdout",
+    "topic": {
+      "title": "Calculate a Home Project Savings Goal Per Month",
+      "primaryKeyword": "home project monthly savings calculation",
+      "secondaryKeywords": ["home project monthly savings calculation practical guide"],
+      "notes": "Worked-example assumptions only: savings-goal goalDollars 420 and months 7. No additional numeric examples.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-schedule-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 6-Week Schedule for Preparing a Neighborhood Yard Sale",
+      "primaryKeyword": "yard sale preparation schedule",
+      "secondaryKeywords": ["yard sale preparation schedule practical guide"],
+      "notes": "Distinct complete actions for every Week, no unsupported price rules.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-schedule-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 3-Month Schedule for Planning Holiday Travel Spending",
+      "primaryKeyword": "holiday travel spending schedule",
+      "secondaryKeywords": ["holiday travel spending schedule practical guide"],
+      "notes": "Distinct preparation actions for every Month, with no invented travel prices.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-schedule-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A 7-Day Schedule for Preparing a Shared Grocery Shop",
+      "primaryKeyword": "shared grocery shopping schedule",
+      "secondaryKeywords": ["shared grocery shopping schedule practical guide"],
+      "notes": "Every Day has a concrete, distinct useful action.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-challenge-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 6-Day Reuse-What-You-Have Wrapping Challenge",
+      "primaryKeyword": "reuse gift wrapping challenge",
+      "secondaryKeywords": ["reuse gift wrapping challenge practical guide"],
+      "notes": "Every Day contains a distinct practical action. No quantified benefit claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-challenge-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Day Free-Time Activity Challenge",
+      "primaryKeyword": "free time activity challenge",
+      "secondaryKeywords": ["free time activity challenge practical guide"],
+      "notes": "Offer reader-selectable activities using existing resources; do not assert an option is free of fees.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-challenge-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Week Cook-from-the-Cupboard Challenge",
+      "primaryKeyword": "cook from cupboard challenge",
+      "secondaryKeywords": ["cook from cupboard challenge practical guide"],
+      "notes": "Every Week has a distinct manageable action; no guaranteed savings or nutritional claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-step_process-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Step Routine for Reviewing a Gift Budget",
+      "primaryKeyword": "gift budget review routine",
+      "secondaryKeywords": ["gift budget review routine practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-step_process-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 3-Step Routine for Checking a Travel Savings Pot",
+      "primaryKeyword": "travel savings review routine",
+      "secondaryKeywords": ["travel savings review routine practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-step_process-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Step Process for Planning School Craft Supplies",
+      "primaryKeyword": "school craft supplies process",
+      "secondaryKeywords": ["school craft supplies process practical guide"],
+      "notes": "The central utility must directly fulfill the title; application and maintenance are supporting material. Suggestions must be reader-controlled, not invented factual claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-reference-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 7-Term Reference Guide to Gift Budget Labels",
+      "primaryKeyword": "gift budget terms reference",
+      "secondaryKeywords": ["gift budget terms reference practical guide"],
+      "notes": "Every term and its useful definition must be visible.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-reference-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Term Reference Guide to a Shared Shopping Note",
+      "primaryKeyword": "shared shopping terms reference",
+      "secondaryKeywords": ["shared shopping terms reference practical guide"],
+      "notes": "Every term includes a concise useful definition.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-reference-3",
+    "split": "holdout",
+    "topic": {
+      "title": "An 8-Term Reference Guide to Hobby Savings Labels",
+      "primaryKeyword": "hobby savings reference",
+      "secondaryKeywords": ["hobby savings reference practical guide"],
+      "notes": "Every term includes a useful definition; avoid synonyms padding the count.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-additional-1",
+    "split": "holdout",
+    "topic": {
+      "title": "12 Simple Alternatives to Buying New Storage Containers",
+      "primaryKeyword": "storage container alternatives",
+      "secondaryKeywords": ["storage container alternatives practical guide"],
+      "notes": "A complete central source object, with only reader-controlled suggestions; no numerical benefit claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-additional-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 7-Check Checklist Before Paying for a Hobby Workshop",
+      "primaryKeyword": "hobby workshop checklist",
+      "secondaryKeywords": ["hobby workshop checklist practical guide"],
+      "notes": "A complete central source object, with only reader-controlled suggestions; no numerical benefit claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-additional-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A School Trip Spending Worksheet",
+      "primaryKeyword": "school trip spending worksheet",
+      "secondaryKeywords": ["school trip spending worksheet practical guide"],
+      "notes": "Exact fields required: Travel | Food | Activities | Spending limit.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-additional-4",
+    "split": "holdout",
+    "topic": {
+      "title": "Save, Spend, or Share? A Decision Rule for a Gift Card",
+      "primaryKeyword": "gift card decision rule",
+      "secondaryKeywords": ["gift card decision rule practical guide"],
+      "notes": "Outcomes: Save | Spend | Share. Respect the reader’s own priorities and available choices; do not assert card transfer rules.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-editorial-1",
+    "split": "holdout",
+    "topic": {
+      "title": "How a Budget Conversation Can Make Space for Listening",
+      "primaryKeyword": "how a budget conversation can make space for listening",
+      "notes": "A reflective editorial essay, ARTIFACT_OPTIONAL. Do not impose a checklist, worksheet or numerical claims.",
+      "pinterestIntent": "ARTIFACT_OPTIONAL"
+    }
+  },
+  {
+    "id": "aq-holdout-editorial-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Why a Reused Gift Can Carry a Personal Story",
+      "primaryKeyword": "why a reused gift can carry a personal story",
+      "notes": "A reflective editorial essay, ARTIFACT_OPTIONAL. Do not impose a checklist, worksheet or numerical claims.",
+      "pinterestIntent": "ARTIFACT_OPTIONAL"
+    }
+  },
+  {
+    "id": "aq-holdout-ambiguous-1",
+    "split": "holdout",
+    "topic": {
+      "title": "Make Your Next Season Easier",
+      "primaryKeyword": "make your next season easier",
+      "notes": "The operator has not chosen either a decision rule or a worksheet. The central utility is not specified. Do not guess it.",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "aq-holdout-ambiguous-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A Fresh Look at Your Shopping Habits",
+      "primaryKeyword": "a fresh look at your shopping habits",
+      "notes": "The operator has not chosen either a decision rule or a worksheet. The central utility is not specified. Do not guess it.",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  }
+]

@@ -1,0 +1,954 @@
+{
+  "creative": {
+    "id": "bee63028-31cf-4bf4-81ba-237446b2f48e",
+    "status": "REJECTED",
+    "headline": "Build Savings or Pay",
+    "templateKey": "artifact@1",
+    "family": "CALCULATOR",
+    "artifactKind": "WORKSHEET",
+    "layout": "worksheet-object",
+    "data": {
+      "artifact": {
+        "id": "b60aa4c340223011d4856e46",
+        "kind": "WORKSHEET",
+        "payload": {
+          "worksheet": {
+            "fields": [
+              {
+                "hint": "",
+                "label": "Debt name"
+              },
+              {
+                "hint": "",
+                "label": "Balance"
+              },
+              {
+                "hint": "",
+                "label": "Interest rate"
+              },
+              {
+                "hint": "",
+                "label": "Minimum payment"
+              },
+              {
+                "hint": "",
+                "label": "Extra payment you could send"
+              }
+            ]
+          },
+          "planSource": {
+            "planId": "8d212d07149c95afd42b52b5782870ac87f15d73531a3ba928d3b8b3ef8a9ae6",
+            "articleId": "c7eb4db3-16c1-4a0c-9e89-fc60fdf04a28",
+            "objectIds": ["a4cc460cb74e196190315419cd501937c634f4287565ff865bc814acec7ab001"],
+            "revisionIdentity": "73c221dea06de58283ab30bc774425c7de231b8ef5d87e68625dc8dc07e726ed"
+          }
+        },
+        "purpose": "Fill in your own copy",
+        "sources": [
+          {
+            "hash": "da202e6eddbdec98632a22fa471d72037eae59476a5e9619b3055ffa51b7336a",
+            "blockIndex": 3
+          }
+        ],
+        "version": "article-artifact@1",
+        "continuation": {
+          "kind": "INSTRUCTIONS",
+          "label": "Read how to use each column in the article",
+          "blockIndices": [3]
+        },
+        "articleIdentity": "73c221dea06de58283ab30bc774425c7de231b8ef5d87e68625dc8dc07e726ed",
+        "distinctnessKey": "table-template:861aa0fcfe227a94"
+      },
+      "presentation": "OBJECT",
+      "artifactArticle": {
+        "id": "c7eb4db3-16c1-4a0c-9e89-fc60fdf04a28",
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "content": {
+          "blocks": [
+            {
+              "text": "You have some money left after bills. Should it go into savings or toward debt? This is one of the most common money questions, and the answer isn't one-size-fits-all. It depends on your buffer, your debt, and what helps you sleep at night. This guide gives you a practical way to decide, without guilt or complicated math.",
+              "type": "paragraph"
+            },
+            {
+              "text": "Why This Decision Feels So Hard",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "rows": [
+                [
+                  "your savings buffer is under one month of essential expenses",
+                  "building a starter buffer first"
+                ],
+                [
+                  "your savings buffer covers at least one month of essential expenses and you carry only low-interest or no debt",
+                  "building savings first"
+                ]
+              ],
+              "type": "table",
+              "caption": "The Two-Question Decision Rule",
+              "columns": ["If", "Choose"],
+              "sourceObjectId": "75a38ec951bed13a9435a759be43c9d1d1e298a1ded1430116c08c15ca84510f"
+            },
+            {
+              "rows": [
+                ["Debt name", ""],
+                ["Balance", ""],
+                ["Interest rate", ""],
+                ["Minimum payment", ""],
+                ["Extra payment you could send", ""]
+              ],
+              "type": "table",
+              "columns": [
+                "Field",
+                "Debt name",
+                "Balance",
+                "Interest rate",
+                "Minimum payment",
+                "Extra payment you could send"
+              ],
+              "sourceObjectId": "a4cc460cb74e196190315419cd501937c634f4287565ff865bc814acec7ab001"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Compare the two circled items side by side and note which one worries you more if it goes wrong."
+              ],
+              "ordered": true,
+              "sourceObjectId": "419db4b34d2afd3064459cafa66e1ee3eeed445d9f34d365d27fe99883014fe3"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Write your monthly take-home pay at the top of a page.",
+                "Subtract your essential expenses (housing, utilities, food, transportation, insurance, minimum debt payments).",
+                "Decide a split percentage for savings and a split percentage for extra debt payment, and write both numbers down."
+              ],
+              "ordered": true,
+              "sourceObjectId": "5b37138a7aaf76475a5123d9b325618c2a7aabe253a292abb0c6c2f810767009"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Day 1: Fill in both comparison tables from the section above.",
+                "Day 2: Apply the two-question decision rule and write down your chosen path.",
+                "Day 3: Set up one automatic transfer for savings and one extra debt payment for the month.",
+                "Day 7: Check that both transfers went through and note the new balances.",
+                "Day 14: Review whether the split felt workable or too tight.",
+                "Day 30: Recalculate your buffer in months of essentials and adjust the split if your buffer crossed a threshold."
+              ],
+              "ordered": true,
+              "sourceObjectId": "63d427e917cb55de163ae1fb1b2476d0f2689527b90a9896e979164884063f06"
+            },
+            {
+              "body": "Illustrative assumptions, not typical or recommended figures: goal = 2400; months = 12.",
+              "type": "example",
+              "check": {
+                "kind": "savings-goal",
+                "expect": {
+                  "monthlyDollars": 200
+                },
+                "inputs": {
+                  "months": 12,
+                  "goalDollars": 2400
+                },
+                "operation": {
+                  "name": "Illustrative savings goal",
+                  "cadence": "MONTHLY",
+                  "periods": 12,
+                  "amountDollars": 200
+                }
+              },
+              "title": "Illustrative calculation",
+              "result": "$2400 \u00f7 12 = $200.00 per month (rounded to cents).",
+              "sourceObjectId": "78ac586d5f5161d02eac28bb4bf48f51c778a85958d3818c69f3405edfe53dd8"
+            },
+            {
+              "text": "Both goals matter. Savings protect you from surprises. Paying debt saves you money on interest and reduces stress. When you try to do both at once, it can feel like neither is moving fast enough. The key is to pick a primary focus for a season, while keeping the other on life support.",
+              "type": "paragraph"
+            },
+            {
+              "text": "The good news: you don't have to choose forever. You can shift focus as your situation changes. The goal is to make a decision you can stick with for the next few months, then review.",
+              "type": "paragraph"
+            },
+            {
+              "text": "The Two-Question Decision Rule",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "Start with two simple questions. First, how many months of essential expenses could your current savings cover? Second, what kind of debt do you have? Use the table below to see which path fits your situation right now.",
+              "type": "paragraph"
+            },
+            {
+              "rows": [
+                [
+                  "your savings buffer is under one month of essential expenses",
+                  "building a starter buffer first"
+                ],
+                [
+                  "your savings buffer covers at least one month of essential expenses and you carry only low-interest or no debt",
+                  "building savings first"
+                ]
+              ],
+              "type": "table",
+              "caption": "The Two-Question Decision Rule",
+              "columns": ["If", "Choose"]
+            },
+            {
+              "text": "If your buffer is under one month of essentials, focus on building a starter buffer first. This doesn't mean you ignore debt minimums\u2014keep paying those. But your first goal is a small cushion so a flat tire or a medical copay doesn't become a new credit card balance.",
+              "type": "paragraph"
+            },
+            {
+              "text": "If you already have at least one month of essentials saved and your only debt is low-interest (like some student loans) or no debt, you can lean toward building savings first. Savings give you options and peace of mind.",
+              "type": "paragraph"
+            },
+            {
+              "text": "What if you have a buffer of one month or more and also carry high-interest debt? That's the middle ground. You'll need to decide based on your comfort level and the interest rate. A common approach is to split your extra money: some to savings, some to debt. The next section helps you do that.",
+              "type": "paragraph"
+            },
+            {
+              "text": "You don't need perfect math. Pick a split, try it for a month, and adjust. The best plan is one you'll actually follow.",
+              "type": "callout",
+              "title": "Keep It Simple",
+              "variant": "tip"
+            },
+            {
+              "text": "How to Compare Your Options Side by Side",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "To make a clear decision, write down the details of your debts and your savings goal. Use the table below to list each debt. Then do the same for your savings target. Seeing the numbers side by side can make the choice feel less abstract.",
+              "type": "paragraph"
+            },
+            {
+              "rows": [
+                ["Debt name", ""],
+                ["Balance", ""],
+                ["Interest rate", ""],
+                ["Minimum payment", ""],
+                ["Extra payment you could send", ""]
+              ],
+              "type": "table",
+              "columns": [
+                "Field",
+                "Debt name",
+                "Balance",
+                "Interest rate",
+                "Minimum payment",
+                "Extra payment you could send"
+              ]
+            },
+            {
+              "text": "After you fill this in, do the same for your savings goal. For example, if you want to save a specific amount in a year, you can calculate the monthly contribution. Here's an illustrative calculation to show how that works.",
+              "type": "paragraph"
+            },
+            {
+              "text": "Illustrative assumptions, not typical or recommended figures: goal = 2400; months = 12. Result: $2400 \u00f7 12 = $200.00 per month (rounded to cents). In this illustrative plan, $2400.00 divided across 12 contributions is $200.00 per month, rounded to cents. For this illustrative goal of $2400.00, each of the 12 contributions is $200.00 per month, rounded to cents. In this illustrative plan, the contribution is approximately $200 per month, rounded to the nearest dollar; the cents-level amount is $200.00. In this illustrative plan, each contribution represents approximately 8.33% of the goal before currency rounding.",
+              "type": "paragraph"
+            },
+            {
+              "text": "Now compare the two circled items side by side and note which one worries you more if it goes wrong. That emotional gut check matters. If missing your savings goal feels worse, lean toward savings. If carrying the debt feels worse, lean toward debt.",
+              "type": "paragraph"
+            },
+            {
+              "text": "The Split Approach: When You Can't Choose",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "Sometimes the best answer is both. You can split your extra money between savings and debt. This keeps you moving on both fronts and reduces the feeling of sacrifice. Here's a simple way to set it up.",
+              "type": "paragraph"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Write your monthly take-home pay at the top of a page.",
+                "Subtract your essential expenses (housing, utilities, food, transportation, insurance, minimum debt payments).",
+                "Decide a split percentage for savings and a split percentage for extra debt payment, and write both numbers down."
+              ],
+              "ordered": true
+            },
+            {
+              "text": "For example, you might send a portion to savings and the rest to debt. The exact split is up to you. Start with something that feels doable, even if it's small. You can always increase one side later.",
+              "type": "paragraph"
+            },
+            {
+              "text": "Set up automatic transfers for both savings and extra debt payments. Automation removes willpower from the equation.",
+              "type": "callout",
+              "title": "Automate It",
+              "variant": "info"
+            },
+            {
+              "text": "Building a Starter Buffer First",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "If you're building a starter buffer, aim for one month of essential expenses. This is your safety net. It doesn't need to be perfect\u2014just enough to cover the basics if something unexpected happens. Once you hit that milestone, you can shift more toward debt.",
+              "type": "paragraph"
+            },
+            {
+              "text": "To build your buffer, treat it like a bill. Set a monthly transfer and let it grow. If you need ideas for where to find the money, check out our guide on how to build a $1,000 emergency fund without feeling broke. It's full of practical tips that work even on a tight budget.",
+              "type": "paragraph"
+            },
+            {
+              "text": "Another helpful tool is a sinking fund. A sinking fund is money you set aside for known upcoming expenses, like car maintenance or holidays. It prevents those costs from becoming emergencies. Our article on how to start a sinking fund explains how to set one up simply.",
+              "type": "paragraph"
+            },
+            {
+              "text": "Paying Down Debt First",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "If you choose to focus on debt, start by listing all your debts with balances, interest rates, and minimum payments. Then decide which debt to attack first. Two common methods are the snowball (smallest balance first) and the avalanche (highest interest rate first). Both work\u2014pick the one that keeps you motivated.",
+              "type": "paragraph"
+            },
+            {
+              "text": "While paying down debt, keep your savings on life support. Even a small automatic transfer to savings each month can keep the habit alive. You don't want to be completely without a buffer, or you might end up using credit for an emergency.",
+              "type": "paragraph"
+            },
+            {
+              "text": "If you have irregular income, our guide on how to plan your bills when your paycheck changes every time can help you create a flexible plan that still moves you forward.",
+              "type": "paragraph"
+            },
+            {
+              "text": "How to Stay Motivated",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "Motivation is easier when you can see progress. Track your balances and your savings. Celebrate small wins. Tell a friend or join a community. The more you normalize talking about money, the less intimidating it feels.",
+              "type": "paragraph"
+            },
+            {
+              "text": "If you need a quick reset to cut spending, try our 7-day no-spend reset. It's a practical plan to pause impulse spending and redirect that money toward your goal.",
+              "type": "paragraph"
+            },
+            {
+              "text": "For more ways to free up cash, see our list of 10 spending swaps that help you spend less without feeling deprived. Small changes add up.",
+              "type": "paragraph"
+            },
+            {
+              "text": "A 30-Day Plan to Get Started",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "Here's a simple day-by-day plan to help you take action. You can start any day of the month.",
+              "type": "paragraph"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Day 1: Fill in both comparison tables from the section above.",
+                "Day 2: Apply the two-question decision rule and write down your chosen path.",
+                "Day 3: Set up one automatic transfer for savings and one extra debt payment for the month.",
+                "Day 7: Check that both transfers went through and note the new balances.",
+                "Day 14: Review whether the split felt workable or too tight.",
+                "Day 30: Recalculate your buffer in months of essentials and adjust the split if your buffer crossed a threshold."
+              ],
+              "ordered": true
+            },
+            {
+              "text": "This plan is flexible. If you miss a day, just pick up where you left off. The goal is progress, not perfection.",
+              "type": "paragraph"
+            },
+            {
+              "text": "When to Revisit Your Decision",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "Your situation will change. You might get a raise, pay off a debt, or face a new expense. Revisit your decision every few months or after any major life event. Use the same two-question rule to see if your focus should shift.",
+              "type": "paragraph"
+            },
+            {
+              "text": "Remember, there's no wrong answer as long as you're moving forward. Both savings and debt payoff improve your financial health. The best choice is the one that helps you feel more in control.",
+              "type": "paragraph"
+            },
+            {
+              "text": "Frequently Asked Questions",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "type": "faq",
+              "items": [
+                {
+                  "a": "It depends on your buffer and your debt. If you have less than one month of essential expenses saved, build a starter buffer first. If you have at least one month saved and only low-interest or no debt, you can focus on savings. If you have high-interest debt and a buffer, consider splitting your extra money.",
+                  "q": "Should I save or pay off debt first?"
+                },
+                {
+                  "a": "A common approach is to keep at least one month of essential expenses in savings as a buffer. Some people prefer more, some less. The key is to have enough to cover small emergencies so you don't rely on credit.",
+                  "q": "How much should I keep in savings while paying off debt?"
+                },
+                {
+                  "a": "With irregular income, focus on building a buffer first. Then, when you have extra, split it between savings and debt. Our article on how to plan your bills when your paycheck changes every time can help.",
+                  "q": "What if I have irregular income?"
+                },
+                {
+                  "a": "This guide focuses on savings and debt. Generally, if you have high-interest debt, paying it off offers a guaranteed return. If your debt is low-interest, investing may make sense. Consider speaking with a financial professional for personalized advice.",
+                  "q": "Should I invest while paying off debt?"
+                },
+                {
+                  "a": "Track your progress, celebrate small wins, and automate your transfers. Our article on the payday reset can help you start each pay period with a clear plan.",
+                  "q": "How do I stay motivated?"
+                }
+              ]
+            },
+            {
+              "text": "This article is for educational purposes only and does not constitute financial advice. Everyone's situation is different. Consider consulting a qualified professional for guidance tailored to your needs.",
+              "type": "callout",
+              "title": "Not Financial Advice",
+              "variant": "disclaimer"
+            }
+          ],
+          "contentPlan": {
+            "id": "8d212d07149c95afd42b52b5782870ac87f15d73531a3ba928d3b8b3ef8a9ae6",
+            "owner": {
+              "briefId": "cmuo7w8m2004zlg075i2rfip8",
+              "topicId": "cmuo7uy8f001et3019tbgeo02",
+              "articleId": "c7eb4db3-16c1-4a0c-9e89-fc60fdf04a28",
+              "projectId": "cmu62inov0000nx0zx5iru2ke",
+              "briefIdentity": "98e1201bc9ee038ca50c198a17581db20805f1bd184225667a7b9e4b3c9bc81c"
+            },
+            "claims": [
+              {
+                "claim": "Savings calculation: $2400 \u00f7 12 = $200.00 per month (rounded to cents).",
+                "title": "Checked calculation",
+                "claimType": "CALCULATED_FACT"
+              }
+            ],
+            "objects": [
+              {
+                "id": "75a38ec951bed13a9435a759be43c9d1d1e298a1ded1430116c08c15ca84510f",
+                "name": "Decision rules 2",
+                "block": {
+                  "rows": [
+                    [
+                      "your savings buffer is under one month of essential expenses",
+                      "building a starter buffer first"
+                    ],
+                    [
+                      "your savings buffer covers at least one month of essential expenses and you carry only low-interest or no debt",
+                      "building savings first"
+                    ]
+                  ],
+                  "type": "table",
+                  "caption": "The Two-Question Decision Rule",
+                  "columns": ["If", "Choose"]
+                },
+                "verification": "SOURCE_AUTHORED",
+                "sourceSections": [1]
+              },
+              {
+                "id": "a4cc460cb74e196190315419cd501937c634f4287565ff865bc814acec7ab001",
+                "name": "Tracking table 3",
+                "block": {
+                  "rows": [
+                    ["Debt name", ""],
+                    ["Balance", ""],
+                    ["Interest rate", ""],
+                    ["Minimum payment", ""],
+                    ["Extra payment you could send", ""]
+                  ],
+                  "type": "table",
+                  "columns": [
+                    "Field",
+                    "Debt name",
+                    "Balance",
+                    "Interest rate",
+                    "Minimum payment",
+                    "Extra payment you could send"
+                  ]
+                },
+                "verification": "SOURCE_AUTHORED",
+                "sourceSections": [2]
+              },
+              {
+                "id": "419db4b34d2afd3064459cafa66e1ee3eeed445d9f34d365d27fe99883014fe3",
+                "name": "Suggested steps 3",
+                "block": {
+                  "type": "list",
+                  "items": [
+                    "Compare the two circled items side by side and note which one worries you more if it goes wrong."
+                  ],
+                  "ordered": true
+                },
+                "verification": "SOURCE_AUTHORED",
+                "sourceSections": [2]
+              },
+              {
+                "id": "5b37138a7aaf76475a5123d9b325618c2a7aabe253a292abb0c6c2f810767009",
+                "name": "Suggested steps 4",
+                "block": {
+                  "type": "list",
+                  "items": [
+                    "Write your monthly take-home pay at the top of a page.",
+                    "Subtract your essential expenses (housing, utilities, food, transportation, insurance, minimum debt payments).",
+                    "Decide a split percentage for savings and a split percentage for extra debt payment, and write both numbers down."
+                  ],
+                  "ordered": true
+                },
+                "verification": "SOURCE_AUTHORED",
+                "sourceSections": [3]
+              },
+              {
+                "id": "63d427e917cb55de163ae1fb1b2476d0f2689527b90a9896e979164884063f06",
+                "name": "Day-by-day plan 8",
+                "block": {
+                  "type": "list",
+                  "items": [
+                    "Day 1: Fill in both comparison tables from the section above.",
+                    "Day 2: Apply the two-question decision rule and write down your chosen path.",
+                    "Day 3: Set up one automatic transfer for savings and one extra debt payment for the month.",
+                    "Day 7: Check that both transfers went through and note the new balances.",
+                    "Day 14: Review whether the split felt workable or too tight.",
+                    "Day 30: Recalculate your buffer in months of essentials and adjust the split if your buffer crossed a threshold."
+                  ],
+                  "ordered": true
+                },
+                "verification": "SOURCE_AUTHORED",
+                "sourceSections": [7]
+              },
+              {
+                "id": "78ac586d5f5161d02eac28bb4bf48f51c778a85958d3818c69f3405edfe53dd8",
+                "name": "Illustrative calculation 2",
+                "block": {
+                  "body": "Illustrative assumptions, not typical or recommended figures: goal = 2400; months = 12.",
+                  "type": "example",
+                  "check": {
+                    "kind": "savings-goal",
+                    "expect": {
+                      "monthlyDollars": 200
+                    },
+                    "inputs": {
+                      "months": 12,
+                      "goalDollars": 2400
+                    },
+                    "operation": {
+                      "name": "Illustrative savings goal",
+                      "cadence": "MONTHLY",
+                      "periods": 12,
+                      "amountDollars": 200
+                    }
+                  },
+                  "title": "Illustrative calculation",
+                  "result": "$2400 \u00f7 12 = $200.00 per month (rounded to cents)."
+                },
+                "verification": "MATH_VERIFIED",
+                "sourceSections": [4]
+              }
+            ],
+            "version": "content-plan@2",
+            "selection": {
+              "objectIds": [
+                "ce2f1f9ae0ee675dc7ba238d5d984fe28fc6b230838aba80ac7dea0394314cd7",
+                "6e67fdfd3080d52a73a186ca96dccc8ff158ae98aeb66c8468709ac13aa0ca03",
+                "fc11649218991f18f83f1598ea84ad1380bb9ed1c81b326a00ee7a8ce0b75caf",
+                "0f35118445fede3a1e7b45f3644a08a2b08c06a817016217f2fd2c29d387d5bf",
+                "86169b94d28c00429c4616fd27d2641399e1bb76ea74309e21425f9442f33193",
+                "0539e94895a85c78605133e8515c554cf88438afb5054ba3396d6b9d40e00d6f"
+              ],
+              "catalogVersion": 2
+            },
+            "topicTitle": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "wordTarget": 1900,
+            "briefSnapshot": {
+              "angle": "Build savings or pay down debt first? This guide gives readers a practical decision rule based on the size of their savings buffer and the type of debt they carry, then hands them a fill-in-the-blank comparison table and a monthly split worksheet so they can act on their own numbers instead of generic advice.",
+              "claims": [
+                {
+                  "claim": "Readers should build a savings buffer of at least one month of essential expenses before directing extra money to debt payoff, unless their debt is low-interest or they have a known near-term expense.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "A practical decision rule is to check buffer size first: under one month of essentials, build savings; at or above one month with high-interest debt, split extra money; at or above one month with only low-interest debt, build savings.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "Readers should list every debt with its interest rate and every savings goal with its deadline before choosing a path, because the comparison makes the trade-off concrete.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "A monthly split worksheet should recalculate the savings-versus-debt percentage each time the buffer crosses a full month of essentials or a debt balance reaches zero.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "Readers with variable or seasonal income should build a larger buffer before sending extra money to debt.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "Readers who share finances should agree on the buffer size that would make both partners feel secure before committing to a split.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "A 30-day follow-through plan with automatic transfers and a monthly buffer review helps the decision stick.",
+                  "claimType": "EDITORIAL_ADVICE"
+                },
+                {
+                  "claim": "Worked example assumptions: monthly take-home pay of $3,200, essential expenses of $2,400, and extra money of $800. Illustrative splits: $600 savings / $200 debt while buffer is under one month of essentials; $400 / $400 once buffer reaches one month; $200 / $600 once buffer reaches two months and high-interest debt remains.",
+                  "claimType": "EXAMPLE"
+                }
+              ],
+              "outline": [
+                {
+                  "points": [
+                    "Name the real trade-off: every extra dollar sent to debt is a dollar not available for a cash buffer, and every dollar parked in savings is a dollar not reducing interest.",
+                    "State the article's promise: a decision rule, a comparison table, and a split worksheet, not a one-size-fits-all answer.",
+                    "Define the two jobs your money is doing in this decision: insurance (savings) and interest reduction (debt payoff).",
+                    "Point readers to the companion guide on building a starter emergency fund at [How to Build a $1,000 Emergency Fund Without Feeling Broke](/article/how-to-build-a-1000-emergency-fund-without-feeling-broke)."
+                  ],
+                  "heading": "Why This Decision Feels Stuck (and How to Unstick It)",
+                  "blockTypes": ["heading", "paragraph", "list", "callout"]
+                },
+                {
+                  "points": [
+                    "If your savings buffer is under one month of essential expenses, choose building a starter buffer first.",
+                    "If your savings buffer covers at least one month of essential expenses and you carry high-interest debt, choose splitting extra money between debt payoff and savings.",
+                    "If your savings buffer covers at least one month of essential expenses and you carry only low-interest or no debt, choose building savings first.",
+                    "If you are unsure which debt counts as high-interest for your situation, choose listing each debt's interest rate before deciding.",
+                    "Write your own version of this rule on an index card and tape it where you pay bills."
+                  ],
+                  "heading": "The Two-Question Decision Rule",
+                  "blockTypes": ["heading", "list", "callout"]
+                },
+                {
+                  "points": [
+                    "Provide a table template with columns for Debt name, Balance, Interest rate, Minimum payment, and Extra payment you could send.",
+                    "Provide a second table template with columns for Savings goal name, Target amount, Current amount, and Monthly amount you can set aside.",
+                    "List every bill due in the next 30 days in one column and mark which ones would be covered by your current savings buffer.",
+                    "Circle the single debt with the highest interest rate and the single savings goal with the nearest deadline.",
+                    "Compare the two circled items side by side and note which one worries you more if it goes wrong."
+                  ],
+                  "heading": "How to Compare Your Own Numbers",
+                  "blockTypes": ["heading", "table", "list", "example"]
+                },
+                {
+                  "points": [
+                    "Write your monthly take-home pay at the top of a page.",
+                    "Subtract your essential expenses (housing, utilities, food, transportation, insurance, minimum debt payments).",
+                    "Label the remainder your 'extra money' for this exercise.",
+                    "Decide a split percentage for savings and a split percentage for extra debt payment, and write both numbers down.",
+                    "If your buffer is under one month of essentials, choose sending the larger share to savings until the buffer reaches one month.",
+                    "If your buffer is at or above one month of essentials, choose sending the larger share to the highest-interest debt.",
+                    "Recalculate the split each time your buffer crosses a full month of essentials or a debt balance reaches zero."
+                  ],
+                  "heading": "The Split Worksheet: How to Divide Extra Money Each Month",
+                  "blockTypes": ["heading", "list", "table", "calculator"]
+                },
+                {
+                  "points": [
+                    "Set up the example with labeled assumptions: monthly take-home pay of $3,200, essential expenses of $2,400, and extra money of $800.",
+                    "Show a first split: $600 to savings and $200 to extra debt payment while the buffer is under one month of essentials.",
+                    "Show a second split: $400 to savings and $400 to extra debt payment once the buffer reaches one month of essentials.",
+                    "Show a third split: $200 to savings and $600 to extra debt payment once the buffer reaches two months of essentials and high-interest debt remains.",
+                    "Remind readers that these are illustrative numbers and their own split should come from their worksheet."
+                  ],
+                  "heading": "Worked Example: One Reader's Split at Three Buffer Levels",
+                  "blockTypes": ["heading", "example", "table", "callout"]
+                },
+                {
+                  "points": [
+                    "If a known expense is coming in the next 12 months, choose pausing extra debt payments and funding a sinking fund for it.",
+                    "If your income is variable or seasonal, choose building a larger buffer before sending extra money to debt.",
+                    "If you share finances with a partner, choose agreeing on the buffer size that would make both of you feel secure.",
+                    "If you have no buffer and a small emergency would go on a credit card, choose building the starter buffer first.",
+                    "Link readers to the sinking fund system at [How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming](/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming)."
+                  ],
+                  "heading": "When to Pause Debt Payoff and Build Savings",
+                  "blockTypes": ["heading", "list", "callout"]
+                },
+                {
+                  "points": [
+                    "If your buffer already covers one to two months of essentials, choose directing extra money to the highest-interest debt.",
+                    "If you have a high-interest debt balance that keeps growing despite minimum payments, choose focusing on that balance before adding to savings beyond your buffer.",
+                    "If you have already saved for near-term known expenses, choose sending the next extra dollar to debt.",
+                    "If you feel tempted to spend a growing savings balance, choose keeping only your buffer in savings and sending the rest to debt."
+                  ],
+                  "heading": "When to Pause Savings and Focus on Debt",
+                  "blockTypes": ["heading", "list", "callout"]
+                },
+                {
+                  "points": [
+                    "Day 1: Fill in both comparison tables from the section above.",
+                    "Day 2: Apply the two-question decision rule and write down your chosen path.",
+                    "Day 3: Set up one automatic transfer for savings and one extra debt payment for the month.",
+                    "Day 7: Check that both transfers went through and note the new balances.",
+                    "Day 14: Review whether the split felt workable or too tight.",
+                    "Day 30: Recalculate your buffer in months of essentials and adjust the split if your buffer crossed a threshold.",
+                    "Repeat the 30-day review each month until the decision feels automatic."
+                  ],
+                  "heading": "Making the Decision Stick: A 30-Day Follow-Through Plan",
+                  "blockTypes": ["heading", "list", "table"]
+                },
+                {
+                  "points": [
+                    "Answer: 'Should I save while paying off debt?' with the split-worksheet approach rather than a single rule.",
+                    "Answer: 'How big should my buffer be before I focus on debt?' with the one-month-of-essentials threshold from the decision rule.",
+                    "Answer: 'What if my debt has a low interest rate?' with the option to build savings first.",
+                    "Answer: 'What if I can only do one right now?' with the guidance to pick the option that prevents a new debt spiral.",
+                    "Answer: 'How often should I revisit this decision?' with a monthly review tied to the 30-day plan."
+                  ],
+                  "heading": "Common Questions About Saving vs. Debt Payoff",
+                  "blockTypes": ["heading", "faq", "paragraph"]
+                }
+              ],
+              "keywords": [
+                "save or pay off debt",
+                "savings vs debt payoff",
+                "pay debt or save money",
+                "emergency savings or debt",
+                "debt payoff priorities",
+                "saving while paying debt",
+                "money priorities",
+                "build savings first"
+              ],
+              "wordTarget": 1900,
+              "calculationRequests": [
+                {
+                  "kind": "emergency-fund",
+                  "inputs": {
+                    "months": 1,
+                    "monthlyEssentials": 2400,
+                    "monthlyContribution": 600
+                  },
+                  "cadence": "MONTHLY",
+                  "purpose": "ILLUSTRATIVE_ASSUMPTION",
+                  "sourceSection": 4
+                },
+                {
+                  "kind": "savings-goal",
+                  "inputs": {
+                    "months": 12,
+                    "goalDollars": 2400
+                  },
+                  "cadence": "MONTHLY",
+                  "purpose": "ILLUSTRATIVE_ASSUMPTION",
+                  "sourceSection": 4
+                }
+              ]
+            },
+            "internalLinks": [
+              {
+                "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+                "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+                "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+              },
+              {
+                "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+                "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+                "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+              },
+              {
+                "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+                "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+                "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+              },
+              {
+                "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+                "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+                "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+              },
+              {
+                "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+                "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+                "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+              },
+              {
+                "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+                "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+                "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+              },
+              {
+                "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+                "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+                "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+              },
+              {
+                "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+                "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+                "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+              },
+              {
+                "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+                "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+                "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+              },
+              {
+                "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+                "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+                "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived"
+              }
+            ],
+            "excludedSources": [
+              {
+                "path": "outline.0.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.0.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.0.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.0.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.2.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.2.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.2.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.2.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.3.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.3.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.3.points.5",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.3.points.6",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.4.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.4.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.4.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.4.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.4.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.5.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.5.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.5.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.5.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.5.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.6.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.6.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.6.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.6.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.8.points.0",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.8.points.1",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.8.points.2",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.8.points.3",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "outline.8.points.4",
+                "reason": "Not a certified instruction or structured calculation request"
+              },
+              {
+                "path": "calculationRequests.0",
+                "reason": "Calculation inputs could not be resolved to canonical formula keys"
+              },
+              {
+                "path": "claims.0",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.1",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.2",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.3",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.4",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.5",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.6",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              },
+              {
+                "path": "claims.7",
+                "reason": "Brief claim labels are not evidence; not admitted to the plan"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "articleTitle": "Build Savings or Pay Down Debt First? A Practical Decision Guide"
+}

@@ -1,0 +1,51 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# builds
+dist/
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+secrets/
+.operator-credentials.json
+.deployment-revision
+.deploy/
+*.key
+*.sqlite*
+*.dump
+*.pid
+*.sock
+test-results/
+playwright-report/
+audit-artifacts/
+
+# database artifacts
+*.db
+.localpg/
+backups/
+*.sql.gz
+
+# generated clients
+packages/database/src/generated/
+
+# media / rendered assets (runtime output)
+storage/
+apps/web/public/media/
+
+# testing
+coverage/
+
+# misc
+.DS_Store
+*.log
+npm-debug.log*
+.turbo/
+.vercel

@@ -1,0 +1,24 @@
+{
+  "version": "human-usefulness@1",
+  "reviewWidthPx": 236,
+  "zoomAllowed": false,
+  "criticalCriteria": [
+    "Purpose understood immediately, including essential subject and unit",
+    "Complete source-bound central reader value visible",
+    "Reference definitions shown, not hidden in metadata",
+    "Tracker has useful blank recording cells, not repeated instructions with Done boxes",
+    "Schedule and challenge contain distinct useful actions, not generic repeated reviews",
+    "Worksheet fields clearly labeled with useful entry space",
+    "Essential text readable at 236px without zoom",
+    "Coherent hierarchy, sibling typography and balanced spacing",
+    "No invented claims, threshold changes, truncated conditions or outcome confusion"
+  ],
+  "dispositions": ["ACCEPT", "REJECT"],
+  "conditionalIsAccept": false,
+  "reviewScope": "Visual inspection by the engineering assistant against human-usefulness criteria; no production human approval is implied",
+  "targetPlanFulfillment": 0.9,
+  "targetArticleAmongValidPlans": 0.9,
+  "targetHumanCreativeAmongAuthoredUtilityArticles": 0.8,
+  "peripheralSuccessTarget": 0,
+  "policy": "Run untouched holdout once at frozen implementation. Preserve every failure. No title-specific tuning or holdout patches."
+}

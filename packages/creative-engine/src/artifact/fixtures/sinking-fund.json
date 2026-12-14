@@ -1,0 +1,290 @@
+{
+  "id": "cmueb0cht000bov07l1kflyb7",
+  "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+  "content": {
+    "blocks": [
+      {
+        "text": "Why 'Surprise' Expenses Aren't Actually Surprises",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Here's the thing about most budget-busters: you can usually see them coming. Car maintenance, annual subscriptions, holiday gifts, back-to-school shopping, vet visits, insurance premiums\u2014they aren't random. They're predictable costs that just don't show up on your monthly calendar. When they hit, they feel like emergencies, but they're really just expenses you haven't planned a home for yet.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A sinking fund turns a known future cost into a small, regular set-aside. Instead of a $600 car repair wrecking one month, you set aside $50 a month and barely notice it.",
+        "type": "callout",
+        "variant": "tip"
+      },
+      {
+        "text": "This isn't about restriction or saying no to things you enjoy. It's about smoothing out your cash flow so your budget feels calmer. When the expense arrives, the money is already sitting there waiting.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Sinking Fund vs Emergency Fund: What's the Difference?",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "An emergency fund covers true unknowns: a job loss, a medical emergency, an urgent home repair you couldn't see coming. A sinking fund covers known, planned expenses\u2014things with a rough date or frequency, even if the exact amount varies. You need both, but they should live in separate buckets. If you don't separate them, it's easy to accidentally spend your emergency savings on a planned cost, then have nothing left when a real emergency hits.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          [
+            "Examples",
+            "Holidays, car maintenance, annual premiums",
+            "Job loss, medical emergency, urgent repair"
+          ],
+          ["Timing", "Roughly predictable date or frequency", "No warning"],
+          ["Amount", "Based on the specific expense", "A larger general cushion"],
+          ["When spent", "On schedule, then replenished", "Only for genuine emergencies"]
+        ],
+        "type": "table",
+        "columns": ["Purpose", "Known, planned expenses", "True unknowns"]
+      },
+      {
+        "text": "Quick rule of thumb: if you can name the expense today, it belongs in a sinking fund. If you can't imagine it, that's what your emergency fund is for.",
+        "type": "callout",
+        "variant": "info"
+      },
+      {
+        "text": "Step 1: Brainstorm Your Sinking Fund Categories",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Start by listing every irregular expense you can think of over the next 12 months. Don't filter yet\u2014just get it on paper.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Annual bills and subscriptions: insurance premiums, memberships, renewals",
+          "Vehicle: maintenance, tires, registration, repairs",
+          "Home: furnace servicing, appliance replacement, small repairs",
+          "Pets: vet visits, grooming, medication",
+          "Holidays and gifts: birthdays, Christmas, weddings",
+          "Travel: trips you know you'll take",
+          "Health: dental work, glasses, prescriptions",
+          "Tech: phone replacement, laptop upgrades",
+          "Personal: haircuts, hobbies, courses"
+        ],
+        "ordered": false
+      },
+      {
+        "text": "Once you have your list, group the items into categories. Then resist the urge to fund everything at once. Start with the 3 to 5 categories that would hurt most if they all hit in the same month.",
+        "type": "paragraph"
+      },
+      {
+        "body": "Maya picks her three biggest pain points from the past year: car repairs, holiday gifts, and her annual insurance premium. Those become her first three sinking funds. Everything else goes on a 'later' list.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": {
+            "monthlyDollars": 50
+          },
+          "inputs": {
+            "months": 12,
+            "goalDollars": 600
+          }
+        },
+        "title": "Example: A starter category list",
+        "result": "Three funds, not twelve."
+      },
+      {
+        "text": "Step 2: Estimate the Cost and Timing",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "For each expense, write down two things: an estimated total cost and when it's due (or how often it occurs). If you don't know the exact amount, use a reasonable range and round up slightly\u2014better to have a little extra than come up short. For recurring expenses, note the frequency: monthly, quarterly, or annually.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Look at last year's spending if you have records\u2014it's the best starting point.",
+          "When in doubt, round up. You can adjust down later.",
+          "Note the due date or season, not just the amount.",
+          "Perfection isn't the goal. Your estimates will get more accurate as you go."
+        ],
+        "ordered": false
+      },
+      {
+        "body": "Jordan's car insurance renews every year in March. Last year it cost around $1,150, so he estimates $1,200 to build in a buffer.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": {
+            "monthlyDollars": 100
+          },
+          "inputs": {
+            "months": 12,
+            "goalDollars": 1200
+          }
+        },
+        "title": "Example: Estimating one expense",
+        "result": "$1,200 due each March."
+      },
+      {
+        "text": "Step 3: Calculate How Much to Put in Each Sinking Fund",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The math is simple: divide the total estimated cost by the number of months until it's due. For ongoing expenses, divide the annual cost by 12. If the monthly amount feels too high for your budget right now, extend the timeline or start with a smaller goal\u2014any amount is better than nothing.",
+        "type": "paragraph"
+      },
+      {
+        "type": "calculator",
+        "calculatorId": "savings-goal"
+      },
+      {
+        "body": "Sam budgets $400 for holiday gifts and starts saving in June, giving six months until December.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": {
+            "monthlyDollars": 66.67
+          },
+          "inputs": {
+            "months": 6,
+            "goalDollars": 400
+          }
+        },
+        "title": "Example: Holiday gifts fund",
+        "result": "Set aside $67 per month to reach $400 (rounded up slightly to be safe)."
+      },
+      {
+        "text": "Step 4: Choose Where to Keep Your Sinking Funds",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "You have a few options, and none of them need to be fancy. The goal is simple: you can see each fund's balance, and you can access the money when the expense comes due.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Separate savings accounts\u2014one per category",
+          "Sub-savings accounts, if your bank offers them",
+          "A simple tracking sheet tied to one savings account",
+          "A spreadsheet or even a notebook\u2014no complex apps required"
+        ],
+        "ordered": false
+      },
+      {
+        "text": "Keep sinking funds out of your everyday spending account. Money that's easy to swipe tends to disappear before the expense arrives.",
+        "type": "callout",
+        "variant": "warning"
+      },
+      {
+        "text": "What matters most is visibility. When you can see that your car fund has $300 in it, the next oil change stops feeling like a crisis.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 5: Automate and Adjust",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The best sinking fund is one you don't have to think about. Set up automatic transfers on payday if you can, so the money moves before you have a chance to spend it. Then let the system run.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Automate transfers on payday, even small ones.",
+          "Review your funds every few months\u2014expenses and priorities change.",
+          "When you spend from a fund, start replenishing it for the next cycle.",
+          "Celebrate the wins: a planned expense that doesn't derail your month is a big deal."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "After you pay for a planned expense from a sinking fund\u2014without touching a credit card or your emergency fund\u2014take a moment to notice it. That's the system working.",
+        "type": "callout",
+        "variant": "tip"
+      },
+      {
+        "text": "Sinking Fund Examples for Beginners",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "body": "These examples show how a yearly cost becomes a manageable monthly amount. Your own numbers will vary\u2014use them as a starting point, not a rule.",
+        "type": "example",
+        "check": {
+          "kind": "percent",
+          "expect": {
+            "percent": 8.33
+          },
+          "inputs": {
+            "total": 600,
+            "value": 50
+          }
+        },
+        "title": "Four common sinking funds, calculated",
+        "result": "Car maintenance $600/year \u2192 $50/month; insurance $1,200/year \u2192 $100/month; pet vet fund $500/year \u2192 $42/month; holiday gifts $400/year \u2192 $34/month."
+      },
+      {
+        "rows": [
+          ["Holiday gifts", "$400", "$33 (or $67 if starting in June)"],
+          ["Annual insurance premium", "$1,200", "$100"],
+          ["Pet vet fund", "$500", "$42"]
+        ],
+        "type": "table",
+        "columns": ["Car maintenance", "$600", "$50"]
+      },
+      {
+        "text": "Common Mistakes to Avoid",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "list",
+        "items": [
+          "Creating too many funds at once and getting overwhelmed. Start with 3 to 5.",
+          "Forgetting to actually use the fund when the expense hits\u2014then panicking anyway.",
+          "Using sinking funds as an excuse to skip an emergency fund. You need both.",
+          "Not adjusting when life changes. Review your amounts every few months."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "A sinking fund only works if you let it. When the car repair happens, pay from the fund\u2014and let yourself feel relieved instead of stressed.",
+        "type": "callout",
+        "variant": "info"
+      },
+      {
+        "text": "Frequently Asked Questions",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "Start with 3 to 5 categories covering your biggest predictable costs. You can always add more once the first few feel automatic.",
+            "q": "How many sinking funds should I have?"
+          },
+          {
+            "a": "Prioritize the expenses that would hurt most if they hit this month, and start small. Even $10 or $20 per fund per month builds momentum and covers part of the cost.",
+            "q": "What if I can't afford to fund everything right now?"
+          },
+          {
+            "a": "Many people do, because the money sits for months before it's spent. Choose an account you can access easily when the expense comes due.",
+            "q": "Should I keep sinking funds in a high-yield savings account?"
+          },
+          {
+            "a": "A sinking fund covers an expense you expect to spend, like car maintenance or holiday gifts. A savings goal is usually something you're building toward, like a vacation fund or a down payment. The mechanics are similar\u2014the difference is the expectation of spending.",
+            "q": "What's the difference between a sinking fund and a savings goal?"
+          }
+        ]
+      }
+    ]
+  }
+}

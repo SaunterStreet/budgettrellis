@@ -1,0 +1,9 @@
+node_modules
+dist
+.next
+generated
+coverage
+storage
+backups
+pnpm-lock.yaml
+*.md

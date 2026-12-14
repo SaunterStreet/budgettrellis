@@ -1,0 +1,896 @@
+// BudgetTrellis — Publisher Factory domain schema.
+// Money is stored as integer cents unless the field name says otherwise.
+// Timestamps are UTC (Prisma default). Publishing schedules are computed
+// in the project's display timezone at planning time.
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------------------------------------------------------------------------
+// Platform / projects
+// ---------------------------------------------------------------------------
+
+model Project {
+  id        String   @id @default(cuid())
+  key       String   @unique // e.g. "budgettrellis"
+  name      String
+  domain    String
+  tagline   String
+  locale    String   @default("en-US")
+  timezone  String   @default("America/New_York")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  settings        SiteSetting?
+  categories      Category[]
+  topics          Topic[]
+  articles        Article[]
+  mediaAssets     MediaAsset[]
+  creatives       Creative[]
+  concepts        CreativeConcept[]
+  templates       CreativeTemplate[]
+  boards          Board[]
+  pins            Pin[]
+  experiments     Experiment[]
+  analyticsDaily  AnalyticsDaily[]
+  revenueDaily    RevenueDaily[]
+  attributionEvents AttributionEvent[]
+  generationCosts GenerationCost[]
+  analyticsImports AnalyticsImport[]
+}
+
+model SiteSetting {
+  id        String   @id @default(cuid())
+  projectId String   @unique
+  project   Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  /// Arbitrary per-site JSON config (ad slots, GA id overrides, planner overrides).
+  config    Json     @default("{}")
+  updatedAt DateTime @updatedAt
+}
+
+// ---------------------------------------------------------------------------
+// Identity & access
+// ---------------------------------------------------------------------------
+
+enum UserRole {
+  ADMIN
+  EDITOR
+  VIEWER
+}
+
+model User {
+  id             String    @id @default(cuid())
+  email          String    @unique
+  name           String
+  role           UserRole  @default(EDITOR)
+  passwordHash   String
+  failedAttempts Int       @default(0)
+  lockedUntil    DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  sessions Session[]
+  audits   AuditLog[]
+  author   Author?
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+}
+
+/// A real, accountable person or team behind content. No fabricated personas.
+model Author {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  name      String
+  bio       String
+  /// Public credential line, e.g. "BudgetTrellis editorial team".
+  byline    String
+  user      User?    @relation(fields: [userId], references: [id])
+  userId    String?  @unique
+  articles  Article[]
+  createdAt DateTime @default(now())
+}
+
+// ---------------------------------------------------------------------------
+// Taxonomy & topics
+// ---------------------------------------------------------------------------
+
+model Category {
+  id          String   @id @default(cuid())
+  projectId   String
+  project     Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  name        String
+  slug        String
+  description String   @default("")
+  topics      Topic[]
+  articles    Article[]
+  createdAt   DateTime @default(now())
+
+  @@unique([projectId, slug])
+}
+
+enum TopicStatus {
+  IDEA
+  PRIORITIZED
+  IN_PROGRESS
+  DONE
+  REJECTED
+}
+
+model Topic {
+  id                String      @id @default(cuid())
+  projectId         String
+  project           Project     @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  title             String
+  categoryId        String?
+  category          Category?   @relation(fields: [categoryId], references: [id])
+  primaryKeyword    String      @default("")
+  secondaryKeywords String[]    @default([])
+  searchIntent      String      @default("")
+  pinterestIntent   String      @default("")
+  priority          Int         @default(3) // 1 (highest) .. 5
+  status            TopicStatus @default(IDEA)
+  notes             String      @default("")
+  brief             ContentBrief?
+  article           Article?
+  keywords          Keyword[]
+  createdAt         DateTime    @default(now())
+  updatedAt         DateTime    @updatedAt
+
+  @@unique([projectId, title])
+  @@index([projectId, status, priority])
+}
+
+model Keyword {
+  id      String @id @default(cuid())
+  topicId String
+  topic   Topic  @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  phrase  String
+  intent  String @default("")
+}
+
+model ContentBrief {
+  id           String   @id @default(cuid())
+  topicId      String   @unique
+  topic        Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  angle        String
+  outline      Json     // structured outline blocks
+  keywords     String[] @default([])
+  wordTarget   Int      @default(1200)
+  status       String   @default("DRAFT")
+  promptVersion String  @default("")
+  generationMeta Json?  // provider/model/prompt version/usage
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+// ---------------------------------------------------------------------------
+// Articles & content lifecycle
+// ---------------------------------------------------------------------------
+
+enum ArticleStatus {
+  IDEA
+  BRIEF
+  GENERATING
+  DRAFT
+  QA
+  READY
+  PUBLISHED
+  ARCHIVED
+}
+
+model Article {
+  id             String        @id @default(cuid())
+  projectId      String
+  project        Project       @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  topicId        String?       @unique
+  topic          Topic?        @relation(fields: [topicId], references: [id])
+  categoryId     String?
+  category       Category?     @relation(fields: [categoryId], references: [id])
+  authorId       String?
+  author         Author?       @relation(fields: [authorId], references: [id])
+  title          String
+  slug           String
+  status         ArticleStatus @default(IDEA)
+  excerpt        String        @default("")
+  /// Structured content blocks (never raw HTML from providers).
+  content Json?
+  /// Latest automated QA report (checks, score, timestamp).
+  qaReport       Json?
+  qaScore        Int?
+  /// Revision version the stored qaReport was computed against.
+  /// null = QA stale/not run. Approval requires this to equal the latest
+  /// revision version at decision time (enforced server-side).
+  qaRevisionVersion Int?
+  /// Last AI QA-repair result (diff summary, provider, tokens, cost) for
+  /// operator review. Persisted so the result survives page reloads.
+  lastQaRepair   Json?
+  /// Provider/model/prompt version/usage/cost for the generation that produced this article.
+  generationMeta Json?
+  seoTitle       String        @default("")
+  seoDescription String        @default("")
+  canonicalUrl   String?
+  featuredImage  String?
+  readingMinutes Int           @default(1)
+  publishedAt    DateTime?
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+
+  revisions ArticleRevision[]
+
+  @@index([slug])
+  sources   ArticleSource[]
+  creatives Creative[]
+  concepts CreativeConcept[]
+  pins      Pin[]
+  analytics ArticleAnalyticsDaily[]
+  attributionEvents AttributionEvent[]
+  costs     GenerationCost[]
+
+  @@unique([projectId, slug])
+  @@index([projectId, status, publishedAt])
+}
+
+model ArticleRevision {
+  id        String   @id @default(cuid())
+  articleId String
+  article   Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  version   Int
+  content   Json
+  note      String   @default("")
+  /// What produced this revision: initial generation, AI QA repair, or human edit.
+  source    RevisionSource @default(GENERATION)
+  /// Provenance: provider/model/promptVersion/issue/tokens/cost/actor.
+  meta      Json?
+  createdAt DateTime @default(now())
+
+  @@unique([articleId, version])
+}
+
+enum RevisionSource {
+  GENERATION
+  AI_QA_REPAIR
+  HUMAN_EDIT
+}
+
+enum ClaimType {
+  CALCULATED_FACT
+  SOURCE_REQUIRED_FACT
+  EDITORIAL_ADVICE
+  EXAMPLE
+}
+
+enum ClaimStatus {
+  UNVERIFIED
+  VERIFIED
+  REJECTED
+}
+
+model ArticleSource {
+  id         String      @id @default(cuid())
+  articleId  String
+  article    Article     @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  claimType  ClaimType
+  claim      String
+  url        String?
+  title      String?
+  status     ClaimStatus @default(UNVERIFIED)
+  verifiedAt DateTime?
+  createdAt  DateTime    @default(now())
+
+  @@index([articleId, claimType, status])
+}
+
+// ---------------------------------------------------------------------------
+// Media, creatives, pins
+// ---------------------------------------------------------------------------
+
+enum MediaKind {
+  IMAGE
+  VIDEO
+}
+
+model MediaAsset {
+  id          String    @id @default(cuid())
+  projectId   String
+  project     Project   @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  kind        MediaKind @default(IMAGE)
+  provider    String    @default("local")
+  model       String    @default("")
+  prompt      String    @default("")
+  storageKey  String
+  url         String    @default("")
+  width       Int?
+  height      Int?
+  bytes       Int       @default(0)
+  mimeType    String    @default("image/png")
+  altText     String    @default("")
+  /// Generation/cache metadata (runway task id, fingerprint, strategy).
+  generationMeta Json?
+  costUsd     Float?
+  createdAt   DateTime  @default(now())
+  creatives   Creative[]
+
+  @@index([projectId, createdAt])
+  @@index([storageKey])
+}
+
+enum CreativeFamily {
+  LISTICLE
+  CALCULATOR
+  CHECKLIST
+  SAVINGS_CHALLENGE
+  CURIOSITY
+  PROBLEM_SOLUTION
+  MISTAKES
+  COMPARISON
+  STEP_BY_STEP
+  NUMBER_HOOK
+  MINIMAL_TYPOGRAPHY
+  INFOGRAPHIC
+  TABLE
+  EDITORIAL
+  ILLUSTRATION
+}
+
+model CreativeTemplate {
+  id        String        @id @default(cuid())
+  projectId String
+  project   Project       @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  family    CreativeFamily
+  /// Stable template key, e.g. "listicle.bold-count".
+  key       String
+  name      String
+  layout    String        @default("default")
+  version   Int           @default(1)
+  /// Template configuration JSON (palette, type scale, structure knobs).
+  config    Json          @default("{}")
+  active    Boolean       @default(true)
+  createdAt DateTime      @default(now())
+
+  @@unique([projectId, key])
+  @@index([projectId, family])
+}
+
+enum CreativeStatus {
+  CONCEPT
+  APPROVED
+  RENDERED
+  RENDER_BLOCKED
+  MATH_BLOCKED
+  /// Legacy reject (V2): kept for history rows; treated as REJECTED.
+  ARCHIVED
+  /// Operator rejected this artifact — persisted forever as learning data.
+  REJECTED
+  /// QA-clean option passed over for preference; never negative learning.
+  NOT_SELECTED
+  /// Replaced by a rework successor (lineage in generationMeta).
+  SUPERSEDED
+}
+
+model Creative {
+  id             String         @id @default(cuid())
+  projectId      String
+  project        Project        @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  articleId      String?
+  article        Article?       @relation(fields: [articleId], references: [id])
+  templateKey    String
+  family         CreativeFamily
+  hookType       String         @default("")
+  layout         String         @default("default")
+  headline       String
+  subtitle       String         @default("")
+  cta            String         @default("")
+  /// Family-specific data (list items, numbers, table rows...).
+  data           Json           @default("{}")
+  contentHash    String
+  status         CreativeStatus @default(CONCEPT)
+  mediaAssetId   String?
+  mediaAsset     MediaAsset?    @relation(fields: [mediaAssetId], references: [id])
+  /// Growth Engine attribution: which marketing concept produced this creative.
+  conceptId      String?
+  concept        CreativeConcept? @relation(fields: [conceptId], references: [id])
+  width          Int            @default(1000)
+  height         Int           @default(1500)
+  /// Short stable PUBLIC identifier for attribution (UTM utm_content and
+  /// analytics joins). Never the sequential DB id.
+  publicId       String?        @unique
+  generationMeta Json?
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+
+  pins Pin[]
+
+  // Live-occupancy uniqueness for (projectId, contentHash) is enforced by a
+  // PARTIAL unique index (see migration 20260930010000_creative_live_content_hash):
+  // historical rows (REJECTED/ARCHIVED/SUPERSEDED) keep their immutable
+  // contentHash for audit and may share it with one live row per project.
+  @@index([projectId, contentHash])
+  @@index([projectId, family, createdAt])
+}
+
+model Board {
+  id          String   @id @default(cuid())
+  projectId   String
+  project     Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  name        String
+  slug        String
+  description String   @default("")
+  url         String?
+  externalId  String?
+  /// Publishing Station board registry: enabled boards, category mapping, notes.
+  enabled     Boolean  @default(true)
+  categorySlug String?
+  notes       String   @default("")
+  /// Keyword clusters for deterministic board recommendation (Phase 12).
+  keywords    Json     @default("[]")
+  createdAt   DateTime @default(now())
+
+  pins Pin[]
+
+  @@unique([projectId, slug])
+}
+
+enum PinStatus {
+  DRAFT
+  READY
+  SCHEDULED
+  SUBMITTING
+  UNCERTAIN
+  RECONCILING
+  PUBLISHED
+  FAILED
+  SKIPPED
+  NEEDS_ATTENTION
+}
+
+model Pin {
+  id             String     @id @default(cuid())
+  projectId      String
+  project        Project    @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  creativeId     String
+  creative       Creative   @relation(fields: [creativeId], references: [id], onDelete: Cascade)
+  articleId      String?
+  article        Article?   @relation(fields: [articleId], references: [id])
+  boardId        String?
+  board          Board?     @relation(fields: [boardId], references: [id])
+  destinationUrl String
+  title          String
+  description    String     @default("")
+  altText        String     @default("")
+  status         PinStatus  @default(DRAFT)
+  scheduledFor   DateTime?
+  publishedAt    DateTime?
+  failedReason   String?
+  externalId     String?
+  /// Publishing Station: operator overrides preserved for audit.
+  overrideTitle       String?
+  overrideDescription String?
+  pinUrl              String?
+  imageFilename       String?
+  sequence            Int?
+  markedScheduledAt   DateTime?
+  /// Official API publication: when the current submission attempt started.
+  submittedAt         DateTime?
+  /// Total official-API submission attempts (reconciled resubmits included).
+  publishAttempts     Int      @default(0)
+  /// V4.3 analytics identity: immutable concept fingerprint snapshot taken
+  /// at Pin creation (territory/angle/composition/typography/palette...) so
+  /// CTR/saves/outcomes can later be analyzed by creative dimensions. Legacy
+  /// pins have null.
+  conceptSnapshot     Json?
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+
+  analytics PinAnalyticsDaily[]
+  experimentVariants ExperimentVariant[]
+
+  @@index([projectId, status, scheduledFor])
+  @@index([articleId])
+  @@index([creativeId])
+}
+
+// ---------------------------------------------------------------------------
+// Experiments
+// ---------------------------------------------------------------------------
+
+enum ExperimentStatus {
+  RUNNING
+  COMPLETED
+  ARCHIVED
+}
+
+model Experiment {
+  id          String           @id @default(cuid())
+  projectId   String
+  project     Project          @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  name        String
+  hypothesis  String
+  dimension   String           @default("creative_family") // family|hook|template|board|cta...
+  metric      String           @default("save_rate")
+  status      ExperimentStatus @default(RUNNING)
+  startedAt   DateTime         @default(now())
+  endedAt     DateTime?
+  variants    ExperimentVariant[]
+  createdAt   DateTime         @default(now())
+
+  @@unique([projectId, name])
+}
+
+model ExperimentVariant {
+  id           String     @id @default(cuid())
+  experimentId String
+  experiment   Experiment @relation(fields: [experimentId], references: [id], onDelete: Cascade)
+  label        String
+  family       CreativeFamily?
+  hookType     String?
+  templateKey  String?
+  config       Json       @default("{}")
+  pins         Pin[]
+}
+
+// ---------------------------------------------------------------------------
+// Analytics & revenue
+// ---------------------------------------------------------------------------
+
+enum AnalyticsSource {
+  PINTEREST
+  GA4
+  MANUAL
+  OTHER
+}
+
+model AnalyticsDaily {
+  isDemo Boolean @default(false)
+  id        String          @id @default(cuid())
+  projectId String
+  project   Project         @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  date      DateTime        @db.Date
+  source    AnalyticsSource
+  sessions  Int             @default(0)
+  users     Int             @default(0)
+  pageviews Int             @default(0)
+  createdAt DateTime        @default(now())
+  updatedAt DateTime        @updatedAt
+
+  @@unique([projectId, date, source])
+}
+
+model PinAnalyticsDaily {
+  isDemo Boolean @default(false)
+  id            String   @id @default(cuid())
+  pinId         String
+  pin           Pin      @relation(fields: [pinId], references: [id], onDelete: Cascade)
+  date          DateTime @db.Date
+  impressions   Int      @default(0)
+  saves         Int      @default(0)
+  pinClicks     Int      @default(0)
+  outboundClicks Int     @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@unique([pinId, date])
+  @@index([date])
+}
+
+model ArticleAnalyticsDaily {
+  isDemo Boolean @default(false)
+  id        String   @id @default(cuid())
+  articleId String
+  article   Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  date      DateTime @db.Date
+  pageviews Int      @default(0)
+  sessions  Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([articleId, date])
+}
+
+model RevenueDaily {
+  id         String   @id @default(cuid())
+  projectId  String
+  project    Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  date       DateTime @db.Date
+  provider   String   @default("manual")
+  /// Site/property label for multi-property providers ("main" default).
+  site       String   @default("main")
+  revenueCents Int     @default(0)
+  impressions Int      @default(0)
+  clicks     Int      @default(0)
+  sessions   Int      @default(0)
+  pageviews  Int      @default(0)
+  currency   String   @default("USD")
+  /// manual | csv | api — how the row arrived (audit).
+  source     String   @default("manual")
+  /// Demo/sample rows must never be shown as production revenue.
+  isDemo     Boolean  @default(false)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@unique([projectId, provider, site, date])
+  @@index([projectId, date])
+}
+
+/// First-party visit attribution (business loop Part 3): anonymous,
+/// privacy-conscious landing/engagement events for Pinterest-attributed
+/// sessions. No PII, no fingerprinting, no cross-site tracking. One row per
+/// (anonId, event, path, day) — idempotent ingestion by unique constraint.
+model AttributionEvent {
+  id               String   @id @default(cuid())
+  projectId        String
+  project          Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  /// Anonymous first-party cookie id (random uuid — no identity data).
+  anonId           String
+  event            AttributionEventKind
+  /// Creative PUBLIC id from utm_content (join key — never the DB id).
+  creativePublicId String?
+  articleId        String?
+  article          Article? @relation(fields: [articleId], references: [id])
+  boardSlug        String?
+  campaign         String?
+  medium           String?
+  source           String
+  landingPath      String
+  referrerDomain   String?
+  /// Engaged-seconds bucket (10/30/60 cap) for ENGAGED events.
+  secondsBucket    Int?
+  day              DateTime @db.Date
+  occurredAt       DateTime @default(now())
+
+  @@unique([anonId, event, landingPath, day])
+  @@index([projectId, day])
+  @@index([creativePublicId, day])
+  @@index([anonId, day])
+}
+
+enum AttributionEventKind {
+  LANDING
+  ARTICLE_VIEW
+  ENGAGED
+  SCROLL_75
+}
+
+model AnalyticsImport {
+  id           String   @id @default(cuid())
+  projectId    String
+  project      Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  filename     String
+  source       AnalyticsSource
+  rowsTotal    Int      @default(0)
+  rowsImported Int      @default(0)
+  rowsSkipped  Int      @default(0)
+  status       String   @default("COMPLETED")
+  errors       Json     @default("[]")
+  columnMap    Json     @default("{}")
+  createdAt    DateTime @default(now())
+}
+
+// ---------------------------------------------------------------------------
+// Jobs, costs, audit
+// ---------------------------------------------------------------------------
+
+enum JobType {
+  GENERATE_BRIEF
+  GENERATE_ARTICLE
+  QA_ARTICLE
+  GENERATE_CREATIVE
+  RENDER_CREATIVE
+  IMPORT_ANALYTICS
+}
+
+enum JobStatus {
+  PENDING
+  RUNNING
+  COMPLETED
+  FAILED
+  CANCELLED
+}
+
+model GenerationJob {
+  id          String    @id @default(cuid())
+  type        JobType
+  status      JobStatus @default(PENDING)
+  payload     Json      @default("{}")
+  /// Normalized subject of the job (e.g. GENERATE_ARTICLE topicId). Backs the
+  /// raw partial unique index generation_job_active_topic_unique, which
+  /// enforces at most ONE active (PENDING/RUNNING) GENERATE_ARTICLE per topic.
+  topicId     String?
+  attempts    Int       @default(0)
+  maxAttempts Int       @default(3)
+  error       String?
+  runAt       DateTime  @default(now())
+  lockedAt    DateTime?
+  lockedBy    String?
+  createdAt   DateTime  @default(now())
+  startedAt   DateTime?
+  completedAt DateTime?
+
+  @@index([status, runAt])
+}
+
+model GenerationCost {
+  idempotencyKey String? @unique
+  imageTokens Int?
+  imageEvaluations Int?
+  promptVersion String?
+  id           String   @id @default(cuid())
+  projectId    String
+  project      Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  provider     String
+  model        String
+  operation    String
+  articleId    String?
+  article      Article? @relation(fields: [articleId], references: [id])
+  creativeId   String?
+  inputTokens  Int      @default(0)
+  outputTokens Int      @default(0)
+  credits      Float?
+  /// Labeled estimate everywhere it is displayed.
+  estimatedCostUsd Float?
+  /// AI control-plane accounting: 'provider' reported usage vs 'estimated'.
+  tokenUsageSource String @default("estimated")
+  /// 'estimated' or 'actual' (actual only when the provider bills us deterministically).
+  costSource   String   @default("estimated")
+  latencyMs    Int?
+  success      Boolean  @default(true)
+  fallbackReason String?
+  createdAt    DateTime @default(now())
+
+  @@index([projectId, createdAt])
+  @@index([projectId, operation, createdAt])
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  userId     String?
+  user       User?    @relation(fields: [userId], references: [id])
+  action     String
+  entityType String   @default("")
+  entityId   String   @default("")
+  meta       Json     @default("{}")
+  createdAt  DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+// ---------------------------------------------------------------------------
+// AI Control Plane (multi-provider routing, encrypted credentials, health)
+// ---------------------------------------------------------------------------
+
+/// Encrypted provider credentials + per-provider defaults.
+/// Secrets are AES-256-GCM encrypted with CREDENTIAL_ENCRYPTION_KEY; the
+/// plaintext key NEVER leaves the server process (write-only from admin).
+model AiProviderConfig {
+  id        String   @id @default(cuid())
+  provider  String   @unique // deepseek | zai | gemini | runway
+  /// AES-256-GCM ciphertext, format v1:<iv>:<tag>:<ct> (base64url parts).
+  apiKeyEnc String?
+  /// Masked hint (last 4 chars) so operators can identify which key is stored.
+  keyHint   String   @default("")
+  model     String   @default("")
+  enabled   Boolean  @default(true)
+  /// Provider-specific options, e.g. {"pricingTier":"free"} for Gemini.
+  settings  Json     @default("{}")
+  updatedAt DateTime @updatedAt
+  createdAt DateTime @default(now())
+}
+
+/// Per-task provider routing: primary + ordered fallbacks.
+model AiRouting {
+  model String?
+  id        String   @id @default(cuid())
+  task      String   @unique // BRIEF_GENERATION | ARTICLE_GENERATION | ...
+  primary   String
+  fallbacks Json     @default("[]") // string[]
+  updatedAt DateTime @updatedAt
+  createdAt DateTime @default(now())
+}
+
+/// Global AI budgets and image-generation policy.
+model AiSettings {
+  creativeV4 Json @default("{}")
+  id                  String   @id @default("main")
+  dailyTextBudgetUsd  Float?
+  monthlyTextBudgetUsd Float?
+  perTaskMaxUsd       Float?
+  imageDailyLimit     Int?
+  imageMonthlyBudgetUsd Float?
+  /// Percentage of creatives that may use paid AI-assisted visuals (0 = off).
+  aiAssistedPercent   Int      @default(20)
+  updatedAt           DateTime @updatedAt
+}
+
+/// Persistent circuit-breaker state per provider/model. Survives restarts.
+model ProviderHealth {
+  id                  String    @id @default(cuid())
+  provider            String
+  model               String
+  state               String    @default("CLOSED") // CLOSED | OPEN | HALF_OPEN
+  consecutiveFailures Int       @default(0)
+  lastSuccessAt       DateTime?
+  lastFailureAt       DateTime?
+  lastFailureReason   String?
+  openedAt            DateTime?
+  updatedAt           DateTime  @updatedAt
+
+  @@unique([provider, model])
+}
+
+// ---------------------------------------------------------------------------
+// Growth Engine — first-class marketing concepts with full attribution
+// ---------------------------------------------------------------------------
+
+enum ConceptStatus {
+  DRAFT
+  APPROVED
+  REJECTED
+}
+
+model CreativeConcept {
+  id              String        @id @default(cuid())
+  projectId       String
+  project         Project       @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  articleId       String
+  article         Article       @relation(fields: [articleId], references: [id])
+  /// Marketing angle class, e.g. paycheck | weekly-target | beginner | challenge.
+  angle           String
+  audience        String        @default("")
+  intent          String        @default("")
+  hookType        String        @default("")
+  headline        String
+  subheadline     String        @default("")
+  promise         String        @default("")
+  /// CODE_* renders via the deterministic engine; RUNWAY_* uses AI-assisted
+  /// source imagery with the deterministic overlay.
+  visualStrategy  String        @default("CODE_HEADLINE")
+  templateFamily  String        @default("")
+  layoutVariant   String        @default("")
+  keywordCluster  String        @default("")
+  experimentFamily String       @default("")
+  /// ai | mock | manual — traceability of who authored the concept.
+  source          String        @default("ai")
+  status          ConceptStatus @default(DRAFT)
+  generationMeta  Json?
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  creatives Creative[]
+
+  @@unique([articleId, headline])
+  @@index([projectId, angle])
+}
+
+/// Durable V4 response cache and uncertain-submission fence. Never contains image bytes.
+model CreativeAiRequest {
+  id String @id
+  projectId String
+  scope String
+  task String
+  provider String
+  model String
+  promptVersion String
+  state String @default("RESERVED")
+  reservedUsd Float
+  output Json?
+  metadata Json @default("{}")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@index([projectId, createdAt])
+  @@index([projectId, scope, task])
+}

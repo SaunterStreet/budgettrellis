@@ -1,0 +1,558 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+/*
+ * BudgetTrellis Design System v2
+ *
+ * Editorial, warm, premium. Deep forest greens on warm cream/ivory surfaces.
+ * Typography-first: Fraunces serif display + Inter body.
+ * Soft layered shadows, generous radii, tight tracking on headlines.
+ */
+@theme {
+  /* Brand palette — warm, editorial, NOT fintech-blue */
+  --color-cream: #faf8f2;
+  --color-cream-deep: #f2eee3;
+  --color-ink: #1a2620;
+  --color-ink-soft: #5a6b5e;
+  --color-moss: #2e5e42;
+  --color-moss-deep: #1a3d2c;
+  --color-moss-soft: #d8e8d4;
+  --color-amber: #d4933a;
+  --color-amber-soft: #fdf3e0;
+  --color-terracotta: #c05b38;
+  --color-line: #e8e2d2;
+
+  --font-display: var(--font-fraunces), Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-inter), 'Helvetica Neue', Arial, sans-serif;
+
+  /* Spacing & radius system */
+  --radius-card: 1.25rem;
+  --radius-panel: 0.875rem;
+  --radius-input: 0.625rem;
+  --radius-btn: 0.625rem;
+  --radius-badge: 0.375rem;
+
+  /* Layered shadow system — soft, premium, never harsh */
+  --shadow-soft:
+    0 1px 2px rgb(26 38 32 / 0.04), 0 4px 12px rgb(26 38 32 / 0.05),
+    0 12px 32px rgb(26 38 32 / 0.04);
+  --shadow-lift:
+    0 2px 4px rgb(26 38 32 / 0.05), 0 8px 24px rgb(26 38 32 / 0.08),
+    0 20px 48px rgb(26 38 32 / 0.06);
+  --shadow-inset: inset 0 1px 2px rgb(26 38 32 / 0.04);
+  --shadow-glow: 0 0 0 3px rgb(46 94 66 / 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ---------------------------------------------------------------------------
+   Semantic theme tokens (light default, dark override below).
+   Components reference THESE — never the raw brand palette for UI.
+   --------------------------------------------------------------------------- */
+:root {
+  --bt-page: #f7f4ec;
+  --bt-surface: #ffffff;
+  --bt-surface-alt: #f0ece0;
+  --bt-elevated: #ffffff;
+  --bt-text: #1a2620;
+  --bt-text-muted: #5a6b5e;
+  --bt-text-subtle: #5f6960;
+  --bt-border: #e3ddcc;
+  --bt-border-strong: #d0c8b4;
+  --bt-brand: #2e5e42;
+  --bt-brand-strong: #1a3d2c;
+  --bt-brand-soft: #d8e8d4;
+  --bt-accent: #d4933a;
+  --bt-accent-soft: #fdf3e0;
+  --bt-danger: #c05b38;
+  --bt-danger-soft: #fbe8e0;
+  --bt-warning: #94690f;
+  --bt-warning-soft: #fdf3e0;
+  --bt-success: #2e5e42;
+  --bt-success-soft: #e4f0e0;
+  --bt-info: #3d6a8a;
+  --bt-info-soft: #e0ecf4;
+  --bt-focus: #2e5e42;
+  --bt-hover: #efe9dd;
+  --bt-on-light: #1a2620;
+  --bt-on-light-muted: #505e52;
+  --bt-on-brand-muted: #c4dbc9;
+  --bt-shadow-card: 0 1px 2px rgb(26 38 32 / 0.03), 0 4px 12px rgb(26 38 32 / 0.04);
+  --bt-shadow-lift: 0 2px 4px rgb(26 38 32 / 0.05), 0 8px 28px rgb(26 38 32 / 0.08);
+  --bt-shadow-btn: 0 1px 2px rgb(26 38 32 / 0.08);
+  --bt-shadow-btn-hover: 0 2px 6px rgb(26 38 32 / 0.12);
+}
+
+html.dark {
+  --bt-page: #131a15;
+  --bt-surface: #1c241e;
+  --bt-surface-alt: #242e26;
+  --bt-elevated: #2a352d;
+  --bt-text: #ede9dc;
+  --bt-text-muted: #b4bcab;
+  --bt-text-subtle: #8f9c90;
+  --bt-border: #354138;
+  --bt-border-strong: #464f45;
+  --bt-brand: #8fc2a0;
+  --bt-brand-strong: #b8dbc5;
+  --bt-brand-soft: #2a3a30;
+  --bt-accent: #e0a94e;
+  --bt-accent-soft: #3a3220;
+  --bt-danger: #e8a080;
+  --bt-danger-soft: #3d2b20;
+  --bt-warning: #e0c070;
+  --bt-warning-soft: #3a3220;
+  --bt-success: #8fc2a0;
+  --bt-success-soft: #25302a;
+  --bt-info: #8ab8d8;
+  --bt-info-soft: #1e2a34;
+  --bt-focus: #b8dbc5;
+  --bt-hover: #2a352d;
+  --bt-on-light: #1a2620;
+  --bt-on-light-muted: #4c5a4e;
+  --bt-on-brand-muted: #3a4a40;
+  --bt-shadow-card: 0 1px 2px rgb(0 0 0 / 0.15), 0 4px 12px rgb(0 0 0 / 0.2);
+  --bt-shadow-lift: 0 2px 6px rgb(0 0 0 / 0.2), 0 8px 28px rgb(0 0 0 / 0.3);
+  --bt-shadow-btn: 0 1px 2px rgb(0 0 0 / 0.2);
+  --bt-shadow-btn-hover: 0 2px 6px rgb(0 0 0 / 0.3);
+}
+
+body {
+  background-color: var(--bt-page);
+  color: var(--bt-text);
+  font-family: var(--font-sans);
+  font-feature-settings: 'cv11', 'ss01';
+  font-optical-sizing: auto;
+  line-height: 1.5;
+}
+
+/* Bridge: expose semantic tokens as Tailwind theme colors */
+@theme inline {
+  --color-page: var(--bt-page);
+  --color-surface: var(--bt-surface);
+  --color-surface-alt: var(--bt-surface-alt);
+  --color-elevated: var(--bt-elevated);
+  --color-fg: var(--bt-text);
+  --color-fg-muted: var(--bt-text-muted);
+  --color-fg-subtle: var(--bt-text-subtle);
+  --color-line-soft: var(--bt-border);
+  --color-line-strong: var(--bt-border-strong);
+  --color-brand: var(--bt-brand);
+  --color-brand-strong: var(--bt-brand-strong);
+  --color-brand-soft: var(--bt-brand-soft);
+  --color-accent-warm: var(--bt-accent);
+  --color-accent-soft: var(--bt-accent-soft);
+  --color-ok: var(--bt-success);
+  --color-ok-soft: var(--bt-success-soft);
+  --color-warn: var(--bt-warning);
+  --color-warn-soft: var(--bt-warning-soft);
+  --color-danger-warm: var(--bt-danger);
+  --color-danger-soft: var(--bt-danger-soft);
+  --color-info: var(--bt-info);
+  --color-info-soft: var(--bt-info-soft);
+  --color-on-light: var(--bt-on-light);
+  --color-on-light-muted: var(--bt-on-light-muted);
+  --color-on-brand-muted: var(--bt-on-brand-muted);
+}
+
+html.dark body {
+  color-scheme: dark;
+}
+
+/* ---------------------------------------------------------------------------
+   Typography helpers
+   --------------------------------------------------------------------------- */
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+  font-optical-sizing: auto;
+}
+
+/* Numeric monospace for data */
+.tabular {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+
+/* Lattice motif */
+.lattice-bg {
+  background-image:
+    linear-gradient(to right, rgb(46 94 66 / 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(46 94 66 / 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at top, black 30%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse at top, black 30%, transparent 80%);
+}
+
+/* Editorial eyebrow label — small uppercase kicker above display titles */
+.eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Article callouts — tinted panels with icon chips */
+.callout {
+  border: 1px solid transparent;
+}
+.callout-tip {
+  background: var(--bt-success-soft);
+  border-color: color-mix(in srgb, var(--bt-success) 18%, transparent);
+}
+.callout-tip svg {
+  color: var(--bt-success);
+}
+.callout-warning {
+  background: var(--bt-warning-soft);
+  border-color: color-mix(in srgb, var(--bt-warning) 22%, transparent);
+}
+.callout-warning svg {
+  color: var(--bt-warning);
+}
+.callout-info {
+  background: var(--bt-info-soft);
+  border-color: color-mix(in srgb, var(--bt-info) 16%, transparent);
+}
+.callout-info svg {
+  color: var(--bt-info);
+}
+
+/* Article h2 with hover anchor link (copied link affordance) */
+.anchor-heading {
+  position: relative;
+  scroll-margin-top: 6rem;
+}
+.anchor-heading a.anchor {
+  position: absolute;
+  left: -1.25em;
+  top: 0.1em;
+  opacity: 0;
+  color: var(--bt-text-subtle);
+  font-weight: 400;
+  text-decoration: none;
+  transition: opacity 150ms ease;
+}
+.anchor-heading:hover a.anchor {
+  opacity: 1;
+}
+@media (hover: none) {
+  .anchor-heading a.anchor {
+    display: none;
+  }
+}
+
+/* Prose — article body typography */
+.prose {
+  color: var(--bt-text);
+  line-height: 1.75;
+}
+.prose :is(h2) {
+  font-family: var(--font-display);
+  color: var(--bt-brand-strong);
+  letter-spacing: -0.015em;
+  font-weight: 700;
+  margin-top: 2.5rem;
+}
+.prose :is(h3) {
+  font-family: var(--font-display);
+  color: var(--bt-text);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-top: 2rem;
+}
+.prose :is(p, li, ul, ol, strong, b, td, th, figcaption, blockquote) {
+  color: var(--bt-text);
+}
+.prose a {
+  color: var(--bt-brand);
+  text-decoration: underline;
+  text-decoration-color: var(--bt-brand-soft);
+  text-underline-offset: 3px;
+}
+.prose a:hover {
+  color: var(--bt-brand-strong);
+  text-decoration-color: var(--bt-brand);
+}
+.prose :is(code) {
+  color: var(--bt-text);
+  background: var(--bt-surface-alt);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.9em;
+}
+.prose :is(hr) {
+  border-color: var(--bt-border);
+}
+.prose :is(blockquote) {
+  border-left: 3px solid var(--bt-brand-soft);
+  font-style: italic;
+  color: var(--bt-text-muted);
+  padding-left: 1.25rem;
+}
+.prose table :is(th) {
+  color: var(--bt-text-muted);
+  background: var(--bt-surface-alt);
+  font-weight: 700;
+}
+.prose table :is(td) {
+  border-color: var(--bt-border);
+}
+
+::selection {
+  background: var(--bt-accent-soft);
+  color: var(--bt-text);
+}
+
+/* Public button scale — consistent with the premium admin system */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.625rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: -0.005em;
+  background: var(--bt-brand-strong);
+  color: var(--bt-page);
+  box-shadow: var(--bt-shadow-btn);
+  transition: all 150ms ease;
+}
+.btn-primary:hover {
+  background: var(--bt-brand);
+  box-shadow: var(--bt-shadow-btn-hover);
+  transform: translateY(-1px);
+}
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.625rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border: 1.5px solid var(--bt-border-strong);
+  color: var(--bt-text);
+  background: transparent;
+  transition: all 150ms ease;
+}
+.btn-outline:hover {
+  border-color: var(--bt-brand);
+  color: var(--bt-brand-strong);
+  background: var(--bt-surface);
+  transform: translateY(-1px);
+}
+.btn-outline:active {
+  transform: translateY(0);
+}
+
+:focus-visible {
+  outline: 2px solid var(--bt-focus);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+[id] {
+  scroll-margin-top: 8rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Smooth transitions on interactive elements */
+button,
+a,
+input,
+select,
+textarea {
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    box-shadow 150ms ease,
+    opacity 150ms ease;
+}
+
+/* ---------------------------------------------------------------------------
+   ADMIN — Premium control panel primitives
+   --------------------------------------------------------------------------- */
+@layer components {
+  /* Page header */
+  .admin-pagehead {
+    @apply mb-6 flex flex-wrap items-end justify-between gap-3;
+  }
+  .admin-pagehead h1 {
+    @apply font-display text-2xl font-bold tracking-tight;
+    color: var(--bt-brand-strong);
+  }
+  .admin-pagehead p {
+    @apply mt-1 max-w-2xl text-sm leading-relaxed;
+    color: var(--bt-text-muted);
+  }
+
+  /* Buttons — 4-tier hierarchy with consistent height/radius/weight */
+  .admin-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold tracking-tight transition-all duration-150 disabled:cursor-not-allowed disabled:opacity-40;
+    min-height: 2.5rem;
+  }
+  .admin-btn:focus-visible {
+    outline: 2px solid var(--bt-focus);
+    outline-offset: 2px;
+  }
+  .admin-btn:active:not(:disabled) {
+    transform: translateY(0.5px);
+  }
+
+  .admin-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold tracking-tight transition-all duration-150 disabled:cursor-not-allowed disabled:opacity-40;
+    min-height: 2.5rem;
+    background: var(--bt-brand-strong);
+    color: var(--bt-page);
+    box-shadow: var(--bt-shadow-btn);
+  }
+  .admin-btn-primary:hover:not(:disabled) {
+    background: var(--bt-brand);
+    box-shadow: var(--bt-shadow-btn-hover);
+  }
+
+  .admin-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold tracking-tight transition-all duration-150 disabled:cursor-not-allowed disabled:opacity-40;
+    min-height: 2.5rem;
+    background: var(--bt-surface);
+    color: var(--bt-text);
+    border: 1px solid var(--bt-border);
+    box-shadow: var(--bt-shadow-btn);
+  }
+  .admin-btn-secondary:hover:not(:disabled) {
+    border-color: var(--bt-brand);
+    color: var(--bt-brand-strong);
+    box-shadow: var(--bt-shadow-btn-hover);
+  }
+
+  .admin-btn-quiet {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold tracking-tight transition-all duration-150 disabled:cursor-not-allowed disabled:opacity-40;
+    min-height: 2.5rem;
+    background: transparent;
+    color: var(--bt-text-muted);
+    border: 1px solid transparent;
+  }
+  .admin-btn-quiet:hover:not(:disabled) {
+    background: var(--bt-surface-alt);
+    color: var(--bt-brand-strong);
+  }
+
+  .admin-btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold tracking-tight transition-all duration-150 disabled:cursor-not-allowed disabled:opacity-40;
+    min-height: 2.5rem;
+    background: var(--bt-surface);
+    color: var(--bt-danger);
+    border: 1px solid color-mix(in srgb, var(--bt-danger) 25%, transparent);
+  }
+  .admin-btn-danger:hover:not(:disabled) {
+    background: var(--bt-danger-soft);
+    border-color: var(--bt-danger);
+  }
+
+  /* Compact size modifier for inline/table contexts */
+  .admin-btn-sm {
+    min-height: 2rem;
+    padding: 0.375rem 0.75rem;
+    font-size: 0.75rem;
+    border-radius: 0.5rem;
+  }
+
+  /* Form controls */
+  .admin-input {
+    @apply w-full rounded-lg px-3 py-2 text-sm;
+    min-height: 2.5rem;
+    background: var(--bt-surface);
+    color: var(--bt-text);
+    border: 1px solid var(--bt-border);
+    box-shadow: var(--bt-shadow-inset);
+    box-shadow: inset 0 1px 2px rgb(26 38 32 / 0.04);
+  }
+  .admin-input::placeholder {
+    color: var(--bt-text-subtle);
+  }
+  .admin-input:focus {
+    border-color: var(--bt-brand);
+    outline: none;
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--bt-brand) 12%, transparent);
+  }
+  select.admin-input {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235a6b5e' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    padding-right: 32px;
+  }
+
+  .admin-label {
+    @apply mb-1.5 block text-xs font-bold tracking-wide;
+    color: var(--bt-text-muted);
+  }
+  .admin-help {
+    @apply mt-1.5 text-xs leading-relaxed;
+    color: var(--bt-text-subtle);
+  }
+
+  /* Tables — clean, dense, readable */
+  .admin-table {
+    @apply w-full border-collapse text-sm;
+  }
+  .admin-table thead th {
+    @apply border-b px-3 py-2.5 text-left text-[11px] font-bold tracking-wider uppercase;
+    color: var(--bt-text-muted);
+    border-color: var(--bt-border-strong);
+    background: color-mix(in srgb, var(--bt-surface-alt) 50%, transparent);
+  }
+  .admin-table tbody td {
+    @apply border-b px-3 py-2.5 align-middle;
+    color: var(--bt-text);
+    border-color: color-mix(in srgb, var(--bt-border) 50%, transparent);
+  }
+  .admin-table tbody tr:hover {
+    background: color-mix(in srgb, var(--bt-surface-alt) 60%, transparent);
+  }
+  .admin-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+  .admin-table .num {
+    @apply text-right tabular-nums;
+  }
+
+  .admin-section-title {
+    @apply mt-4 mb-2 text-[10px] font-bold tracking-widest uppercase;
+    color: var(--bt-text-subtle);
+  }
+
+  /* Card shadows via variable */
+  .shadow-card {
+    box-shadow: var(--bt-shadow-card);
+  }
+  .shadow-lift {
+    box-shadow: var(--bt-shadow-lift);
+  }
+}

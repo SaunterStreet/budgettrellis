@@ -1,0 +1,28 @@
+{
+  "name": "@budgettrellis/database",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "generate": "prisma generate",
+    "migrate": "prisma migrate dev",
+    "deploy": "prisma migrate deploy",
+    "seed": "tsx --env-file=../../.env src/seed.ts",
+    "reset": "prisma migrate reset --force"
+  },
+  "dependencies": {
+    "@budgettrellis/config": "workspace:*",
+    "@budgettrellis/content-engine": "workspace:*",
+    "@budgettrellis/creative-engine": "workspace:*",
+    "@budgettrellis/shared": "workspace:*",
+    "@prisma/client": "^6.3.0"
+  },
+  "devDependencies": {
+    "prisma": "^6.3.0"
+  }
+}

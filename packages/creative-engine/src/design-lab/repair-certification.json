@@ -1,0 +1,61 @@
+{
+  "version": "repair-certification@1",
+  "accepted": [
+    {
+      "family": "GOAL_ANNOTATION",
+      "htmlSha256": "de6e74078d6e072d4a197be3979786895005b42e5da179b6c93d6d0e3c81f752",
+      "pngSha256": "abf673077d8254a2262d5ad7edaf13e79427aef21e8c2aa33abf5eff1962875c",
+      "stressCases": 12,
+      "review": "Agent visual review explicitly authorized by repair-quality goal; not an operator approval of production content."
+    },
+    {
+      "family": "GOAL_ACTION_MAP",
+      "htmlSha256": "9b4875e9463614cb85d1a62bf8f4497d2fde1d271f7f1dd993da15c7c7fc2336",
+      "pngSha256": "6b46a1da1338f59bcda52a398b74765ee7b3c0c58ae9318f72c10798efa2a33b",
+      "stressCases": 12,
+      "review": "Agent visual review explicitly authorized by repair-quality goal; not an operator approval of production content."
+    },
+    {
+      "family": "CHECKPOINT_RAIL",
+      "htmlSha256": "14d79e2df201273724436c7b7d5cc23a23e02ee230e01319abe11b728c33760b",
+      "pngSha256": "a5c311108ea2cccd4de008b85eee236025c9aa986c6e0545f22304390202a666",
+      "stressCases": 12,
+      "review": "Agent visual review explicitly authorized by repair-quality goal; not an operator approval of production content."
+    },
+    {
+      "family": "PROCESS_STAGES",
+      "htmlSha256": "6e42bab9652f9c6869fb1be662ba4591a6b841e7d4d04fc7ac8d48db396b1bcf",
+      "pngSha256": "02b178830ba11d8d08e477e5d7b07e5c702dba1efce1292653862da62621cba3",
+      "stressCases": 12,
+      "review": "Agent visual review explicitly authorized by repair-quality goal; not an operator approval of production content."
+    },
+    {
+      "family": "DECISION_MATRIX",
+      "htmlSha256": "9f7f8852acb55a6b5cc9701a234cbab399d48f3213386e402e0ffa987c08c203",
+      "pngSha256": "f07aa7c25f95e6aa9e3fd2802020e4b3d0c154fca5807db96789559e831316c9",
+      "stressCases": 12,
+      "review": "Agent visual review explicitly authorized by repair-quality goal; not an operator approval of production content."
+    },
+    {
+      "family": "REFERENCE_STRIP",
+      "htmlSha256": "9fcf688a1db94ee4b0f9482969bdfd3adc596caab491d997268eb86553ca455a",
+      "pngSha256": "3e0cb8929c339aa245ef3cd60a62a8baa09f6afe0a4be99bc18d559035146b96",
+      "stressCases": 12,
+      "review": "Agent visual review explicitly authorized by repair-quality goal; not an operator approval of production content."
+    }
+  ],
+  "rejected": [
+    {
+      "family": "MILESTONE_LADDER",
+      "reason": "VIS 0.875 against existing STEP_SEQUENCE at 0.85 block threshold"
+    },
+    {
+      "family": "CHECKLIST_PATH",
+      "reason": "VIS 0.859375 against admitted GOAL_ANNOTATION / CHECKPOINT_RAIL"
+    },
+    {
+      "family": "REFERENCE_DIAL",
+      "reason": "Visual review: disconnected labels and unnecessarily indirect reading order"
+    }
+  ]
+}

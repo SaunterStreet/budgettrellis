@@ -1,0 +1,39 @@
+# Cloudflare terminates public TLS; cloudflared reaches this private HTTP origin.
+# Public host 443 is deliberately untouched. The localhost alias supports SSH smoke tests.
+{
+	auto_https off
+}
+
+http://{$SITE_HOST}, http://localhost {
+	@insecure header X-Forwarded-Proto http
+	redir @insecure https://{$SITE_HOST}{uri} 308
+	encode zstd gzip
+	@internal path /api/internal/*
+	respond @internal 404
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "SAMEORIGIN"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		-Server
+	}
+	@static path /_next/static/*
+	header @static Cache-Control "public, max-age=31536000, immutable"
+	reverse_proxy web:3000 {
+		header_up X-Forwarded-Proto https
+	}
+}
+
+http://www.{$SITE_HOST} {
+	redir https://{$SITE_HOST}{uri} permanent
+}
+
+http://n8n.{$SITE_HOST} {
+	basic_auth {
+		{$N8N_USER} {$N8N_PASSWORD_HASH}
+	}
+	reverse_proxy n8n:5678 {
+		header_up X-Forwarded-Proto https
+	}
+}

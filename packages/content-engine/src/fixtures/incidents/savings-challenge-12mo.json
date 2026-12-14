@@ -1,0 +1,844 @@
+{
+  "id": "bd9f9c4e-3532-4b44-a635-550d596eaf24",
+  "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+  "content": {
+    "blocks": [
+      {
+        "text": "A 12-month savings challenge sounds simple: pick a number, divide by twelve, save that amount every month. Then real life shows up. A car repair, a slow work month, a birthday you forgot. The challenge that looked easy in January feels impossible by April, and you quietly stop tracking. That is not a discipline problem. It is a design problem. The goal was never built to survive a normal year.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This article walks through a different approach. You will choose a target that matches your actual income and expenses, set a monthly amount you can repeat, track progress in a way that takes seconds, and adjust when things change. The point is not to save the most money. The point is to finish.",
+        "type": "paragraph"
+      },
+      { "text": "Why Most 12-Month Challenges Fall Apart", "type": "heading", "level": 2 },
+      {
+        "type": "list",
+        "items": [
+          "Write the target dollar amount at the top of a page and the month you want it by."
+        ],
+        "ordered": true,
+        "sourceObjectId": "41750d2b1ea3b5e5a8afe8b78a98dc85ec84ef8a18aa6372b0d00305840b5c1b"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Use the calculator below to see the monthly set-aside for your own target and timeline."
+        ],
+        "ordered": true,
+        "sourceObjectId": "5747796e0972fdd046fbd997a6563894ad2291b9436e3d1b53a1d07bf2b44cd6"
+      },
+      {
+        "rows": [
+          ["Month", ""],
+          ["Target Set-Aside", ""],
+          ["Amount Moved", ""],
+          ["Running Total", ""],
+          ["Notes", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Month", "Target Set-Aside", "Amount Moved", "Running Total", "Notes"],
+        "sourceObjectId": "4429664931a9e018df6574b579d0b1f634a55020b07821caa3c59a911db14e12"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add a check box or sticker column if that keeps you opening the page.",
+          "Keep the tracker somewhere you already look weekly: phone notes, planner, or fridge."
+        ],
+        "ordered": true,
+        "sourceObjectId": "e458a2312d0d3ebfb98bb2fceea9c17205ca66b5a8821088c2d6379f5caca35f"
+      },
+      {
+        "type": "list",
+        "items": ["Open the tracker on the same day each month."],
+        "ordered": true,
+        "sourceObjectId": "28bfe1c4c68accf7bb86fa8ea9e54fa991bdb0eb50d980072bd1a503f0659c5b"
+      },
+      {
+        "rows": [
+          [
+            "the monthly set-aside is consistently painful",
+            "lower the target and extend the timeline."
+          ],
+          ["it is consistently easy", "raise the target or shorten the timeline."]
+        ],
+        "type": "table",
+        "caption": "Make It Yours: Adjust, Don't Abandon",
+        "columns": ["If", "Choose"],
+        "sourceObjectId": "5128ba391c772924ec9b93f1cf664bab373ae354c7953e7b6c7aa3d0de394b02"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 2000; months = 12.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": { "monthlyDollars": 166.67 },
+          "inputs": { "months": 12, "goalDollars": 2000 },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 12,
+            "amountDollars": 166.67
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$2000 \u00f7 12 = $166.67 per month (rounded to cents).",
+        "sourceObjectId": "201c6d99bd63c64cc851273769eb3a2636454a8c31c17ce88ab77a2df2c6f219"
+      },
+      {
+        "text": "Most savings challenges fail for one of three reasons. The target is too big for the income it has to come out of. The monthly amount is set once and never revisited. Or the tracking lives somewhere you never look, so you lose the thread by month three.",
+        "type": "paragraph"
+      },
+      {
+        "text": "None of these are about willpower. They are about fit. A savings plan is a small system, and like any system it has to match the life it runs inside. If your paycheck changes from month to month, a fixed monthly set-aside will feel like a trap. If your expenses are seasonal, a flat line across twelve months will break in the expensive months. The fix is to design for the year you actually have, not the one you wish you had.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Before you decide how much to save each month, decide what the money is for and when you need it. A goal with a purpose and a date is easier to protect than a vague number.",
+        "type": "callout",
+        "title": "Start with the finish line, not the amount",
+        "variant": "tip"
+      },
+      {
+        "text": "Step 1: Pick a Target That Matches Your Real Life",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The best savings target is one that is specific, dated, and tied to something you care about. \"Save more\" is not a goal. \"Have a cushion for car repairs by next spring\" is. \"Cover holiday gifts without credit\" is. \"Build a starter emergency fund\" is.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Write the target dollar amount at the top of a page and the month you want it by. That single sentence does more work than any app. It tells you what you are protecting and when it needs to be ready.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Write the target dollar amount at the top of a page and the month you want it by.",
+          "Under it, write one sentence about what the money is for. Be specific.",
+          "Circle the month. That is your deadline, not a suggestion."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "If you are not sure what to save for first, a starter emergency fund is usually the right answer. It is the buffer that keeps a flat tire from becoming a credit card balance. You can read more about building one without draining your checking account in our guide on how to build a starter emergency fund without feeling broke.",
+        "type": "paragraph"
+      },
+      { "text": "Step 2: Turn the Target Into a Monthly Set-Aside", "type": "heading", "level": 2 },
+      {
+        "text": "Once you have a target and a timeline, the math is straightforward: divide the goal by the number of months you have. That gives you a monthly set-aside. It is not a magic number. It is just a starting point you can test against your real budget.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Here is an illustrative example. These are made-up numbers to show how the math works, not a recommendation for what you should save.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Illustrative assumptions, not typical or recommended figures: goal = 2000; months = 12. Result: $2000 \u00f7 12 = $166.67 per month, rounded to cents. In this illustrative plan, each contribution represents approximately 8.33% of the goal before currency rounding.",
+        "type": "callout",
+        "title": "Illustrative calculation",
+        "variant": "info"
+      },
+      {
+        "text": "That is the mechanical part. The harder part is deciding whether that monthly amount actually fits. If it does not, you have two honest options: lower the target or extend the timeline. Both are fine. Neither is failure.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Use the calculator below to see the monthly set-aside for your own target and timeline.",
+          "Compare that number to what is left after your bills and regular spending.",
+          "If it fits, keep it. If it does not, adjust the target or the timeline before you start."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "If your income changes from month to month, a flat monthly number may not be the right shape. You can still run a 12-month challenge, but you might set a floor for slow months and a stretch amount for good ones. Our guide on paycheck budgeting without percentages walks through how to split variable income without guessing.",
+        "type": "paragraph"
+      },
+      { "text": "Step 3: Build a Tracker You Will Actually Open", "type": "heading", "level": 2 },
+      {
+        "text": "A savings tracker only works if you see it. That sounds obvious, but most people build a beautiful spreadsheet, open it twice, and never return. The tracker that works is the one that lives where you already look every week: your phone notes, your planner, or the fridge door.",
+        "type": "paragraph"
+      },
+      {
+        "text": "You do not need anything fancy. A simple table with six columns covers almost everything: the month, the target set-aside, the amount you actually moved, the running total, and a notes column for anything that changed. Add a check box or sticker column if that keeps you opening the page.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["Month", "", "", "", "", ""],
+          ["Target Set-Aside", "", "", "", "", ""],
+          ["Amount Moved", "", "", "", "", ""],
+          ["Running Total", "", "", "", "", ""],
+          ["Notes", "", "", "", "", ""]
+        ],
+        "type": "table",
+        "caption": "Simple monthly savings tracker",
+        "columns": ["Field", "Month", "Target Set-Aside", "Amount Moved", "Running Total", "Notes"]
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add a check box or sticker column if that keeps you opening the page.",
+          "Keep the tracker somewhere you already look weekly: phone notes, planner, or fridge.",
+          "Update it the same day you move money, not at the end of the month."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "If you want a more structured way to handle expenses you know are coming, a sinking fund is the same idea applied to specific bills. Our guide on how to start a sinking fund explains how to set one up for things like car registration, annual subscriptions, or holiday gifts.",
+        "type": "paragraph"
+      },
+      { "text": "Step 4: Automate the Move (or Make It a Ritual)", "type": "heading", "level": 2 },
+      {
+        "text": "The best time to move money into savings is the moment it lands in your checking account. If you wait, it competes with everything else. An automatic transfer on payday removes the decision entirely. You never see the money as spendable, so you never miss it.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If automatic transfers do not work for your situation, build a small ritual instead. The first twenty minutes after you get paid are the highest-leverage minutes of your month. Use them to move the savings amount, check your bills, and update your tracker. Our payday reset guide walks through exactly what to do in that window.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A savings account named \"Car Repair Fund\" or \"Holiday Gifts\" is harder to raid than one named \"Savings.\" The label is a small friction that protects the goal.",
+        "type": "callout",
+        "title": "Name the account",
+        "variant": "tip"
+      },
+      { "text": "Step 5: Check In Monthly, Not Daily", "type": "heading", "level": 2 },
+      {
+        "text": "A 12-month challenge does not need daily attention. It needs a monthly check-in. Pick a day, open the tracker, and answer three questions: Did I move the amount I planned? Is the running total where I expected? Does anything need to change next month?",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Open the tracker on the same day each month.",
+          "Compare the amount moved to the target set-aside.",
+          "Update the running total and write one note about anything that changed.",
+          "Decide if next month's amount stays the same or needs adjusting."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "That is it. Ten minutes, once a month. The check-in is not about judgment. It is about catching drift early, before a missed month turns into a missed quarter.",
+        "type": "paragraph"
+      },
+      { "text": "Step 6: Adjust Without Quitting", "type": "heading", "level": 2 },
+      {
+        "text": "Something will change. You will get a raise, lose a shift, move apartments, or face a bill you did not plan for. The challenge is not to pretend nothing happened. The challenge is to adjust the plan instead of abandoning it.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          [
+            "the monthly set-aside is consistently painful",
+            "lower the target and extend the timeline."
+          ],
+          ["it is consistently easy", "raise the target or shorten the timeline."]
+        ],
+        "type": "table",
+        "caption": "Make It Yours: Adjust, Don't Abandon",
+        "columns": ["If", "Choose"]
+      },
+      {
+        "text": "A savings goal is not a contract. It is a plan you are allowed to edit. Lowering the target is not losing. It is choosing to finish something smaller instead of quitting something bigger.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you miss a month, the instinct is to declare the whole challenge dead. Resist it. A missed month is a data point, not a verdict. Adjust the plan and keep going.",
+        "type": "callout",
+        "title": "Watch for the all-or-nothing trap",
+        "variant": "warning"
+      },
+      { "text": "What to Do When You Fall Behind", "type": "heading", "level": 2 },
+      {
+        "text": "Falling behind is normal. The question is what you do next. You have three realistic options, and none of them involve giving up.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Catch up gradually: add a small extra amount to the next few months instead of trying to replace the whole missed month at once.",
+          "Extend the timeline: push the finish line out by a month or two so the monthly amount stays the same.",
+          "Lower the target: keep the timeline and reduce the goal to something you can actually hit."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "If you are behind because of impulse spending rather than a real expense, a short reset can help. Our 7-day no-spend reset is a practical way to interrupt the pattern without committing to a permanent spending freeze.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Pair the Challenge With a Plan for Known Expenses",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "A 12-month savings challenge works best when it is not the only thing holding your finances together. If every surprise expense has to come out of the same savings account, the goal will keep getting raided. The fix is to separate your savings into two buckets: one for the goal you are building, and one for expenses you know are coming.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Things like car registration, annual subscriptions, back-to-school costs, and holiday gifts are not emergencies. They are predictable. A sinking fund handles them so your savings challenge does not have to. Our guide on how much to put in a sinking fund shows how to build the amount from the cost and the due date.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you want to see how the same structure scales to a bigger target, our article on saving a larger amount in 12 months walks through monthly, biweekly, and weekly versions of the same plan.",
+        "type": "paragraph"
+      },
+      { "text": "A Simple Monthly Rhythm", "type": "heading", "level": 2 },
+      {
+        "text": "Here is the whole system in one place. It takes less time than scrolling your phone.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "On payday, move the set-aside into the named savings account.",
+          "Open the tracker and log the amount moved and the new running total.",
+          "Once a month, review the total and decide if the plan still fits.",
+          "If it does not fit, adjust the target or the timeline instead of quitting."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "That is a 12-month savings challenge you can actually finish. Not because it is aggressive, but because it is built to survive a normal year. The goal is not the number. The goal is the habit of finishing what you start.",
+        "type": "paragraph"
+      },
+      { "text": "Frequently Asked Questions", "type": "heading", "level": 2 },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "Start with what the money is for and when you need it. Then compare the monthly set-aside to what is left after your bills. If the number feels tight every month, lower the target or extend the timeline before you start. A smaller goal you finish beats a bigger one you abandon.",
+            "q": "How do I pick a savings target I can actually hit?"
+          },
+          {
+            "a": "Set a floor amount for slow months and a stretch amount for good ones. The running total still moves forward, just at a different pace. The tracker shows you where you are, so you can catch up in stronger months without changing the overall goal.",
+            "q": "What if my income changes from month to month?"
+          },
+          {
+            "a": "Match the cadence to your pay schedule. If you get paid every two weeks, a biweekly transfer is easier to automate and easier to remember. If you get paid weekly, a weekly transfer keeps the amount small and steady. The total over the year is what matters, not the frequency.",
+            "q": "Should I save monthly, biweekly, or weekly?"
+          },
+          {
+            "a": "Do not restart. Add a small extra amount to the next few months, extend the timeline by a month, or lower the target. Any of those keeps the challenge alive. The only move that ends it is quitting.",
+            "q": "What if I miss a month?"
+          },
+          {
+            "a": "A separate savings account with a name that matches the goal works well. The separation makes the money slightly harder to spend, and the name reminds you what it is for. If you are saving for something with a known due date, a sinking fund is the better home for it.",
+            "q": "Where should I keep the money?"
+          }
+        ]
+      }
+    ],
+    "contentPlan": {
+      "id": "5335e661167dc05a0887713ddfc2c4f3001de0d0be8c54c5194a7c1d4c78e75d",
+      "owner": {
+        "briefId": "cmuo7hvoh0012lg071vtekzgo",
+        "topicId": "cmuo7gmsp000jt3014d5uzaqj",
+        "articleId": "bd9f9c4e-3532-4b44-a635-550d596eaf24",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "ff2c8c9200134e121ea91454e82c695b75720b38d61795b050082d19b2124a08"
+      },
+      "claims": [
+        {
+          "claim": "Savings calculation: $2000 \u00f7 12 = $166.67 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        }
+      ],
+      "objects": [
+        {
+          "id": "41750d2b1ea3b5e5a8afe8b78a98dc85ec84ef8a18aa6372b0d00305840b5c1b",
+          "name": "Suggested steps 2",
+          "block": {
+            "type": "list",
+            "items": [
+              "Write the target dollar amount at the top of a page and the month you want it by."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "5747796e0972fdd046fbd997a6563894ad2291b9436e3d1b53a1d07bf2b44cd6",
+          "name": "Suggested steps 4",
+          "block": {
+            "type": "list",
+            "items": [
+              "Use the calculator below to see the monthly set-aside for your own target and timeline."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "4429664931a9e018df6574b579d0b1f634a55020b07821caa3c59a911db14e12",
+          "name": "Tracking table 5",
+          "block": {
+            "rows": [
+              ["Month", ""],
+              ["Target Set-Aside", ""],
+              ["Amount Moved", ""],
+              ["Running Total", ""],
+              ["Notes", ""]
+            ],
+            "type": "table",
+            "columns": [
+              "Field",
+              "Month",
+              "Target Set-Aside",
+              "Amount Moved",
+              "Running Total",
+              "Notes"
+            ]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [4]
+        },
+        {
+          "id": "e458a2312d0d3ebfb98bb2fceea9c17205ca66b5a8821088c2d6379f5caca35f",
+          "name": "Suggested steps 5",
+          "block": {
+            "type": "list",
+            "items": [
+              "Add a check box or sticker column if that keeps you opening the page.",
+              "Keep the tracker somewhere you already look weekly: phone notes, planner, or fridge."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [4]
+        },
+        {
+          "id": "28bfe1c4c68accf7bb86fa8ea9e54fa991bdb0eb50d980072bd1a503f0659c5b",
+          "name": "Suggested steps 7",
+          "block": {
+            "type": "list",
+            "items": ["Open the tracker on the same day each month."],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [6]
+        },
+        {
+          "id": "5128ba391c772924ec9b93f1cf664bab373ae354c7953e7b6c7aa3d0de394b02",
+          "name": "Decision rules 9",
+          "block": {
+            "rows": [
+              [
+                "the monthly set-aside is consistently painful",
+                "lower the target and extend the timeline."
+              ],
+              ["it is consistently easy", "raise the target or shorten the timeline."]
+            ],
+            "type": "table",
+            "caption": "Make It Yours: Adjust, Don't Abandon",
+            "columns": ["If", "Choose"]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [8]
+        },
+        {
+          "id": "201c6d99bd63c64cc851273769eb3a2636454a8c31c17ce88ab77a2df2c6f219",
+          "name": "Illustrative calculation 1",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 2000; months = 12.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": { "monthlyDollars": 166.67 },
+              "inputs": { "months": 12, "goalDollars": 2000 },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 12,
+                "amountDollars": 166.67
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$2000 \u00f7 12 = $166.67 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [2]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "0f5920afbdf00d45e82b561219d13ac194ef1e63be3577b8d8811fb92416ae03",
+          "88d6f2dd24d37a61aef0cb84fa807a8d5290f172fd4da185670e1f73dbf1cea5",
+          "216c5c7f9f625061674fdf127e4a37471ff09f7e5675da7fcd2d85b713e0b22a",
+          "3f9b48b43e7141cca7734eadac627037eb64ce7ba9a88eb2efa17ce6de70414b",
+          "6f53434641e6dc7a84126f1e83dde4ccb9ca959d50b7a76b0a1b605a34841412",
+          "232f0f1e062aa5b76a489b5e085a3b3b50005155b1322173989b22d340a756ad",
+          "08a78ee1bfebb830a7c2e0e14811ce952f7e5cd5667e6ae19699f2d5d7db21fc"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+      "wordTarget": 1900,
+      "briefSnapshot": {
+        "angle": "A 12-month savings challenge that treats the year as a flexible system, not a rigid calendar: pick a target, choose a plan shape you can actually sustain, and track it with a one-page tracker \u2014 including a worked example of what a monthly set-aside looks like for a chosen goal.",
+        "claims": [
+          {
+            "claim": "Pick one specific purpose and dollar amount for the challenge before choosing how to split it across the year.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Choose a flat monthly set-aside if your income is steady, a tiered monthly set-aside if your income varies, or a weekly/biweekly split if you prefer smaller frequent transfers.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Keep a one-page tracker with columns for Month, Target Set-Aside, Amount Moved, Running Total, and Notes, and update it on the same day each month.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If you miss a month, redistribute the skipped amount across the remaining months instead of restarting the challenge.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Re-check the plan at the 3-month and 6-month marks and adjust the target or timeline rather than abandoning the challenge.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Worked-example assumption: a $2,000 goal over 12 months equals a flat monthly set-aside of $166.67 (illustrative only; not a prediction of results).",
+            "claimType": "EXAMPLE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Name the three common failure modes: picking a number with no connection to income, front-loading big amounts in January, and having no tracker you actually look at.",
+              "Reframe the goal as a monthly set-aside rather than a lump sum you 'find' at year end.",
+              "Ask the reader to write down one sentence: 'By [month], I want to have saved $[amount] for [specific purpose].'",
+              "Point out that a challenge you can finish beats a challenge that sounds impressive in January."
+            ],
+            "heading": "Why 12-Month Challenges Fail (and What to Fix First)",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "List the three most likely purposes for a 12-month challenge: emergency buffer, a known future expense, or a specific purchase \u2014 then pick one.",
+              "Write the target dollar amount at the top of a page and the month you want it by.",
+              "Check the number against your monthly income and fixed bills; if the monthly set-aside is more than you can realistically move, lower the target instead of abandoning the plan.",
+              "Link to the emergency-fund article if the goal is a starter buffer, and to the sinking-fund article if the goal is a known upcoming expense."
+            ],
+            "heading": "Step 1: Pick a Goal That Fits Your Real Life",
+            "blockTypes": ["heading", "paragraph", "list"]
+          },
+          {
+            "points": [
+              "Flat monthly: same dollar amount every month \u2014 easiest to automate and easiest to remember.",
+              "Tiered monthly: smaller amounts in tight months, larger amounts in months with extra income \u2014 useful if your pay varies.",
+              "Weekly or biweekly: break the annual target into smaller, more frequent transfers.",
+              "Reverse challenge: start with larger amounts early and taper down, so the second half of the year feels lighter.",
+              "If your income is the same every month, choose flat monthly. If your income changes month to month, choose tiered monthly. If you get paid weekly or biweekly and prefer small frequent moves, choose weekly or biweekly. If you tend to have more cash early in the year, choose reverse.",
+              "Link to the paycheck-budgeting article if the reader needs help splitting a variable paycheck."
+            ],
+            "heading": "Step 2: Choose Your Challenge Shape",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Divide your target by 12 to get the flat monthly set-aside.",
+              "If you get paid biweekly, divide the target by 26; if weekly, divide by 52.",
+              "Use the calculator below to see the monthly set-aside for your own target and timeline.",
+              "Worked-example assumption: goal of $2,000 over 12 months \u2014 the flat monthly set-aside is $166.67 (illustrative only).",
+              "Worked-example assumption: goal of $5,000 over 12 months \u2014 see the dedicated $5,000 plan article for monthly, biweekly, and weekly breakdowns."
+            ],
+            "heading": "Step 3: Do the Math for Your Target",
+            "blockTypes": ["heading", "paragraph", "calculator", "example"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for Month, Target Set-Aside, Amount Moved, Running Total, and Notes.",
+              "Fill in the Month column with all 12 months before you start.",
+              "Write the target set-aside in each row based on the shape you chose in Step 2.",
+              "After each transfer, fill in Amount Moved and update Running Total.",
+              "Add a check box or sticker column if that keeps you opening the page.",
+              "Keep the tracker somewhere you already look weekly: phone notes, planner, or fridge."
+            ],
+            "heading": "Step 4: Build Your One-Page Savings Challenge Tracker",
+            "blockTypes": ["heading", "table", "list"]
+          },
+          {
+            "points": [
+              "Set a recurring transfer for the day after payday so the money moves before it gets spent.",
+              "If your bank allows named sub-accounts, label one with the goal name.",
+              "Decide in advance what counts as a valid reason to pause a month \u2014 and what does not.",
+              "If you have to skip a month, redistribute that amount across the remaining months instead of restarting the challenge."
+            ],
+            "heading": "Step 5: Automate and Protect the Plan",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Open the tracker on the same day each month.",
+              "Update Amount Moved and Running Total.",
+              "Compare Running Total to where you planned to be \u2014 if you are behind, adjust the remaining months rather than the goal.",
+              "If you are ahead, decide whether to keep the extra in the challenge or move it to a different goal.",
+              "Link to the payday-reset article for a short routine to run right after you get paid."
+            ],
+            "heading": "Step 6: Monthly Check-In Routine (10 Minutes)",
+            "blockTypes": ["heading", "list"]
+          },
+          {
+            "points": [
+              "What if I miss a month? \u2014 Redistribute the skipped amount across the remaining months; do not restart.",
+              "Should I use a flat or tiered plan? \u2014 Flat if your income is steady; tiered if it varies.",
+              "Where should I keep the money? \u2014 In a separate savings account or sub-account you do not use for spending.",
+              "Can I run two challenges at once? \u2014 Yes, but only if the combined monthly set-aside still fits your budget; otherwise run them back to back.",
+              "Do I need a fancy tracker? \u2014 No; a one-page table with 12 rows is enough."
+            ],
+            "heading": "Common Questions About 12-Month Savings Challenges",
+            "blockTypes": ["heading", "faq", "paragraph"]
+          },
+          {
+            "points": [
+              "Re-check the plan at the 3-month and 6-month marks.",
+              "If the monthly set-aside is consistently painful, lower the target and extend the timeline.",
+              "If it is consistently easy, raise the target or shorten the timeline.",
+              "Link to the 7-day no-spend reset if impulse spending is the main leak in the plan.",
+              "Link to the $1,000 emergency fund article if the reader wants a smaller first challenge before committing to a full year."
+            ],
+            "heading": "Make It Yours: Adjust, Don't Abandon",
+            "blockTypes": ["heading", "paragraph", "list"]
+          }
+        ],
+        "keywords": [
+          "12 month savings challenge",
+          "12 month money challenge",
+          "monthly savings challenge",
+          "savings challenge tracker",
+          "saving money challenge",
+          "monthly savings tracker",
+          "savings goal challenge"
+        ],
+        "wordTarget": 1900,
+        "calculationRequests": [
+          {
+            "kind": "savings-goal",
+            "inputs": { "months": 12, "goalDollars": 2000 },
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 2
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

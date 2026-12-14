@@ -1,0 +1,7 @@
+# Use with docker-compose.yml on a host whose public 443 belongs to another service.
+services:
+  caddy:
+    ports: !override
+      - '127.0.0.1:${INGRESS_PORT:-18080}:80'
+    volumes:
+      - ./infrastructure/caddy/Caddyfile.tunnel:/etc/caddy/Caddyfile:ro

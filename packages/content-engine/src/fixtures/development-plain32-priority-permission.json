@@ -1,0 +1,316 @@
+{
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "feq-holdout-artifact_optional-1",
+      "projectId": "isolated-live-canary",
+      "topicId": "feq-holdout-artifact_optional-1",
+      "briefId": "canary-brief-feq-holdout-artifact_optional-1",
+      "briefIdentity": "06d77c1e620fb7bdd6140b9300e7b8f59aa5da264271555a22f590ee0832f901"
+    },
+    "topicTitle": "How a Family Budget Can Reflect Changing Priorities",
+    "briefSnapshot": {
+      "angle": "An editorial guide to noticing when family priorities have shifted and adjusting the categories in an existing family budget to match, without treating the budget as a fixed document or requiring a full rebuild.",
+      "outline": [
+        {
+          "heading": "Describe What Your Current Family Budget Is Built Around",
+          "points": [
+            "Ask the reader to name the main categories their current family budget funds and the priority each category was meant to serve.",
+            "Invite them to write a short, plain-language description of the budget's current shape: which categories are central, which are peripheral, and which have grown or shrunk over time.",
+            "Suggest comparing that description against what the family says matters right now, without using percentages or population averages.",
+            "Keep the tone reflective: the goal is to surface mismatches between the budget's structure and the family's current priorities."
+          ],
+          "blockTypes": ["heading", "paragraph", "list"]
+        },
+        {
+          "heading": "Read Recent Budget Records for Signs of Shifted Priorities",
+          "points": [
+            "Guide the reader to gather a few recent months of bills, statements, or receipts as personal records, not as evidence about anyone else's family.",
+            "Explain how to scan those records for categories where spending has moved in a direction that no longer matches the description from the first section.",
+            "Note whether each change looks planned, temporary, or simply accidental, since the response may differ.",
+            "Use the [Monthly Bills Checklist: What to Pay, Review, and Plan For](/article/monthly-bills-checklist-what-to-pay-review-and-plan-for) as a starting point for organizing recurring bills.",
+            "If irregular expenses are part of the shift, point to [Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time](/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time)."
+          ],
+          "blockTypes": ["heading", "paragraph", "list", "example"]
+        },
+        {
+          "heading": "Revisit Category Amounts When a Family Priority Changes",
+          "points": [
+            "Ask the reader to choose one or two budget categories tied to a changed priority and decide whether to increase, decrease, pause, or leave each amount the same.",
+            "Frame the adjustment as a future-facing decision rather than a judgment about past spending.",
+            "Explain that recurring and annual bills may need a separate saving rhythm when a priority changes, and link to [How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date](/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date).",
+            "Encourage the reader to record the revised category amount and the reason for the change in their own budget notes."
+          ],
+          "blockTypes": ["heading", "paragraph", "list", "callout"]
+        },
+        {
+          "heading": "Decide Which Near-Term Spending Choices Match the New Priority",
+          "points": [
+            "Invite the reader to apply a needs-versus-wants filter to upcoming discretionary purchases, using [Needs vs Wants: A Simple Spending Filter for Everyday Purchases](/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases) as a reference.",
+            "Suggest a short weekly or monthly check-in to see whether actual spending is drifting away from the revised priority.",
+            "If the new priority is saving, point to [What Should You Do With Extra Money? A Simple Priority Plan](/article/what-should-you-do-with-extra-money-a-simple-priority-plan) for choosing where extra money goes.",
+            "If the new priority involves debt versus savings, point to [Build Savings or Pay Down Debt First? A Practical Decision Guide](/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide) without implying a universal order."
+          ],
+          "blockTypes": ["heading", "paragraph", "list", "callout"]
+        }
+      ],
+      "keywords": [
+        "family budget changing priorities",
+        "family budget changing priorities practical guide",
+        "family budget priorities",
+        "household budget changing priorities"
+      ],
+      "wordTarget": 900,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "e80d5129ec9b2a89d22815667a5bf3962881a7457ea4059a499fc21afb843365",
+        "sourceSections": []
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "promiseId": "e80d5129ec9b2a89d22815667a5bf3962881a7457ea4059a499fc21afb843365",
+        "topicInputHash": "fb4a1d99303fe2d65cdf60e282a74b9787efc5be973b0bc40443895bbe4cc25f",
+        "readerIntent": "Readers want practical editorial guidance on how to adjust an existing family budget when what matters to the family has changed, without starting over or relying on population averages.",
+        "centralUtilityName": "Family Budget Priority Reflection",
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Guide the reader to write a plain-language description of the categories their current family budget funds and which priority each category serves."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain how to inspect recent personal bills, statements, or receipts and compare actual category spending with the description from the first section."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain how to adjust future category amounts when a family priority has changed, including whether to pause, increase, decrease, or keep a category."
+          },
+          {
+            "sectionIndex": 3,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain how to apply a needs-versus-wants filter to upcoming discretionary spending so choices align with the updated family priority."
+          }
+        ],
+        "creativeRepresentations": [],
+        "authoringVersion": "article-skeleton@3",
+        "narrativeOutput": "plain-slot@32"
+      }
+    },
+    "wordTarget": 900,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "fb4a1d99303fe2d65cdf60e282a74b9787efc5be973b0bc40443895bbe4cc25f",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "How a Family Budget Can Reflect Changing Priorities",
+        "primaryKeyword": "family budget changing priorities",
+        "secondaryKeywords": ["family budget changing priorities practical guide"],
+        "notes": "An editorial essay about reader experience; no artifact promise or manufactured structured utility. No population claims.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "ARTIFACT_OPTIONAL",
+        "briefIntent": ""
+      },
+      "kind": "ARTIFACT_OPTIONAL",
+      "subject": "family budget changing priorities",
+      "cardinality": null,
+      "memberUnit": null,
+      "periodRequirement": null,
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": [],
+      "requiredOutcomeSubjects": [],
+      "standalone": false,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [],
+      "reasons": [],
+      "id": "e80d5129ec9b2a89d22815667a5bf3962881a7457ea4059a499fc21afb843365"
+    },
+    "selection": {
+      "objectIds": [],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "3076b54c21fb8adf4188d3a5fbd36cc2fa2c39478f8adb4976e610091c460105"
+  },
+  "article": {
+    "title": "How a Family Budget Can Reflect Changing Priorities",
+    "slug": "how-a-family-budget-can-reflect-changing-priorities",
+    "excerpt": "Your family's priorities can shift while the budget still reflects last year's assumptions.",
+    "seoTitle": "How a Family Budget Can Reflect Changing Priorities",
+    "seoDescription": "Your family's priorities can shift while the budget still reflects last year's assumptions.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Your family's priorities can shift while the budget still reflects last year's assumptions. If a new goal now matters more, you can adjust the existing plan rather than rebuild it. This article walks through reading your own records and revisiting category amounts."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Describe What Your Current Family Budget Is Built Around"
+      },
+      {
+        "type": "paragraph",
+        "text": "Begin by listing the categories your current family budget actually funds, then write beside each one the priority it serves in plain language. For example, a monthly grocery amount might support everyday meals, while a separate line for weekend activities might serve time together as a family. If a category no longer maps to anything your family values now, note that honestly rather than forcing a fit. Your description does not need polished wording or exact figures; the point is to see what the plan is built around before you change anything."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Read Recent Budget Records for Signs of Shifted Priorities"
+      },
+      {
+        "type": "paragraph",
+        "text": "Collect a few recent bills, statements, or receipts and sort them into the same categories you described earlier. Compare what each category actually received against the priority you wrote beside it. A line you labeled for everyday meals might hold several takeout charges from busy weeknights. A category meant for time together might show only one small entry. Read across the whole period for patterns rather than judging any single purchase. Where the record and your description diverge, note the gap without deciding yet what it means."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Revisit Category Amounts When a Family Priority Changes"
+      },
+      {
+        "type": "paragraph",
+        "text": "When a priority has genuinely changed, revisit the amounts in the categories that serve it rather than the whole plan. If the new priority needs more room, you might increase its category and decrease one that now matters less. A category serving something your family has set aside could be paused, while one that still fits can stay as it is. Ask yourself which single amount you could shift this month to better match what your family now values."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Decide Which Near-Term Spending Choices Match the New Priority"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before your next discretionary purchase, name the new priority out loud and ask whether this spending serves it or simply feels familiar. A purchase that supports the priority can proceed; one that only fills an old habit can wait. If two upcoming choices compete, compare them against the single priority you updated rather than against each other. Which of this week's planned purchases would you keep if only one could stay?"
+      }
+    ],
+    "claims": []
+  }
+}

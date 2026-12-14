@@ -1,0 +1,106 @@
+{
+  "scope": {
+    "historicalFields": 527,
+    "historicalUnique": 228,
+    "fixtureFiles": 30,
+    "fixtureFields": 1075,
+    "fixtureUnique": 477
+  },
+  "reviewedNonQuantitative": [
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/production-jsonb-incident.json.creative.data.artifactArticle.content.blocks.12.items.0",
+      "text": "Open a separate savings account. A high-yield savings account is ideal if you have access to one; otherwise, any savings account at your existing bank works. The separation is what counts.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["antecedent-pronoun"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/production-jsonb-incident.json.creative.data.artifactArticle.content.blocks.14.text",
+      "text": "There's no single right pace. Choose the speed that fits your budget right now \u2014 you can always speed up later.",
+      "old": "single",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["discourse-reference"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/production-jsonb-incident.json.creative.data.artifactArticle.content.blocks.27.items.1.a",
+      "text": "In a separate savings account \u2014 ideally a high-yield savings account if you have access to one. The key features are separation from your spending money and easy-but-not-instant access. Don't put it in investments where its value can drop right when you need it.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["antecedent-pronoun"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/production-jsonb-incident.json.creative.data.artifactArticle.content.blocks.27.items.3.q",
+      "text": "Should I save or pay off debt first?",
+      "old": "first",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["ordering-adverb"]
+      }
+    },
+    {
+      "path": "articles.cmubla2m3000bns07vtdptdyt.revisions.0.content.blocks.12.items.0",
+      "text": "**Open a separate savings account.** A high-yield savings account is ideal if you have access to one; otherwise, any savings account at your existing bank works. The separation is what counts.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["antecedent-pronoun"]
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.27.text",
+      "text": "The best sinking fund is one you don't have to think about. Set up automatic transfers on payday if you can, so the money moves before you have a chance to spend it. Then let the system run.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["indefinite-pronoun"]
+      }
+    },
+    {
+      "path": "packages/services/src/fixtures/batch3-rework.json.article.content.blocks.38.items.1.a",
+      "text": "It's strongly recommended. Money sitting in your checking account tends to get spent; a separate account\u2014ideally one that earns interest and isn't connected to your debit card\u2014creates just enough friction to protect your goal.",
+      "old": "one",
+      "current": {
+        "kind": "non-quantitative",
+        "grammaticalUses": ["indefinite-pronoun"]
+      }
+    }
+  ],
+  "reviewedQuantitative": [
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.28.items.1",
+      "text": "Review your funds every few months\u2014expenses and priorities change.",
+      "old": null,
+      "current": {
+        "kind": "quantitative",
+        "token": "few months",
+        "rule": "measured-unit"
+      }
+    },
+    {
+      "path": "packages/creative-engine/src/artifact/fixtures/sinking-fund.json.content.blocks.34.items.3",
+      "text": "Not adjusting when life changes. Review your amounts every few months.",
+      "old": null,
+      "current": {
+        "kind": "quantitative",
+        "token": "few months",
+        "rule": "measured-unit"
+      }
+    },
+    {
+      "path": "packages/content-engine/src/fixtures/production-article-safe-repair.json.article.revisions.0.content.blocks.28.text",
+      "text": "Here's the rule: when you miss, don't restart and don't recalculate from scratch. Divide the missed amount by the number of pay periods left before your deadline, and add that to your normal deposit until you're caught up. Restarting is the actual failure mode \u2014 the missed deposit almost never is.",
+      "old": null,
+      "current": {
+        "kind": "quantitative",
+        "token": "Divide the missed amount by",
+        "rule": "arithmetic-relation"
+      }
+    }
+  ]
+}

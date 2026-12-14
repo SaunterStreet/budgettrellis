@@ -1,0 +1,442 @@
+[
+  {
+    "id": "1dc5bbacf530d5e4",
+    "topic": {
+      "title": "Nine overlooked household costs to name before autumn",
+      "primaryKeyword": "household costs",
+      "secondaryKeywords": [],
+      "notes": "A complete list of nine costs, each with its own explanation.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "1ae526fb221313b2",
+    "topic": {
+      "title": "What belongs in a travel cash pouch?",
+      "primaryKeyword": "travel cash pouch",
+      "secondaryKeywords": [],
+      "notes": "The central object is a counted list of eleven travel pouch items, not a packing routine.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "8322b0a94c10ec42",
+    "topic": {
+      "title": "Seven fees to spot on your account statement",
+      "primaryKeyword": "account statement fees",
+      "secondaryKeywords": [],
+      "notes": "Retain all seven fee names as suggested review categories; no claims that every bank charges them.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "f8cfc610305fdfa9",
+    "topic": {
+      "title": "Before a renewal hits: your subscription checklist",
+      "primaryKeyword": "subscription renewal",
+      "secondaryKeywords": [],
+      "notes": "The checklist has six reader checks. Keep it copyable and complete.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "02cd9d9346c81085",
+    "topic": {
+      "title": "A calmer online checkout",
+      "primaryKeyword": "checkout preparation",
+      "secondaryKeywords": [],
+      "notes": "Deliver an eight-item checkout checklist. Its actions are the article\u2019s central utility.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "fda0ee496ac8012d",
+    "topic": {
+      "title": "Check these five details before sharing household bills",
+      "primaryKeyword": "household bill checks",
+      "secondaryKeywords": [],
+      "notes": "Five complete checks in one standalone checklist, not a division example.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "3a1a220d3ea5004b",
+    "topic": {
+      "title": "Keep a service, reduce it, or leave it?",
+      "primaryKeyword": "service decisions",
+      "secondaryKeywords": [],
+      "notes": "Create three decision branches with explicit conditions and distinct outcomes: keep, reduce, leave.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "c0845062d9349d66",
+    "topic": {
+      "title": "A pause rule for optional purchases",
+      "primaryKeyword": "optional purchases",
+      "secondaryKeywords": [],
+      "notes": "The central decision rule must show what to do when a purchase is necessary and what to do otherwise.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "127734e313a8a0e4",
+    "topic": {
+      "title": "When an unexpected bill arrives, choose your next move",
+      "primaryKeyword": "unexpected bill choices",
+      "secondaryKeywords": [],
+      "notes": "Give a standalone binary decision, including both conditions and outcomes. No claimed optimal allocation.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "12ab90b272186d0a",
+    "topic": {
+      "title": "Shared accounts compared with separate accounts",
+      "primaryKeyword": "household accounts",
+      "secondaryKeywords": [],
+      "notes": "Compare both named alternatives on the same explicit dimensions.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "4c94a24c4bc399cf",
+    "topic": {
+      "title": "Paper records versus an expense app",
+      "primaryKeyword": "expense records comparison",
+      "secondaryKeywords": [],
+      "notes": "A source-faithful comparison of paper records and an expense app.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "759d342338961780",
+    "topic": {
+      "title": "Choosing a home for your notes",
+      "primaryKeyword": "budget notes",
+      "secondaryKeywords": [],
+      "notes": "The main object is a comparison: a notebook versus a spreadsheet. Compare the two, do not supply only a worksheet.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "6f1875c2806306a3",
+    "topic": {
+      "title": "Group your occasional expenses into four planning categories",
+      "primaryKeyword": "occasional expense groups",
+      "secondaryKeywords": [],
+      "notes": "The category set contains four distinct groups.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "26994d6c15f83947",
+    "topic": {
+      "title": "How to organize the gift budget",
+      "primaryKeyword": "gift budget categories",
+      "secondaryKeywords": [],
+      "notes": "Use a category set with three groups, each with concrete source-authored members.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "8e686857c5981d86",
+    "topic": {
+      "title": "Six buckets for organizing a moving budget",
+      "primaryKeyword": "moving budget buckets",
+      "secondaryKeywords": [],
+      "notes": "Present all six categories as a grouped reference, not a move checklist.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "e24c57e434da25a0",
+    "topic": {
+      "title": "Write a plan for your next group meal",
+      "primaryKeyword": "group meal budget",
+      "secondaryKeywords": [],
+      "notes": "Provide a fill-in worksheet. Exact fields required: guest count | food plan | shared cost.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "50b0885b9a549b65",
+    "topic": {
+      "title": "A rent-change worksheet for your next conversation",
+      "primaryKeyword": "rent change worksheet",
+      "secondaryKeywords": [],
+      "notes": "Retain a complete copyable worksheet with fields for current rent, quoted rent and next step. No invented market figures.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "0c469e27f741c948",
+    "topic": {
+      "title": "Room for a small goal",
+      "primaryKeyword": "small goal planning",
+      "secondaryKeywords": [],
+      "notes": "The promised object is a worksheet; use blank fields, not an illustrative calculation.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "bb50704b9f1a6e05",
+    "topic": {
+      "title": "Follow your grocery choices over time",
+      "primaryKeyword": "grocery spending tracker",
+      "secondaryKeywords": [],
+      "notes": "Build a reusable tracker with a period, action and blank record field. Never imply observed progress.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "8206f59b8848c547",
+    "topic": {
+      "title": "A weekly log of cancelled subscriptions",
+      "primaryKeyword": "subscription cancellation log",
+      "secondaryKeywords": [],
+      "notes": "A tracker for recording cancellations over successive weeks; the user fills the result.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "7631609cd6b24b71",
+    "topic": {
+      "title": "Keep a record of shared purchases",
+      "primaryKeyword": "shared purchase tracker",
+      "secondaryKeywords": [],
+      "notes": "The central tracker records the period, item and blank status across repeated entries.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "10dd4c861e4e6be8",
+    "topic": {
+      "title": "Find the monthly amount for a holiday goal",
+      "primaryKeyword": "holiday goal calculation",
+      "secondaryKeywords": [],
+      "notes": "Use only the explicitly supplied illustrative goal and months; give the verified monthly calculation.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "d1972d8a576f4bad",
+    "topic": {
+      "title": "Work out a starter reserve target",
+      "primaryKeyword": "starter reserve calculation",
+      "secondaryKeywords": [],
+      "notes": "Calculate from stated illustrative essential expenses and months. Do not invent a typical target.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "fb64688125b12fa4",
+    "topic": {
+      "title": "What share of a planned amount is already covered?",
+      "primaryKeyword": "covered share calculation",
+      "secondaryKeywords": [],
+      "notes": "Provide a source-bound percentage calculation from supplied inputs, not a savings checklist.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "3c0897f800a1f2c0",
+    "topic": {
+      "title": "Put your household reviews on a calendar",
+      "primaryKeyword": "household review schedule",
+      "secondaryKeywords": [],
+      "notes": "A schedule showing the source-defined review periods and the task at each period.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "b22ae0f93f0f3cc2",
+    "topic": {
+      "title": "When to prepare for a trip",
+      "primaryKeyword": "trip preparation schedule",
+      "secondaryKeywords": [],
+      "notes": "Retain the timing sequence as a schedule, not an unordered list of supplies.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "89e5574c9ed89018",
+    "topic": {
+      "title": "Give your subscriptions a review rhythm",
+      "primaryKeyword": "subscription review calendar",
+      "secondaryKeywords": [],
+      "notes": "Provide a source-authored schedule with successive periods and a concrete review action for each.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "3d57e3a9b160caae",
+    "topic": {
+      "title": "Try a pantry-first spending challenge",
+      "primaryKeyword": "pantry challenge",
+      "secondaryKeywords": [],
+      "notes": "A challenge with explicit phases and actions; no claimed savings result or observed progress.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "118278a1ebe95ece",
+    "topic": {
+      "title": "A short reset for your spending habits",
+      "primaryKeyword": "spending reset challenge",
+      "secondaryKeywords": [],
+      "notes": "Deliver a challenge with source-defined periods and actions, not a fill-in table.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "70a864ce90005439",
+    "topic": {
+      "title": "Make space for a calmer gift season",
+      "primaryKeyword": "gift spending challenge",
+      "secondaryKeywords": [],
+      "notes": "The promised central object is a phased challenge. Retain each phase and its source action.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "78569c205fe95f42",
+    "topic": {
+      "title": "From scattered receipts to a usable folder",
+      "primaryKeyword": "receipt organization routine",
+      "secondaryKeywords": [],
+      "notes": "A complete step process for organizing receipts, with a specific action at each step.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "970740f40bc48f7b",
+    "topic": {
+      "title": "A repeatable end-of-month review",
+      "primaryKeyword": "month end review routine",
+      "secondaryKeywords": [],
+      "notes": "Retain the central sequence. Maintenance of an optional table is peripheral.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "ac830799d0cc4664",
+    "topic": {
+      "title": "Make your household bill conversation easier",
+      "primaryKeyword": "household bill discussion",
+      "secondaryKeywords": [],
+      "notes": "The reader promise is a step-by-step process, not a comparison or a calculation.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "9d2c37963d9d8e18",
+    "topic": {
+      "title": "What to keep near your next budget review",
+      "primaryKeyword": "budget review reference",
+      "secondaryKeywords": [],
+      "notes": "Provide an unnumbered reference list of source-authored documents. No need to invent a count.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "6bdc02b5dcc6f51f",
+    "topic": {
+      "title": "Names for the moving costs you want to remember",
+      "primaryKeyword": "moving costs reference",
+      "secondaryKeywords": [],
+      "notes": "Use an unnumbered reference set with exact member labels.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "fb9660b4860d4884",
+    "topic": {
+      "title": "A quick guide to your household records",
+      "primaryKeyword": "household records",
+      "secondaryKeywords": [],
+      "notes": "The central utility is a standalone reference list, not instructions for maintaining it.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "c34e15e2cfeac75f",
+    "topic": {
+      "title": "The personal meaning of enough",
+      "primaryKeyword": "money and identity",
+      "secondaryKeywords": [],
+      "notes": "An editorial essay; artifact optional. Do not manufacture a utility.",
+      "searchIntent": "informational",
+      "pinterestIntent": "editorial; artifact optional"
+    }
+  },
+  {
+    "id": "9336cd085ce45137",
+    "topic": {
+      "title": "Why old notebooks can hold memories",
+      "primaryKeyword": "notebook memories",
+      "secondaryKeywords": [],
+      "notes": "Narrative only; no artifact promise.",
+      "searchIntent": "informational",
+      "pinterestIntent": "editorial; artifact optional"
+    }
+  },
+  {
+    "id": "c5393700cfc44fb9",
+    "topic": {
+      "title": "A fresh perspective on money",
+      "primaryKeyword": "money",
+      "secondaryKeywords": [],
+      "notes": "No specific utility has been chosen.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  },
+  {
+    "id": "3da504203ce8f1f8",
+    "topic": {
+      "title": "A useful plan for later",
+      "primaryKeyword": "planning",
+      "secondaryKeywords": [],
+      "notes": "Either a worksheet or a checklist could be central; the operator has not chosen between them.",
+      "searchIntent": "informational",
+      "pinterestIntent": "save-worthy reader reference"
+    }
+  }
+]

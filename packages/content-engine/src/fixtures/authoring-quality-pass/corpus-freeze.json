@@ -1,0 +1,16 @@
+{
+  "baselineRevision": "a5fd24f647adca820f25ed4b507cd4288f53239b",
+  "frozenAtUTC": "2026-10-02T12:26:05.274370+00:00",
+  "topics": 72,
+  "development": 28,
+  "holdout": 44,
+  "holdoutUtilityTopics": 40,
+  "sha256": {
+    "development-topics.json": "45d24ca298d886c5fa9c66c491acdbde74d713096039e687531f883fe4048979",
+    "development-oracle.json": "50f913f68508263ea30358f8902293f048c2afd3fe982f70d21723de3ec30759",
+    "holdout-topics.json": "1b9641a1685eb509d1068b1a346ddc74dfe5ab407ad17ff229f373a40afe8713",
+    "holdout-oracle.json": "889ab32ce614f39fa8948eb83d5f29ebf88a2cda51a28b8635df5522d4d7fc5a",
+    "human-review-rubric.json": "fb42c2293c8cea9cb01a82f98c191ae57c5317500867c95262ae38729d52ec7c"
+  },
+  "evaluationPolicy": "Run untouched holdout once at frozen implementation. Preserve every failure. No title-specific tuning or holdout patches."
+}

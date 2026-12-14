@@ -1,0 +1,2085 @@
+{
+  "article": {
+    "id": "cmubla2m3000bns07vtdptdyt",
+    "projectId": "cmu62inov0000nx0zx5iru2ke",
+    "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+    "content": {
+      "blocks": [
+        {
+          "text": "Why $1,000 Is the Magic Number (and Why It's Okay If It's Not)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "A $1,000 emergency fund is a popular starter goal for a simple reason: it covers a lot of common surprises. A car repair, a co-pay, a busted water heater \u2014 many of life's mini-crises land somewhere in that range. Having $1,000 set aside turns a potential credit card balance into a non-event.",
+          "type": "paragraph"
+        },
+        {
+          "text": "But here's the no-guilt part: your number might be $500, or $2,000, or something in between. If you're just starting out, any cushion beats no cushion. The goal is momentum, not perfection. Starting small is not failing \u2014 it's how most people actually succeed.",
+          "type": "paragraph"
+        },
+        {
+          "text": "One important clarification: $1,000 is a starter fund, not a full emergency fund. Once you hit it, the next milestone is usually several months of essential expenses. But you don't need to think about that today. Today, you just need the first $1,000.",
+          "type": "paragraph"
+        },
+        {
+          "text": "This is a starting line, not a finish line. $1,000 buys you breathing room so a flat tire doesn't become a debt spiral. Full emergency funds come later, one milestone at a time.",
+          "type": "callout",
+          "variant": "info"
+        },
+        {
+          "text": "How to Find Money in Your Current Budget Without Feeling Deprived",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "You don't need a second job or a joyless budget to build your fund. You need to redirect money that's already slipping through the cracks. A quick budget review usually turns up more than people expect.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Audit your subscriptions. Scroll through your bank statement and look for recurring charges you forgot about \u2014 streaming services, apps, free trials that quietly converted. Cancel what you don't actively use.",
+            "Use a one-in-one-out rule for non-essentials. Want a new hoodie? Something similar leaves first. This slows spending without banning it.",
+            "Try a no-spend week or month challenge. Pick a window, cover only essentials, and drop everything else into your fund. Even a single no-spend week can add up fast.",
+            "Sell unused items. That bike in the garage, the old phone in a drawer, the kitchen gadget you used twice \u2014 turn clutter into your starter fund.",
+            "Ask for bill reductions. Call your phone, internet, and insurance providers and ask about discounts, promotions, or cheaper plans. One honest question \u2014 'What's the best rate available to me?' \u2014 costs nothing and often saves real money each month."
+          ],
+          "ordered": false
+        },
+        {
+          "body": "Suppose you run a 7-day no-spend challenge and skip your usual $6/day coffee shop stop plus a $15 takeout night you'd normally order. Redirecting that $57 into your fund gets you over 5% of the way there in one week \u2014 without touching your rent, groceries, or anything essential.",
+          "type": "example",
+          "check": {
+            "kind": "challenge-total",
+            "expect": {
+              "totalDollars": 56.98
+            },
+            "inputs": {
+              "days": 7,
+              "dailyDollars": 8.14
+            }
+          },
+          "title": "No-Spend Week Math"
+        },
+        {
+          "text": "Pick the two or three ideas above that feel easiest for you. You don't have to do all of them. Small wins you actually repeat beat big plans you abandon.",
+          "type": "callout",
+          "variant": "tip"
+        },
+        {
+          "text": "Set Up Your Emergency Fund for Success",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Where you keep your emergency fund matters almost as much as how you fill it. The setup should make saving automatic and spending slightly annoying \u2014 in a good way. If your fund lives in the same account as your spending money, it will quietly evaporate.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Open a separate savings account. A high-yield savings account is ideal if you have access to one; otherwise, any savings account at your existing bank works. The separation is what counts.",
+            "Automate transfers, even tiny ones. Set a recurring transfer for payday \u2014 $10, $25, whatever works. Automation means you never have to remember or rely on willpower.",
+            "Name the account something motivating. 'Peace of Mind Fund' or 'Don't Touch Unless Disaster' hits different than 'Savings 2.'",
+            "Keep it slightly inconvenient to access. No debit card attached. If moving money takes an extra step, you'll only do it for real emergencies."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "The $1,000 Savings Plan: Three Speeds",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "There's no single right pace. Choose the speed that fits your budget right now \u2014 you can always speed up later.",
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            [
+              "Medium",
+              "$85/month",
+              "About 12 months",
+              "Modest room in the budget, low-maintenance approach"
+            ],
+            [
+              "Fast",
+              "$250/month",
+              "4 months",
+              "Combining several methods: subscription cuts, selling items, no-spend months"
+            ]
+          ],
+          "type": "table",
+          "columns": [
+            "Slow & steady",
+            "$20/week",
+            "50 weeks (about 1 year)",
+            "Very tight budgets, building the habit first"
+          ]
+        },
+        {
+          "type": "calculator",
+          "calculatorId": "savings-goal"
+        },
+        {
+          "body": "If you can move $85 from your checking account to your emergency fund each month, here's what it takes to reach a $1,000 goal:",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 83.33
+            },
+            "inputs": {
+              "months": 12,
+              "goalDollars": 1000
+            }
+          },
+          "title": "Medium Speed, $1,000 Goal"
+        },
+        {
+          "text": "Rounded numbers keep it simple: about $84/month hits $1,000 in a year. If that's too much, $20 a week works just as well \u2014 the habit matters more than the amount.",
+          "type": "callout",
+          "variant": "info"
+        },
+        {
+          "text": "What Counts as an Emergency (and What Doesn't)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Once the money is there, the challenge becomes protecting it. A simple test keeps things honest: a true emergency is unexpected, necessary, and urgent \u2014 all three at once.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Counts: car repair you need to get to work, an urgent medical or dental bill, a sudden home repair like a leaking pipe or broken furnace.",
+            "Doesn't count: a sale on something you've been eyeing, a vacation, a friend's birthday trip, routine expenses like oil changes or holiday gifts \u2014 those belong in your regular budget, not your fund."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Before you pull money out, use the pause-and-ask rule: wait 24 hours, then ask, 'Is this unexpected, necessary, AND urgent?' If it's only two of the three, it's not an emergency \u2014 it's a budgeting conversation.",
+          "type": "callout",
+          "variant": "tip"
+        },
+        {
+          "text": "How to Rebuild If You Have to Use It",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "If you dip into the fund for a genuine emergency, that's not failure \u2014 that's the fund doing exactly its job. You had the money when life happened, which is the entire point. Zero guilt. Now the only task is refilling it, and you already know how because you've done it once.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Restart your automatic transfers. If you paused them during the emergency, turn them back on the same day you notice the balance dropped.",
+            "Add a temporary boost. Run one no-spend week or sell a couple of items to speed up the refill \u2014 then return to your normal pace.",
+            "Celebrate the win. You handled an emergency without debt. That's a genuine financial milestone, even though the balance is lower now."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Frequently Asked Questions",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "a": "Start with a $1,000 starter fund if that's realistic for you. Once you have that cushion, a common next milestone is several months of essential expenses. Your exact number depends on your income stability, dependents, and monthly costs \u2014 your situation, not a universal rule.",
+              "q": "How much emergency fund do I need?"
+            },
+            {
+              "a": "In a separate savings account \u2014 ideally a high-yield savings account if you have access to one. The key features are separation from your spending money and easy-but-not-instant access. Don't put it in investments where its value can drop right when you need it.",
+              "q": "Where should I keep my emergency fund?"
+            },
+            {
+              "a": "Start smaller. A $200 or $500 cushion still absorbs many surprises and builds the habit. Adjust the goal to your reality \u2014 momentum matters more than hitting a specific number. You can raise the target once saving feels routine.",
+              "q": "What if I can't save $1,000?"
+            },
+            {
+              "a": "Many people find a small starter fund first prevents new debt when surprises hit, then they focus more on paying down balances. The right order depends on your interest costs and your situation \u2014 this is educational information, not individualized advice, so consider speaking with a qualified financial professional about your specific case.",
+              "q": "Should I save or pay off debt first?"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "requestId": "cmuir3j4t0001ms01n44fhz7f",
+  "live": [
+    {
+      "id": "c5ba858e-abb6-49eb-8224-f3f7eed987b1",
+      "layout": "v4.golden.v1.paycheck_plan",
+      "headline": "Turn each paycheck into a steady transfer",
+      "status": "REJECTED",
+      "family": "NUMBER_HOOK",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.golden.v1.paycheck_plan",
+      "updatedAt": "2026-09-23T17:50:48.025Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "7e2f4e92-4365-4fd9-87e8-92026084b9ba",
+      "layout": "v4.golden.v1.checkpoint_rail",
+      "headline": "Four milestones toward the yearly goal",
+      "status": "APPROVED",
+      "family": "SAVINGS_CHALLENGE",
+      "hookType": "CHALLENGE",
+      "templateKey": "v4.golden.v1.checkpoint_rail",
+      "updatedAt": "2026-09-23T18:06:29.160Z",
+      "pins": [
+        {
+          "id": "cmueezqy9000fro01btoskt5h"
+        }
+      ],
+      "generationMeta": {}
+    },
+    {
+      "id": "a2d266d6-b66c-400e-a157-329a8636fb7d",
+      "layout": "v4.golden.v1.equation_explainer",
+      "headline": "The monthly amount that builds the yearly goal",
+      "status": "APPROVED",
+      "family": "CALCULATOR",
+      "hookType": "NUMBER",
+      "templateKey": "v4.golden.v1.equation_explainer",
+      "updatedAt": "2026-09-24T17:59:30.388Z",
+      "pins": [
+        {
+          "id": "cmufu6mhs0006k901oz4hpqr9"
+        }
+      ],
+      "generationMeta": {}
+    },
+    {
+      "id": "200bdefb-6e93-4b48-b378-abceea010838",
+      "layout": "v4.golden.v1.editorial_magazine",
+      "headline": "The $1,000.00 starter fund, minus the guilt",
+      "status": "SUPERSEDED",
+      "family": "EDITORIAL",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.golden.v1.editorial_magazine",
+      "updatedAt": "2026-09-22T06:56:59.614Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "bdcec43c-d5c3-4125-bd27-6d4c06d3313d",
+      "layout": "v4.golden.v1.equation_explainer",
+      "headline": "How $83.33 a month builds the fund",
+      "status": "REJECTED",
+      "family": "CALCULATOR",
+      "hookType": "NUMBER",
+      "templateKey": "v4.golden.v1.equation_explainer",
+      "updatedAt": "2026-09-22T11:26:17.754Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "345c962d-ba27-4c9e-a8ed-24c6ce6cd091",
+      "layout": "v4.golden.v1.receipt_breakdown",
+      "headline": "Twelve monthly deposits that build the fund",
+      "status": "REJECTED",
+      "family": "TABLE",
+      "hookType": "LIST",
+      "templateKey": "v4.golden.v1.receipt_breakdown",
+      "updatedAt": "2026-09-22T11:27:53.534Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "e7aa2498-4c35-48be-9aaa-13a065d89eba",
+      "layout": "v4.golden.v1.goal_action_map",
+      "headline": "The $1,000.00 starter fund, minus the guilt",
+      "status": "REJECTED",
+      "family": "EDITORIAL",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.golden.v1.goal_action_map",
+      "updatedAt": "2026-09-22T11:28:03.070Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "4dba5379-ea56-4dcb-88d5-debf693d6406",
+      "layout": "v4.golden.v1.step_sequence",
+      "headline": "Build a repeatable $83.33 savings routine",
+      "status": "APPROVED",
+      "family": "STEP_BY_STEP",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.golden.v1.step_sequence",
+      "updatedAt": "2026-09-22T11:54:05.029Z",
+      "pins": [
+        {
+          "id": "cmucm8zg20001qs2mjz2l2qu3"
+        }
+      ],
+      "generationMeta": {}
+    },
+    {
+      "id": "811b6ca8-01ce-4030-867b-c9a8ef0daffb",
+      "layout": "v4.golden.v1.paycheck_plan",
+      "headline": "Turn each paycheck into $38.46 saved",
+      "status": "APPROVED",
+      "family": "NUMBER_HOOK",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.golden.v1.paycheck_plan",
+      "updatedAt": "2026-09-22T11:54:05.108Z",
+      "pins": [
+        {
+          "id": "cmucm8zi50003qs2mfik7vodc"
+        }
+      ],
+      "generationMeta": {}
+    },
+    {
+      "id": "9531990c-612c-428e-b589-f231d9b7a029",
+      "layout": "v4.golden.v1.decision_tree",
+      "headline": "Monthly or biweekly: which saving pace fits?",
+      "status": "APPROVED",
+      "family": "PROBLEM_SOLUTION",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.golden.v1.decision_tree",
+      "updatedAt": "2026-09-22T11:54:05.179Z",
+      "pins": [
+        {
+          "id": "cmucm8zk40005qs2mb56miisc"
+        }
+      ],
+      "generationMeta": {}
+    },
+    {
+      "id": "31370a2d-1dbd-42b5-9a97-c876a9e13449",
+      "layout": "v4.golden.v1.step_sequence",
+      "headline": "Build a repeatable monthly set-aside routine",
+      "status": "REJECTED",
+      "family": "STEP_BY_STEP",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.golden.v1.step_sequence",
+      "updatedAt": "2026-09-23T17:50:48.048Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "1fafd419-efc0-4a75-8257-1ac2e758c76e",
+      "layout": "v4.golden.v1.decision_tree",
+      "headline": "Which transfer matches your pay cycle?",
+      "status": "REJECTED",
+      "family": "PROBLEM_SOLUTION",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.golden.v1.decision_tree",
+      "updatedAt": "2026-09-23T17:50:48.069Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "7be2510e-b307-4c74-ab17-faeab6b1cb55",
+      "layout": "v4.golden.v1.receipt_breakdown",
+      "headline": "Twelve monthly deposits toward the goal",
+      "status": "REJECTED",
+      "family": "TABLE",
+      "hookType": "LIST",
+      "templateKey": "v4.golden.v1.receipt_breakdown",
+      "updatedAt": "2026-09-23T17:50:48.090Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "862009df-d17e-4cab-8e79-5a9456dadd21",
+      "layout": "PHOTO_FLOW",
+      "headline": "Route each paycheck to the yearly goal",
+      "status": "APPROVED",
+      "family": "NUMBER_HOOK",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.golden.v1.paycheck_plan",
+      "updatedAt": "2026-09-24T16:34:04.820Z",
+      "pins": [
+        {
+          "id": "cmufr4rks0001k901x0mtmmxy"
+        }
+      ],
+      "generationMeta": {}
+    },
+    {
+      "id": "37c82ace-76b0-4d0a-b59d-654e253976e2",
+      "layout": "v4.golden.v1.editorial_magazine",
+      "headline": "One savings margin for the whole year",
+      "status": "SUPERSEDED",
+      "family": "EDITORIAL",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.golden.v1.editorial_magazine",
+      "updatedAt": "2026-09-23T16:18:38.098Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "d9273235-74cb-4d15-a847-06ca7605cc1e",
+      "layout": "v4.golden.v1.progress_journey",
+      "headline": "Can you hit four milestones this year?",
+      "status": "SUPERSEDED",
+      "family": "SAVINGS_CHALLENGE",
+      "hookType": "CHALLENGE",
+      "templateKey": "v4.golden.v1.progress_journey",
+      "updatedAt": "2026-09-24T16:48:22.487Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "7139cb6e-1694-4143-9901-fb4969adac49",
+      "layout": "v4.golden.v1.checkpoint_rail",
+      "headline": "Can you hit four milestones this year?",
+      "status": "REJECTED",
+      "family": "SAVINGS_CHALLENGE",
+      "hookType": "CHALLENGE",
+      "templateKey": "v4.golden.v1.checkpoint_rail",
+      "updatedAt": "2026-09-24T17:58:47.437Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "fb4e660c-f360-4eb6-8094-dbd98d7d81f4",
+      "layout": "v4.golden.v1.editorial_magazine",
+      "headline": "A yearly goal you can actually finish",
+      "status": "REJECTED",
+      "family": "EDITORIAL",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.golden.v1.editorial_magazine",
+      "updatedAt": "2026-09-24T17:59:00.077Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "7fdb421b-93c4-4880-a381-53a38ce0aabf",
+      "layout": "v4.golden.v1.decision_tree",
+      "headline": "Which transfer fits your pay cycle?",
+      "status": "REJECTED",
+      "family": "PROBLEM_SOLUTION",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.golden.v1.decision_tree",
+      "updatedAt": "2026-09-24T17:59:10.098Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "33c32882-ab72-432c-bf20-3eabdf942de6",
+      "layout": "v4.golden.v1.checklist_utility",
+      "headline": "Four saving moves to start this month",
+      "status": "APPROVED",
+      "family": "CHECKLIST",
+      "hookType": "LIST",
+      "templateKey": "v4.golden.v1.checklist_utility",
+      "updatedAt": "2026-09-24T17:59:30.490Z",
+      "pins": [
+        {
+          "id": "cmufu6mkk0008k901bjd8dlm5"
+        }
+      ],
+      "generationMeta": {}
+    },
+    {
+      "id": "64257fe4-c3fc-4cee-94e3-f35b0ee8f166",
+      "layout": "v4.golden.v1.progress_journey",
+      "headline": "Four milestones toward the yearly goal",
+      "status": "SUPERSEDED",
+      "family": "SAVINGS_CHALLENGE",
+      "hookType": "CHALLENGE",
+      "templateKey": "v4.golden.v1.progress_journey",
+      "updatedAt": "2026-09-23T17:23:07.113Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "7fa9feb9-f8f6-4f2c-8580-11dcc2fd99e1",
+      "layout": "v4.golden.v1.progress_journey",
+      "headline": "Four milestones toward the yearly goal",
+      "status": "REJECTED",
+      "family": "SAVINGS_CHALLENGE",
+      "hookType": "CHALLENGE",
+      "templateKey": "v4.golden.v1.progress_journey",
+      "updatedAt": "2026-09-23T17:50:48.112Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "9e7b9c81-37ea-47e4-99ef-dbce6d2123e6",
+      "layout": "v4.golden.v1.goal_annotation",
+      "headline": "One savings margin for the whole year",
+      "status": "REJECTED",
+      "family": "EDITORIAL",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.golden.v1.goal_annotation",
+      "updatedAt": "2026-09-23T17:50:48.132Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "d259dfd4-1471-41a9-be38-1a4f9bb365ed",
+      "layout": "v4.golden.v1.receipt_breakdown",
+      "headline": "Twelve monthly deposits toward the goal",
+      "status": "REJECTED",
+      "family": "TABLE",
+      "hookType": "LIST",
+      "templateKey": "v4.golden.v1.receipt_breakdown",
+      "updatedAt": "2026-09-23T17:57:05.244Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "b739d40f-5fa4-4909-8f9c-16f98996d43e",
+      "layout": "v4.golden.v1.step_sequence",
+      "headline": "Build a repeatable monthly set-aside routine",
+      "status": "REJECTED",
+      "family": "STEP_BY_STEP",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.golden.v1.step_sequence",
+      "updatedAt": "2026-09-23T17:57:24.957Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "c2ef438e-a51b-45a5-b599-ac4068bd2fe4",
+      "layout": "v4.golden.v1.equation_explainer",
+      "headline": "The monthly amount that builds the yearly goal",
+      "status": "REJECTED",
+      "family": "CALCULATOR",
+      "hookType": "NUMBER",
+      "templateKey": "v4.golden.v1.equation_explainer",
+      "updatedAt": "2026-09-23T17:57:44.856Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "9117a21c-fa2f-43eb-8138-bec64701605b",
+      "layout": "v4.golden.v1.decision_tree",
+      "headline": "Which transfer matches your pay cycle?",
+      "status": "APPROVED",
+      "family": "PROBLEM_SOLUTION",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.golden.v1.decision_tree",
+      "updatedAt": "2026-09-23T18:06:29.078Z",
+      "pins": [
+        {
+          "id": "cmueezqw1000dro01daa76ea4"
+        }
+      ],
+      "generationMeta": {}
+    },
+    {
+      "id": "98126655-f2c1-4422-9811-18b71ed8631e",
+      "layout": "v4.golden.v1.paycheck_plan",
+      "headline": "Route each paycheck to the yearly goal",
+      "status": "SUPERSEDED",
+      "family": "NUMBER_HOOK",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.golden.v1.paycheck_plan",
+      "updatedAt": "2026-09-24T16:03:20.690Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "c2a49e95-e7ff-4f3b-b17a-2cafb9cad0fc",
+      "layout": "v4.golden.v1.paycheck_plan",
+      "headline": "Send each paycheck toward the yearly goal",
+      "status": "REJECTED",
+      "family": "NUMBER_HOOK",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.golden.v1.paycheck_plan",
+      "updatedAt": "2026-09-24T17:58:36.708Z",
+      "pins": [],
+      "generationMeta": {}
+    },
+    {
+      "id": "8b542f9b-71e0-48be-b3e7-a93ee4b1eb17",
+      "layout": "quick-ref-strip",
+      "headline": "Screenshot this plan",
+      "status": "RENDERED",
+      "family": "NUMBER_HOOK",
+      "hookType": "LIST",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T12:12:56.178Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "quick-ref-strip",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "QUICK_REFERENCE",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "reference strip",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "STATS",
+            "structuralSignature": "1drqbo5",
+            "typographyArchetype": "CONDENSED_LABEL",
+            "compositionArchetype": "STACKED_CARDS"
+          }
+        }
+      }
+    },
+    {
+      "id": "193daac4-9a82-4465-a648-c53bafd559bf",
+      "layout": "rule-of-thumb",
+      "headline": "One rule: pay the year first",
+      "status": "RENDERED",
+      "family": "STEP_BY_STEP",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-24T20:08:04.067Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "rule-of-thumb",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "LOW",
+            "creativeAngle": "RULE_OF_THUMB",
+            "brandPlacement": "FOOTER_ONLY",
+            "dominantObject": "single rule",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "SPARSE_PREMIUM",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "PROCESS",
+            "structuralSignature": "xpjqgh",
+            "typographyArchetype": "MINIMAL_HEADLINE",
+            "compositionArchetype": "WHITESPACE_LED"
+          }
+        }
+      }
+    },
+    {
+      "id": "ca75c092-cdbc-4d3a-9206-2f3aacbd56a9",
+      "layout": "ledger-rail",
+      "headline": "From leftover money to $1,200",
+      "status": "RENDERED",
+      "family": "TABLE",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-24T20:08:04.083Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "ledger-rail",
+          "fingerprint": {
+            "ctaPlacement": "ARROW_LED",
+            "densityClass": "HIGH",
+            "creativeAngle": "TRANSFORMATION",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "ledger column",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "FINANCIAL_OBJECT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "LEDGER",
+            "structuralSignature": "1eb03ws",
+            "typographyArchetype": "RECEIPT_MONO",
+            "compositionArchetype": "RIGHT_RAIL"
+          }
+        }
+      }
+    },
+    {
+      "id": "e4de8f45-b39a-40ff-9eab-673ed383290a",
+      "layout": "checklist-utility",
+      "headline": "The plain checklist that works",
+      "status": "RENDERED",
+      "family": "CHECKLIST",
+      "hookType": "LIST",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T12:12:56.197Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "checklist-utility",
+          "fingerprint": {
+            "ctaPlacement": "BUTTON_IN_PANEL",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "CHECKLIST",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "checkbox card",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "PAPER_ANALOG",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "CHECKLIST",
+            "structuralSignature": "f3hcwr",
+            "typographyArchetype": "CONDENSED_LABEL",
+            "compositionArchetype": "MODULAR_GRID"
+          }
+        }
+      }
+    },
+    {
+      "id": "656afd16-1304-43bb-abd7-894a4db13641",
+      "layout": "editorial-quote",
+      "headline": "December, already paid for.",
+      "status": "RENDERED",
+      "family": "MINIMAL_TYPOGRAPHY",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-24T20:08:04.058Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "editorial-quote",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "LOW",
+            "creativeAngle": "OUTCOME",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "pull quote",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "QUOTE",
+            "structuralSignature": "1c6idpn",
+            "typographyArchetype": "EDITORIAL_SERIF",
+            "compositionArchetype": "CENTERED_POSTER"
+          }
+        }
+      }
+    },
+    {
+      "id": "36e9abbf-4da3-43f6-9ae6-973554a7cdc8",
+      "layout": "receipt-year",
+      "headline": "The receipt for a $1,200 year",
+      "status": "RENDERED",
+      "family": "TABLE",
+      "hookType": "LIST",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-24T20:08:04.099Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "receipt-year",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "HIGH",
+            "creativeAngle": "QUICK_REFERENCE",
+            "brandPlacement": "FOOTER_ONLY",
+            "dominantObject": "receipt",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "FINANCIAL_OBJECT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "LEDGER",
+            "structuralSignature": "bajtzy",
+            "typographyArchetype": "RECEIPT_MONO",
+            "compositionArchetype": "TOP_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "44114fcc-668e-43fd-a388-1cf9a3f011d4",
+      "layout": "stat-ledger-ui",
+      "headline": "$46.15 is the whole trick",
+      "status": "RENDERED",
+      "family": "NUMBER_HOOK",
+      "hookType": "NUMBER",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-24T20:08:04.075Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "stat-ledger-ui",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "SURPRISING_NUMBER",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "stat cards",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DIGITAL_UI",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "STATS",
+            "structuralSignature": "1tvzfy6",
+            "typographyArchetype": "DASHBOARD_SANS",
+            "compositionArchetype": "BOTTOM_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "ff944b55-a199-42cd-8505-35f636193b23",
+      "layout": "sticky-reminders",
+      "headline": "Five notes that fund the year",
+      "status": "RENDERED",
+      "family": "CHECKLIST",
+      "hookType": "LIST",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-24T20:08:04.091Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "sticky-reminders",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "CHECKLIST",
+            "brandPlacement": "FOOTER_ONLY",
+            "dominantObject": "sticky notes",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "PAPER_ANALOG",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "CHECKLIST",
+            "structuralSignature": "46c445",
+            "typographyArchetype": "WORKSHEET_HIERARCHY",
+            "compositionArchetype": "STACKED_CARDS"
+          }
+        }
+      }
+    },
+    {
+      "id": "dca8c63b-b8c8-4652-9f34-11efcb59b2d3",
+      "layout": "ledger-rail",
+      "headline": "Kept by hand, it ends at $1,200",
+      "status": "RENDERED",
+      "family": "TABLE",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T12:12:56.215Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "ledger-rail",
+          "fingerprint": {
+            "ctaPlacement": "ARROW_LED",
+            "densityClass": "HIGH",
+            "creativeAngle": "TRANSFORMATION",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "ledger column",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "FINANCIAL_OBJECT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "LEDGER",
+            "structuralSignature": "ns25cx",
+            "typographyArchetype": "RECEIPT_MONO",
+            "compositionArchetype": "RIGHT_RAIL"
+          }
+        }
+      }
+    },
+    {
+      "id": "c124baad-5d46-44bd-ae15-3358e0ed8d7f",
+      "layout": "oversized-question",
+      "headline": "Monthly or biweekly?",
+      "status": "RENDERED",
+      "family": "COMPARISON",
+      "hookType": "QUESTION",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T12:12:56.168Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "oversized-question",
+          "fingerprint": {
+            "ctaPlacement": "CORNER_TAB",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "QUESTION",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "giant question",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "DECISION",
+            "structuralSignature": "3yv8in",
+            "typographyArchetype": "OVERSIZED_QUESTION",
+            "compositionArchetype": "ASYMMETRIC_SPLIT"
+          }
+        }
+      }
+    },
+    {
+      "id": "bed08745-4379-4a51-bdfb-c7dc124bc47c",
+      "layout": "notebook-worksheet",
+      "headline": "Fill it in once. Auto-pilot after.",
+      "status": "RENDERED",
+      "family": "CHECKLIST",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T12:12:56.187Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "notebook-worksheet",
+          "fingerprint": {
+            "ctaPlacement": "ARROW_LED",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "MINI_WORKSHEET",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "worksheet form",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "PAPER_ANALOG",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "WORKSHEET",
+            "structuralSignature": "h6ugoz",
+            "typographyArchetype": "WORKSHEET_HIERARCHY",
+            "compositionArchetype": "LEFT_RAIL"
+          }
+        }
+      }
+    },
+    {
+      "id": "592e830d-1694-43c7-93b3-4168b023373e",
+      "layout": "progress-ring",
+      "headline": "A year you can watch fill",
+      "status": "RENDERED",
+      "family": "INFOGRAPHIC",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T12:12:56.206Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "progress-ring",
+          "fingerprint": {
+            "ctaPlacement": "BUTTON_IN_PANEL",
+            "densityClass": "LOW",
+            "creativeAngle": "MILESTONE_PLAN",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "progress ring",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "PROGRESS",
+            "structuralSignature": "1mf1qfr",
+            "typographyArchetype": "DASHBOARD_SANS",
+            "compositionArchetype": "RADIAL_EMPHASIS"
+          }
+        }
+      }
+    },
+    {
+      "id": "81aef162-9e30-4f24-8167-e44d1741c9a4",
+      "layout": "comparison-split",
+      "headline": "Same goal. Two rhythms.",
+      "status": "RENDERED",
+      "family": "COMPARISON",
+      "hookType": "COMPARISON",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T17:19:59.756Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "comparison-split",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "COMPARISON",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "versus panel",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "COMPARISON",
+            "structuralSignature": "5q1ivi",
+            "typographyArchetype": "NUMERIC_DOMINANT",
+            "compositionArchetype": "ASYMMETRIC_SPLIT"
+          }
+        }
+      }
+    },
+    {
+      "id": "172dbaa4-f8bc-45e1-8d62-437b31058b33",
+      "layout": "magazine-column",
+      "headline": "The boring routine that works",
+      "status": "RENDERED",
+      "family": "STEP_BY_STEP",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T17:19:59.776Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "magazine-column",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "TRANSFORMATION",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "magazine column",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "PROCESS",
+            "structuralSignature": "d8wmb3",
+            "typographyArchetype": "MAGAZINE_HIERARCHY",
+            "compositionArchetype": "EDITORIAL_COLUMN"
+          }
+        }
+      }
+    },
+    {
+      "id": "cfc181fa-a462-4ab2-993b-4b7889d07b71",
+      "layout": "stat-ledger-ui",
+      "headline": "$46.15 per paycheck",
+      "status": "RENDERED",
+      "family": "NUMBER_HOOK",
+      "hookType": "NUMBER",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T17:19:59.745Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "stat-ledger-ui",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "SURPRISING_NUMBER",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "stat cards",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DIGITAL_UI",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "STATS",
+            "structuralSignature": "sjhdzd",
+            "typographyArchetype": "DASHBOARD_SANS",
+            "compositionArchetype": "BOTTOM_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "f79cab75-5905-48e5-847c-e46559780d97",
+      "layout": "rule-of-thumb",
+      "headline": "Pay the year first",
+      "status": "RENDERED",
+      "family": "STEP_BY_STEP",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T17:19:59.797Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "rule-of-thumb",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "LOW",
+            "creativeAngle": "RULE_OF_THUMB",
+            "brandPlacement": "FOOTER_ONLY",
+            "dominantObject": "single rule",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "SPARSE_PREMIUM",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "PROCESS",
+            "structuralSignature": "lchyoc",
+            "typographyArchetype": "MINIMAL_HEADLINE",
+            "compositionArchetype": "WHITESPACE_LED"
+          }
+        }
+      }
+    },
+    {
+      "id": "d3a94545-a375-4c6a-b4ae-083c3e244ab0",
+      "layout": "ledger-rail",
+      "headline": "Kept by hand, it ends at $1,200",
+      "status": "RENDERED",
+      "family": "TABLE",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T17:19:59.767Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "ledger-rail",
+          "fingerprint": {
+            "ctaPlacement": "ARROW_LED",
+            "densityClass": "HIGH",
+            "creativeAngle": "TRANSFORMATION",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "ledger column",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "FINANCIAL_OBJECT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "LEDGER",
+            "structuralSignature": "ns25cx",
+            "typographyArchetype": "RECEIPT_MONO",
+            "compositionArchetype": "RIGHT_RAIL"
+          }
+        }
+      }
+    },
+    {
+      "id": "ccdbe7a5-a50e-420d-a0ed-1b6d9630aa15",
+      "layout": "editorial-quote",
+      "headline": "December, already paid for.",
+      "status": "RENDERED",
+      "family": "MINIMAL_TYPOGRAPHY",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T17:19:59.787Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "editorial-quote",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "LOW",
+            "creativeAngle": "OUTCOME",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "pull quote",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "QUOTE",
+            "structuralSignature": "hd16mg",
+            "typographyArchetype": "EDITORIAL_SERIF",
+            "compositionArchetype": "CENTERED_POSTER"
+          }
+        }
+      }
+    },
+    {
+      "id": "c8f38f1d-46bb-432f-8ae7-dae3e14fdc87",
+      "layout": "process-editorial",
+      "headline": "First, pay the year",
+      "status": "RENDERED",
+      "family": "STEP_BY_STEP",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T20:23:10.640Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "process-editorial",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "SIMPLE_PROCESS",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "numbered column",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "PROCESS",
+            "structuralSignature": "1v2p5ka",
+            "typographyArchetype": "EDITORIAL_SERIF",
+            "compositionArchetype": "ASYMMETRIC_SPLIT"
+          }
+        }
+      }
+    },
+    {
+      "id": "b3965d25-4076-430b-8ec1-94d77a52f3c7",
+      "layout": "notebook-worksheet",
+      "headline": "Fill it in once. Auto-pilot after.",
+      "status": "RENDERED",
+      "family": "CHECKLIST",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T20:23:10.661Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "notebook-worksheet",
+          "fingerprint": {
+            "ctaPlacement": "ARROW_LED",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "MINI_WORKSHEET",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "worksheet form",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "PAPER_ANALOG",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "WORKSHEET",
+            "structuralSignature": "h6ugoz",
+            "typographyArchetype": "WORKSHEET_HIERARCHY",
+            "compositionArchetype": "LEFT_RAIL"
+          }
+        }
+      }
+    },
+    {
+      "id": "b538049c-e952-468a-bf81-1241ab686812",
+      "layout": "quick-ref-strip",
+      "headline": "Screenshot this plan",
+      "status": "RENDERED",
+      "family": "NUMBER_HOOK",
+      "hookType": "LIST",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T20:23:10.682Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "quick-ref-strip",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "QUICK_REFERENCE",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "reference strip",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "STATS",
+            "structuralSignature": "1drqbo5",
+            "typographyArchetype": "CONDENSED_LABEL",
+            "compositionArchetype": "STACKED_CARDS"
+          }
+        }
+      }
+    },
+    {
+      "id": "1d0369ab-a751-48ba-b56b-18bb0b0fd771",
+      "layout": "before-after",
+      "headline": "Before: hoping. After: $1,200.",
+      "status": "RENDERED",
+      "family": "COMPARISON",
+      "hookType": "COMPARISON",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T20:23:10.628Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "before-after",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "BEFORE_AFTER",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "split panel",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "COMPARISON",
+            "structuralSignature": "daxijr",
+            "typographyArchetype": "NUMERIC_DOMINANT",
+            "compositionArchetype": "BOTTOM_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "2fd606d9-7d2f-4806-ab53-2642aa6b422a",
+      "layout": "receipt-year",
+      "headline": "$100 a month. That is it.",
+      "status": "RENDERED",
+      "family": "TABLE",
+      "hookType": "LIST",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T20:23:10.650Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "receipt-year",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "HIGH",
+            "creativeAngle": "QUICK_REFERENCE",
+            "brandPlacement": "FOOTER_ONLY",
+            "dominantObject": "receipt",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "FINANCIAL_OBJECT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "LEDGER",
+            "structuralSignature": "sgc37h",
+            "typographyArchetype": "RECEIPT_MONO",
+            "compositionArchetype": "TOP_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "15cdc30d-19cb-4824-98ac-aaa212e642b2",
+      "layout": "surprise-number",
+      "headline": "Per paycheck: $46.15",
+      "status": "RENDERED",
+      "family": "CHECKLIST",
+      "hookType": "NUMBER",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-25T20:23:10.672Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "surprise-number",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "LOW",
+            "creativeAngle": "SURPRISING_NUMBER",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "giant figure",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "WORKSHEET",
+            "structuralSignature": "erwve0",
+            "typographyArchetype": "NUMERIC_DOMINANT",
+            "compositionArchetype": "OVERSIZED_NUMBER"
+          }
+        }
+      }
+    },
+    {
+      "id": "9bdf2ac2-2e87-460d-8417-0b42d0c26351",
+      "layout": "process-editorial",
+      "headline": "First, pay the year",
+      "status": "RENDERED",
+      "family": "STEP_BY_STEP",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T06:57:17.910Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "process-editorial",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "SIMPLE_PROCESS",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "numbered column",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "PROCESS",
+            "structuralSignature": "1v2p5ka",
+            "typographyArchetype": "EDITORIAL_SERIF",
+            "compositionArchetype": "ASYMMETRIC_SPLIT"
+          }
+        }
+      }
+    },
+    {
+      "id": "c1b2be4a-f5da-4429-ba22-70b2ab46d31e",
+      "layout": "equation-poster",
+      "headline": "$100 \u00d7 12",
+      "status": "RENDERED",
+      "family": "CALCULATOR",
+      "hookType": "NUMBER",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T06:57:17.928Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "equation-poster",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "LOW",
+            "creativeAngle": "VISUAL_CALCULATOR",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "giant equation",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "EQUATION",
+            "structuralSignature": "f8lqg7",
+            "typographyArchetype": "NUMERIC_DOMINANT",
+            "compositionArchetype": "OVERSIZED_NUMBER"
+          }
+        }
+      }
+    },
+    {
+      "id": "a0df168f-45f8-449f-967b-a7f68bdf016d",
+      "layout": "before-after",
+      "headline": "Before: hoping. After: $1,200.",
+      "status": "RENDERED",
+      "family": "COMPARISON",
+      "hookType": "COMPARISON",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T06:57:17.901Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "before-after",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "BEFORE_AFTER",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "split panel",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "COMPARISON",
+            "structuralSignature": "daxijr",
+            "typographyArchetype": "NUMERIC_DOMINANT",
+            "compositionArchetype": "BOTTOM_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "f6ef199c-8813-41c4-b932-9b9b5a7ba7c1",
+      "layout": "editorial-quote",
+      "headline": "December, already paid for.",
+      "status": "RENDERED",
+      "family": "MINIMAL_TYPOGRAPHY",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T06:57:17.947Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "editorial-quote",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "LOW",
+            "creativeAngle": "OUTCOME",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "pull quote",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "QUOTE",
+            "structuralSignature": "hd16mg",
+            "typographyArchetype": "EDITORIAL_SERIF",
+            "compositionArchetype": "CENTERED_POSTER"
+          }
+        }
+      }
+    },
+    {
+      "id": "afe2eb65-501f-457d-bdda-cce58afc8fe2",
+      "layout": "receipt-year",
+      "headline": "$100 a month. That is it.",
+      "status": "RENDERED",
+      "family": "TABLE",
+      "hookType": "LIST",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T06:57:17.919Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "receipt-year",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "HIGH",
+            "creativeAngle": "QUICK_REFERENCE",
+            "brandPlacement": "FOOTER_ONLY",
+            "dominantObject": "receipt",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "FINANCIAL_OBJECT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "LEDGER",
+            "structuralSignature": "sgc37h",
+            "typographyArchetype": "RECEIPT_MONO",
+            "compositionArchetype": "TOP_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "72497fa6-4416-4644-939d-3b91352a92dd",
+      "layout": "magazine-column",
+      "headline": "The boring routine that works",
+      "status": "RENDERED",
+      "family": "STEP_BY_STEP",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T06:57:17.938Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "magazine-column",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "TRANSFORMATION",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "magazine column",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "PROCESS",
+            "structuralSignature": "d8wmb3",
+            "typographyArchetype": "MAGAZINE_HIERARCHY",
+            "compositionArchetype": "EDITORIAL_COLUMN"
+          }
+        }
+      }
+    },
+    {
+      "id": "41021fe2-a3a9-4b07-8f24-7644e9aa7cf6",
+      "layout": "challenge-calendar",
+      "headline": "The 12-month funding challenge",
+      "status": "RENDERED",
+      "family": "SAVINGS_CHALLENGE",
+      "hookType": "CHALLENGE",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T07:41:13.662Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "challenge-calendar",
+          "fingerprint": {
+            "ctaPlacement": "CORNER_TAB",
+            "densityClass": "HIGH",
+            "creativeAngle": "CHALLENGE",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "challenge tracker",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "FINANCIAL_OBJECT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "CALENDAR",
+            "structuralSignature": "1ufa6cj",
+            "typographyArchetype": "RECEIPT_MONO",
+            "compositionArchetype": "MODULAR_GRID"
+          }
+        }
+      }
+    },
+    {
+      "id": "f8e683c7-b64b-48be-9dfb-af47b407c5b6",
+      "layout": "calendar-plan",
+      "headline": "A deposit for every month",
+      "status": "RENDERED",
+      "family": "SAVINGS_CHALLENGE",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T07:41:13.680Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "calendar-plan",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "HIGH",
+            "creativeAngle": "CALENDAR_PLAN",
+            "brandPlacement": "CHIP_ON_PANEL",
+            "dominantObject": "calendar grid",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "FINANCIAL_OBJECT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "CALENDAR",
+            "structuralSignature": "tmtntt",
+            "typographyArchetype": "CONDENSED_LABEL",
+            "compositionArchetype": "TOP_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "7388aab9-6631-439f-b9b0-9c43a255ac25",
+      "layout": "minimal-stat",
+      "headline": "The whole number: $46.15",
+      "status": "RENDERED",
+      "family": "CHECKLIST",
+      "hookType": "NUMBER",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T07:41:13.700Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "minimal-stat",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "LOW",
+            "creativeAngle": "SURPRISING_NUMBER",
+            "brandPlacement": "FOOTER_ONLY",
+            "dominantObject": "single number",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "SPARSE_PREMIUM",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "WORKSHEET",
+            "structuralSignature": "169kz9f",
+            "typographyArchetype": "MINIMAL_HEADLINE",
+            "compositionArchetype": "WHITESPACE_LED"
+          }
+        }
+      }
+    },
+    {
+      "id": "a0d47641-c829-425d-887b-259bd6ab571e",
+      "layout": "mistake-sticky",
+      "headline": "Stop saving what is left",
+      "status": "RENDERED",
+      "family": "STEP_BY_STEP",
+      "hookType": "WARNING",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T07:41:13.652Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "mistake-sticky",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "MISTAKE_TO_AVOID",
+            "brandPlacement": "FOOTER_ONLY",
+            "dominantObject": "corrected note",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "PAPER_ANALOG",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "PROCESS",
+            "structuralSignature": "1rbesip",
+            "typographyArchetype": "WORKSHEET_HIERARCHY",
+            "compositionArchetype": "LEFT_RAIL"
+          }
+        }
+      }
+    },
+    {
+      "id": "634b7763-fc12-4417-92e4-b899f4aab395",
+      "layout": "what-if-equation",
+      "headline": "What if payday paid the year?",
+      "status": "RENDERED",
+      "family": "CALCULATOR",
+      "hookType": "QUESTION",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T07:41:13.671Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "what-if-equation",
+          "fingerprint": {
+            "ctaPlacement": "CORNER_TAB",
+            "densityClass": "LOW",
+            "creativeAngle": "WHAT_IF",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "what-if sum",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "EQUATION",
+            "structuralSignature": "14yypoy",
+            "typographyArchetype": "OVERSIZED_QUESTION",
+            "compositionArchetype": "BOTTOM_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "e970cb61-124a-418b-b429-5be85e5291a2",
+      "layout": "dot-matrix-goals",
+      "headline": "Milestones you can watch arrive",
+      "status": "RENDERED",
+      "family": "TABLE",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T07:41:13.690Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "dot-matrix-goals",
+          "fingerprint": {
+            "ctaPlacement": "ARROW_LED",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "MILESTONE_PLAN",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "dot grid",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "TIMELINE",
+            "structuralSignature": "ttpwtv",
+            "typographyArchetype": "DASHBOARD_SANS",
+            "compositionArchetype": "DIAGONAL_PROGRESSION"
+          }
+        }
+      }
+    },
+    {
+      "id": "f79f70c8-252b-425a-9bc4-16f8c21ca1cd",
+      "layout": "spreadsheet-plan",
+      "headline": "$1,200 in three cells",
+      "status": "RENDERED",
+      "family": "NUMBER_HOOK",
+      "hookType": "LIST",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T10:27:33.173Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "spreadsheet-plan",
+          "fingerprint": {
+            "ctaPlacement": "BUTTON_IN_PANEL",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "QUICK_REFERENCE",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "spreadsheet cells",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DIGITAL_UI",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "STATS",
+            "structuralSignature": "1vp8gco",
+            "typographyArchetype": "DASHBOARD_SANS",
+            "compositionArchetype": "MODULAR_GRID"
+          }
+        }
+      }
+    },
+    {
+      "id": "148d38cb-344c-4af9-839e-050f2d273b73",
+      "layout": "priority-order",
+      "headline": "Fund them in this order",
+      "status": "RENDERED",
+      "family": "CHECKLIST",
+      "hookType": "LIST",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T10:27:33.193Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "priority-order",
+          "fingerprint": {
+            "ctaPlacement": "ARROW_LED",
+            "densityClass": "HIGH",
+            "creativeAngle": "CHECKLIST",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "priority checklist",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "PAPER_ANALOG",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "CHECKLIST",
+            "structuralSignature": "1avju5o",
+            "typographyArchetype": "WORKSHEET_HIERARCHY",
+            "compositionArchetype": "LEFT_RAIL"
+          }
+        }
+      }
+    },
+    {
+      "id": "8880d455-e0fd-4a1b-8d83-f98afe5a6d2d",
+      "layout": "orbit-goal",
+      "headline": "The year, to scale",
+      "status": "RENDERED",
+      "family": "TABLE",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T10:27:33.162Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "orbit-goal",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "MILESTONE_PLAN",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "radial milestone track",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DIGITAL_UI",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "TIMELINE",
+            "structuralSignature": "1p6ki1d",
+            "typographyArchetype": "DASHBOARD_SANS",
+            "compositionArchetype": "RADIAL_EMPHASIS"
+          }
+        }
+      }
+    },
+    {
+      "id": "89c13aab-47ea-4d13-921a-00b9842e1389",
+      "layout": "twelve-transfers",
+      "headline": "Twelve deposits. One done year.",
+      "status": "RENDERED",
+      "family": "MINIMAL_TYPOGRAPHY",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T10:27:33.214Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "twelve-transfers",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "LOW",
+            "creativeAngle": "RULE_OF_THUMB",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "mantra poster",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "QUOTE",
+            "structuralSignature": "hd16mg",
+            "typographyArchetype": "EDITORIAL_SERIF",
+            "compositionArchetype": "CENTERED_POSTER"
+          }
+        }
+      }
+    },
+    {
+      "id": "ff84b1c0-f8cd-4f27-9605-62db5d51edd0",
+      "layout": "quiet-math",
+      "headline": "Small math, big year",
+      "status": "RENDERED",
+      "family": "CALCULATOR",
+      "hookType": "NUMBER",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T10:27:33.183Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "quiet-math",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "LOW",
+            "creativeAngle": "VISUAL_CALCULATOR",
+            "brandPlacement": "FOOTER_ONLY",
+            "dominantObject": "quiet equation",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "SPARSE_PREMIUM",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "EQUATION",
+            "structuralSignature": "umb553",
+            "typographyArchetype": "MINIMAL_HEADLINE",
+            "compositionArchetype": "WHITESPACE_LED"
+          }
+        }
+      }
+    },
+    {
+      "id": "3e443bd8-6b41-4218-9913-62d45de955bf",
+      "layout": "myth-poster",
+      "headline": "Myth: saving needs windfalls",
+      "status": "RENDERED",
+      "family": "MINIMAL_TYPOGRAPHY",
+      "hookType": "CURIOSITY",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T10:27:33.203Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "myth-poster",
+          "fingerprint": {
+            "ctaPlacement": "TEXT_LINE",
+            "densityClass": "LOW",
+            "creativeAngle": "MYTH_FACT",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "myth headline",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "EDITORIAL_PRINT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "QUOTE",
+            "structuralSignature": "na8rlh",
+            "typographyArchetype": "MAGAZINE_HIERARCHY",
+            "compositionArchetype": "BOTTOM_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "08fc7030-c349-4948-b5cf-130221899a8b",
+      "layout": "myth-vs-math",
+      "headline": "The myth about $1,200",
+      "status": "RENDERED",
+      "family": "NUMBER_HOOK",
+      "hookType": "CURIOSITY",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T16:09:59.053Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "myth-vs-math",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "MYTH_FACT",
+            "brandPlacement": "MASTHEAD_CENTER",
+            "dominantObject": "myth-busting figure",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DIGITAL_UI",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "STATS",
+            "structuralSignature": "sjhdzd",
+            "typographyArchetype": "DASHBOARD_SANS",
+            "compositionArchetype": "BOTTOM_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "8f2bd8bd-11a5-4da8-ba0a-95f49f93f038",
+      "layout": "deposit-cards",
+      "headline": "Month by month, funded",
+      "status": "RENDERED",
+      "family": "TABLE",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T16:09:59.076Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "deposit-cards",
+          "fingerprint": {
+            "ctaPlacement": "ARROW_LED",
+            "densityClass": "HIGH",
+            "creativeAngle": "TRANSFORMATION",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "stacked month cards",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "FINANCIAL_OBJECT",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "LEDGER",
+            "structuralSignature": "1p468p",
+            "typographyArchetype": "RECEIPT_MONO",
+            "compositionArchetype": "STACKED_CARDS"
+          }
+        }
+      }
+    },
+    {
+      "id": "faeb8cad-01dc-4686-b0ee-6fb9cef4eea3",
+      "layout": "two-paths-two-weeks",
+      "headline": "Two rhythms, one goal",
+      "status": "RENDERED",
+      "family": "COMPARISON",
+      "hookType": "COMPARISON",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T16:09:59.095Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "two-paths-two-weeks",
+          "fingerprint": {
+            "ctaPlacement": "ARROW_LED",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "COMPARISON",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "versus pair",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "COMPARISON",
+            "structuralSignature": "16c4ayh",
+            "typographyArchetype": "NUMERIC_DOMINANT",
+            "compositionArchetype": "LEFT_RAIL"
+          }
+        }
+      }
+    },
+    {
+      "id": "b29b34d4-793e-4ab2-8e39-45401f121c06",
+      "layout": "collage-plan",
+      "headline": "The plan, taped to the wall",
+      "status": "RENDERED",
+      "family": "CHECKLIST",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T16:09:59.115Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "collage-plan",
+          "fingerprint": {
+            "ctaPlacement": "BUTTON_IN_PANEL",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "MINI_WORKSHEET",
+            "brandPlacement": "CHIP_ON_PANEL",
+            "dominantObject": "taped cards",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "COLLAGE_COMPOSITION",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "WORKSHEET",
+            "structuralSignature": "rpvnnu",
+            "typographyArchetype": "CONDENSED_LABEL",
+            "compositionArchetype": "MODULAR_GRID"
+          }
+        }
+      }
+    },
+    {
+      "id": "c7218d2d-8873-45c2-8676-d73249d207cd",
+      "layout": "save-more-list",
+      "headline": "The five-minute savings check",
+      "status": "RENDERED",
+      "family": "CHECKLIST",
+      "hookType": "LIST",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T16:09:59.135Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "save-more-list",
+          "fingerprint": {
+            "ctaPlacement": "ARROW_LED",
+            "densityClass": "HIGH",
+            "creativeAngle": "CHECKLIST",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "savings checklist",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "PAPER_ANALOG",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "CHECKLIST",
+            "structuralSignature": "a8bned",
+            "typographyArchetype": "WORKSHEET_HIERARCHY",
+            "compositionArchetype": "TOP_HEAVY"
+          }
+        }
+      }
+    },
+    {
+      "id": "cae71c35-0f2e-4335-a690-75b318025be3",
+      "layout": "weekly-pace",
+      "headline": "Watch the year fill up",
+      "status": "RENDERED",
+      "family": "INFOGRAPHIC",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.3.concept",
+      "updatedAt": "2026-09-26T16:09:59.156Z",
+      "pins": [],
+      "generationMeta": {
+        "concept": {
+          "conceptId": "weekly-pace",
+          "fingerprint": {
+            "ctaPlacement": "PILL_BOTTOM",
+            "densityClass": "MEDIUM",
+            "creativeAngle": "MILESTONE_PLAN",
+            "brandPlacement": "MASTHEAD_TOP",
+            "dominantObject": "pace bar",
+            "mediaTreatment": "CODE",
+            "conceptTerritory": "DATA_INFOGRAPHIC",
+            "photoLayoutFamily": null,
+            "dominantRegionCount": 1,
+            "informationTopology": "PROGRESS",
+            "structuralSignature": "1b3nzi8",
+            "typographyArchetype": "NUMERIC_DOMINANT",
+            "compositionArchetype": "RIGHT_RAIL"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3526 @@
+{
+  "article": {
+    "id": "cmu7vt0k30004t907xg7nur36",
+    "title": "How to Save $5,000 in a Year: A Realistic Monthly, Biweekly, and Weekly Plan",
+    "content": {
+      "blocks": [
+        {
+          "text": "Why $5,000 a Year Is More Doable Than It Sounds",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Five thousand dollars sounds like a mountain. But nobody climbs a mountain in one leap\u2014you take it one step at a time. Saving $5,000 in a year is really just saving a modest amount over and over, on a schedule that matches how you get paid.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Here's the honest part: saving can feel intimidating, especially if money has been tight or past attempts fizzled out. That's normal. This plan is built to be flexible, not perfect. You'll pick one of three tracks based on your pay cycle, get an exact target per period, and track progress with a simple fill-in-the-blank sheet. If you miss a period, you adjust\u2014no guilt required.",
+          "type": "paragraph"
+        },
+        {
+          "text": "You don't have to choose the 'best' method\u2014only the one you'll actually stick with. All three tracks below reach the same $5,000.",
+          "type": "callout",
+          "variant": "tip"
+        },
+        {
+          "text": "Quick preview: Track 1 is for monthly budgeters, Track 2 is for biweekly paychecks, and Track 3 is for people who like small, frequent wins. Not sure which fits? There's a decision guide near the end.",
+          "type": "paragraph"
+        },
+        {
+          "text": "The Math Made Simple: How Much to Save Per Month, Paycheck, and Week",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Break the big number into pieces and it stops being scary. Divide $5,000 by the number of saving periods in a year: 12 months, roughly 26 biweekly paychecks, or 52 weeks. That gives you three starting targets.",
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            [
+              "Biweekly (26 paychecks)",
+              "$192.31",
+              "Round up to $193, or use extra paychecks to cover gaps"
+            ],
+            ["Weekly (52 weeks)", "$96.15", "Round up to $97, or use a 52-week challenge variation"]
+          ],
+          "type": "table",
+          "columns": ["Monthly", "$416.67", "Round up to $417 for a small buffer"]
+        },
+        {
+          "text": "These are starting points, not rules. You can save more some periods and less others, as long as the yearly total lands at $5,000. Rounding up by a few cents or dollars per period builds in a cushion for the periods when life happens.",
+          "type": "paragraph"
+        },
+        {
+          "type": "calculator",
+          "calculatorId": "savings-goal"
+        },
+        {
+          "text": "Track 1: The Monthly Savings Plan (Best If You Budget Once a Month)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "If you like handling money in one focused session each month, this track is for you. The move is simple: set an automatic transfer of about $417 for the same day every month\u2014ideally the day after payday, so the money leaves before you can spend it.",
+          "type": "paragraph"
+        },
+        {
+          "body": "Maya gets paid once a month on the 1st. She sets an auto-transfer of $416.67 to savings on the 2nd and never touches it manually. Twelve transfers later, she's at $5,000 without a single month of willpower.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 416.67
+            },
+            "inputs": {
+              "months": 12,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Monthly saver: Maya",
+          "result": "Save $416.67 per month to reach $5,000 in a year."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Set the transfer for the day after payday, not payday itself, in case of deposit delays.",
+            "Keep savings in a separate account so it's out of sight and out of reach for everyday spending. If you want your savings to earn interest, compare account options before picking one.",
+            "Name the account 'My $5,000' in your banking app. A labeled goal is harder to raid than a generic savings balance.",
+            "Review once a month when you budget\u2014if you can bump the amount, great; if not, stay the course."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Track 2: The Biweekly Savings Plan (Best If You Get Paid Every Two Weeks)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Paid every two weeks? You get 26 paychecks a year, which means your per-paycheck target is smaller than a monthly saver's: about $192.31. Smaller chunks hitting your account more often is easier on cash flow for a lot of people.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Here's the hidden bonus: in some months you'll receive three paychecks instead of two. Those 'extra' paychecks are a natural catch-up tool. If you save your usual $192.31 from every paycheck, you'll hit $5,000 by year's end. But if you fall behind, a three-paycheck month lets you add an extra transfer without squeezing an ordinary month.",
+          "type": "paragraph"
+        },
+        {
+          "body": "Jordan is paid every other Friday. He auto-transfers $192.31 each payday. In a three-paycheck month, he keeps the same transfer on all three Fridays, which quietly pads his running total and covers any week he had to skip.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 192.31
+            },
+            "inputs": {
+              "months": 26,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Biweekly saver: Jordan",
+          "result": "Save $192.31 per biweekly paycheck to reach $5,000 in a year."
+        },
+        {
+          "rows": [
+            ["Friday, 2nd paycheck", "$192.31", "$384.62"],
+            ["Friday, 3rd paycheck (bonus payday)", "$192.31", "$576.93"]
+          ],
+          "type": "table",
+          "columns": ["Friday, 1st paycheck", "$192.31", "$192.31"]
+        },
+        {
+          "text": "Track 3: The Weekly Savings Plan (Best If You Like Small, Frequent Wins)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Some people are motivated by momentum: small actions, repeated often. The weekly track turns $5,000 into about $96.15 a week\u2014less than many people spend on takeout in a week. Set a recurring transfer for the same day every week, like Friday, and let it run.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pick a weekly ritual: transfer day, a no-spend day, or a Sunday 'money check-in' where you move the amount manually so you feel it.",
+            "Want a gamified version? Try a 52-week money challenge. In the classic version, you increase the amount each week (for example, starting small and climbing steadily). Just make sure your weekly amounts average out to roughly $96.15 to hit $5,000.",
+            "Pair the transfer with an existing habit\u2014right after your Friday paycheck lands or your Saturday coffee\u2014so it never relies on memory."
+          ],
+          "ordered": false
+        },
+        {
+          "body": "Priya automates a $96.15 transfer every Friday, right after her paycheck deposits. She also declared Wednesdays a no-spend day, which makes the weekly amount feel painless. After 52 weeks, she's at $5,000.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 96.15
+            },
+            "inputs": {
+              "months": 52,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Weekly saver: Priya",
+          "result": "Save $96.15 per week to reach $5,000 in a year."
+        },
+        {
+          "text": "Which Track Should You Pick? A Quick Decision Guide",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Answer two questions and your track picks itself: How often do you get paid, and do you prefer one big action or many small ones?",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Paid once a month, like handling money in one sitting \u2192 Track 1, monthly.",
+            "Paid every two weeks and want your savings to match your paycheck rhythm \u2192 Track 2, biweekly.",
+            "Paid weekly, or you love frequent small wins \u2192 Track 3, weekly.",
+            "Irregular or mixed income \u2192 combine tracks: a biweekly base transfer plus small weekly top-ups whenever cash allows.",
+            "Paid weekly instead of biweekly? Just divide $5,000 by 52 and follow Track 3 exactly."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Consistency beats precision. A slightly imperfect schedule you actually follow will always outperform a perfect schedule you abandon in February.",
+          "type": "callout",
+          "variant": "tip"
+        },
+        {
+          "text": "Your Fill-in-the-Blank Savings Tracker (Copy This)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "No spreadsheets required. Copy this tracker into a notes app, a notebook page, or print it and stick it on the fridge. It works for any track\u2014just log each transfer as it happens and watch the running total climb.",
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            ["____ / ____ / ______", "$______.____", "$______.____", "________________________"],
+            ["____ / ____ / ______", "$______.____", "$______.____", "________________________"]
+          ],
+          "type": "table",
+          "columns": [
+            "____ / ____ / ______",
+            "$______.____",
+            "$______.____",
+            "________________________"
+          ]
+        },
+        {
+          "body": "Jordan (biweekly) logs: Jan 5 \u2014 $192.31 \u2014 running total $192.31 \u2014 'auto-transfer, easy.' Jan 19 \u2014 $192.31 \u2014 running total $384.62 \u2014 'skipped takeout, felt good.' Two lines, thirty seconds, full clarity on where he stands.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 192.31
+            },
+            "inputs": {
+              "months": 26,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Tracker in action",
+          "result": "$192.31 per payday \u00d7 26 paydays = $5,000 for the year."
+        },
+        {
+          "text": "Update the tracker every time money moves into savings. If you use a notes app, pin it to the top so it's the first thing you see on payday.",
+          "type": "paragraph"
+        },
+        {
+          "text": "What If You Miss a Period? (No Guilt Allowed)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "You will miss a transfer at some point. A car repair, a birthday you forgot, a week where everything cost more than expected. Missing a period doesn't mean the plan failed\u2014it means you're a person with a life.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Catching up is simple math, not punishment. Split the missed amount across the next few periods, or cover it with a three-paycheck month or a fatter week. Rounding up your targets from the start ($193 instead of $192.31) builds in a buffer that absorbs small misses automatically.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Consider a small 'flex fund'\u2014a modest cash cushion separate from your $5,000 goal\u2014for irregular expenses. It keeps surprise costs from raiding your savings and resetting your momentum.",
+          "type": "callout",
+          "variant": "info"
+        },
+        {
+          "text": "One missed week costs about $96. One abandoned plan costs $5,000. Adjust and keep going.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Frequently Asked Questions",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "a": "Use Track 3 exactly as written: $96.15 per week for 52 weeks. Weekly paychecks actually make this easier, since the amount per paycheck is the smallest of any track.",
+              "q": "What if I get paid weekly instead of biweekly?"
+            },
+            {
+              "a": "It's strongly recommended. Money sitting in your checking account tends to get spent; a separate account\u2014ideally one that earns interest and isn't connected to your debit card\u2014creates just enough friction to protect your goal.",
+              "q": "Do I need a separate savings account?"
+            },
+            {
+              "a": "Save what you can and treat the schedule as a target, not a test. Stretch the timeline, split the shortfall across future periods, or use bonus paychecks to catch up. A slower $5,000 still beats a stalled $0.",
+              "q": "What if I can't save the full amount every month?"
+            },
+            {
+              "a": "It depends entirely on your budget\u2014there's no universal answer. Map your income and essential expenses first, then choose a goal and timeline that fit. Saving $2,500 in a year on a tight budget is a real win, and you can repeat it.",
+              "q": "Is $5,000 a year realistic on a low income?"
+            }
+          ]
+        }
+      ]
+    },
+    "excerpt": "Pick your pay cycle and get exact per-period targets to save $5,000 in 12 months\u2014monthly, biweekly, or weekly, with a tracker you can start today."
+  },
+  "rows": [
+    {
+      "id": "8940a7fb-323b-456a-b575-7036e9401aa5",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "status": "APPROVED",
+      "family": "STEP_BY_STEP",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.golden.v1.step_sequence",
+      "layout": "v4.golden.v1.step_sequence",
+      "headline": "Three steps to a repeatable monthly transfer",
+      "subtitle": "",
+      "cta": "See the monthly steps",
+      "data": {
+        "golden": {
+          "context": "savings",
+          "goalDollars": 5000,
+          "treatmentId": "budgettrellis@1",
+          "designVersion": "golden@1"
+        },
+        "density": "MEDIUM",
+        "recipeId": "v4.golden.v1.step_sequence",
+        "visualMode": "CODE",
+        "grammarVersion": "layout-grammar@v4",
+        "visualStrategy": "CODE_STEP_PLAN"
+      },
+      "contentHash": "085ae66b73e9e03bb713e13c1ad1d2f456f4b3430706a68ef716ddba8d4b6707",
+      "mediaAssetId": "cmuaqyvrs0004od3ytu1ehsh4",
+      "generationMeta": {
+        "batch": {
+          "passed": true,
+          "violations": []
+        },
+        "board": {
+          "reason": "matched steps",
+          "boardId": "cmu62inrv000nnx0z1fh2ovud",
+          "boardName": "Budgeting Tips",
+          "confidence": 0.55
+        },
+        "source": "AI_DIRECTOR",
+        "batchId": "b97b29f2-b1e1-434d-9fcd-30ef484bdb13",
+        "palette": "sage",
+        "batchSeq": 5,
+        "recipeId": "v4.golden.v1.step_sequence",
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "fontFit": [
+            {
+              "text": 40,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "MASTHEAD",
+              "attempts": 1
+            },
+            {
+              "text": 44,
+              "width": 840,
+              "fontPx": 72,
+              "height": 230,
+              "passed": true,
+              "region": "HEADLINE",
+              "attempts": 12
+            },
+            {
+              "text": 35,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "CONTEXT",
+              "attempts": 1
+            },
+            {
+              "text": 2,
+              "width": 125,
+              "fontPx": 82,
+              "height": 120,
+              "passed": true,
+              "region": "NUMBER_01",
+              "attempts": 1
+            },
+            {
+              "text": 17,
+              "width": 615,
+              "fontPx": 52,
+              "height": 85,
+              "passed": true,
+              "region": "ACTION_01",
+              "attempts": 1
+            },
+            {
+              "text": 22,
+              "width": 615,
+              "fontPx": 40,
+              "height": 105,
+              "passed": true,
+              "region": "DETAIL_01",
+              "attempts": 1
+            },
+            {
+              "text": 2,
+              "width": 125,
+              "fontPx": 82,
+              "height": 120,
+              "passed": true,
+              "region": "NUMBER_02",
+              "attempts": 1
+            },
+            {
+              "text": 14,
+              "width": 615,
+              "fontPx": 52,
+              "height": 85,
+              "passed": true,
+              "region": "ACTION_02",
+              "attempts": 1
+            },
+            {
+              "text": 19,
+              "width": 615,
+              "fontPx": 40,
+              "height": 105,
+              "passed": true,
+              "region": "DETAIL_02",
+              "attempts": 1
+            },
+            {
+              "text": 2,
+              "width": 125,
+              "fontPx": 82,
+              "height": 120,
+              "passed": true,
+              "region": "NUMBER_03",
+              "attempts": 1
+            },
+            {
+              "text": 17,
+              "width": 615,
+              "fontPx": 52,
+              "height": 85,
+              "passed": true,
+              "region": "ACTION_03",
+              "attempts": 1
+            },
+            {
+              "text": 30,
+              "width": 615,
+              "fontPx": 40,
+              "height": 105,
+              "passed": true,
+              "region": "DETAIL_03",
+              "attempts": 1
+            },
+            {
+              "text": 32,
+              "width": 840,
+              "fontPx": 24,
+              "height": 44,
+              "passed": true,
+              "region": "BRAND",
+              "attempts": 1
+            }
+          ],
+          "metrics": {
+            "minFontPx": 24,
+            "bodyFontPx": 82,
+            "headlineChars": 44,
+            "headlineLines": 1,
+            "headlineFontPx": 72,
+            "hierarchyRatio": 0.9,
+            "contentCoveragePct": 0
+          },
+          "regional": {
+            "regions": [
+              {
+                "region": "MASTHEAD",
+                "inkRatio": 0.476806640625
+              },
+              {
+                "region": "HEADLINE",
+                "inkRatio": 0.5578351449275363
+              },
+              {
+                "region": "CONTEXT",
+                "inkRatio": 0.4386284722222222
+              },
+              {
+                "region": "NUMBER_01",
+                "inkRatio": 0.4974666666666667
+              },
+              {
+                "region": "ACTION_01",
+                "inkRatio": 0.5321694165471067
+              },
+              {
+                "region": "DETAIL_01",
+                "inkRatio": 0.2848480449090205
+              },
+              {
+                "region": "NUMBER_02",
+                "inkRatio": 0.4974666666666667
+              },
+              {
+                "region": "ACTION_02",
+                "inkRatio": 0.416710306073649
+              },
+              {
+                "region": "DETAIL_02",
+                "inkRatio": 0.2560917537746806
+              },
+              {
+                "region": "NUMBER_03",
+                "inkRatio": 0.4974666666666667
+              },
+              {
+                "region": "ACTION_03",
+                "inkRatio": 0.4841307986609278
+              },
+              {
+                "region": "DETAIL_03",
+                "inkRatio": 0.3479607046070461
+              },
+              {
+                "region": "BRAND",
+                "inkRatio": 0.2562753652597403
+              }
+            ],
+            "diagnostics": [],
+            "largestEmptyBand": 200
+          },
+          "specHash": "085ae66b73e9e03bb713e13c1ad1d2f456f4b3430706a68ef716ddba8d4b6707",
+          "perceptual": {
+            "dHash": "9185a1a9b1919189",
+            "layoutFingerprint": {
+              "grid": "7bffffbfffce780000000000000",
+              "textAreaRatio": 0.47,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.85
+            }
+          },
+          "mediaAssetId": "cmuaqyvrs0004od3ytu1ehsh4"
+        },
+        "semantic": {
+          "facts": ["monthly_target", "annual_goal"],
+          "roles": {
+            "GOAL": 1,
+            "STEP": 3,
+            "CONTEXT": 1,
+            "CONTRIBUTION": 1
+          },
+          "status": "PASS",
+          "promise": {
+            "kind": "PROCESS",
+            "cadence": "MONTHLY",
+            "factIds": ["annual_goal", "monthly_target"]
+          },
+          "version": "golden-semantics@v1",
+          "cadences": ["MONTHLY", "ANNUAL"],
+          "identity": "2adc7f599d6b340f4f70640e880aa8607016698685a58a69f34cef9d2f8a6df8",
+          "advisories": []
+        },
+        "direction": {
+          "id": "monthly_routine_sequence",
+          "cta": "See the monthly steps",
+          "density": "MEDIUM",
+          "promise": {
+            "kind": "PROCESS",
+            "cadence": "MONTHLY",
+            "factIds": ["annual_goal", "monthly_target"]
+          },
+          "hookType": "HOW_TO",
+          "backgroundMode": "CODE",
+          "creativeIntent": "make the monthly transfer procedural",
+          "headlineTemplate": "Three steps to a repeatable monthly transfer",
+          "supportingFactIds": ["annual_goal", "monthly_target"],
+          "informationPattern": "sequence",
+          "preferredArchetypes": ["STEP_SEQUENCE"]
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS"
+        },
+        "qaSpecHash": "085ae66b73e9e03bb713e13c1ad1d2f456f4b3430706a68ef716ddba8d4b6707",
+        "similarity": {
+          "score": 0.828125,
+          "state": "UNIQUE",
+          "layers": {
+            "a": "8940a7fb-323b-456a-b575-7036e9401aa5",
+            "b": "e5e51730-447c-43d3-81d6-97ca59002baf",
+            "semantic": 0,
+            "layoutGrid": 0.906222222222222,
+            "perceptual": 0.828125,
+            "structural": 0.586796831304
+          },
+          "reason": "Current rendered batch passed authoritative QA",
+          "checkedAt": "2026-09-21T04:30:39.459Z"
+        },
+        "v4Attempts": [],
+        "repairCount": 0,
+        "v4RequestId": "operator-v4-final-attempt-1",
+        "visualCritic": {
+          "meta": {
+            "model": "deepseek-flash",
+            "reason": "SCHEMA_FAILURE",
+            "provider": "deepseek",
+            "latencyMs": 2610,
+            "timestamp": "2026-09-21T04:30:42.550Z",
+            "inputTokens": 1576,
+            "totalTokens": 1939,
+            "outputTokens": 363,
+            "promptVersion": "visual-critic@v3",
+            "estimatedCostUsd": 0.000908,
+            "imageEvaluations": 1,
+            "tokenUsageSource": "provider",
+            "validationFailure": true,
+            "previousFailureReason": "PROVIDER_OR_SCHEMA_FAILURE",
+            "recoveryEvidenceSha256": "b0e85ad50d2ff7500b9c43037fdc162fb6dabc380dc458c813f5533ceb40dae7"
+          },
+          "state": "PASS",
+          "result": {
+            "type": "json_object",
+            "evidence": [
+              {
+                "dimension": "SCROLL_STOP",
+                "observation": "Large serif headline and numbered step sequence create a clear focal entry point at feed size."
+              },
+              {
+                "dimension": "ONE_SECOND_CLARITY",
+                "observation": "Headline and 01-02-03 sequence communicate a monthly transfer process immediately."
+              },
+              {
+                "dimension": "FOCAL_POINT",
+                "observation": "The dark green numbered column anchors the eye and leads through the three steps."
+              },
+              {
+                "dimension": "INFORMATION_VALUE",
+                "observation": "Concrete $416.67 monthly amount and $5,000 annual goal give useful reference detail."
+              },
+              {
+                "dimension": "FAMILY_SEMANTIC_FIDELITY",
+                "observation": "Visible composition shows a three-step sequence with contribution and goal context, matching the specified family."
+              },
+              {
+                "dimension": "GENERICNESS",
+                "observation": "Specific savings amount and procedural steps make the layout more than an interchangeable quote."
+              }
+            ],
+            "problems": [],
+            "hierarchy": "PASS",
+            "focalPoint": "CLEAR",
+            "scrollStop": "ADEQUATE",
+            "genericness": "LOW",
+            "visualPolish": "GOOD",
+            "saveWorthiness": "MEDIUM",
+            "clickWorthiness": "MEDIUM",
+            "feedReadability": "PASS",
+            "trustworthiness": "PASS",
+            "informationValue": "MEDIUM",
+            "oneSecondClarity": "CLEAR",
+            "oneSecondMessage": "Three steps to a repeatable monthly transfer",
+            "coldViewerContext": "PASS",
+            "informationDensity": "GOOD",
+            "familySemanticFidelity": "PASS"
+          },
+          "cacheHit": true,
+          "assetHash": "551aa24d914aaf675243b4e88995c5e9dbcc522548ff5f3c62c7ec2a3f43db29",
+          "requestId": "dbb9b41b1d8882c65cc3330ccdc0c14cc8d47616daea6eeb456dd277b4229e0a",
+          "rubricVersion": "visual-critic@v3"
+        },
+        "designVersion": "budgettrellis-tokens@v1",
+        "creativeRootId": "8940a7fb-323b-456a-b575-7036e9401aa5",
+        "grammarVersion": "layout-grammar@v4",
+        "articleIdentity": "42aa2fada1dcfa6f8c8441870967106201eec737808cd449da257ca4a1ab6230",
+        "directorRequestId": "eb11284eb36763289db640ef9503d2372c003e36eb486a40285cbe574ad2f839",
+        "batchCompletedCount": 6,
+        "batchRequestedCount": 6,
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 1,
+          "cardCount": 0,
+          "gridColumns": 1,
+          "readingFlow": "zigzag",
+          "regionCount": 13,
+          "headlineZone": "top",
+          "densityBucket": "MEDIUM",
+          "layoutGrammar": "golden/STEP_SEQUENCE",
+          "recipeRegions": [
+            {
+              "x": 80,
+              "y": 78,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "MASTHEAD"
+            },
+            {
+              "x": 80,
+              "y": 170,
+              "role": "headline",
+              "width": 840,
+              "height": 230,
+              "primitive": "HEADLINE"
+            },
+            {
+              "x": 80,
+              "y": 410,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "CONTEXT"
+            },
+            {
+              "x": 95,
+              "y": 535,
+              "role": "dominant",
+              "width": 125,
+              "height": 120,
+              "primitive": "NUMBER_01"
+            },
+            {
+              "x": 285,
+              "y": 535,
+              "role": "dominant",
+              "width": 615,
+              "height": 85,
+              "primitive": "ACTION_01"
+            },
+            {
+              "x": 285,
+              "y": 635,
+              "role": "dominant",
+              "width": 615,
+              "height": 105,
+              "primitive": "DETAIL_01"
+            },
+            {
+              "x": 95,
+              "y": 775,
+              "role": "dominant",
+              "width": 125,
+              "height": 120,
+              "primitive": "NUMBER_02"
+            },
+            {
+              "x": 285,
+              "y": 775,
+              "role": "dominant",
+              "width": 615,
+              "height": 85,
+              "primitive": "ACTION_02"
+            },
+            {
+              "x": 285,
+              "y": 875,
+              "role": "dominant",
+              "width": 615,
+              "height": 105,
+              "primitive": "DETAIL_02"
+            },
+            {
+              "x": 95,
+              "y": 1015,
+              "role": "dominant",
+              "width": 125,
+              "height": 120,
+              "primitive": "NUMBER_03"
+            },
+            {
+              "x": 285,
+              "y": 1015,
+              "role": "dominant",
+              "width": 615,
+              "height": 85,
+              "primitive": "ACTION_03"
+            },
+            {
+              "x": 285,
+              "y": 1115,
+              "role": "dominant",
+              "width": 615,
+              "height": 105,
+              "primitive": "DETAIL_03"
+            },
+            {
+              "x": 80,
+              "y": 1385,
+              "role": "dominant",
+              "width": 840,
+              "height": 44,
+              "primitive": "BRAND"
+            }
+          ],
+          "signatureHash": "5hmkbf",
+          "textAreaRatio": 0.25,
+          "backgroundMode": "tinted",
+          "dominantRegion": "list",
+          "heroNumberZone": "inline",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "left",
+          "numberScaleBucket": "none",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "STEP_SEQUENCE"
+        },
+        "directorFallbackReason": null
+      }
+    },
+    {
+      "id": "345366bc-0b09-4824-adb3-b4fe439acdb2",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "status": "APPROVED",
+      "family": "NUMBER_HOOK",
+      "hookType": "HOW_TO",
+      "templateKey": "v4.golden.v1.paycheck_plan",
+      "layout": "v4.golden.v1.paycheck_plan",
+      "headline": "Route each paycheck to the biweekly target",
+      "subtitle": "",
+      "cta": "See the paycheck plan",
+      "data": {
+        "golden": {
+          "context": "savings",
+          "goalDollars": 5000,
+          "treatmentId": "budgettrellis@1",
+          "designVersion": "golden@1"
+        },
+        "density": "MEDIUM",
+        "recipeId": "v4.golden.v1.paycheck_plan",
+        "visualMode": "CODE",
+        "grammarVersion": "layout-grammar@v4",
+        "visualStrategy": "CODE_STEP_PLAN"
+      },
+      "contentHash": "5e6aa8042a48d0c4b9bec0691728f58517ffc9fd247d6529a9b0a0fb6dbc2f6f",
+      "mediaAssetId": "cmuaqyvsd0006od3ym4q7y7du",
+      "generationMeta": {
+        "batch": {
+          "passed": true,
+          "violations": []
+        },
+        "board": {
+          "reason": "matched weekly, target",
+          "boardId": "cmu62ins0000pnx0zk2l82b1y",
+          "boardName": "Saving Money",
+          "confidence": 0.65
+        },
+        "source": "AI_DIRECTOR",
+        "batchId": "b97b29f2-b1e1-434d-9fcd-30ef484bdb13",
+        "palette": "sage",
+        "batchSeq": 5,
+        "recipeId": "v4.golden.v1.paycheck_plan",
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "fontFit": [
+            {
+              "text": 40,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "MASTHEAD",
+              "attempts": 1
+            },
+            {
+              "text": 42,
+              "width": 840,
+              "fontPx": 90,
+              "height": 245,
+              "passed": true,
+              "region": "HEADLINE",
+              "attempts": 3
+            },
+            {
+              "text": 35,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "CONTEXT",
+              "attempts": 1
+            },
+            {
+              "text": 8,
+              "width": 295,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "PAY_STUB",
+              "attempts": 1
+            },
+            {
+              "text": 12,
+              "width": 285,
+              "fontPx": 65,
+              "height": 160,
+              "passed": true,
+              "region": "PAYCHECK",
+              "attempts": 1
+            },
+            {
+              "text": 7,
+              "width": 355,
+              "fontPx": 94,
+              "height": 140,
+              "passed": true,
+              "region": "TRANSFER",
+              "attempts": 1
+            },
+            {
+              "text": 32,
+              "width": 355,
+              "fontPx": 38,
+              "height": 115,
+              "passed": true,
+              "region": "TRANSFER_LABEL",
+              "attempts": 1
+            },
+            {
+              "text": 18,
+              "width": 770,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "ACCUMULATION",
+              "attempts": 1
+            },
+            {
+              "text": 6,
+              "width": 770,
+              "fontPx": 104,
+              "height": 135,
+              "passed": true,
+              "region": "DESTINATION",
+              "attempts": 1
+            },
+            {
+              "text": 56,
+              "width": 840,
+              "fontPx": 26,
+              "height": 43,
+              "passed": true,
+              "region": "ROUNDING",
+              "attempts": 1
+            },
+            {
+              "text": 32,
+              "width": 840,
+              "fontPx": 24,
+              "height": 44,
+              "passed": true,
+              "region": "BRAND",
+              "attempts": 1
+            }
+          ],
+          "metrics": {
+            "minFontPx": 24,
+            "bodyFontPx": 104,
+            "headlineChars": 42,
+            "headlineLines": 1,
+            "headlineFontPx": 90,
+            "hierarchyRatio": 0.9,
+            "contentCoveragePct": 0
+          },
+          "regional": {
+            "regions": [
+              {
+                "region": "MASTHEAD",
+                "inkRatio": 0.476806640625
+              },
+              {
+                "region": "HEADLINE",
+                "inkRatio": 0.7899810951166181
+              },
+              {
+                "region": "CONTEXT",
+                "inkRatio": 0.4299068390376984
+              },
+              {
+                "region": "PAY_STUB",
+                "inkRatio": 0.3338287870762712
+              },
+              {
+                "region": "PAYCHECK",
+                "inkRatio": 0.49875
+              },
+              {
+                "region": "TRANSFER",
+                "inkRatio": 0.6392756539235412
+              },
+              {
+                "region": "TRANSFER_LABEL",
+                "inkRatio": 0.5823384874464176
+              },
+              {
+                "region": "ACCUMULATION",
+                "inkRatio": 0.2618717870670996
+              },
+              {
+                "region": "DESTINATION",
+                "inkRatio": 0.3164021164021164
+              },
+              {
+                "region": "ROUNDING",
+                "inkRatio": 0.5895841985049833
+              },
+              {
+                "region": "BRAND",
+                "inkRatio": 0.2562753652597403
+              }
+            ],
+            "diagnostics": [
+              {
+                "code": "EXCESSIVE_UNUSED_SPACE",
+                "detail": "Unoccupied horizontal band exceeds 200px",
+                "region": "canvas",
+                "severity": "REVIEW"
+              }
+            ],
+            "largestEmptyBand": 240
+          },
+          "specHash": "5e6aa8042a48d0c4b9bec0691728f58517ffc9fd247d6529a9b0a0fb6dbc2f6f",
+          "perceptual": {
+            "dHash": "b1b581c9c189b1b1",
+            "layoutFingerprint": {
+              "grid": "7bffd7fc07bf780000000000000",
+              "textAreaRatio": 0.43,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.74
+            }
+          },
+          "mediaAssetId": "cmuaqyvsd0006od3ym4q7y7du"
+        },
+        "semantic": {
+          "facts": ["biweekly_target", "annual_goal"],
+          "roles": {
+            "GOAL": 1,
+            "STEP": 2,
+            "CONTEXT": 1,
+            "CONTRIBUTION": 1
+          },
+          "status": "PASS",
+          "promise": {
+            "kind": "PROCESS",
+            "cadence": "BIWEEKLY",
+            "factIds": ["annual_goal", "biweekly_target"]
+          },
+          "version": "golden-semantics@v1",
+          "cadences": ["BIWEEKLY", "ANNUAL"],
+          "identity": "e7516b1c46f0e52a4043f5c1682615e87b88e78410aed694cdc27b00b51a9990",
+          "advisories": []
+        },
+        "direction": {
+          "id": "biweekly_paycheck_flow",
+          "cta": "See the paycheck plan",
+          "density": "MEDIUM",
+          "promise": {
+            "kind": "PROCESS",
+            "cadence": "BIWEEKLY",
+            "factIds": ["annual_goal", "biweekly_target"]
+          },
+          "hookType": "HOW_TO",
+          "backgroundMode": "CODE",
+          "creativeIntent": "turn the biweekly transfer into a paycheck routine",
+          "headlineTemplate": "Route each paycheck to the biweekly target",
+          "supportingFactIds": ["annual_goal", "biweekly_target"],
+          "informationPattern": "sequence",
+          "preferredArchetypes": ["PAYCHECK_CARD"]
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS"
+        },
+        "qaSpecHash": "5e6aa8042a48d0c4b9bec0691728f58517ffc9fd247d6529a9b0a0fb6dbc2f6f",
+        "similarity": {
+          "score": 0.8125,
+          "state": "UNIQUE",
+          "layers": {
+            "a": "345366bc-0b09-4824-adb3-b4fe439acdb2",
+            "b": "e5e51730-447c-43d3-81d6-97ca59002baf",
+            "semantic": 0,
+            "layoutGrid": 0.9082592592592591,
+            "perceptual": 0.8125,
+            "structural": 0.500239217585
+          },
+          "reason": "Current rendered batch passed authoritative QA",
+          "checkedAt": "2026-09-21T04:30:39.474Z"
+        },
+        "v4Attempts": [],
+        "repairCount": 0,
+        "v4RequestId": "operator-v4-final-attempt-1",
+        "visualCritic": {
+          "meta": {
+            "model": "deepseek-flash",
+            "provider": "deepseek",
+            "latencyMs": 2421,
+            "timestamp": "2026-09-21T04:41:47.011Z",
+            "inputTokens": 1584,
+            "totalTokens": 1952,
+            "outputTokens": 368,
+            "promptVersion": "visual-critic@v3",
+            "estimatedCostUsd": 0.000917,
+            "imageEvaluations": 1,
+            "tokenUsageSource": "provider"
+          },
+          "state": "PASS",
+          "result": {
+            "type": "json_object",
+            "evidence": [
+              {
+                "dimension": "SCROLL_STOP",
+                "observation": "Large serif headline and bold $192.31 figure create immediate visual anchor."
+              },
+              {
+                "dimension": "ONE_SECOND_CLARITY",
+                "observation": "Paycheck-to-savings flow is readable in one glance via arrow and amount."
+              },
+              {
+                "dimension": "FOCAL_POINT",
+                "observation": "The $192.31 biweekly target is the dominant numeric element."
+              },
+              {
+                "dimension": "VISUAL_HIERARCHY",
+                "observation": "Headline, target amount, and $5,000 goal form a clear top-to-bottom sequence."
+              },
+              {
+                "dimension": "INFORMATION_VALUE",
+                "observation": "Concrete biweekly amount, 26-payday cadence, and annual goal are all visible."
+              },
+              {
+                "dimension": "FAMILY_SEMANTIC_FIDELITY",
+                "observation": "Composition expresses a paycheck routing process with step, contribution, and goal roles."
+              }
+            ],
+            "problems": [],
+            "hierarchy": "PASS",
+            "focalPoint": "CLEAR",
+            "scrollStop": "STRONG",
+            "genericness": "LOW",
+            "visualPolish": "GOOD",
+            "saveWorthiness": "HIGH",
+            "clickWorthiness": "MEDIUM",
+            "feedReadability": "PASS",
+            "trustworthiness": "PASS",
+            "informationValue": "HIGH",
+            "oneSecondClarity": "CLEAR",
+            "oneSecondMessage": "Route each paycheck to the biweekly $192.31 savings target",
+            "coldViewerContext": "PASS",
+            "informationDensity": "GOOD",
+            "familySemanticFidelity": "PASS"
+          },
+          "cacheHit": false,
+          "assetHash": "b658cc1b96d13370bccaa0fbe05034d7a4922e748867907adf726b27d653c3ef",
+          "requestId": "a733636460ad0f79c568738ea1b2796ac54cd9bbb4dc7ed64aab026d39ae4340",
+          "rubricVersion": "visual-critic@v3"
+        },
+        "designVersion": "budgettrellis-tokens@v1",
+        "creativeRootId": "345366bc-0b09-4824-adb3-b4fe439acdb2",
+        "grammarVersion": "layout-grammar@v4",
+        "articleIdentity": "42aa2fada1dcfa6f8c8441870967106201eec737808cd449da257ca4a1ab6230",
+        "directorRequestId": "eb11284eb36763289db640ef9503d2372c003e36eb486a40285cbe574ad2f839",
+        "batchCompletedCount": 6,
+        "batchRequestedCount": 6,
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 1,
+          "cardCount": 0,
+          "gridColumns": 1,
+          "readingFlow": "top-down",
+          "regionCount": 11,
+          "headlineZone": "top",
+          "densityBucket": "MEDIUM",
+          "layoutGrammar": "golden/PAYCHECK_PLAN",
+          "recipeRegions": [
+            {
+              "x": 80,
+              "y": 78,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "MASTHEAD"
+            },
+            {
+              "x": 80,
+              "y": 170,
+              "role": "headline",
+              "width": 840,
+              "height": 245,
+              "primitive": "HEADLINE"
+            },
+            {
+              "x": 80,
+              "y": 425,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "CONTEXT"
+            },
+            {
+              "x": 110,
+              "y": 580,
+              "role": "dominant",
+              "width": 295,
+              "height": 48,
+              "primitive": "PAY_STUB"
+            },
+            {
+              "x": 110,
+              "y": 650,
+              "role": "dominant",
+              "width": 285,
+              "height": 160,
+              "primitive": "PAYCHECK"
+            },
+            {
+              "x": 565,
+              "y": 565,
+              "role": "dominant",
+              "width": 355,
+              "height": 140,
+              "primitive": "TRANSFER"
+            },
+            {
+              "x": 565,
+              "y": 730,
+              "role": "dominant",
+              "width": 355,
+              "height": 115,
+              "primitive": "TRANSFER_LABEL"
+            },
+            {
+              "x": 115,
+              "y": 1080,
+              "role": "dominant",
+              "width": 770,
+              "height": 48,
+              "primitive": "ACCUMULATION"
+            },
+            {
+              "x": 115,
+              "y": 1140,
+              "role": "dominant",
+              "width": 770,
+              "height": 135,
+              "primitive": "DESTINATION"
+            },
+            {
+              "x": 80,
+              "y": 1335,
+              "role": "dominant",
+              "width": 840,
+              "height": 43,
+              "primitive": "ROUNDING"
+            },
+            {
+              "x": 80,
+              "y": 1385,
+              "role": "dominant",
+              "width": 840,
+              "height": 44,
+              "primitive": "BRAND"
+            }
+          ],
+          "signatureHash": "1nt9yeg",
+          "textAreaRatio": 0.25,
+          "backgroundMode": "tinted",
+          "dominantRegion": "number",
+          "heroNumberZone": "center-dominant",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "center",
+          "numberScaleBucket": "none",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "PAYCHECK_CARD"
+        },
+        "directorFallbackReason": null
+      }
+    },
+    {
+      "id": "e5e51730-447c-43d3-81d6-97ca59002baf",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "status": "APPROVED",
+      "family": "PROBLEM_SOLUTION",
+      "hookType": "PROBLEM",
+      "templateKey": "v4.golden.v1.decision_tree",
+      "layout": "v4.golden.v1.decision_tree",
+      "headline": "Not sure which pay cycle fits your saving?",
+      "subtitle": "",
+      "cta": "Find your pay cycle",
+      "data": {
+        "golden": {
+          "context": "savings",
+          "goalDollars": 5000,
+          "treatmentId": "budgettrellis@1",
+          "designVersion": "golden@1"
+        },
+        "density": "MEDIUM",
+        "recipeId": "v4.golden.v1.decision_tree",
+        "visualMode": "CODE",
+        "grammarVersion": "layout-grammar@v4",
+        "visualStrategy": "CODE_COMPARISON"
+      },
+      "contentHash": "009b050932d478cfe8d74bcf771cd92d94a4d56c3ba63086a965d1d73b2bc89f",
+      "mediaAssetId": "cmuaqyvsq0008od3yi4s2axoy",
+      "generationMeta": {
+        "batch": {
+          "passed": true,
+          "violations": []
+        },
+        "board": {
+          "reason": "matched saving",
+          "boardId": "cmu62ins0000pnx0zk2l82b1y",
+          "boardName": "Saving Money",
+          "confidence": 0.55
+        },
+        "source": "AI_DIRECTOR",
+        "batchId": "b97b29f2-b1e1-434d-9fcd-30ef484bdb13",
+        "palette": "sage",
+        "aiRepair": {
+          "state": "CRITIC_REPAIR_EXHAUSTED",
+          "reason": "REWORK_UNSATISFIED: 1 \u00d7 layout geometry/archetype unchanged",
+          "requestId": "c1aa51ca4869d6e67905a4eb427bdadca44311d519c05e3ae8628808c1fc5b72"
+        },
+        "batchSeq": 5,
+        "recipeId": "v4.golden.v1.decision_tree",
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "fontFit": [
+            {
+              "text": 40,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "MASTHEAD",
+              "attempts": 1
+            },
+            {
+              "text": 42,
+              "width": 840,
+              "fontPx": 88,
+              "height": 230,
+              "passed": true,
+              "region": "HEADLINE",
+              "attempts": 5
+            },
+            {
+              "text": 22,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "CONTEXT",
+              "attempts": 1
+            },
+            {
+              "text": 18,
+              "width": 470,
+              "fontPx": 44,
+              "height": 80,
+              "passed": true,
+              "region": "QUESTION",
+              "attempts": 1
+            },
+            {
+              "text": 7,
+              "width": 365,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "PATH_MONTHLY",
+              "attempts": 1
+            },
+            {
+              "text": 13,
+              "width": 365,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "PATH_BIWEEKLY",
+              "attempts": 1
+            },
+            {
+              "text": 7,
+              "width": 365,
+              "fontPx": 92,
+              "height": 135,
+              "passed": true,
+              "region": "MONTHLY",
+              "attempts": 1
+            },
+            {
+              "text": 7,
+              "width": 365,
+              "fontPx": 92,
+              "height": 135,
+              "passed": true,
+              "region": "BIWEEKLY",
+              "attempts": 1
+            },
+            {
+              "text": 19,
+              "width": 365,
+              "fontPx": 34,
+              "height": 92,
+              "passed": true,
+              "region": "COUNT_MONTHLY",
+              "attempts": 1
+            },
+            {
+              "text": 19,
+              "width": 365,
+              "fontPx": 34,
+              "height": 92,
+              "passed": true,
+              "region": "COUNT_BIWEEKLY",
+              "attempts": 1
+            },
+            {
+              "text": 19,
+              "width": 840,
+              "fontPx": 34,
+              "height": 90,
+              "passed": true,
+              "region": "NEXT_STEP",
+              "attempts": 1
+            },
+            {
+              "text": 32,
+              "width": 840,
+              "fontPx": 24,
+              "height": 44,
+              "passed": true,
+              "region": "BRAND",
+              "attempts": 1
+            }
+          ],
+          "metrics": {
+            "minFontPx": 24,
+            "bodyFontPx": 92,
+            "headlineChars": 42,
+            "headlineLines": 1,
+            "headlineFontPx": 88,
+            "hierarchyRatio": 1,
+            "contentCoveragePct": 0
+          },
+          "regional": {
+            "regions": [
+              {
+                "region": "MASTHEAD",
+                "inkRatio": 0.476806640625
+              },
+              {
+                "region": "HEADLINE",
+                "inkRatio": 0.7789308359213251
+              },
+              {
+                "region": "CONTEXT",
+                "inkRatio": 0.2636311848958333
+              },
+              {
+                "region": "QUESTION",
+                "inkRatio": 0.5447951296542554
+              },
+              {
+                "region": "PATH_MONTHLY",
+                "inkRatio": 0.2403904466324201
+              },
+              {
+                "region": "PATH_BIWEEKLY",
+                "inkRatio": 0.4019870148401826
+              },
+              {
+                "region": "MONTHLY",
+                "inkRatio": 0.6189345509893455
+              },
+              {
+                "region": "BIWEEKLY",
+                "inkRatio": 0.6189345509893455
+              },
+              {
+                "region": "COUNT_MONTHLY",
+                "inkRatio": 0.3207982802263252
+              },
+              {
+                "region": "COUNT_BIWEEKLY",
+                "inkRatio": 0.3207982802263252
+              },
+              {
+                "region": "NEXT_STEP",
+                "inkRatio": 0.1472280092592592
+              },
+              {
+                "region": "BRAND",
+                "inkRatio": 0.2562753652597403
+              }
+            ],
+            "diagnostics": [
+              {
+                "code": "EXCESSIVE_UNUSED_SPACE",
+                "detail": "Unoccupied horizontal band exceeds 200px",
+                "region": "canvas",
+                "severity": "REVIEW"
+              }
+            ],
+            "largestEmptyBand": 280
+          },
+          "specHash": "009b050932d478cfe8d74bcf771cd92d94a4d56c3ba63086a965d1d73b2bc89f",
+          "perceptual": {
+            "dHash": "91d1c1e9e1999999",
+            "layoutFingerprint": {
+              "grid": "7bffde01efff780000000000000",
+              "textAreaRatio": 0.42,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.74
+            }
+          },
+          "mediaAssetId": "cmuaqyvsq0008od3yi4s2axoy"
+        },
+        "semantic": {
+          "facts": ["monthly_target", "biweekly_target", "annual_goal"],
+          "roles": {
+            "GOAL": 1,
+            "BRANCH": 2,
+            "CONTEXT": 1,
+            "QUESTION": 1
+          },
+          "status": "PASS",
+          "promise": {
+            "kind": "DECISION",
+            "cadence": "MIXED_ALTERNATIVES",
+            "factIds": ["annual_goal", "monthly_target", "biweekly_target"]
+          },
+          "version": "golden-semantics@v1",
+          "cadences": ["MONTHLY", "BIWEEKLY", "ANNUAL"],
+          "identity": "52e69385e1c41a1b27239dcbd41daafccebc6b1da78ffc66f2e0b60a97f4a091",
+          "advisories": []
+        },
+        "direction": {
+          "id": "pay_cycle_decision",
+          "cta": "Find your pay cycle",
+          "density": "MEDIUM",
+          "promise": {
+            "kind": "DECISION",
+            "cadence": "MIXED_ALTERNATIVES",
+            "factIds": ["annual_goal", "monthly_target", "biweekly_target"]
+          },
+          "hookType": "PROBLEM",
+          "backgroundMode": "CODE",
+          "creativeIntent": "help viewers pick a branch by pay cycle",
+          "headlineTemplate": "Not sure which pay cycle fits your saving?",
+          "supportingFactIds": ["annual_goal", "monthly_target", "biweekly_target"],
+          "informationPattern": "decision",
+          "preferredArchetypes": ["DECISION_TREE"]
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS"
+        },
+        "qaSpecHash": "009b050932d478cfe8d74bcf771cd92d94a4d56c3ba63086a965d1d73b2bc89f",
+        "similarity": {
+          "score": 0.828125,
+          "state": "UNIQUE",
+          "layers": {
+            "a": "8940a7fb-323b-456a-b575-7036e9401aa5",
+            "b": "e5e51730-447c-43d3-81d6-97ca59002baf",
+            "semantic": 0,
+            "layoutGrid": 0.906222222222222,
+            "perceptual": 0.828125,
+            "structural": 0.586796831304
+          },
+          "reason": "Current rendered batch passed authoritative QA",
+          "checkedAt": "2026-09-21T04:30:39.486Z"
+        },
+        "v4Attempts": [],
+        "repairCount": 0,
+        "v4RequestId": "operator-v4-final-attempt-1",
+        "visualCritic": {
+          "meta": {
+            "model": "deepseek-flash",
+            "provider": "deepseek",
+            "latencyMs": 2471,
+            "timestamp": "2026-09-21T04:41:50.240Z",
+            "inputTokens": 1600,
+            "totalTokens": 1915,
+            "outputTokens": 315,
+            "promptVersion": "visual-critic@v3",
+            "estimatedCostUsd": 0.000858,
+            "imageEvaluations": 1,
+            "tokenUsageSource": "provider"
+          },
+          "state": "REPAIR_RECOMMENDED",
+          "result": {
+            "type": "json_object",
+            "evidence": [
+              {
+                "dimension": "SCROLL_STOP",
+                "observation": "Large serif question and dark green decision node create a clear entry point at feed size."
+              },
+              {
+                "dimension": "ONE_SECOND_CLARITY",
+                "observation": "Viewer quickly sees a pay-cycle question with two dollar-amount branches."
+              },
+              {
+                "dimension": "FOCAL_POINT",
+                "observation": "The 'When are you paid?' node is the dominant visual anchor above the branch amounts."
+              },
+              {
+                "dimension": "INFORMATION_VALUE",
+                "observation": "Monthly and biweekly transfer amounts plus transfer counts give concrete reference values."
+              },
+              {
+                "dimension": "GENERICNESS",
+                "observation": "Clean decision-tree styling is functional but visually interchangeable with other finance infographics."
+              },
+              {
+                "dimension": "FAMILY_SEMANTIC_FIDELITY",
+                "observation": "Visible branching from one pay-cycle question to two pay-cycle outcomes expresses the decision-tree family."
+              }
+            ],
+            "problems": ["GENERIC_LAYOUT"],
+            "hierarchy": "PASS",
+            "focalPoint": "CLEAR",
+            "scrollStop": "ADEQUATE",
+            "genericness": "MEDIUM",
+            "visualPolish": "GOOD",
+            "saveWorthiness": "MEDIUM",
+            "clickWorthiness": "MEDIUM",
+            "feedReadability": "PASS",
+            "trustworthiness": "PASS",
+            "informationValue": "MEDIUM",
+            "oneSecondClarity": "CLEAR",
+            "oneSecondMessage": "Pick your pay cycle to hit a $5,000 yearly savings goal",
+            "coldViewerContext": "PASS",
+            "informationDensity": "GOOD",
+            "familySemanticFidelity": "PASS"
+          },
+          "cacheHit": false,
+          "assetHash": "9e20490fc06c29099f8f2fa3877d23076443a271701ccc778194213fdcc19630",
+          "requestId": "b7fe7577e518093eae20b9e5dfec70dae0fc5236ddfe77ee3e12e0c17c858d97",
+          "rubricVersion": "visual-critic@v3"
+        },
+        "designVersion": "budgettrellis-tokens@v1",
+        "creativeRootId": "e5e51730-447c-43d3-81d6-97ca59002baf",
+        "grammarVersion": "layout-grammar@v4",
+        "articleIdentity": "42aa2fada1dcfa6f8c8441870967106201eec737808cd449da257ca4a1ab6230",
+        "directorRequestId": "eb11284eb36763289db640ef9503d2372c003e36eb486a40285cbe574ad2f839",
+        "batchCompletedCount": 6,
+        "batchRequestedCount": 6,
+        "structuralSignature": {
+          "ctaZone": "side",
+          "gridRows": 1,
+          "cardCount": 0,
+          "gridColumns": 2,
+          "readingFlow": "left-right",
+          "regionCount": 12,
+          "headlineZone": "top",
+          "densityBucket": "MEDIUM",
+          "layoutGrammar": "golden/DECISION_TREE",
+          "recipeRegions": [
+            {
+              "x": 80,
+              "y": 78,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "MASTHEAD"
+            },
+            {
+              "x": 80,
+              "y": 170,
+              "role": "headline",
+              "width": 840,
+              "height": 230,
+              "primitive": "HEADLINE"
+            },
+            {
+              "x": 80,
+              "y": 415,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "CONTEXT"
+            },
+            {
+              "x": 265,
+              "y": 548,
+              "role": "dominant",
+              "width": 470,
+              "height": 80,
+              "primitive": "QUESTION"
+            },
+            {
+              "x": 80,
+              "y": 880,
+              "role": "dominant",
+              "width": 365,
+              "height": 48,
+              "primitive": "PATH_MONTHLY"
+            },
+            {
+              "x": 555,
+              "y": 880,
+              "role": "dominant",
+              "width": 365,
+              "height": 48,
+              "primitive": "PATH_BIWEEKLY"
+            },
+            {
+              "x": 80,
+              "y": 960,
+              "role": "dominant",
+              "width": 365,
+              "height": 135,
+              "primitive": "MONTHLY"
+            },
+            {
+              "x": 555,
+              "y": 960,
+              "role": "dominant",
+              "width": 365,
+              "height": 135,
+              "primitive": "BIWEEKLY"
+            },
+            {
+              "x": 80,
+              "y": 1120,
+              "role": "dominant",
+              "width": 365,
+              "height": 92,
+              "primitive": "COUNT_MONTHLY"
+            },
+            {
+              "x": 555,
+              "y": 1120,
+              "role": "dominant",
+              "width": 365,
+              "height": 92,
+              "primitive": "COUNT_BIWEEKLY"
+            },
+            {
+              "x": 80,
+              "y": 1260,
+              "role": "dominant",
+              "width": 840,
+              "height": 90,
+              "primitive": "NEXT_STEP"
+            },
+            {
+              "x": 80,
+              "y": 1385,
+              "role": "dominant",
+              "width": 840,
+              "height": 44,
+              "primitive": "BRAND"
+            }
+          ],
+          "signatureHash": "1yycw5i",
+          "textAreaRatio": 0.25,
+          "backgroundMode": "tinted",
+          "dominantRegion": "contrast",
+          "heroNumberZone": "scale-pans",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "split",
+          "numberScaleBucket": "none",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "DECISION_TREE"
+        },
+        "directorFallbackReason": null
+      }
+    },
+    {
+      "id": "309f3648-4ab7-4a6c-abca-cbc3ca99ab32",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "status": "APPROVED",
+      "family": "CALCULATOR",
+      "hookType": "NUMBER",
+      "templateKey": "v4.golden.v1.equation_explainer",
+      "layout": "v4.golden.v1.equation_explainer",
+      "headline": "The monthly amount times twelve periods",
+      "subtitle": "",
+      "cta": "See the math",
+      "data": {
+        "golden": {
+          "context": "savings",
+          "goalDollars": 5000,
+          "treatmentId": "budgettrellis@1",
+          "designVersion": "golden@1"
+        },
+        "density": "LOW",
+        "recipeId": "v4.golden.v1.equation_explainer",
+        "visualMode": "CODE",
+        "grammarVersion": "layout-grammar@v4",
+        "visualStrategy": "CODE_BIG_NUMBER"
+      },
+      "contentHash": "e0d4e7aecda56e87b5b9177d98c74db39198847d6ea7d485079ce004641c3433",
+      "mediaAssetId": "cmuaqyvt2000aod3yc9a5ctp3",
+      "generationMeta": {
+        "batch": {
+          "passed": true,
+          "violations": []
+        },
+        "board": {
+          "reason": "matched monthly",
+          "boardId": "cmu62ins0000pnx0zk2l82b1y",
+          "boardName": "Saving Money",
+          "confidence": 0.55
+        },
+        "source": "AI_DIRECTOR",
+        "batchId": "b97b29f2-b1e1-434d-9fcd-30ef484bdb13",
+        "palette": "sage",
+        "aiRepair": {
+          "state": "CRITIC_REPAIR_EXHAUSTED",
+          "reason": "REWORK_UNSATISFIED: 1 \u00d7 INTENT_RECIPE_MISMATCH: This recipe cannot communicate a equation promise. JAN\u2013DEC monthly deposits and rounded total; not paycheck/biweekly.; 2 \u00d7 CLAIM_NOT_RENDERED: Promised fact annual_goal is absent from the rendered body.; 7 \u00d7 INVALID_EQUATION: Equation must show rounded contribution \u00d7 actual period count = its exact cent sum.; 1 \u00d7 INTENT_RECIPE_MISMATCH: This recipe cannot communicate a equation promise. Four general saving actions; specificity advisory, no numeric breakdown.; 1 \u00d7 INTENT_CADENCE_MISMATCH: The creative promises monthly but this recipe communicates unspecified. Four general saving actions; specificity advisory, no numeric breakdown.; 4 \u00d7 CLAIM_NOT_RENDERED: Promised fact monthly_target is absent from the rendered body.; 3 \u00d7 hook unchanged or exceeds cap; 1 \u00d7 parent template forbidden; 1 \u00d7 parent geometry unchanged; 1 \u00d7 INTENT_RECIPE_MISMATCH: This recipe cannot communicate a equation promise. Pay-cycle question; monthly and every-two-week branches with amounts/counts.; 5 \u00d7 candidate structurally duplicates current peer; 1 \u00d7 new/worse hard constraint: archetypes:DECISION_TREE; 1 \u00d7 new/worse hard constraint: STRUCT:309f3648-4ab7-4a6c-abca-cbc3ca99ab32:e5e51730-447c-43d3-81d6-97ca59002baf; 1 \u00d7 INTENT_RECIPE_MISMATCH: This recipe cannot communicate a equation promise. One goal margin and editorial action; one fact alone cannot fulfill reference.; 1 \u00d7 INTENT_CADENCE_MISMATCH: The creative promises monthly but this recipe communicates annual. One goal margin and editorial action; one fact alone cannot fulfill reference.; 1 \u00d7 new/worse hard constraint: archetypes:EDITORIAL_MAGAZINE; 1 \u00d7 new/worse hard constraint: STRUCT:309f3648-4ab7-4a6c-abca-cbc3ca99ab32:48a14f60-7d9e-4614-b22c-74bef55bad75; 1 \u00d7 INTENT_RECIPE_MISMATCH: This recipe cannot communicate a equation promise. Illustrative milestones toward a goal, never observed current progress.; 1 \u00d7 INTENT_CADENCE_MISMATCH: The creative promises monthly but this recipe communicates annual. Illustrative milestones toward a goal, never observed current progress.; 1 \u00d7 new/worse hard constraint: archetypes:PROGRESS_TRACKER; 1 \u00d7 new/worse hard constraint: STRUCT:309f3648-4ab7-4a6c-abca-cbc3ca99ab32:86b3b1da-0fc2-4fbb-a881-c56455f65438; 1 \u00d7 INTENT_RECIPE_MISMATCH: This recipe cannot communicate a equation promise. Paycheck to biweekly transfer to annual goal; 26 periods, no salary claim.; 1 \u00d7 INTENT_CADENCE_MISMATCH: The creative promises monthly but this recipe communicates biweekly. Paycheck to biweekly transfer to annual goal; 26 periods, no salary claim.; 2 \u00d7 new/worse hard constraint: hooks:HOW_TO; 2 \u00d7 new/worse hard constraint: strategies:CODE_STEP_PLAN; 1 \u00d7 new/worse hard constraint: archetypes:PAYCHECK_CARD; 1 \u00d7 new/worse hard constraint: STRUCT:309f3648-4ab7-4a6c-abca-cbc3ca99ab32:345366bc-0b09-4824-adb3-b4fe439acdb2; 1 \u00d7 INTENT_RECIPE_MISMATCH: This recipe cannot communicate a equation promise. Three ordered actions, monthly contribution and annual goal.; 1 \u00d7 new/worse hard constraint: archetypes:STEP_SEQUENCE; 1 \u00d7 new/worse hard constraint: STRUCT:309f3648-4ab7-4a6c-abca-cbc3ca99ab32:8940a7fb-323b-456a-b575-7036e9401aa5",
+          "requestId": "23f9a20ffa46628108472374d5565f0de158300105fe4bf9381bd1948c7253f0"
+        },
+        "batchSeq": 5,
+        "recipeId": "v4.golden.v1.equation_explainer",
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "fontFit": [
+            {
+              "text": 40,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "MASTHEAD",
+              "attempts": 1
+            },
+            {
+              "text": 39,
+              "width": 840,
+              "fontPx": 92,
+              "height": 230,
+              "passed": true,
+              "region": "HEADLINE",
+              "attempts": 2
+            },
+            {
+              "text": 28,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "CONTEXT",
+              "attempts": 1
+            },
+            {
+              "text": 7,
+              "width": 840,
+              "fontPx": 150,
+              "height": 185,
+              "passed": true,
+              "region": "AMOUNT",
+              "attempts": 1
+            },
+            {
+              "text": 10,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "UNIT",
+              "attempts": 1
+            },
+            {
+              "text": 4,
+              "width": 600,
+              "fontPx": 144,
+              "height": 170,
+              "passed": true,
+              "region": "MULTIPLIER",
+              "attempts": 1
+            },
+            {
+              "text": 11,
+              "width": 840,
+              "fontPx": 120,
+              "height": 165,
+              "passed": true,
+              "region": "RESULT",
+              "attempts": 1
+            },
+            {
+              "text": 12,
+              "width": 840,
+              "fontPx": 34,
+              "height": 90,
+              "passed": true,
+              "region": "NEXT_STEP",
+              "attempts": 1
+            },
+            {
+              "text": 32,
+              "width": 840,
+              "fontPx": 24,
+              "height": 44,
+              "passed": true,
+              "region": "BRAND",
+              "attempts": 1
+            }
+          ],
+          "metrics": {
+            "minFontPx": 24,
+            "bodyFontPx": 150,
+            "headlineChars": 39,
+            "headlineLines": 1,
+            "headlineFontPx": 92,
+            "hierarchyRatio": 0.6,
+            "contentCoveragePct": 0
+          },
+          "regional": {
+            "regions": [
+              {
+                "region": "MASTHEAD",
+                "inkRatio": 0.476806640625
+              },
+              {
+                "region": "HEADLINE",
+                "inkRatio": 0.8580677406832298
+              },
+              {
+                "region": "CONTEXT",
+                "inkRatio": 0.3481205047123016
+              },
+              {
+                "region": "AMOUNT",
+                "inkRatio": 0.5207528957528957
+              },
+              {
+                "region": "UNIT",
+                "inkRatio": 0.1459011501736111
+              },
+              {
+                "region": "MULTIPLIER",
+                "inkRatio": 0.4085091911764706
+              },
+              {
+                "region": "RESULT",
+                "inkRatio": 0.5550213068181818
+              },
+              {
+                "region": "NEXT_STEP",
+                "inkRatio": 0.1016600529100529
+              },
+              {
+                "region": "BRAND",
+                "inkRatio": 0.2562753652597403
+              }
+            ],
+            "diagnostics": [
+              {
+                "code": "REGION_TOO_EMPTY",
+                "detail": "Actual text/image box area below 12% of region",
+                "region": "NEXT_STEP",
+                "severity": "REVIEW"
+              }
+            ],
+            "largestEmptyBand": 80
+          },
+          "specHash": "e0d4e7aecda56e87b5b9177d98c74db39198847d6ea7d485079ce004641c3433",
+          "perceptual": {
+            "dHash": "a1ada5e1a1c1c1e1",
+            "layoutFingerprint": {
+              "grid": "7bffffffcfff780000000000000",
+              "textAreaRatio": 0.55,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.89
+            }
+          },
+          "mediaAssetId": "cmuaqyvt2000aod3yc9a5ctp3"
+        },
+        "semantic": {
+          "facts": ["monthly_target", "annual_goal"],
+          "roles": {
+            "GOAL": 1,
+            "RESULT": 1,
+            "CONTEXT": 1,
+            "OPERAND": 1,
+            "PERIOD_COUNT": 1
+          },
+          "status": "PASS",
+          "promise": {
+            "kind": "EQUATION",
+            "cadence": "MONTHLY",
+            "factIds": ["annual_goal", "monthly_target"]
+          },
+          "version": "golden-semantics@v1",
+          "cadences": ["MONTHLY", "ANNUAL"],
+          "identity": "3a0b26708af0a1fc1e06e6aa7a08fa5eb14434ee03ef297c8149d7631021c254",
+          "advisories": []
+        },
+        "direction": {
+          "id": "monthly_times_twelve",
+          "cta": "See the math",
+          "density": "LOW",
+          "promise": {
+            "kind": "EQUATION",
+            "cadence": "MONTHLY",
+            "factIds": ["annual_goal", "monthly_target"]
+          },
+          "hookType": "NUMBER",
+          "backgroundMode": "CODE",
+          "creativeIntent": "show the monthly amount multiplied across the year",
+          "headlineTemplate": "The monthly amount times twelve periods",
+          "supportingFactIds": ["annual_goal", "monthly_target"],
+          "informationPattern": "equation",
+          "preferredArchetypes": ["CALCULATOR_CARD"]
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS"
+        },
+        "qaSpecHash": "e0d4e7aecda56e87b5b9177d98c74db39198847d6ea7d485079ce004641c3433",
+        "similarity": {
+          "score": 0.765625,
+          "state": "UNIQUE",
+          "layers": {
+            "a": "8940a7fb-323b-456a-b575-7036e9401aa5",
+            "b": "309f3648-4ab7-4a6c-abca-cbc3ca99ab32",
+            "semantic": 0.09090909090909091,
+            "layoutGrid": 0.949111111111111,
+            "perceptual": 0.765625,
+            "structural": 0.590431431247
+          },
+          "reason": "Current rendered batch passed authoritative QA",
+          "checkedAt": "2026-09-21T04:30:39.499Z"
+        },
+        "v4Attempts": [],
+        "repairCount": 0,
+        "v4RequestId": "operator-v4-final-attempt-1",
+        "visualCritic": {
+          "meta": {
+            "model": "deepseek-flash",
+            "provider": "deepseek",
+            "latencyMs": 2493,
+            "timestamp": "2026-09-21T04:41:53.712Z",
+            "inputTokens": 1589,
+            "totalTokens": 1931,
+            "outputTokens": 342,
+            "promptVersion": "visual-critic@v3",
+            "estimatedCostUsd": 0.000887,
+            "imageEvaluations": 1,
+            "tokenUsageSource": "provider"
+          },
+          "state": "REPAIR_RECOMMENDED",
+          "result": {
+            "type": "json_object",
+            "evidence": [
+              {
+                "dimension": "SCROLL_STOP",
+                "observation": "Large serif headline and oversized $416.67 create a clear numeric hook at feed size."
+              },
+              {
+                "dimension": "FOCAL_POINT",
+                "observation": "The $416.67 monthly figure is the dominant visual element, followed by the equation structure."
+              },
+              {
+                "dimension": "VISUAL_HIERARCHY",
+                "observation": "Headline, monthly amount, multiplier, and result read in a logical top-to-bottom order."
+              },
+              {
+                "dimension": "COLD_VIEWER_CONTEXT",
+                "observation": "Labels like 'A $5,000 ANNUAL SAVINGS PLAN' and 'EACH MONTH' explain the numbers without prior context."
+              },
+              {
+                "dimension": "INFORMATION_VALUE",
+                "observation": "Shows a concrete monthly-to-annual savings equation with specific dollar amounts."
+              },
+              {
+                "dimension": "FAMILY_SEMANTIC_FIDELITY",
+                "observation": "The visible composition expresses an equation explainer with operand, period count, and result."
+              }
+            ],
+            "problems": ["UNCLEAR_PROMISE"],
+            "hierarchy": "PASS",
+            "focalPoint": "CLEAR",
+            "scrollStop": "ADEQUATE",
+            "genericness": "LOW",
+            "visualPolish": "GOOD",
+            "saveWorthiness": "MEDIUM",
+            "clickWorthiness": "LOW",
+            "feedReadability": "PASS",
+            "trustworthiness": "PASS",
+            "informationValue": "MEDIUM",
+            "oneSecondClarity": "CLEAR",
+            "oneSecondMessage": "$416.67 monthly times 12 equals a $5,000 annual savings plan",
+            "coldViewerContext": "PASS",
+            "informationDensity": "GOOD",
+            "familySemanticFidelity": "PASS"
+          },
+          "cacheHit": false,
+          "assetHash": "8115aa7b7f208cd650355efe462a1b24b6f588f26ffa090cf4014303eef050e9",
+          "requestId": "876cbbdb1270810f6ba2272d8b475926099731a440c0859338a952076ebc9372",
+          "rubricVersion": "visual-critic@v3"
+        },
+        "designVersion": "budgettrellis-tokens@v1",
+        "creativeRootId": "309f3648-4ab7-4a6c-abca-cbc3ca99ab32",
+        "grammarVersion": "layout-grammar@v4",
+        "articleIdentity": "42aa2fada1dcfa6f8c8441870967106201eec737808cd449da257ca4a1ab6230",
+        "directorRequestId": "eb11284eb36763289db640ef9503d2372c003e36eb486a40285cbe574ad2f839",
+        "batchCompletedCount": 6,
+        "batchRequestedCount": 6,
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 1,
+          "cardCount": 0,
+          "gridColumns": 1,
+          "readingFlow": "center-out",
+          "regionCount": 9,
+          "headlineZone": "center",
+          "densityBucket": "LOW",
+          "layoutGrammar": "golden/EQUATION_EXPLAINER",
+          "recipeRegions": [
+            {
+              "x": 80,
+              "y": 78,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "MASTHEAD"
+            },
+            {
+              "x": 80,
+              "y": 170,
+              "role": "headline",
+              "width": 840,
+              "height": 230,
+              "primitive": "HEADLINE"
+            },
+            {
+              "x": 80,
+              "y": 420,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "CONTEXT"
+            },
+            {
+              "x": 80,
+              "y": 535,
+              "role": "dominant",
+              "width": 840,
+              "height": 185,
+              "primitive": "AMOUNT"
+            },
+            {
+              "x": 85,
+              "y": 735,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "UNIT"
+            },
+            {
+              "x": 80,
+              "y": 830,
+              "role": "dominant",
+              "width": 600,
+              "height": 170,
+              "primitive": "MULTIPLIER"
+            },
+            {
+              "x": 80,
+              "y": 1080,
+              "role": "dominant",
+              "width": 840,
+              "height": 165,
+              "primitive": "RESULT"
+            },
+            {
+              "x": 80,
+              "y": 1270,
+              "role": "dominant",
+              "width": 840,
+              "height": 90,
+              "primitive": "NEXT_STEP"
+            },
+            {
+              "x": 80,
+              "y": 1385,
+              "role": "dominant",
+              "width": 840,
+              "height": 44,
+              "primitive": "BRAND"
+            }
+          ],
+          "signatureHash": "1ype84q",
+          "textAreaRatio": 0.25,
+          "backgroundMode": "tinted",
+          "dominantRegion": "number",
+          "heroNumberZone": "equation",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "center",
+          "numberScaleBucket": "none",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "CALCULATOR_CARD"
+        },
+        "directorFallbackReason": null
+      }
+    },
+    {
+      "id": "48a14f60-7d9e-4614-b22c-74bef55bad75",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "status": "RENDERED",
+      "family": "EDITORIAL",
+      "hookType": "BENEFIT",
+      "templateKey": "v4.golden.v1.editorial_magazine",
+      "layout": "v4.golden.v1.editorial_magazine",
+      "headline": "Keep the $5,000.00 goal where you can see it",
+      "subtitle": "",
+      "cta": "Save this goal reference",
+      "data": {
+        "golden": {
+          "context": "savings",
+          "goalDollars": 5000,
+          "treatmentId": "budgettrellis@1",
+          "designVersion": "golden@1"
+        },
+        "density": "LOW",
+        "recipeId": "v4.golden.v1.editorial_magazine",
+        "visualMode": "CODE",
+        "grammarVersion": "layout-grammar@v4",
+        "visualStrategy": "CODE_HEADLINE"
+      },
+      "contentHash": "7b99b3357ca549d4de9ab5966eb6826a31040365afaf426d427c7a8f851368db",
+      "mediaAssetId": "cmuaqyvte000cod3y1zswccu8",
+      "generationMeta": {
+        "batch": {
+          "passed": true,
+          "violations": []
+        },
+        "board": {
+          "reason": "matched goal, 5,000",
+          "boardId": "cmu62ins0000pnx0zk2l82b1y",
+          "boardName": "Saving Money",
+          "confidence": 0.65
+        },
+        "source": "AI_DIRECTOR",
+        "batchId": "b97b29f2-b1e1-434d-9fcd-30ef484bdb13",
+        "palette": "sage",
+        "aiRepair": {
+          "state": "CRITIC_REPAIR_EXHAUSTED",
+          "reason": "REWORK_UNSATISFIED: 1 \u00d7 layout geometry/archetype unchanged",
+          "requestId": "65804d9b79ad6953dc4d0f7faca68c212910c48f6fbe45c07e71df35ebabe302"
+        },
+        "batchSeq": 5,
+        "recipeId": "v4.golden.v1.editorial_magazine",
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "fontFit": [
+            {
+              "text": 27,
+              "width": 510,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "MASTHEAD",
+              "attempts": 1
+            },
+            {
+              "text": 19,
+              "width": 510,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "ISSUE",
+              "attempts": 1
+            },
+            {
+              "text": 44,
+              "width": 490,
+              "fontPx": 92,
+              "height": 540,
+              "passed": true,
+              "region": "HEADLINE",
+              "attempts": 6
+            },
+            {
+              "text": 6,
+              "width": 270,
+              "fontPx": 98,
+              "height": 145,
+              "passed": true,
+              "region": "GOAL",
+              "attempts": 6
+            },
+            {
+              "text": 19,
+              "width": 270,
+              "fontPx": 40,
+              "height": 130,
+              "passed": true,
+              "region": "GOAL_LABEL",
+              "attempts": 1
+            },
+            {
+              "text": 24,
+              "width": 465,
+              "fontPx": 42,
+              "height": 270,
+              "passed": true,
+              "region": "NEXT_STEP",
+              "attempts": 1
+            },
+            {
+              "text": 17,
+              "width": 460,
+              "fontPx": 26,
+              "height": 44,
+              "passed": true,
+              "region": "BRAND",
+              "attempts": 1
+            }
+          ],
+          "metrics": {
+            "minFontPx": 26,
+            "bodyFontPx": 98,
+            "headlineChars": 44,
+            "headlineLines": 1,
+            "headlineFontPx": 92,
+            "hierarchyRatio": 0.9,
+            "contentCoveragePct": 0
+          },
+          "regional": {
+            "regions": [
+              {
+                "region": "MASTHEAD",
+                "inkRatio": 0.5614238664215686
+              },
+              {
+                "region": "ISSUE",
+                "inkRatio": 0.4071480545343137
+              },
+              {
+                "region": "HEADLINE",
+                "inkRatio": 0.6336993339002267
+              },
+              {
+                "region": "GOAL",
+                "inkRatio": 0.743448275862069
+              },
+              {
+                "region": "GOAL_LABEL",
+                "inkRatio": 0.4349074074074074
+              },
+              {
+                "region": "NEXT_STEP",
+                "inkRatio": 0.1695584428514536
+              },
+              {
+                "region": "BRAND",
+                "inkRatio": 0.3212002840909091
+              }
+            ],
+            "diagnostics": [
+              {
+                "code": "EXCESSIVE_UNUSED_SPACE",
+                "detail": "Unoccupied horizontal band exceeds 200px",
+                "region": "canvas",
+                "severity": "REVIEW"
+              }
+            ],
+            "largestEmptyBand": 320
+          },
+          "specHash": "7b99b3357ca549d4de9ab5966eb6826a31040365afaf426d427c7a8f851368db",
+          "perceptual": {
+            "dHash": "8d8dcfcbcf8d8d1d",
+            "layoutFingerprint": {
+              "grid": "71cf3ffc0f38600000000000000",
+              "textAreaRatio": 0.36,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.57
+            }
+          },
+          "mediaAssetId": "cmuaqyvte000cod3y1zswccu8"
+        },
+        "semantic": {
+          "facts": ["annual_goal"],
+          "roles": {
+            "GOAL": 1,
+            "CONTEXT": 1
+          },
+          "status": "PASS",
+          "promise": {
+            "kind": "EDITORIAL",
+            "cadence": "ANNUAL",
+            "factIds": ["annual_goal"]
+          },
+          "version": "golden-semantics@v1",
+          "cadences": ["ANNUAL"],
+          "identity": "2edc16db87125dc1b438d6b4f01bafcb1af6076d49bed6f501f87fecc0e3a42f",
+          "advisories": []
+        },
+        "direction": {
+          "id": "annual_goal_reference_card",
+          "cta": "Save this goal reference",
+          "density": "LOW",
+          "promise": {
+            "kind": "EDITORIAL",
+            "cadence": "ANNUAL",
+            "factIds": ["annual_goal"]
+          },
+          "hookType": "BENEFIT",
+          "backgroundMode": "CODE",
+          "creativeIntent": "frame the annual goal as a quick reference anchor",
+          "headlineTemplate": "Keep the {fact:annual_goal} goal where you can see it",
+          "supportingFactIds": ["annual_goal"],
+          "informationPattern": "editorial",
+          "preferredArchetypes": ["EDITORIAL_MAGAZINE"]
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS"
+        },
+        "qaSpecHash": "7b99b3357ca549d4de9ab5966eb6826a31040365afaf426d427c7a8f851368db",
+        "similarity": {
+          "score": 0.65625,
+          "state": "UNIQUE",
+          "layers": {
+            "a": "e5e51730-447c-43d3-81d6-97ca59002baf",
+            "b": "48a14f60-7d9e-4614-b22c-74bef55bad75",
+            "semantic": 0,
+            "layoutGrid": 0.8149629629629629,
+            "perceptual": 0.65625,
+            "structural": 0.180046688509
+          },
+          "reason": "Current rendered batch passed authoritative QA",
+          "checkedAt": "2026-09-21T04:30:39.510Z"
+        },
+        "v4Attempts": [],
+        "repairCount": 0,
+        "v4RequestId": "operator-v4-final-attempt-1",
+        "visualCritic": {
+          "meta": {
+            "model": "deepseek-flash",
+            "reason": "SCHEMA_FAILURE",
+            "provider": "deepseek",
+            "latencyMs": 2576,
+            "timestamp": "2026-09-21T04:41:57.256Z",
+            "inputTokens": 1561,
+            "totalTokens": 1904,
+            "outputTokens": 343,
+            "promptVersion": "visual-critic@v3",
+            "estimatedCostUsd": 0.00088,
+            "imageEvaluations": 1,
+            "tokenUsageSource": "provider",
+            "validationFailure": true
+          },
+          "state": "REPAIR_RECOMMENDED",
+          "result": {
+            "type": "json_object",
+            "evidence": [
+              {
+                "dimension": "SCROLL_STOP",
+                "observation": "Large serif headline and bold $5,000 block create a clear focal point at feed size."
+              },
+              {
+                "dimension": "INFORMATION_VALUE",
+                "observation": "Only the annual goal is shown; no monthly, weekly, or daily breakdown appears despite being available."
+              },
+              {
+                "dimension": "GENERIC_LAYOUT",
+                "observation": "Split-panel editorial layout with a single number reads as an interchangeable quote card."
+              },
+              {
+                "dimension": "COLD_VIEWER_CONTEXT",
+                "observation": "Brand name, category label, and annual goal context are visible without prior knowledge."
+              },
+              {
+                "dimension": "SAVE_WORTHINESS",
+                "observation": "The card offers a reminder to keep a goal visible but no actionable reference data to save."
+              },
+              {
+                "dimension": "FAMILY_SEMANTIC_FIDELITY",
+                "observation": "Editorial magazine styling and the goal-as-anchor relationship are visibly expressed."
+              }
+            ],
+            "problems": ["TOO_SPARSE", "LOW_INFORMATION_VALUE", "GENERIC_LAYOUT", "CTA_TOO_WEAK"],
+            "hierarchy": "PASS",
+            "focalPoint": "CLEAR",
+            "scrollStop": "ADEQUATE",
+            "genericness": "MEDIUM",
+            "visualPolish": "GOOD",
+            "saveWorthiness": "MEDIUM",
+            "clickWorthiness": "LOW",
+            "feedReadability": "PASS",
+            "trustworthiness": "PASS",
+            "informationValue": "LOW",
+            "oneSecondClarity": "CLEAR",
+            "oneSecondMessage": "Keep the $5,000 annual savings goal visible",
+            "coldViewerContext": "PASS",
+            "informationDensity": "TOO_SPARSE",
+            "familySemanticFidelity": "PASS"
+          },
+          "cacheHit": true,
+          "assetHash": "def7875814e270dacc4d836797e3edc828867f329ec5841eb47a6dbd6711941d",
+          "requestId": "5256bea3801f42c7e0f49d335373c8fbd80c0cb65b2a6ee56a79d97e8e7a31ef",
+          "rubricVersion": "visual-critic@v3"
+        },
+        "designVersion": "budgettrellis-tokens@v1",
+        "creativeRootId": "48a14f60-7d9e-4614-b22c-74bef55bad75",
+        "grammarVersion": "layout-grammar@v4",
+        "articleIdentity": "42aa2fada1dcfa6f8c8441870967106201eec737808cd449da257ca4a1ab6230",
+        "directorRequestId": "eb11284eb36763289db640ef9503d2372c003e36eb486a40285cbe574ad2f839",
+        "batchCompletedCount": 6,
+        "batchRequestedCount": 6,
+        "structuralSignature": {
+          "ctaZone": "side",
+          "gridRows": 1,
+          "cardCount": 0,
+          "gridColumns": 2,
+          "readingFlow": "left-right",
+          "regionCount": 7,
+          "headlineZone": "top",
+          "densityBucket": "LOW",
+          "layoutGrammar": "golden/EDITORIAL_MAGAZINE",
+          "recipeRegions": [
+            {
+              "x": 80,
+              "y": 82,
+              "role": "dominant",
+              "width": 510,
+              "height": 48,
+              "primitive": "MASTHEAD"
+            },
+            {
+              "x": 80,
+              "y": 205,
+              "role": "dominant",
+              "width": 510,
+              "height": 48,
+              "primitive": "ISSUE"
+            },
+            {
+              "x": 80,
+              "y": 300,
+              "role": "headline",
+              "width": 490,
+              "height": 540,
+              "primitive": "HEADLINE"
+            },
+            {
+              "x": 650,
+              "y": 490,
+              "role": "dominant",
+              "width": 270,
+              "height": 145,
+              "primitive": "GOAL"
+            },
+            {
+              "x": 650,
+              "y": 675,
+              "role": "dominant",
+              "width": 270,
+              "height": 130,
+              "primitive": "GOAL_LABEL"
+            },
+            {
+              "x": 80,
+              "y": 980,
+              "role": "dominant",
+              "width": 465,
+              "height": 270,
+              "primitive": "NEXT_STEP"
+            },
+            {
+              "x": 80,
+              "y": 1385,
+              "role": "dominant",
+              "width": 460,
+              "height": 44,
+              "primitive": "BRAND"
+            }
+          ],
+          "signatureHash": "1um2a92",
+          "textAreaRatio": 0.25,
+          "backgroundMode": "tinted",
+          "dominantRegion": "contrast",
+          "heroNumberZone": "scale-pans",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "split",
+          "numberScaleBucket": "inline",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "EDITORIAL_MAGAZINE"
+        },
+        "directorFallbackReason": null
+      }
+    },
+    {
+      "id": "86b3b1da-0fc2-4fbb-a881-c56455f65438",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "status": "SUPERSEDED",
+      "family": "SAVINGS_CHALLENGE",
+      "hookType": "CHALLENGE",
+      "templateKey": "v4.golden.v1.progress_journey",
+      "layout": "v4.golden.v1.progress_journey",
+      "headline": "Four checkpoints on the way to the annual goal",
+      "subtitle": "",
+      "cta": "See the checkpoints",
+      "data": {
+        "golden": {
+          "context": "savings",
+          "goalDollars": 5000,
+          "treatmentId": "budgettrellis@1",
+          "designVersion": "golden@1"
+        },
+        "density": "MEDIUM",
+        "recipeId": "v4.golden.v1.progress_journey",
+        "visualMode": "CODE",
+        "grammarVersion": "layout-grammar@v4",
+        "visualStrategy": "CODE_CHART"
+      },
+      "contentHash": "719e38fda76ff34877278020e3ec7d8c2f7186547fe50936d69a05288b3c975d",
+      "mediaAssetId": "cmuaqyvtp000eod3yv2biuqp7",
+      "generationMeta": {
+        "batch": {
+          "passed": true,
+          "violations": []
+        },
+        "board": {
+          "reason": "matched goal",
+          "boardId": "cmu62ins0000pnx0zk2l82b1y",
+          "boardName": "Saving Money",
+          "confidence": 0.55
+        },
+        "source": "AI_DIRECTOR",
+        "batchId": "b97b29f2-b1e1-434d-9fcd-30ef484bdb13",
+        "palette": "sage",
+        "aiRepair": {
+          "state": "CRITIC_REPAIR_EXHAUSTED",
+          "reason": "REWORK_UNSATISFIED: 1 \u00d7 layout geometry/archetype unchanged",
+          "requestId": "8243f81f508bcb01e2002cddbafacd6d57c50e25a2900058fcdf460d16ab7b05"
+        },
+        "batchSeq": 5,
+        "recipeId": "v4.golden.v1.progress_journey",
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "fontFit": [
+            {
+              "text": 40,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "MASTHEAD",
+              "attempts": 1
+            },
+            {
+              "text": 46,
+              "width": 840,
+              "fontPx": 88,
+              "height": 310,
+              "passed": true,
+              "region": "HEADLINE",
+              "attempts": 1
+            },
+            {
+              "text": 5,
+              "width": 190,
+              "fontPx": 40,
+              "height": 65,
+              "passed": true,
+              "region": "CHECKPOINT_START",
+              "attempts": 1
+            },
+            {
+              "text": 3,
+              "width": 190,
+              "fontPx": 40,
+              "height": 65,
+              "passed": true,
+              "region": "CHECKPOINT_25%",
+              "attempts": 1
+            },
+            {
+              "text": 3,
+              "width": 190,
+              "fontPx": 40,
+              "height": 65,
+              "passed": true,
+              "region": "CHECKPOINT_50%",
+              "attempts": 1
+            },
+            {
+              "text": 4,
+              "width": 190,
+              "fontPx": 40,
+              "height": 65,
+              "passed": true,
+              "region": "CHECKPOINT_GOAL",
+              "attempts": 1
+            },
+            {
+              "text": 14,
+              "width": 420,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "GOAL_CONTEXT",
+              "attempts": 1
+            },
+            {
+              "text": 6,
+              "width": 330,
+              "fontPx": 84,
+              "height": 125,
+              "passed": true,
+              "region": "DESTINATION",
+              "attempts": 1
+            },
+            {
+              "text": 19,
+              "width": 840,
+              "fontPx": 34,
+              "height": 90,
+              "passed": true,
+              "region": "NEXT_STEP",
+              "attempts": 1
+            },
+            {
+              "text": 32,
+              "width": 840,
+              "fontPx": 24,
+              "height": 44,
+              "passed": true,
+              "region": "BRAND",
+              "attempts": 1
+            }
+          ],
+          "metrics": {
+            "minFontPx": 24,
+            "bodyFontPx": 84,
+            "headlineChars": 46,
+            "headlineLines": 1,
+            "headlineFontPx": 88,
+            "hierarchyRatio": 1,
+            "contentCoveragePct": 0
+          },
+          "regional": {
+            "regions": [
+              {
+                "region": "MASTHEAD",
+                "inkRatio": 0.476806640625
+              },
+              {
+                "region": "HEADLINE",
+                "inkRatio": 0.6441522657450077
+              },
+              {
+                "region": "CHECKPOINT_START",
+                "inkRatio": 0.4644382591093117
+              },
+              {
+                "region": "CHECKPOINT_25%",
+                "inkRatio": 0.2852429149797571
+              },
+              {
+                "region": "CHECKPOINT_50%",
+                "inkRatio": 0.2852429149797571
+              },
+              {
+                "region": "CHECKPOINT_GOAL",
+                "inkRatio": 0.411664979757085
+              },
+              {
+                "region": "GOAL_CONTEXT",
+                "inkRatio": 0.3835596478174603
+              },
+              {
+                "region": "DESTINATION",
+                "inkRatio": 0.5208
+              },
+              {
+                "region": "NEXT_STEP",
+                "inkRatio": 0.1539116236772487
+              },
+              {
+                "region": "BRAND",
+                "inkRatio": 0.2562753652597403
+              }
+            ],
+            "diagnostics": [],
+            "largestEmptyBand": 200
+          },
+          "specHash": "719e38fda76ff34877278020e3ec7d8c2f7186547fe50936d69a05288b3c975d",
+          "perceptual": {
+            "dHash": "4f0f676377172161",
+            "layoutFingerprint": {
+              "grid": "7bffdae9803efc0000000000000",
+              "textAreaRatio": 0.35,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.67
+            }
+          },
+          "mediaAssetId": "cmuaqyvtp000eod3yv2biuqp7"
+        },
+        "semantic": {
+          "facts": ["annual_goal"],
+          "roles": {
+            "GOAL": 1,
+            "CONTEXT": 1,
+            "MILESTONE": 4
+          },
+          "status": "PASS",
+          "promise": {
+            "kind": "PROGRESS",
+            "cadence": "ANNUAL",
+            "factIds": ["annual_goal"],
+            "progress": "ILLUSTRATIVE"
+          },
+          "version": "golden-semantics@v1",
+          "cadences": ["ANNUAL"],
+          "identity": "38e4d6451f557de66db5615295aeb1111379dcfa60314d060512dd286d388c81",
+          "advisories": []
+        },
+        "direction": {
+          "id": "milestone_journey",
+          "cta": "See the checkpoints",
+          "density": "MEDIUM",
+          "promise": {
+            "kind": "PROGRESS",
+            "cadence": "ANNUAL",
+            "factIds": ["annual_goal"],
+            "progress": "ILLUSTRATIVE"
+          },
+          "hookType": "CHALLENGE",
+          "backgroundMode": "CODE",
+          "creativeIntent": "show illustrative milestones toward the annual goal",
+          "headlineTemplate": "Four checkpoints on the way to the annual goal",
+          "supportingFactIds": ["annual_goal"],
+          "informationPattern": "progress",
+          "preferredArchetypes": ["PROGRESS_TRACKER"]
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS"
+        },
+        "qaSpecHash": "719e38fda76ff34877278020e3ec7d8c2f7186547fe50936d69a05288b3c975d",
+        "similarity": {
+          "score": 0.5625,
+          "state": "UNIQUE",
+          "layers": {
+            "a": "309f3648-4ab7-4a6c-abca-cbc3ca99ab32",
+            "b": "86b3b1da-0fc2-4fbb-a881-c56455f65438",
+            "semantic": 0.07692307692307693,
+            "layoutGrid": 0.8542962962962962,
+            "perceptual": 0.5625,
+            "structural": 0.46060116249
+          },
+          "reason": "Current rendered batch passed authoritative QA",
+          "checkedAt": "2026-09-21T04:30:39.521Z"
+        },
+        "v4Attempts": [],
+        "repairCount": 0,
+        "v4RequestId": "operator-v4-final-attempt-1",
+        "visualCritic": {
+          "meta": {
+            "model": "deepseek-flash",
+            "provider": "deepseek",
+            "latencyMs": 2702,
+            "timestamp": "2026-09-21T04:52:36.719Z",
+            "inputTokens": 1571,
+            "totalTokens": 1901,
+            "outputTokens": 330,
+            "promptVersion": "visual-critic@v3",
+            "estimatedCostUsd": 0.000867,
+            "imageEvaluations": 1,
+            "tokenUsageSource": "provider"
+          },
+          "state": "REPAIR_RECOMMENDED",
+          "result": {
+            "type": "json_object",
+            "evidence": [
+              {
+                "dimension": "SCROLL_STOP",
+                "observation": "Large headline and winding path create a clear focal point at feed size."
+              },
+              {
+                "dimension": "INFORMATION_VALUE",
+                "observation": "Only the $5,000 goal and 25/50% markers are shown; no monthly or weekly amounts."
+              },
+              {
+                "dimension": "FAMILY_SEMANTIC_FIDELITY",
+                "observation": "Path shows four nodes but only two percentage labels, so milestone relationship is incomplete."
+              },
+              {
+                "dimension": "COLD_VIEWER_CONTEXT",
+                "observation": "Annual savings goal and start-to-goal framing are understandable without prior context."
+              },
+              {
+                "dimension": "GENERICNESS",
+                "observation": "Winding path with percentage nodes is a common progress-journey layout."
+              },
+              {
+                "dimension": "VISUAL_HIERARCHY",
+                "observation": "Headline dominates, then goal amount, then path labels in readable order."
+              }
+            ],
+            "problems": ["TOO_SPARSE", "LOW_INFORMATION_VALUE", "GENERIC_LAYOUT"],
+            "hierarchy": "PASS",
+            "focalPoint": "CLEAR",
+            "scrollStop": "ADEQUATE",
+            "genericness": "MEDIUM",
+            "visualPolish": "GOOD",
+            "saveWorthiness": "MEDIUM",
+            "clickWorthiness": "MEDIUM",
+            "feedReadability": "PASS",
+            "trustworthiness": "PASS",
+            "informationValue": "LOW",
+            "oneSecondClarity": "CLEAR",
+            "oneSecondMessage": "Four checkpoints toward a $5,000 annual savings goal",
+            "coldViewerContext": "PASS",
+            "informationDensity": "TOO_SPARSE",
+            "familySemanticFidelity": "WEAK"
+          },
+          "cacheHit": false,
+          "assetHash": "4e12952421167b5a4f7eccc099acf47b075bc000b2f9f1da4400e4427194cc45",
+          "requestId": "6818f672e503114e0bac6d8d9b107f4ad45cdf91eaf323e9e8a751ff5110e803",
+          "rubricVersion": "visual-critic@v3"
+        },
+        "designVersion": "budgettrellis-tokens@v1",
+        "creativeRootId": "86b3b1da-0fc2-4fbb-a881-c56455f65438",
+        "grammarVersion": "layout-grammar@v4",
+        "articleIdentity": "42aa2fada1dcfa6f8c8441870967106201eec737808cd449da257ca4a1ab6230",
+        "directorRequestId": "eb11284eb36763289db640ef9503d2372c003e36eb486a40285cbe574ad2f839",
+        "batchCompletedCount": 6,
+        "batchRequestedCount": 6,
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 1,
+          "cardCount": 0,
+          "gridColumns": 1,
+          "readingFlow": "left-right",
+          "regionCount": 10,
+          "headlineZone": "top",
+          "densityBucket": "MEDIUM",
+          "layoutGrammar": "golden/PROGRESS_JOURNEY",
+          "recipeRegions": [
+            {
+              "x": 80,
+              "y": 78,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "MASTHEAD"
+            },
+            {
+              "x": 80,
+              "y": 170,
+              "role": "headline",
+              "width": 840,
+              "height": 310,
+              "primitive": "HEADLINE"
+            },
+            {
+              "x": 80,
+              "y": 1205,
+              "role": "dominant",
+              "width": 190,
+              "height": 65,
+              "primitive": "CHECKPOINT_START"
+            },
+            {
+              "x": 245,
+              "y": 950,
+              "role": "dominant",
+              "width": 190,
+              "height": 65,
+              "primitive": "CHECKPOINT_25%"
+            },
+            {
+              "x": 730,
+              "y": 790,
+              "role": "dominant",
+              "width": 190,
+              "height": 65,
+              "primitive": "CHECKPOINT_50%"
+            },
+            {
+              "x": 635,
+              "y": 480,
+              "role": "dominant",
+              "width": 190,
+              "height": 65,
+              "primitive": "CHECKPOINT_GOAL"
+            },
+            {
+              "x": 80,
+              "y": 590,
+              "role": "dominant",
+              "width": 420,
+              "height": 48,
+              "primitive": "GOAL_CONTEXT"
+            },
+            {
+              "x": 80,
+              "y": 645,
+              "role": "dominant",
+              "width": 330,
+              "height": 125,
+              "primitive": "DESTINATION"
+            },
+            {
+              "x": 80,
+              "y": 1300,
+              "role": "dominant",
+              "width": 840,
+              "height": 90,
+              "primitive": "NEXT_STEP"
+            },
+            {
+              "x": 80,
+              "y": 1385,
+              "role": "dominant",
+              "width": 840,
+              "height": 44,
+              "primitive": "BRAND"
+            }
+          ],
+          "signatureHash": "1us4y6o",
+          "textAreaRatio": 0.25,
+          "backgroundMode": "tinted",
+          "dominantRegion": "chart",
+          "heroNumberZone": "inline",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "left",
+          "numberScaleBucket": "none",
+          "headlineScaleBucket": "medium",
+          "compositionArchetype": "PROGRESS_TRACKER"
+        },
+        "directorFallbackReason": null,
+        "supersededByCreativeId": "c62911d7-e515-456d-84bf-003655702c49"
+      }
+    },
+    {
+      "id": "c62911d7-e515-456d-84bf-003655702c49",
+      "articleId": "cmu7vt0k30004t907xg7nur36",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "status": "RENDERED",
+      "family": "SAVINGS_CHALLENGE",
+      "hookType": "CHALLENGE",
+      "templateKey": "v4.golden.v1.progress_journey",
+      "layout": "v4.golden.v1.progress_journey",
+      "headline": "Your next step: Four checkpoints on the way to the annual goal",
+      "subtitle": "",
+      "cta": "See the checkpoints",
+      "data": {
+        "golden": {
+          "context": "savings",
+          "goalDollars": 5000,
+          "treatmentId": "budgettrellis@1",
+          "designVersion": "golden@1"
+        },
+        "density": "MEDIUM",
+        "recipeId": "v4.golden.v1.progress_journey",
+        "visualMode": "CODE",
+        "grammarVersion": "layout-grammar@v4",
+        "visualStrategy": "CODE_CHART"
+      },
+      "contentHash": "73d220fe93e1184ce3d063ec0a551a84fe63c866176d8797eb743b2478bacf64",
+      "mediaAssetId": "cmuauoqkn0001ta070aisl0te",
+      "generationMeta": {
+        "batch": {
+          "passed": true,
+          "violations": []
+        },
+        "board": {
+          "reason": "matched goal",
+          "boardId": "cmu62ins0000pnx0zk2l82b1y",
+          "boardName": "Saving Money",
+          "confidence": 0.55
+        },
+        "source": "rework-v3.1",
+        "batchId": "b97b29f2-b1e1-434d-9fcd-30ef484bdb13",
+        "palette": "sage",
+        "aiRepair": {
+          "state": "CRITIC_REPAIR_EXHAUSTED",
+          "reason": "REWORK_UNSATISFIED: 1 \u00d7 layout geometry/archetype unchanged",
+          "requestId": "8243f81f508bcb01e2002cddbafacd6d57c50e25a2900058fcdf460d16ab7b05"
+        },
+        "batchSeq": 5,
+        "recipeId": "v4.golden.v1.progress_journey",
+        "renderQa": {
+          "issues": [],
+          "passed": true,
+          "fontFit": [
+            {
+              "text": 40,
+              "width": 840,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "MASTHEAD",
+              "attempts": 1
+            },
+            {
+              "text": 62,
+              "width": 840,
+              "fontPx": 86,
+              "height": 310,
+              "passed": true,
+              "region": "HEADLINE",
+              "attempts": 2
+            },
+            {
+              "text": 5,
+              "width": 190,
+              "fontPx": 40,
+              "height": 65,
+              "passed": true,
+              "region": "CHECKPOINT_START",
+              "attempts": 1
+            },
+            {
+              "text": 3,
+              "width": 190,
+              "fontPx": 40,
+              "height": 65,
+              "passed": true,
+              "region": "CHECKPOINT_25%",
+              "attempts": 1
+            },
+            {
+              "text": 3,
+              "width": 190,
+              "fontPx": 40,
+              "height": 65,
+              "passed": true,
+              "region": "CHECKPOINT_50%",
+              "attempts": 1
+            },
+            {
+              "text": 4,
+              "width": 190,
+              "fontPx": 40,
+              "height": 65,
+              "passed": true,
+              "region": "CHECKPOINT_GOAL",
+              "attempts": 1
+            },
+            {
+              "text": 14,
+              "width": 420,
+              "fontPx": 28,
+              "height": 48,
+              "passed": true,
+              "region": "GOAL_CONTEXT",
+              "attempts": 1
+            },
+            {
+              "text": 6,
+              "width": 330,
+              "fontPx": 84,
+              "height": 125,
+              "passed": true,
+              "region": "DESTINATION",
+              "attempts": 1
+            },
+            {
+              "text": 19,
+              "width": 840,
+              "fontPx": 34,
+              "height": 90,
+              "passed": true,
+              "region": "NEXT_STEP",
+              "attempts": 1
+            },
+            {
+              "text": 32,
+              "width": 840,
+              "fontPx": 24,
+              "height": 44,
+              "passed": true,
+              "region": "BRAND",
+              "attempts": 1
+            }
+          ],
+          "metrics": {
+            "minFontPx": 24,
+            "bodyFontPx": 84,
+            "headlineChars": 62,
+            "headlineLines": 1,
+            "headlineFontPx": 86,
+            "hierarchyRatio": 1,
+            "contentCoveragePct": 0
+          },
+          "regional": {
+            "regions": [
+              {
+                "region": "MASTHEAD",
+                "inkRatio": 0.476806640625
+              },
+              {
+                "region": "HEADLINE",
+                "inkRatio": 0.8364458525345622
+              },
+              {
+                "region": "CHECKPOINT_START",
+                "inkRatio": 0.4644382591093117
+              },
+              {
+                "region": "CHECKPOINT_25%",
+                "inkRatio": 0.2852429149797571
+              },
+              {
+                "region": "CHECKPOINT_50%",
+                "inkRatio": 0.2852429149797571
+              },
+              {
+                "region": "CHECKPOINT_GOAL",
+                "inkRatio": 0.411664979757085
+              },
+              {
+                "region": "GOAL_CONTEXT",
+                "inkRatio": 0.3835596478174603
+              },
+              {
+                "region": "DESTINATION",
+                "inkRatio": 0.5208
+              },
+              {
+                "region": "NEXT_STEP",
+                "inkRatio": 0.1539116236772487
+              },
+              {
+                "region": "BRAND",
+                "inkRatio": 0.2562753652597403
+              }
+            ],
+            "diagnostics": [],
+            "largestEmptyBand": 200
+          },
+          "specHash": "73d220fe93e1184ce3d063ec0a551a84fe63c866176d8797eb743b2478bacf64",
+          "perceptual": {
+            "dHash": "4f27276377172161",
+            "layoutFingerprint": {
+              "grid": "7bffdae9803efc0000000000000",
+              "textAreaRatio": 0.35,
+              "imageAreaRatio": 0,
+              "occupancyRatio": 0.67
+            }
+          },
+          "mediaAssetId": "cmuauoqkn0001ta070aisl0te"
+        },
+        "semantic": {
+          "facts": ["annual_goal"],
+          "roles": {
+            "GOAL": 1,
+            "CONTEXT": 1,
+            "MILESTONE": 4
+          },
+          "status": "PASS",
+          "promise": {
+            "kind": "PROGRESS",
+            "cadence": "ANNUAL",
+            "factIds": ["annual_goal"],
+            "progress": "ILLUSTRATIVE"
+          },
+          "version": "golden-semantics@v1",
+          "cadences": ["ANNUAL"],
+          "identity": "38e4d6451f557de66db5615295aeb1111379dcfa60314d060512dd286d388c81",
+          "advisories": []
+        },
+        "direction": {
+          "id": "milestone_journey",
+          "cta": "See the checkpoints",
+          "density": "MEDIUM",
+          "promise": {
+            "kind": "PROGRESS",
+            "cadence": "ANNUAL",
+            "factIds": ["annual_goal"],
+            "progress": "ILLUSTRATIVE"
+          },
+          "hookType": "CHALLENGE",
+          "backgroundMode": "CODE",
+          "creativeIntent": "show illustrative milestones toward the annual goal",
+          "headlineTemplate": "Four checkpoints on the way to the annual goal",
+          "supportingFactIds": ["annual_goal"],
+          "informationPattern": "progress",
+          "preferredArchetypes": ["PROGRESS_TRACKER"]
+        },
+        "mathGuard": {
+          "issues": [],
+          "status": "PASS"
+        },
+        "rejection": null,
+        "qaSpecHash": "73d220fe93e1184ce3d063ec0a551a84fe63c866176d8797eb743b2478bacf64",
+        "reworkMode": "COPY",
+        "reworkPlan": {
+          "mode": "COPY",
+          "reasons": [],
+          "attempts": [
+            {
+              "reasons": ["accepted after render and fresh batch recheck"],
+              "template": "v4.golden.v1.progress_journey"
+            }
+          ],
+          "creativeId": "86b3b1da-0fc2-4fbb-a881-c56455f65438",
+          "originalHook": "CHALLENGE",
+          "selectedHook": "CHALLENGE",
+          "forbiddenHooks": [],
+          "preferredHooks": [
+            "QUESTION",
+            "LIST",
+            "COMPARISON",
+            "WARNING",
+            "CURIOSITY",
+            "BENEFIT",
+            "PROBLEM",
+            "NUMBER",
+            "CHALLENGE",
+            "HOW_TO"
+          ],
+          "originalArchetype": "PROGRESS_TRACKER",
+          "selectedArchetype": "PROGRESS_TRACKER",
+          "forbiddenTemplates": [],
+          "constraintsResolved": [],
+          "forbiddenArchetypes": [],
+          "preferredArchetypes": [
+            "QUESTION_CARD",
+            "CHECKLIST",
+            "CADENCE_COMPARISON",
+            "CALENDAR",
+            "CHALLENGE_BOARD",
+            "HERO_NUMBER",
+            "HERO_CARD_ROW",
+            "STAT_GRID",
+            "PROGRESS_METER",
+            "TIMELINE_BARS"
+          ]
+        },
+        "similarity": {
+          "score": 0.46,
+          "state": "UNIQUE",
+          "layers": {
+            "semantic": 0.0625,
+            "layoutGrid": 0.8542962962962962,
+            "perceptual": 0.578125,
+            "structural": 0.46060116249
+          },
+          "reason": "current-batch replacement QA passed; historical novelty remains advisory",
+          "checkedAt": "2026-09-21T06:14:44.620Z",
+          "nearestId": "309f3648-4ab7-4a6c-abca-cbc3ca99ab32"
+        },
+        "v4Attempts": [],
+        "visualMode": "CODE",
+        "repairCount": 0,
+        "v4RequestId": "operator-v4-final-attempt-1",
+        "visualCritic": {
+          "meta": {
+            "model": "deepseek-flash",
+            "provider": "deepseek",
+            "latencyMs": 2702,
+            "timestamp": "2026-09-21T04:52:36.719Z",
+            "inputTokens": 1571,
+            "totalTokens": 1901,
+            "outputTokens": 330,
+            "promptVersion": "visual-critic@v3",
+            "estimatedCostUsd": 0.000867,
+            "imageEvaluations": 1,
+            "tokenUsageSource": "provider"
+          },
+          "state": "REPAIR_RECOMMENDED",
+          "result": {
+            "type": "json_object",
+            "evidence": [
+              {
+                "dimension": "SCROLL_STOP",
+                "observation": "Large headline and winding path create a clear focal point at feed size."
+              },
+              {
+                "dimension": "INFORMATION_VALUE",
+                "observation": "Only the $5,000 goal and 25/50% markers are shown; no monthly or weekly amounts."
+              },
+              {
+                "dimension": "FAMILY_SEMANTIC_FIDELITY",
+                "observation": "Path shows four nodes but only two percentage labels, so milestone relationship is incomplete."
+              },
+              {
+                "dimension": "COLD_VIEWER_CONTEXT",
+                "observation": "Annual savings goal and start-to-goal framing are understandable without prior context."
+              },
+              {
+                "dimension": "GENERICNESS",
+                "observation": "Winding path with percentage nodes is a common progress-journey layout."
+              },
+              {
+                "dimension": "VISUAL_HIERARCHY",
+                "observation": "Headline dominates, then goal amount, then path labels in readable order."
+              }
+            ],
+            "problems": ["TOO_SPARSE", "LOW_INFORMATION_VALUE", "GENERIC_LAYOUT"],
+            "hierarchy": "PASS",
+            "focalPoint": "CLEAR",
+            "scrollStop": "ADEQUATE",
+            "genericness": "MEDIUM",
+            "visualPolish": "GOOD",
+            "saveWorthiness": "MEDIUM",
+            "clickWorthiness": "MEDIUM",
+            "feedReadability": "PASS",
+            "trustworthiness": "PASS",
+            "informationValue": "LOW",
+            "oneSecondClarity": "CLEAR",
+            "oneSecondMessage": "Four checkpoints toward a $5,000 annual savings goal",
+            "coldViewerContext": "PASS",
+            "informationDensity": "TOO_SPARSE",
+            "familySemanticFidelity": "WEAK"
+          },
+          "cacheHit": false,
+          "assetHash": "4e12952421167b5a4f7eccc099acf47b075bc000b2f9f1da4400e4427194cc45",
+          "requestId": "6818f672e503114e0bac6d8d9b107f4ad45cdf91eaf323e9e8a751ff5110e803",
+          "rubricVersion": "visual-critic@v3"
+        },
+        "designVersion": "budgettrellis-tokens@v1",
+        "creativeRootId": "86b3b1da-0fc2-4fbb-a881-c56455f65438",
+        "grammarVersion": "layout-grammar@v4",
+        "visualStrategy": "CODE_CHART",
+        "articleIdentity": "42aa2fada1dcfa6f8c8441870967106201eec737808cd449da257ca4a1ab6230",
+        "composedVariant": "v4.golden.v1.progress_journey",
+        "reworkRequestId": "ff2661c2-c979-49f1-a6a2-93e2e69ae758",
+        "parentCreativeId": "86b3b1da-0fc2-4fbb-a881-c56455f65438",
+        "directorRequestId": "eb11284eb36763289db640ef9503d2372c003e36eb486a40285cbe574ad2f839",
+        "batchCompletedCount": 6,
+        "batchRequestedCount": 6,
+        "scrollStopMechanism": "CHALLENGE",
+        "structuralSignature": {
+          "ctaZone": "bottom",
+          "gridRows": 1,
+          "cardCount": 0,
+          "gridColumns": 1,
+          "readingFlow": "left-right",
+          "regionCount": 10,
+          "headlineZone": "top",
+          "densityBucket": "MEDIUM",
+          "layoutGrammar": "golden/PROGRESS_JOURNEY",
+          "recipeRegions": [
+            {
+              "x": 80,
+              "y": 78,
+              "role": "dominant",
+              "width": 840,
+              "height": 48,
+              "primitive": "MASTHEAD"
+            },
+            {
+              "x": 80,
+              "y": 170,
+              "role": "headline",
+              "width": 840,
+              "height": 310,
+              "primitive": "HEADLINE"
+            },
+            {
+              "x": 80,
+              "y": 1205,
+              "role": "dominant",
+              "width": 190,
+              "height": 65,
+              "primitive": "CHECKPOINT_START"
+            },
+            {
+              "x": 245,
+              "y": 950,
+              "role": "dominant",
+              "width": 190,
+              "height": 65,
+              "primitive": "CHECKPOINT_25%"
+            },
+            {
+              "x": 730,
+              "y": 790,
+              "role": "dominant",
+              "width": 190,
+              "height": 65,
+              "primitive": "CHECKPOINT_50%"
+            },
+            {
+              "x": 635,
+              "y": 480,
+              "role": "dominant",
+              "width": 190,
+              "height": 65,
+              "primitive": "CHECKPOINT_GOAL"
+            },
+            {
+              "x": 80,
+              "y": 590,
+              "role": "dominant",
+              "width": 420,
+              "height": 48,
+              "primitive": "GOAL_CONTEXT"
+            },
+            {
+              "x": 80,
+              "y": 645,
+              "role": "dominant",
+              "width": 330,
+              "height": 125,
+              "primitive": "DESTINATION"
+            },
+            {
+              "x": 80,
+              "y": 1300,
+              "role": "dominant",
+              "width": 840,
+              "height": 90,
+              "primitive": "NEXT_STEP"
+            },
+            {
+              "x": 80,
+              "y": 1385,
+              "role": "dominant",
+              "width": 840,
+              "height": 44,
+              "primitive": "BRAND"
+            }
+          ],
+          "signatureHash": "1us4y6o",
+          "textAreaRatio": 0.25,
+          "backgroundMode": "tinted",
+          "dominantRegion": "chart",
+          "heroNumberZone": "inline",
+          "imageAreaRatio": 0,
+          "alignmentPattern": "left",
+          "numberScaleBucket": "none",
+          "headlineScaleBucket": "long",
+          "compositionArchetype": "PROGRESS_TRACKER"
+        },
+        "directorFallbackReason": null,
+        "supersededByCreativeId": null
+      }
+    }
+  ]
+}

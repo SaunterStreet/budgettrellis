@@ -1,0 +1,3661 @@
+{
+  "source": "Exact retained development real-provider terminal quota failures at aa5e290",
+  "cases": [
+    {
+      "id": "ar2-holdout-01",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-01",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-01",
+          "briefId": "canary-brief-ar2-holdout-01",
+          "briefIdentity": "e7e1621bee1d407eeabd12ef334f809c402af0c5c552401a3f49cd86bbb3085a"
+        },
+        "topicTitle": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+        "briefSnapshot": {
+          "angle": "Use 3 Records for a Shared Appliance Purchase Conversation for the reader task: 3 Records to Bring to a Shared Appliance Purchase Conversation.",
+          "outline": [
+            {
+              "heading": "Prepare your choices and records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use 3 Records to Bring to a Shared Appliance Purchase Conversation",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use the suggestions in your own task",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["3 records to bring to a shared appliance purchase conversation"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb",
+            "topicInputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+            "readerIntent": "Use 3 Records for a Shared Appliance Purchase Conversation to address 3 Records to Bring to a Shared Appliance Purchase Conversation.",
+            "centralUtilityName": "3 Records for a Shared Appliance Purchase Conversation",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Current appliance model and serial number record",
+                  "Written budget limit and planned contribution note",
+                  "Shared household cost-share plan record"
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain consulting the displayed suggestions without enumerating them again or inventing their properties."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "73fcfd5abdce35a6b87134ccc446fd48fa1095ac10e3dacef3b17f98343b6b07",
+            "name": "Canonical COUNTED_LIST: Use 3 Records to Bring to a Shared Appliance Purchase Conversation",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Current appliance model and serial number record",
+                "Written budget limit and planned contribution note",
+                "Shared household cost-share plan record"
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+            "primaryKeyword": "3 records to bring to a shared appliance purchase conversation",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COUNTED_LIST",
+          "subject": "3 records to bring to a shared appliance purchase conversation",
+          "cardinality": 3,
+          "memberUnit": "records",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "3 Records",
+              "start": 0,
+              "end": 9,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "3 records",
+              "start": 0,
+              "end": 9,
+              "kind": "COUNTED_LIST",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb"
+        },
+        "selection": {
+          "objectIds": ["26dea2fcfd5114cf5453c53c6d3d1d1d32b3e6f30192ef379e16aa2007f2cfb0"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "798c5e3e9fd143529117b7379a5903d269dd5b5c17e0966b0696c596b652f81c"
+      },
+      "slotId": "section-0.main",
+      "copy": [
+        "Before a shared appliance purchase conversation, locate the record that shows your current appliance's model and serial number. If you keep a purchase receipt, warranty card, or manual, check there for those details. Otherwise, inspect the appliance label and confirm the model number, serial number, and brand match what is printed on the appliance itself. If the label is worn or unreadable, check any photo or note you saved when the appliance was installed."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 75 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-05",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-05",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-05",
+          "briefId": "canary-brief-ar2-holdout-05",
+          "briefIdentity": "c1e65b9d88e328025818eda6c78f10538a625520e9e8a0586ba8904336322147"
+        },
+        "topicTitle": "7 School Club Fundraiser Cost Categories",
+        "briefSnapshot": {
+          "angle": "Use 7 School Club Fundraiser Cost Categories for the reader task: 7 School Club Fundraiser Cost Categories.",
+          "outline": [
+            {
+              "heading": "Gather your plan and cost records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use 7 School Club Fundraiser Cost Categories",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Document your category choices",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["7 school club fundraiser cost categories"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "d6cab1a6da847ac628135ace494104d458fadfd15683c7972d5fb90a9ac08b37",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "d6cab1a6da847ac628135ace494104d458fadfd15683c7972d5fb90a9ac08b37",
+            "topicInputHash": "e8047a7bf254119ee713979e4a8a4b9234881291c2f786777edc6a5ad2142401",
+            "readerIntent": "Use 7 School Club Fundraiser Cost Categories to address 7 School Club Fundraiser Cost Categories.",
+            "centralUtilityName": "7 School Club Fundraiser Cost Categories",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Venue and permit costs",
+                  "Supplies and materials",
+                  "Food and beverage costs",
+                  "Printing and signage",
+                  "Marketing and promotion",
+                  "Equipment rental costs",
+                  "Payment processing fees"
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain matching the displayed names to reader-owned records without asserting category properties or listing the full set again."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "dfbe2dcdebe8f13ada44c5ecfbded7b3357abb914d5bbe10480df7518a6ff8d0",
+            "name": "Canonical CATEGORY_SET: Use 7 School Club Fundraiser Cost Categories",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Venue and permit costs",
+                "Supplies and materials",
+                "Food and beverage costs",
+                "Printing and signage",
+                "Marketing and promotion",
+                "Equipment rental costs",
+                "Payment processing fees"
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "e8047a7bf254119ee713979e4a8a4b9234881291c2f786777edc6a5ad2142401",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "7 School Club Fundraiser Cost Categories",
+            "primaryKeyword": "7 school club fundraiser cost categories",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CATEGORY_SET",
+          "subject": "7 school club fundraiser cost categories",
+          "cardinality": 7,
+          "memberUnit": "categories",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Categories",
+              "start": 30,
+              "end": 40,
+              "kind": "CATEGORY_SET",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "7 School Club Fundraiser Cost Categories",
+              "start": 0,
+              "end": 40,
+              "kind": "CATEGORY_SET",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "categories",
+              "start": 30,
+              "end": 40,
+              "kind": "CATEGORY_SET",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "7 school club fundraiser cost categories",
+              "start": 0,
+              "end": 40,
+              "kind": "CATEGORY_SET",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "d6cab1a6da847ac628135ace494104d458fadfd15683c7972d5fb90a9ac08b37"
+        },
+        "selection": {
+          "objectIds": ["bf1594c51ed8e428834dbe3668d14ffedc9d66e9c67a0dc424d85012fca9f6ca"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "2d4d793e76a6e846c53b6f29a7393addc52c99afbe6d09c0277cf1e5d4f5180c"
+      },
+      "slotId": "section-0.context",
+      "copy": [
+        "Which venue or permit record will you use for this fundraiser? Bring the confirmed date, location, amount, and payee from that record, if your notes include them. You can then match those details to the venue and permit costs category when organizing your records."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 47 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-06",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-06",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-06",
+          "briefId": "canary-brief-ar2-holdout-06",
+          "briefIdentity": "44af22f3d53f7a8c149722bfd84c2b40696acad331aea7bdd2282bec214a30f7"
+        },
+        "topicTitle": "9 Community Garden Project Spending Categories",
+        "briefSnapshot": {
+          "angle": "Use 9 Community Garden Project Spending Categories for the reader task: 9 Community Garden Project Spending Categories.",
+          "outline": [
+            {
+              "heading": "Gather your plan and cost records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use 9 Community Garden Project Spending Categories",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Document your category choices",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["9 community garden project spending categories"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5",
+            "topicInputHash": "00933976379f91e139fbecc2ebea69d36066982f241ea5219cf4e863f2da30c0",
+            "readerIntent": "Use 9 Community Garden Project Spending Categories to address 9 Community Garden Project Spending Categories.",
+            "centralUtilityName": "9 Community Garden Project Spending Categories",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Seeds and plants",
+                  "Soil and compost",
+                  "Raised beds and lumber",
+                  "Hand tools and equipment",
+                  "Irrigation and hoses",
+                  "Fencing and netting",
+                  "Signage and labels",
+                  "Storage and shed",
+                  "Paths and accessibility"
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain matching the displayed names to reader-owned records without asserting category properties or listing the full set again."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "f57efa9929f95fd0c431d6d43aa88f249d3938fff82de1f5762ef2da17427b8c",
+            "name": "Canonical CATEGORY_SET: Use 9 Community Garden Project Spending Categories",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Seeds and plants",
+                "Soil and compost",
+                "Raised beds and lumber",
+                "Hand tools and equipment",
+                "Irrigation and hoses",
+                "Fencing and netting",
+                "Signage and labels",
+                "Storage and shed",
+                "Paths and accessibility"
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "00933976379f91e139fbecc2ebea69d36066982f241ea5219cf4e863f2da30c0",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "9 Community Garden Project Spending Categories",
+            "primaryKeyword": "9 community garden project spending categories",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CATEGORY_SET",
+          "subject": "9 community garden project spending categories",
+          "cardinality": 9,
+          "memberUnit": "categories",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Categories",
+              "start": 36,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "9 Community Garden Project Spending Categories",
+              "start": 0,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "categories",
+              "start": 36,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "9 community garden project spending categories",
+              "start": 0,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5"
+        },
+        "selection": {
+          "objectIds": ["bbb061c47f5af8bf36b087ec78b1e1532464df0f7c28f321a33efd421e034117"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "b55935cb4540179571d8b2fd3b9c0997f6454135928598b083f5d6d6aa5651fe"
+      },
+      "slotId": "section-0.main",
+      "copy": [
+        "Before you work through the spending categories, gather the plan and cost records you already keep for the garden. If you track purchases in a notebook, folder, or spreadsheet, locate that file and find the entries for seeds and plants. Check the date, vendor, amount, and any note describing what was bought. If receipts sit in a separate envelope or folder, pull those matching entries together so the details line up."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 73 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-13",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-13",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-13",
+          "briefId": "canary-brief-ar2-holdout-13",
+          "briefIdentity": "86794653527537b42f66026a9667e25a51993a5c25444c05f8f7502faa73c3fc"
+        },
+        "topicTitle": "A 4-Step Costume Purchase Planning Routine",
+        "briefSnapshot": {
+          "angle": "Use 4-Step Costume Purchase Planning Routine for the reader task: A 4-Step Costume Purchase Planning Routine.",
+          "outline": [
+            {
+              "heading": "Prepare the inputs for the routine",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use A 4-Step Costume Purchase Planning Routine",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record the result of your routine",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["a 4-step costume purchase planning routine"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "e71c3104776d18679c68ea716a9390f1d484f55b38cb69cceb4fa3f5392df931",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "e71c3104776d18679c68ea716a9390f1d484f55b38cb69cceb4fa3f5392df931",
+            "topicInputHash": "c6819bb3d8d9e8b72031da838b9ce459166acbf50aebf20e6bd4bffb2b36a492",
+            "readerIntent": "Use 4-Step Costume Purchase Planning Routine to address A 4-Step Costume Purchase Planning Routine.",
+            "centralUtilityName": "4-Step Costume Purchase Planning Routine",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                  "List costume events and needed costume pieces",
+                  "Gather costume options and check their prices",
+                  "Compare costume options by price and included pieces",
+                  "Select costume purchases that fit your event needs"
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain following the displayed source order without retelling each step or adding a competing routine."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["ORDERED_ACTIONS", "COMPLETE_LIST"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "eebb68e3e474e2356f93829045eef9227b0b1fcb44c949df751c9e7b4023d9c4",
+            "name": "Canonical STEP_PROCESS: Use A 4-Step Costume Purchase Planning Routine",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "List costume events and needed costume pieces",
+                "Gather costume options and check their prices",
+                "Compare costume options by price and included pieces",
+                "Select costume purchases that fit your event needs"
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "c6819bb3d8d9e8b72031da838b9ce459166acbf50aebf20e6bd4bffb2b36a492",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "A 4-Step Costume Purchase Planning Routine",
+            "primaryKeyword": "a 4-step costume purchase planning routine",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "STEP_PROCESS",
+          "subject": "a 4-step costume purchase planning routine",
+          "cardinality": 4,
+          "memberUnit": "step",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Routine",
+              "start": 35,
+              "end": 42,
+              "kind": "STEP_PROCESS",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "4-Step",
+              "start": 2,
+              "end": 8,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "routine",
+              "start": 35,
+              "end": 42,
+              "kind": "STEP_PROCESS",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "4-step",
+              "start": 2,
+              "end": 8,
+              "kind": "COUNTED_LIST",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "e71c3104776d18679c68ea716a9390f1d484f55b38cb69cceb4fa3f5392df931"
+        },
+        "selection": {
+          "objectIds": ["da1dcabe2af4c1c33f0bb4741378091c51a70c3f582dd8ab13fa23f57f7af362"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "75458ed0ba15adf05cb79cba4b7f9266d67a8451c79af85ad24bb54c187893db"
+      },
+      "slotId": "section-2.main",
+      "copy": [
+        "After you select the costume purchases that fit your event needs, write those chosen pieces beside the matching event in your own notes. Add the date you made the selection and the store or seller you used. If a piece serves more than one event, list both event names next to it. This record gives you a personal reference for what you decided and when."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 74 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-14",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-14",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-14",
+          "briefId": "canary-brief-ar2-holdout-14",
+          "briefIdentity": "338dcca3c48396bf5ea6aee562644ff2dbd155b0463129ea3f6e92a9f115d3fb"
+        },
+        "topicTitle": "A 3-Step Shared Grocery Receipt Reconciliation Routine",
+        "briefSnapshot": {
+          "angle": "Use 3-Step Shared Grocery Receipt Reconciliation Routine for the reader task: A 3-Step Shared Grocery Receipt Reconciliation Routine.",
+          "outline": [
+            {
+              "heading": "Choose the situation you want to review",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use A 3-Step Shared Grocery Receipt Reconciliation Routine",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record the result of your routine",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["a 3-step shared grocery receipt reconciliation routine"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "f4bc124b78d69fb0010804cf8a323bb891aded587be6107be653c1150180290a",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "f4bc124b78d69fb0010804cf8a323bb891aded587be6107be653c1150180290a",
+            "topicInputHash": "81838a58de626a4cabf7dce6812f2815256552a4c161f49a8e34176b1247a88d",
+            "readerIntent": "Use 3-Step Shared Grocery Receipt Reconciliation Routine to address A 3-Step Shared Grocery Receipt Reconciliation Routine.",
+            "centralUtilityName": "3-Step Shared Grocery Receipt Reconciliation Routine",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                  "Gather shared grocery receipts and agreed grocery spending plan.",
+                  "Record each shared receipt total and add into one grocery total.",
+                  "Compare recorded grocery total with agreed spending plan."
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain the personal scope or occasion for using the routine. Leave gathering or reading records to its displayed action; do not perform that action here."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain following the displayed source order without retelling each step or adding a competing routine."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["ORDERED_ACTIONS", "COMPLETE_LIST"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "21157d92e2e0f19fcc9a7d4795abdcb25ba1f48a5e0397df8c9da9140820971d",
+            "name": "Canonical STEP_PROCESS: Use A 3-Step Shared Grocery Receipt Reconciliation Routine",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Gather shared grocery receipts and agreed grocery spending plan.",
+                "Record each shared receipt total and add into one grocery total.",
+                "Compare recorded grocery total with agreed spending plan."
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "81838a58de626a4cabf7dce6812f2815256552a4c161f49a8e34176b1247a88d",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "A 3-Step Shared Grocery Receipt Reconciliation Routine",
+            "primaryKeyword": "a 3-step shared grocery receipt reconciliation routine",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "STEP_PROCESS",
+          "subject": "a 3-step shared grocery receipt reconciliation routine",
+          "cardinality": 3,
+          "memberUnit": "step",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Routine",
+              "start": 47,
+              "end": 54,
+              "kind": "STEP_PROCESS",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "3-Step",
+              "start": 2,
+              "end": 8,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "routine",
+              "start": 47,
+              "end": 54,
+              "kind": "STEP_PROCESS",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "3-step",
+              "start": 2,
+              "end": 8,
+              "kind": "COUNTED_LIST",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "f4bc124b78d69fb0010804cf8a323bb891aded587be6107be653c1150180290a"
+        },
+        "selection": {
+          "objectIds": ["2e0626c9b0083ab6a0091aef00ff48e4ae4eeded9495fb2f96a864b35f6971d0"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "e936f86de7239ffd98829c78d84f875d6f2624cb370f31327681c72ee00ebd29"
+      },
+      "slotId": "section-0.context",
+      "copy": [
+        "Which shared grocery period are you reconciling, and who is the other person on that plan? Picture the specific shop, week, or monthly run you already chose to review with them. That occasion tells you whose receipts and agreed plan belong together for this routine."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 46 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-17",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-17",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-17",
+          "briefId": "canary-brief-ar2-holdout-17",
+          "briefIdentity": "e3208e7813e3b8198d16da40af7925a3ba17d2d864a38d1e15960ca32d8b1ad1"
+        },
+        "topicTitle": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+        "briefSnapshot": {
+          "angle": "Use Weekend Workshop Spending Rule: Book, Reconsider, Skip for the reader task: Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule.",
+          "outline": [
+            {
+              "heading": "Check the decision inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Keep your confirmed input context",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["book, reconsider, or skip? a weekend workshop spending decision rule"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532",
+            "topicInputHash": "edd7d3915100e2e8284620ebdc285de53f8ef227439d8512080ee149a27a1b30",
+            "readerIntent": "Use Weekend Workshop Spending Rule: Book, Reconsider, Skip to address Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule.",
+            "centralUtilityName": "Weekend Workshop Spending Rule: Book, Reconsider, Skip",
+            "decisionMap": {
+              "version": "decision-map@2",
+              "inputs": [
+                "Available funds cover the workshop fee",
+                "The workshop dates fit my calendar"
+              ],
+              "cases": [
+                {
+                  "answers": [true, true],
+                  "choice": "Book"
+                },
+                {
+                  "answers": [true, false],
+                  "choice": "Reconsider"
+                },
+                {
+                  "answers": [false, true],
+                  "choice": "Reconsider"
+                },
+                {
+                  "answers": [false, false],
+                  "choice": "Skip"
+                }
+              ]
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the ordered source rule once without assigning or redefining branches."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["DECISION_BRANCHES"],
+            "authoringVersion": "article-skeleton@3",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["If", "Choose"],
+                "rows": [
+                  [
+                    "Available funds cover the workshop fee: Yes AND The workshop dates fit my calendar: Yes",
+                    "Book"
+                  ],
+                  [
+                    "(Available funds cover the workshop fee: No AND The workshop dates fit my calendar: Yes) OR (Available funds cover the workshop fee: Yes AND The workshop dates fit my calendar: No)",
+                    "Reconsider"
+                  ],
+                  [
+                    "Available funds cover the workshop fee: No AND The workshop dates fit my calendar: No",
+                    "Skip"
+                  ]
+                ],
+                "caption": "First match; else unresolved."
+              }
+            }
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "552cefb553a6e8bc9cd47460d7cd4987d398ffe968cd828b4168cfa09b8aed3d",
+            "name": "Canonical DECISION_RULE: Use Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "First match; else unresolved.",
+              "columns": ["If", "Choose"],
+              "rows": [
+                [
+                  "Available funds cover the workshop fee: Yes AND The workshop dates fit my calendar: Yes",
+                  "Book"
+                ],
+                [
+                  "(Available funds cover the workshop fee: No AND The workshop dates fit my calendar: Yes) OR (Available funds cover the workshop fee: Yes AND The workshop dates fit my calendar: No)",
+                  "Reconsider"
+                ],
+                [
+                  "Available funds cover the workshop fee: No AND The workshop dates fit my calendar: No",
+                  "Skip"
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "edd7d3915100e2e8284620ebdc285de53f8ef227439d8512080ee149a27a1b30",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+            "primaryKeyword": "book, reconsider, or skip? a weekend workshop spending decision rule",
+            "secondaryKeywords": [],
+            "notes": "Outcomes: Book; Reconsider; Skip. Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "DECISION_RULE",
+          "subject": "book, reconsider, or skip? a weekend workshop spending decision rule",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 3,
+          "requiredNamedMembers": ["Book", "Reconsider", "Skip"],
+          "requiredOutcomeSubjects": [["book"], ["reconsider"], ["skip"]],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Decision Rule",
+              "start": 55,
+              "end": 68,
+              "kind": "DECISION_RULE",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "decision rule",
+              "start": 55,
+              "end": 68,
+              "kind": "DECISION_RULE",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532"
+        },
+        "selection": {
+          "objectIds": ["7cc091525a6613255da34fab77ec154095a5500bc0f3c3fb4bf04794b9866015"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "09ac0005d39ff54756eaaf5aece20b435a06f73a26ddb1eeb1f8ad2891fb6782"
+      },
+      "slotId": "section-0.context",
+      "copy": [
+        "Which confirmed workshop fee and available funds amount are you using for this decision? Bring those two figures, along with your checked calendar result for the workshop dates, to the guide."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 33 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-21",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-21",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-21",
+          "briefId": "canary-brief-ar2-holdout-21",
+          "briefIdentity": "1461c97f5b6f3123e4f95b1b5adc2d1a848f0a37aba3a9ca1082e4da8e6c7230"
+        },
+        "topicTitle": "Single Shared Wallet vs Separate Contribution Logs: A Club Cost Comparison",
+        "briefSnapshot": {
+          "angle": "Use Club Cost Comparison: Shared Wallet vs Contribution Logs for the reader task: Single Shared Wallet vs Separate Contribution Logs: A Club Cost Comparison.",
+          "outline": [
+            {
+              "heading": "Prepare the choices you want to compare",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use Single Shared Wallet vs Separate Contribution Logs: A Club Cost Comparison",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record your own comparison preference",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": [
+            "single shared wallet vs separate contribution logs: a club cost comparison"
+          ],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "b020b52d60568c593cf9648424a35215f49bb49460a422360f9a8603d2b71b12",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "b020b52d60568c593cf9648424a35215f49bb49460a422360f9a8603d2b71b12",
+            "topicInputHash": "b6ab447b66cbfd5beb8534dc160c539428d616e8938fe5369e9d012a72968b69",
+            "readerIntent": "Use Club Cost Comparison: Shared Wallet vs Contribution Logs to address Single Shared Wallet vs Separate Contribution Logs: A Club Cost Comparison.",
+            "centralUtilityName": "Club Cost Comparison: Shared Wallet vs Contribution Logs",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["Dimension", "Single Shared Wallet", "Separate Contribution Logs"],
+                "rows": [
+                  [
+                    "Record structure",
+                    "One club-wide wallet record",
+                    "One contribution log per member"
+                  ],
+                  [
+                    "Recorded total",
+                    "Single combined total shown",
+                    "Separate totals need combining"
+                  ],
+                  [
+                    "Review records",
+                    "One shared record to review",
+                    "Each member log reviewed separately"
+                  ]
+                ],
+                "caption": "Single Shared Wallet vs Separate Contribution Logs"
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the exact displayed comparison dimensions without adding option properties."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["SIDE_BY_SIDE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "ea987f51fdff613d0b19933dbfafe27106eb64ed26047d0997c011e25c123bdb",
+            "name": "Canonical COMPARISON: Use Single Shared Wallet vs Separate Contribution Logs: A Club Cost Comparison",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Single Shared Wallet vs Separate Contribution Logs",
+              "columns": ["Dimension", "Single Shared Wallet", "Separate Contribution Logs"],
+              "rows": [
+                [
+                  "Record structure",
+                  "One club-wide wallet record",
+                  "One contribution log per member"
+                ],
+                ["Recorded total", "Single combined total shown", "Separate totals need combining"],
+                [
+                  "Review records",
+                  "One shared record to review",
+                  "Each member log reviewed separately"
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "b6ab447b66cbfd5beb8534dc160c539428d616e8938fe5369e9d012a72968b69",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Single Shared Wallet vs Separate Contribution Logs: A Club Cost Comparison",
+            "primaryKeyword": "single shared wallet vs separate contribution logs: a club cost comparison",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context. Compare only reader-owned recording functions. No prices, fees or claims about third-party products.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COMPARISON",
+          "subject": "single shared wallet vs separate contribution logs: a club cost comparison",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 2,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [
+            ["single", "shared", "wallet"],
+            ["separate", "contribution", "log"]
+          ],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "vs",
+              "start": 21,
+              "end": 23,
+              "kind": "COMPARISON",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "Comparison",
+              "start": 64,
+              "end": 74,
+              "kind": "COMPARISON",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "vs",
+              "start": 21,
+              "end": 23,
+              "kind": "COMPARISON",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "comparison",
+              "start": 64,
+              "end": 74,
+              "kind": "COMPARISON",
+              "weight": 8
+            },
+            {
+              "field": "notes",
+              "quote": "Compare",
+              "start": 169,
+              "end": 176,
+              "kind": "COMPARISON",
+              "weight": 12
+            }
+          ],
+          "reasons": [],
+          "id": "b020b52d60568c593cf9648424a35215f49bb49460a422360f9a8603d2b71b12"
+        },
+        "selection": {
+          "objectIds": ["ee0354c976e3e36765ae6af23495b190cea889b3709aa21a00c8d696c43b24d4"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "ba1f724127fa45553832029e4103c8111c017419a1068606c1772dcc7c21463b"
+      },
+      "slotId": "section-2.main",
+      "copy": [
+        "Beside the review records dimension, you can add a short note stating which record structure you would rather keep for your club. Base that preference on how your members already share updates, who needs to see each entry, and how often your group meets. Write a brief reason drawn from those circumstances, then date the note so you can revisit it later."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 67 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-25",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-25",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-25",
+          "briefId": "canary-brief-ar2-holdout-25",
+          "briefIdentity": "343c670a0791ba7b504e49ac0371011f3a6bff806b1245672b87721a41a98700"
+        },
+        "topicTitle": "A 4-Week Pottery Supply Spending Tracker",
+        "briefSnapshot": {
+          "angle": "Use 4-Week Pottery Supply Spending Tracker for the reader task: A 4-Week Pottery Supply Spending Tracker.",
+          "outline": [
+            {
+              "heading": "Gather the information you will record",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use A 4-Week Pottery Supply Spending Tracker",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Keep context beside your recorded entry",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["a 4-week pottery supply spending tracker"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "10c19620c2e231e7eb8c6391423c416e6a407b1071261d746e407343eec3c806",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "10c19620c2e231e7eb8c6391423c416e6a407b1071261d746e407343eec3c806",
+            "topicInputHash": "96b73123114827225ad08fbc93df7aa2ef83dbed8ebfd4cc575923fc0de2f6de",
+            "readerIntent": "Use 4-Week Pottery Supply Spending Tracker to address A 4-Week Pottery Supply Spending Tracker.",
+            "centralUtilityName": "4-Week Pottery Supply Spending Tracker",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["Week", "Supply", "Cost", "Notes"],
+                "rows": [
+                  ["Week 1", "", "", ""],
+                  ["Week 2", "", "", ""],
+                  ["Week 3", "", "", ""],
+                  ["Week 4", "", "", ""]
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain using the displayed periods and recording fields without inventing transaction cardinality or values."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["PERIOD_ACTIONS"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "517459872a6dc54a4bb81e347578d979f5257b4ba864b64b84e0d7afe047de87",
+            "name": "Canonical TRACKER: Use A 4-Week Pottery Supply Spending Tracker",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "columns": ["Week", "Supply", "Cost", "Notes"],
+              "rows": [
+                ["Week 1", "", "", ""],
+                ["Week 2", "", "", ""],
+                ["Week 3", "", "", ""],
+                ["Week 4", "", "", ""]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "96b73123114827225ad08fbc93df7aa2ef83dbed8ebfd4cc575923fc0de2f6de",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "A 4-Week Pottery Supply Spending Tracker",
+            "primaryKeyword": "a 4-week pottery supply spending tracker",
+            "secondaryKeywords": [],
+            "notes": "A blank record with exactly one row per named period. Recording fields: Supply | Cost | Notes. Keep all entry cells blank and preserve writing space.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "TRACKER",
+          "subject": "a 4-week pottery supply spending tracker",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": {
+            "unit": "WEEK",
+            "count": 4
+          },
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Tracker",
+              "start": 33,
+              "end": 40,
+              "kind": "TRACKER",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "tracker",
+              "start": 33,
+              "end": 40,
+              "kind": "TRACKER",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "10c19620c2e231e7eb8c6391423c416e6a407b1071261d746e407343eec3c806"
+        },
+        "selection": {
+          "objectIds": ["44363f1b6a0620a0ef767017ade4a3a424101d9ac25e41481c7fb1d7cd9fc8be"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "c09ec7ffc2dd63777a8f3b90758d0b34b8dc14f410e8814fa111a2b485c36bb5"
+      },
+      "slotId": "section-0.context",
+      "copy": [
+        "Which week are you recording, and does your own receipt or statement show the pottery supply and its cost together? Once that week is confirmed, bring the supply name and the cost exactly as your record shows them."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 48 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-33",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-33",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-33",
+          "briefId": "canary-brief-ar2-holdout-33",
+          "briefIdentity": "4c01000aa2c3312392007665175d151e5b23e0c71c2f8fc078944475cb597410"
+        },
+        "topicTitle": "Calculate a Monthly Telescope Purchase Savings Goal",
+        "briefSnapshot": {
+          "angle": "Use Monthly Telescope Purchase Savings Goal: 9-Month Calculation for the reader task: Calculate a Monthly Telescope Purchase Savings Goal.",
+          "outline": [
+            {
+              "heading": "Check your calculation inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Calculate a Monthly Telescope Purchase Savings Goal",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record your calculation context",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["calculate a monthly telescope purchase savings goal"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd",
+            "topicInputHash": "4f4c95b35217606da8e866c97ee8f9c86432f8ca81e869277804615773c96100",
+            "readerIntent": "Use Monthly Telescope Purchase Savings Goal: 9-Month Calculation to address Calculate a Monthly Telescope Purchase Savings Goal.",
+            "centralUtilityName": "Monthly Telescope Purchase Savings Goal: 9-Month Calculation",
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the named inputs and checked result qualitatively, without recomputing or adding arithmetic."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["CHECKED_CALCULATION"],
+            "authoringVersion": "article-skeleton@3"
+          },
+          "calculationRequests": [
+            {
+              "kind": "savings-goal",
+              "purpose": "ILLUSTRATIVE_ASSUMPTION",
+              "sourceSection": 1,
+              "inputs": {
+                "goalDollars": 720,
+                "months": 9
+              }
+            }
+          ]
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "5205c556d92f66710e5018002f5549954d42afb11b4155c70ec5794fa3757198",
+            "name": "Illustrative calculation 1",
+            "sourceSections": [1],
+            "verification": "MATH_VERIFIED",
+            "block": {
+              "type": "example",
+              "title": "Illustrative calculation",
+              "body": "Illustrative assumptions, not typical or recommended figures: goal = 720; months = 9.",
+              "result": "$720 ÷ 9 = $80.00 per month (rounded to cents).",
+              "check": {
+                "kind": "savings-goal",
+                "inputs": {
+                  "goalDollars": 720,
+                  "months": 9
+                },
+                "expect": {
+                  "monthlyDollars": 80
+                },
+                "operation": {
+                  "name": "Illustrative savings goal",
+                  "cadence": "MONTHLY",
+                  "periods": 9,
+                  "amountDollars": 80
+                }
+              }
+            }
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Savings calculation: $720 ÷ 9 = $80.00 per month (rounded to cents).",
+            "title": "Checked calculation"
+          }
+        ],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "4f4c95b35217606da8e866c97ee8f9c86432f8ca81e869277804615773c96100",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Calculate a Monthly Telescope Purchase Savings Goal",
+            "primaryKeyword": "calculate a monthly telescope purchase savings goal",
+            "secondaryKeywords": [],
+            "notes": "Use one code-checked illustrative assumption: goalDollars=720, months=9. Do not invent additional inputs, typical figures, rates or recommendations.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CALCULATION",
+          "subject": "calculate a monthly telescope purchase savings goal",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd"
+        },
+        "selection": {
+          "objectIds": ["b88db287fcc2827c291a89c33b3469f3cee18b75d967989d8cd38e18dca8c74a"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "2d7b85c1c4ee02f6680b74676ed32b6901b168dd39feccf45229ab01d7157734"
+      },
+      "slotId": "section-0.context",
+      "copy": [
+        "Which amount have you chosen to set aside for the telescope, and over how many months do you plan to save it? Bring those two confirmed figures to the guide. The static example stays fixed, so your own goal and timeframe drive the separate calculation."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 46 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-34",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-34",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-34",
+          "briefId": "canary-brief-ar2-holdout-34",
+          "briefIdentity": "fcc2b29f1d6489486cbfa5806e263d54cd9e67d43ec13edb623f6c83f391f50a"
+        },
+        "topicTitle": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+        "briefSnapshot": {
+          "angle": "Use Monthly Sewing Machine Replacement Savings Goal Calculation for the reader task: Calculate a Monthly Sewing Machine Replacement Savings Goal.",
+          "outline": [
+            {
+              "heading": "Check your calculation inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record your calculation context",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["calculate a monthly sewing machine replacement savings goal"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "9144b2ddf197469425526eae9cc824b38c5530cb9617e6aca0bde898c063e323",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "9144b2ddf197469425526eae9cc824b38c5530cb9617e6aca0bde898c063e323",
+            "topicInputHash": "4b62764a07516d2a93612b9d24533b1b4cc82d55e983702728d7bd11e68d36c0",
+            "readerIntent": "Use Monthly Sewing Machine Replacement Savings Goal Calculation to address Calculate a Monthly Sewing Machine Replacement Savings Goal.",
+            "centralUtilityName": "Monthly Sewing Machine Replacement Savings Goal Calculation",
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the named inputs and checked result qualitatively, without recomputing or adding arithmetic."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["CHECKED_CALCULATION"],
+            "authoringVersion": "article-skeleton@3"
+          },
+          "calculationRequests": [
+            {
+              "kind": "savings-goal",
+              "purpose": "ILLUSTRATIVE_ASSUMPTION",
+              "sourceSection": 1,
+              "inputs": {
+                "goalDollars": 560,
+                "months": 8
+              }
+            }
+          ]
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "9fcfa7d1e92fc24e056b9a786575d775e17c436930232035fed227fd0827b777",
+            "name": "Illustrative calculation 1",
+            "sourceSections": [1],
+            "verification": "MATH_VERIFIED",
+            "block": {
+              "type": "example",
+              "title": "Illustrative calculation",
+              "body": "Illustrative assumptions, not typical or recommended figures: goal = 560; months = 8.",
+              "result": "$560 ÷ 8 = $70.00 per month (rounded to cents).",
+              "check": {
+                "kind": "savings-goal",
+                "inputs": {
+                  "goalDollars": 560,
+                  "months": 8
+                },
+                "expect": {
+                  "monthlyDollars": 70
+                },
+                "operation": {
+                  "name": "Illustrative savings goal",
+                  "cadence": "MONTHLY",
+                  "periods": 8,
+                  "amountDollars": 70
+                }
+              }
+            }
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Savings calculation: $560 ÷ 8 = $70.00 per month (rounded to cents).",
+            "title": "Checked calculation"
+          }
+        ],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "4b62764a07516d2a93612b9d24533b1b4cc82d55e983702728d7bd11e68d36c0",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+            "primaryKeyword": "calculate a monthly sewing machine replacement savings goal",
+            "secondaryKeywords": [],
+            "notes": "Use one code-checked illustrative assumption: goalDollars=560, months=8. Do not invent additional inputs, typical figures, rates or recommendations.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CALCULATION",
+          "subject": "calculate a monthly sewing machine replacement savings goal",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "9144b2ddf197469425526eae9cc824b38c5530cb9617e6aca0bde898c063e323"
+        },
+        "selection": {
+          "objectIds": ["ec091d0a6a0ec9cf30a40411acc22fba3870f4ad952e540e44e8ec77720f2f4a"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "c339c361f214f510ed7bf3dd48f32cdbb3dbc615aed48d0de85605131378a439"
+      },
+      "slotId": "section-2.context",
+      "copy": [
+        "What single amount are you setting aside for the sewing machine replacement, and over how many months will you save it? To answer, look at your own savings note or budget and write the dollar figure you chose, plus the number of months you picked."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 46 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-38",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-38",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-38",
+          "briefId": "canary-brief-ar2-holdout-38",
+          "briefIdentity": "0a32075fc0d9fde13702b23d9f9b72ea4381fb281f89624a94c692da25fbe111"
+        },
+        "topicTitle": "A 6-Day Organize-Your-Hobby-Costs Challenge",
+        "briefSnapshot": {
+          "angle": "Use 6-Day Organize-Your-Hobby-Costs Challenge for the reader task: A 6-Day Organize-Your-Hobby-Costs Challenge.",
+          "outline": [
+            {
+              "heading": "Prepare the records for the challenge",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use A 6-Day Organize-Your-Hobby-Costs Challenge",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record what you completed",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["a 6-day organize-your-hobby-costs challenge"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "4ad00b4832293a962f1458d3f156f2eb4c59efae73e74119f5c830d691a35f5d",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@17",
+            "promiseId": "4ad00b4832293a962f1458d3f156f2eb4c59efae73e74119f5c830d691a35f5d",
+            "topicInputHash": "76d6f07ced414a64a46ec594f0dde124d8a531e124fe1fb9db045e2fe8495507",
+            "readerIntent": "Use 6-Day Organize-Your-Hobby-Costs Challenge to address A 6-Day Organize-Your-Hobby-Costs Challenge.",
+            "centralUtilityName": "6-Day Organize-Your-Hobby-Costs Challenge",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                  "Day 1: List every hobby you currently spend money on.",
+                  "Day 2: Record each hobby's supply, fee, and subscription costs.",
+                  "Day 3: Sort recorded costs into recurring and one-time groups.",
+                  "Day 4: Add up recorded costs for each hobby category.",
+                  "Day 5: Choose a planned spending amount for each hobby.",
+                  "Day 6: Compare each hobby total with its planned amount."
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain following the exact displayed period actions without narrowing their scope or retelling every stage."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["PERIOD_ACTIONS"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "16f0cc9b3771ac05b2adeee8dd6e58b5db5930073f642fb3b67c466c6e2a5035",
+            "name": "Canonical CHALLENGE: Use A 6-Day Organize-Your-Hobby-Costs Challenge",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Day 1: List every hobby you currently spend money on.",
+                "Day 2: Record each hobby's supply, fee, and subscription costs.",
+                "Day 3: Sort recorded costs into recurring and one-time groups.",
+                "Day 4: Add up recorded costs for each hobby category.",
+                "Day 5: Choose a planned spending amount for each hobby.",
+                "Day 6: Compare each hobby total with its planned amount."
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "76d6f07ced414a64a46ec594f0dde124d8a531e124fe1fb9db045e2fe8495507",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "A 6-Day Organize-Your-Hobby-Costs Challenge",
+            "primaryKeyword": "a 6-day organize-your-hobby-costs challenge",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context. One distinct source-owned action per day. Each section must serve its own action; do not introduce a new competing process.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CHALLENGE",
+          "subject": "a 6-day organize-your-hobby-costs challenge",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": {
+            "unit": "DAY",
+            "count": 6
+          },
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Challenge",
+              "start": 34,
+              "end": 43,
+              "kind": "CHALLENGE",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "challenge",
+              "start": 34,
+              "end": 43,
+              "kind": "CHALLENGE",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "4ad00b4832293a962f1458d3f156f2eb4c59efae73e74119f5c830d691a35f5d"
+        },
+        "selection": {
+          "objectIds": ["214b4eaba342ec97c2b184dee08fe500a2e05c61010b65980b97937e77f6e05f"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "2cd21a3f8b9acf14327cac914f448055bfc0a5bdb24cddabc019a1998bcee9e1"
+      },
+      "slotId": "section-2.main",
+      "copy": [
+        "After I compared each hobby total with its planned amount, I added a short annotation beside those figures in my own copy. That note recorded the date I finished the comparison and the hobby names I had already confirmed from my records. I kept the annotation with the same folder and left every original entry unchanged."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 64 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    },
+    {
+      "id": "aq-holdout-editorial-2",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "aq-holdout-editorial-2",
+          "projectId": "isolated-live-canary",
+          "topicId": "aq-holdout-editorial-2",
+          "briefId": "canary-brief-aq-holdout-editorial-2",
+          "briefIdentity": "e9cfed4f039098b0ae97e82700db749c35951a3e88b25e6483d8372263dfd9c1"
+        },
+        "topicTitle": "Why a Reused Gift Can Carry a Personal Story",
+        "briefSnapshot": {
+          "angle": "A reflective essay tracing how a reused gift comes to carry a personal story: not by decoration or price, but through the object's visible history, the reasons it changed hands, and the keeper's own memory of receiving it. The piece guides the reader through a few deliberate acts of attention — choosing the object, describing what it actually shows, asking whose story it tells, and revisiting how its meaning shifts over time — while staying honest about what can be known and what remains uncertain.",
+          "outline": [
+            {
+              "heading": "Choose the Reused Gift You Want to Think About",
+              "points": [
+                "Select an object that has passed from at least one earlier owner to you or someone close to you.",
+                "Note the plain circumstances of the handoff: who gave it, when, and whether it was offered, inherited, or bought secondhand.",
+                "Favor objects with visible signs of prior use — a repair, a worn edge, a replaced part, an inscription — over things that look untouched.",
+                "Set aside objects you only vaguely recall, since an uncertain memory gives the story nothing solid to stand on."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "Describe What the Object Carries Before You Interpret It",
+              "points": [
+                "Start with observable detail: material, size, marks, alterations, and any dates or names attached to it.",
+                "Separate what you can see or verify from what you were told about the object's past.",
+                "Record the exchange itself — the occasion, the words used, what was left unsaid.",
+                "Hold interpretation back for a moment; description is what later makes the personal reading credible rather than sentimental."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "Ask Whose Story the Gift Is Telling",
+              "points": [
+                "Consider the original owner's reasons for keeping or parting with the object.",
+                "Consider the giver's reason for passing it on to you specifically, which may differ from the object's earlier history.",
+                "Consider your own attachment, including the parts of the story you are tempted to smooth over.",
+                "Where accounts disagree or details are missing, name the uncertainty instead of resolving it."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "Revisit How the Meaning Has Shifted Since You Received It",
+              "points": [
+                "Return to the same object in a different context — a move, a changed household, a new season of life.",
+                "Notice which details you now emphasize and which have receded, and whether the story you tell has quietly changed.",
+                "Distinguish the personal story you hold from the object's wider history, which may belong to people you never met."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            }
+          ],
+          "keywords": [
+            "why a reused gift can carry a personal story",
+            "reused gift meaning",
+            "secondhand gift story",
+            "hand-me-down gift significance",
+            "personal history of an object",
+            "gift with a story"
+          ],
+          "wordTarget": 850,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "66726125ff52635fef10ee1e548c9332c6f68b46d264c2ac5517d0458134772e",
+            "sourceSections": [],
+            "missingReasons": []
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "66726125ff52635fef10ee1e548c9332c6f68b46d264c2ac5517d0458134772e",
+            "topicInputHash": "2ad37ab5430d08c1c07d39390562ebaf01290cff9c7f02ff7af4e756ff900343",
+            "readerIntent": "A reader who owns or is considering a reused, secondhand, or handed-down gift wants to understand and articulate the personal story such an object can carry, without inventing facts or turning the reflection into a worksheet.",
+            "centralUtilityName": "Trace a Reused Gift's Personal Story",
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Guide the reader through selecting one reused object worth reflecting on and establishing the plain facts of how it changed hands, so later interpretation rests on something specific rather than a vague impression."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain how to describe an object's observable features and the circumstances of its giving before assigning meaning, and why keeping description separate from interpretation makes the personal story more trustworthy."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Show how to hold several perspectives on the same gift — original owner, giver, and current keeper — and how to name gaps or disagreements rather than resolving them into a tidy narrative."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain how returning to the object later can reveal shifts in which details matter and where a personal story about a reused gift ends and the object's wider history begins."
+              }
+            ],
+            "creativeRepresentations": [],
+            "authoringVersion": "article-skeleton@3",
+            "narrativeOutput": "plain-slot@17"
+          }
+        },
+        "wordTarget": 850,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "2ad37ab5430d08c1c07d39390562ebaf01290cff9c7f02ff7af4e756ff900343",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Why a Reused Gift Can Carry a Personal Story",
+            "primaryKeyword": "why a reused gift can carry a personal story",
+            "secondaryKeywords": [],
+            "notes": "A reflective editorial essay, ARTIFACT_OPTIONAL. Do not impose a checklist, worksheet or numerical claims.",
+            "searchIntent": "",
+            "pinterestIntent": "ARTIFACT_OPTIONAL",
+            "briefIntent": ""
+          },
+          "kind": "ARTIFACT_OPTIONAL",
+          "subject": "why a reused gift can carry a personal story",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": false,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [],
+          "reasons": [],
+          "id": "66726125ff52635fef10ee1e548c9332c6f68b46d264c2ac5517d0458134772e"
+        },
+        "selection": {
+          "objectIds": [],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "fc5e30396cb3ab797f64de44a08f89b999bcf7f832ae26394f73926ad4268ea7"
+      },
+      "slotId": "section-1.main",
+      "copy": [
+        "Begin with what you can observe directly: the material, wear, repairs, or marks, and the setting where the gift changed hands. Record who passed it to you and what they said at that moment, keeping their words distinct from your own assumptions. Note the date and place if you know them."
+      ],
+      "failure": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Slot needs at least 52 useful words within its character budget; explain one concrete detail without recapping or inventing claims."
+        ]
+      }
+    }
+  ]
+}

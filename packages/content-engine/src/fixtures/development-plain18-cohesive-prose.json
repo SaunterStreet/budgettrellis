@@ -1,0 +1,2646 @@
+{
+  "source": "Exact retained real-provider development article/prose evidence at1b3d103 (full report still running)",
+  "cases": [
+    {
+      "id": "ar2-holdout-06",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-06",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-06",
+          "briefId": "canary-brief-ar2-holdout-06",
+          "briefIdentity": "bd5877ffcee2858fe4f9cb87d408539e3ad4d268cc21d4edd2e34942c300b00f"
+        },
+        "topicTitle": "9 Community Garden Project Spending Categories",
+        "briefSnapshot": {
+          "angle": "Use 9 Community Garden Project Spending Categories for the reader task: 9 Community Garden Project Spending Categories.",
+          "outline": [
+            {
+              "heading": "Gather your plan and cost records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use 9 Community Garden Project Spending Categories",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Document your category choices",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["9 community garden project spending categories"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@18",
+            "promiseId": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5",
+            "topicInputHash": "00933976379f91e139fbecc2ebea69d36066982f241ea5219cf4e863f2da30c0",
+            "readerIntent": "Use 9 Community Garden Project Spending Categories to address 9 Community Garden Project Spending Categories.",
+            "centralUtilityName": "9 Community Garden Project Spending Categories",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Seeds and seedlings",
+                  "Soil and compost",
+                  "Garden tools",
+                  "Watering supplies",
+                  "Fencing materials",
+                  "Raised bed lumber",
+                  "Mulch and amendments",
+                  "Pest control supplies",
+                  "Storage and signage"
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain matching the displayed names to reader-owned records without asserting category properties or listing the full set again."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "0521d70afe982582466597afce10376c28deab9d40b5af5d59243412d8867878",
+            "name": "Canonical CATEGORY_SET: Use 9 Community Garden Project Spending Categories",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Seeds and seedlings",
+                "Soil and compost",
+                "Garden tools",
+                "Watering supplies",
+                "Fencing materials",
+                "Raised bed lumber",
+                "Mulch and amendments",
+                "Pest control supplies",
+                "Storage and signage"
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "00933976379f91e139fbecc2ebea69d36066982f241ea5219cf4e863f2da30c0",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "9 Community Garden Project Spending Categories",
+            "primaryKeyword": "9 community garden project spending categories",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CATEGORY_SET",
+          "subject": "9 community garden project spending categories",
+          "cardinality": 9,
+          "memberUnit": "categories",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Categories",
+              "start": 36,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "9 Community Garden Project Spending Categories",
+              "start": 0,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "categories",
+              "start": 36,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "9 community garden project spending categories",
+              "start": 0,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5"
+        },
+        "selection": {
+          "objectIds": ["71d4b7fc6debcd53b9ef1b52bf6bc006848909ee45726292fd23de299d8be316"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "666ad81b41beeac816598278883880ffd025ed3df34697005e426378a77d7458"
+      },
+      "article": {
+        "title": "9 Community Garden Project Spending Categories",
+        "slug": "9-community-garden-project-spending-categories",
+        "excerpt": "Use “9 Community Garden Project Spending Categories” below with your own confirmed information.",
+        "seoTitle": "9 Community Garden Project Spending Categories",
+        "seoDescription": "Use “9 Community Garden Project Spending Categories” below with your own confirmed information.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use “9 Community Garden Project Spending Categories” below with your own confirmed information. Read its complete category names together, including every displayed qualification."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Gather your plan and cost records"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you begin, gather the plan and cost records you already keep for your community garden project. If you have receipts or a spending log, locate the entry for seeds and seedlings and check the amount recorded there. Look at how that cost was noted, including the date and any short description you wrote beside it. If your records sit in more than one place, find the version you trust most and set it beside your plan. Inspect whether the amount matches what the plan expected for that item. Which record do you trust most for the seeds and seedlings cost, and does it include a date or short description beside that amount? With that confirmed, bring the plan's expected figure for the same item and your own category name for it."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Use 9 Community Garden Project Spending Categories"
+          },
+          {
+            "type": "paragraph",
+            "text": "Use the category names to organize your own cost records, keeping each complete name with the costs you assign to it."
+          },
+          {
+            "sourceObjectId": "0521d70afe982582466597afce10376c28deab9d40b5af5d59243412d8867878",
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Seeds and seedlings",
+              "Soil and compost",
+              "Garden tools",
+              "Watering supplies",
+              "Fencing materials",
+              "Raised bed lumber",
+              "Mulch and amendments",
+              "Pest control supplies",
+              "Storage and signage"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Document your category choices"
+          },
+          {
+            "type": "paragraph",
+            "text": "When you assign a recorded expense to an existing category, you may add a short personal note explaining why that placement fits your own plan. For example, a receipt for storage and signage might carry a note about where the item will be used or which part of the project it supports. That note stays with your records, so you can recall your reasoning later without changing the original amount or date. You choose the reason, and it can reflect your own knowledge of the purchase rather than the category name alone. For the storage and signage category, which purchased item does your own note refer to? You can answer from your personal records by naming the item and the project area it serves."
+          }
+        ],
+        "claims": []
+      },
+      "narrativeCheckpoint": {
+        "version": "narrative-checkpoint@3",
+        "skeletonId": "1281c716dcc0725c12ae45b41666deac5879dfbd8e5cc4e78312eca2c3754ca9",
+        "planIdentity": "1baf4727a975b73617505be41ad92be54aef7a037670520b5ba88fcb64506fc5",
+        "valid": {
+          "section-0.main": [
+            "Before you begin, gather the plan and cost records you already keep for your community garden project. If you have receipts or a spending log, locate the entry for seeds and seedlings and check the amount recorded there. Look at how that cost was noted, including the date and any short description you wrote beside it. If your records sit in more than one place, find the version you trust most and set it beside your plan. Inspect whether the amount matches what the plan expected for that item."
+          ],
+          "section-0.context": [
+            "Which record do you trust most for the seeds and seedlings cost, and does it include a date or short description beside that amount? With that confirmed, bring the plan's expected figure for the same item and your own category name for it."
+          ],
+          "section-2.main": [
+            "When you assign a recorded expense to an existing category, you may add a short personal note explaining why that placement fits your own plan. For example, a receipt for storage and signage might carry a note about where the item will be used or which part of the project it supports. That note stays with your records, so you can recall your reasoning later without changing the original amount or date. You choose the reason, and it can reflect your own knowledge of the purchase rather than the category name alone."
+          ],
+          "section-2.context": [
+            "For the storage and signage category, which purchased item does your own note refer to? You can answer from your personal records by naming the item and the project area it serves."
+          ]
+        },
+        "rejected": {},
+        "attempts": {
+          "section-0.main": 1,
+          "section-0.context": 3,
+          "section-2.main": 1,
+          "section-2.context": 2
+        },
+        "failed": {},
+        "calls": [
+          {
+            "id": "d0e6d836035e7492b66317d338daf7670bf1e002fcc7cb614a77b0d4ba9ce4df",
+            "slotIds": ["section-0.main"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Before you begin, gather the plan and cost records you already keep for your community garden project. If you have receipts or a spending log, locate the entry for seeds and seedlings and check the amount recorded there. Look at how that cost was noted, including the date and any short description you wrote beside it. If your records sit in more than one place, find the version you trust most and set it beside your plan. Inspect whether the amount matches what the plan expected for that item.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:42:32.284Z",
+              "inputTokens": 1066,
+              "outputTokens": 99,
+              "totalTokens": 1165,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000439,
+              "latencyMs": 1675
+            }
+          },
+          {
+            "id": "903558aad98996cd68ad31b934e6075203fe0fcb62a4b5d0017b34fe4ec13731",
+            "slotIds": ["section-0.main"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.main": "657e5435feb6316647f2bd781c485f912d99ecb6ed3aac7b6d3749e04e7e0690"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:42:33.165Z",
+              "inputTokens": 1670,
+              "outputTokens": 5,
+              "totalTokens": 1675,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000507,
+              "latencyMs": 838
+            }
+          },
+          {
+            "id": "a72b02e606fff89be10ef423c175483d6f176ee1a3860c9beeaaf61f66e7d21a",
+            "slotIds": ["section-0.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Which record do you trust most for the seeds and seedlings cost, and what date and short description appear beside that amount? With that confirmed, bring the plan's expected figure for the same item, plus your own category name for it, so the guide can place the cost correctly.",
+            "failures": {
+              "section-0.context": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review DECISION_SEMANTICS: \"so the guide can place the cost correctly\" — Promises that supplying the confirmed figure and category name will make the guide place the cost correctly, an unsupported benefit/outcome for a static guide."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:42:34.452Z",
+              "inputTokens": 1181,
+              "outputTokens": 56,
+              "totalTokens": 1237,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000422,
+              "latencyMs": 1256
+            }
+          },
+          {
+            "id": "18b9e507112eb800bcc5649a069f2c531a7ae2f351c12b9883b95168b430fa4d",
+            "slotIds": ["section-0.context"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.context": "0475afc55e5eb849fb7e0cc26e23ccf2e816a7aebdaf1d3559777909317b133c"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {
+              "section-0.context": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review DECISION_SEMANTICS: \"so the guide can place the cost correctly\" — Promises that supplying the confirmed figure and category name will make the guide place the cost correctly, an unsupported benefit/outcome for a static guide."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:42:35.496Z",
+              "inputTokens": 1725,
+              "outputTokens": 59,
+              "totalTokens": 1784,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000588,
+              "latencyMs": 990
+            }
+          },
+          {
+            "id": "0a1d4611cd692563cb03e20eb255f5e58896a7a3ec45b3e6d328216295f57f55",
+            "slotIds": ["section-0.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Which record do you trust most for the seeds and seedlings cost, and what date and short description appear beside that amount? With that confirmed, bring the plan's expected figure for the same item and your own category name for it.",
+            "failures": {
+              "section-0.context": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review DECISION_SEMANTICS: \"Which record do you trust most for the seeds and seedlings cost, and what date and short description appear beside that amount?\" — This asks the reader to supply a date and short description as if they exist, but the surrounding conditional context only says 'If you have receipts or a spending log' and 'any short description you wrote beside it'; the question presumes those fields are present rather than asking whether they are."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:42:36.615Z",
+              "inputTokens": 1288,
+              "outputTokens": 46,
+              "totalTokens": 1334,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000442,
+              "latencyMs": 1088
+            }
+          },
+          {
+            "id": "6c63e2dc52e666e45bf56c1655e3a8aaab7aa35bc35a7b665f31dae26bab321f",
+            "slotIds": ["section-0.context"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.context": "a73dce89eb584be174aa0db56d3a724900b6bfbfe10a4d547ee773ea9431e34b"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {
+              "section-0.context": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review DECISION_SEMANTICS: \"Which record do you trust most for the seeds and seedlings cost, and what date and short description appear beside that amount?\" — This asks the reader to supply a date and short description as if they exist, but the surrounding conditional context only says 'If you have receipts or a spending log' and 'any short description you wrote beside it'; the question presumes those fields are present rather than asking whether they are."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:42:37.849Z",
+              "inputTokens": 1715,
+              "outputTokens": 102,
+              "totalTokens": 1817,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000637,
+              "latencyMs": 1180
+            }
+          },
+          {
+            "id": "d959a16f0552220939ff58e00d368c9ed7050a9eb32f35809009df79320a1ebd",
+            "slotIds": ["section-0.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Which record do you trust most for the seeds and seedlings cost, and does it include a date or short description beside that amount? With that confirmed, bring the plan's expected figure for the same item and your own category name for it.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:42:39.036Z",
+              "inputTokens": 1321,
+              "outputTokens": 48,
+              "totalTokens": 1369,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000454,
+              "latencyMs": 1156
+            }
+          },
+          {
+            "id": "5078fe5ab0294205d768c1ff0e9b017a5cc44a0e0934439796e25771368c77fb",
+            "slotIds": ["section-0.context"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.context": "cc09707194c2d4c6b2454e010e0e11099510b979661119a6ae6e0f15892e2f38"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:42:40.120Z",
+              "inputTokens": 1717,
+              "outputTokens": 5,
+              "totalTokens": 1722,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000521,
+              "latencyMs": 1031
+            }
+          },
+          {
+            "id": "abf8fd9a07131258498b563e7f6501161fd7149be032aef1f80102dfa881a034",
+            "slotIds": ["section-2.main"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "When you assign a recorded expense to an existing category, you may add a short personal note explaining why that placement fits your own plan. For example, a receipt for storage and signage might carry a note about where the item will be used or which part of the project it supports. That note stays with your records, so you can recall your reasoning later without changing the original amount or date. You choose the reason, and it can reflect your own knowledge of the purchase rather than the category name alone.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:42:41.875Z",
+              "inputTokens": 1227,
+              "outputTokens": 100,
+              "totalTokens": 1327,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000488,
+              "latencyMs": 1669
+            }
+          },
+          {
+            "id": "99fef1585cd861962e8a160851d4dfc7cd1413aa78ce98db9600dbce95c3ec48",
+            "slotIds": ["section-2.main"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-2.main": "ed3adcc959cd7ca03a4a8b9cba816d425871341fb85fa5b0f005a1fa1d5a7302"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:42:42.938Z",
+              "inputTokens": 1812,
+              "outputTokens": 5,
+              "totalTokens": 1817,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.00055,
+              "latencyMs": 1000
+            }
+          },
+          {
+            "id": "56d7b2da36fc3a6461b720019adf83f5d13498ea54518e19c239c0509e46638d",
+            "slotIds": ["section-2.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "For the storage and signage category, which specific purchased item or project area does your own note refer to? Answer using the purchase description, the garden bed or structure it supports, and the date you recorded it.",
+            "failures": {
+              "section-2.context": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review UNSUPPORTED_CLAIM: \"Answer using the purchase description, the garden bed or structure it supports, and the date you recorded it.\" — This imposes new required fields (purchase description, garden bed/structure, recorded date) as the way to answer, but the source only optionally allows a short personal note about why a placement fits; it does not require those fields or a date."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:42:44.214Z",
+              "inputTokens": 1404,
+              "outputTokens": 42,
+              "totalTokens": 1446,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000472,
+              "latencyMs": 1231
+            }
+          },
+          {
+            "id": "ac773fd7350a438d695d2ed785e654e8ebcb4c090a68389601ed3863c78f5651",
+            "slotIds": ["section-2.context"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-2.context": "8442b7a3ba4dd98f8674b873369e421c213f4a3f9ca14ee811a94b723600e0e1"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {
+              "section-2.context": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review UNSUPPORTED_CLAIM: \"Answer using the purchase description, the garden bed or structure it supports, and the date you recorded it.\" — This imposes new required fields (purchase description, garden bed/structure, recorded date) as the way to answer, but the source only optionally allows a short personal note about why a placement fits; it does not require those fields or a date."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:42:45.498Z",
+              "inputTokens": 1913,
+              "outputTokens": 92,
+              "totalTokens": 2005,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000684,
+              "latencyMs": 1211
+            }
+          },
+          {
+            "id": "a678f2060430f314acc7f24509a438ed1fb66bcade23a3f018a9b2a355e86d8a",
+            "slotIds": ["section-2.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "For the storage and signage category, which purchased item does your own note refer to? You can answer from your personal records by naming the item and the project area it serves.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:42:46.531Z",
+              "inputTokens": 1530,
+              "outputTokens": 35,
+              "totalTokens": 1565,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000501,
+              "latencyMs": 988
+            }
+          },
+          {
+            "id": "dd91bed8175aafa806e3ef9ee4448cba53525b599fa1727cb579ca28eb347256",
+            "kind": "SOURCE_REVIEW",
+            "slotIds": ["section-2.context"],
+            "reviewedCopy": {
+              "section-2.context": "e3e6900f10593c81d0a15c9d85e13f0bd961253fe12f189a87378fdb9019b636"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:42:47.550Z",
+              "inputTokens": 1906,
+              "outputTokens": 5,
+              "totalTokens": 1911,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000578,
+              "latencyMs": 951
+            },
+            "failures": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-10",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-10",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-10",
+          "briefId": "canary-brief-ar2-holdout-10",
+          "briefIdentity": "45acf57afbc3fe06d689271f2b3653580e0ccfe508186f63cd843f0dd90ac3ad"
+        },
+        "topicTitle": "4 Checks Before Renewing a Storage Unit Rental",
+        "briefSnapshot": {
+          "angle": "Use 4 Checks Before Renewing a Storage Unit Rental for the reader task: 4 Checks Before Renewing a Storage Unit Rental.",
+          "outline": [
+            {
+              "heading": "Prepare the records for your checks",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use 4 Checks Before Renewing a Storage Unit Rental",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Keep the context of your checks",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["4 checks before renewing a storage unit rental"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "c7b97721872ed30102a9c1b93c134d12802e6377f2a102a182b1aa343d347444",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@18",
+            "promiseId": "c7b97721872ed30102a9c1b93c134d12802e6377f2a102a182b1aa343d347444",
+            "topicInputHash": "4f54f8f26cf364cd87f766cacbf247ffa01e3e54aeacabd2f079dbe27e282aee",
+            "readerIntent": "Use 4 Checks Before Renewing a Storage Unit Rental to address 4 Checks Before Renewing a Storage Unit Rental.",
+            "centralUtilityName": "4 Checks Before Renewing a Storage Unit Rental",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Confirm current rent, due date, and renewal terms",
+                  "Inspect unit for leaks, pests, and damage",
+                  "Review renewal notice for rate and notice terms",
+                  "Compare nearby storage prices and unit sizes"
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain using the independent displayed checks without imposing an order or repeating the complete list."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["ORDERED_ACTIONS", "COMPLETE_LIST"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "b0c301a801c64d711f7a5a6da31842f00c96e2cb07d8e9f2940165e8aa9fc277",
+            "name": "Canonical CHECKLIST: Use 4 Checks Before Renewing a Storage Unit Rental",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Confirm current rent, due date, and renewal terms",
+                "Inspect unit for leaks, pests, and damage",
+                "Review renewal notice for rate and notice terms",
+                "Compare nearby storage prices and unit sizes"
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "4f54f8f26cf364cd87f766cacbf247ffa01e3e54aeacabd2f079dbe27e282aee",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "4 Checks Before Renewing a Storage Unit Rental",
+            "primaryKeyword": "4 checks before renewing a storage unit rental",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CHECKLIST",
+          "subject": "4 checks before renewing a storage unit rental",
+          "cardinality": 4,
+          "memberUnit": "checks",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Checks",
+              "start": 2,
+              "end": 8,
+              "kind": "CHECKLIST",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "4 Checks",
+              "start": 0,
+              "end": 8,
+              "kind": "CHECKLIST",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "checks",
+              "start": 2,
+              "end": 8,
+              "kind": "CHECKLIST",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "4 checks",
+              "start": 0,
+              "end": 8,
+              "kind": "CHECKLIST",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "c7b97721872ed30102a9c1b93c134d12802e6377f2a102a182b1aa343d347444"
+        },
+        "selection": {
+          "objectIds": ["8f397dc72f865e2d030ec0a293bdebb925caf7b1652b0da356e3782acf3a6138"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "fc63a5812937ae369162dc2ebc8dd205e364c6c8a1b3aa663d7fc5e10a6c23e3"
+      },
+      "article": {
+        "title": "4 Checks Before Renewing a Storage Unit Rental",
+        "slug": "4-checks-before-renewing-a-storage-unit-rental",
+        "excerpt": "Use “4 Checks Before Renewing a Storage Unit Rental” below with your own confirmed information.",
+        "seoTitle": "4 Checks Before Renewing a Storage Unit Rental",
+        "seoDescription": "Use “4 Checks Before Renewing a Storage Unit Rental” below with your own confirmed information.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use “4 Checks Before Renewing a Storage Unit Rental” below with your own confirmed information. Read its complete checks together, including every displayed qualification."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Prepare the records for your checks"
+          },
+          {
+            "type": "paragraph",
+            "text": "Begin by finding the rental agreement or renewal notice tied to your storage unit, whether it is a paper copy or a saved message. Open it to the section that states the current rent, the due date, and the renewal terms. If you have several notices, set aside the most recent one for this check. Read those three details exactly as written, noting the amount, the date, and any stated conditions. Keep this record nearby so the same figures stay in view while you work through the remaining checks. Which renewal notice or agreement version are you treating as current for this unit? Once you know that, bring the rent amount, due date, and renewal terms exactly as that record states them. Those confirmed details give the guide its context, so each check can be read against your actual notice rather than a recollection."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Use 4 Checks Before Renewing a Storage Unit Rental"
+          },
+          {
+            "type": "paragraph",
+            "text": "Use the checks as independent prompts. Read each complete action with its object, conditions and exceptions."
+          },
+          {
+            "sourceObjectId": "b0c301a801c64d711f7a5a6da31842f00c96e2cb07d8e9f2940165e8aa9fc277",
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Confirm current rent, due date, and renewal terms",
+              "Inspect unit for leaks, pests, and damage",
+              "Review renewal notice for rate and notice terms",
+              "Compare nearby storage prices and unit sizes"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Keep the context of your checks"
+          },
+          {
+            "type": "paragraph",
+            "text": "Once you have compared nearby storage prices and unit sizes, note the date and the two or three facilities you actually looked at. If a friend or family member confirmed a price for you, write their name beside that figure. Add the unit size each price covered, since a low rate for a smaller unit is not the same offer. Keep this note with your renewal papers so the comparison stays tied to the notice you are working from. Which nearby storage facility and unit size are you using as your comparison point for this renewal? To answer, note the facility name, the unit size, and the quoted price you recorded for that specific option."
+          }
+        ],
+        "claims": []
+      },
+      "narrativeCheckpoint": {
+        "version": "narrative-checkpoint@3",
+        "skeletonId": "102b1d30e53ef06a762f80c344841112563540914a570ca6347ad9168645803f",
+        "planIdentity": "ddf14786a8f4674c0720c66dcee6bdb829085c09c7d07fb6fff9bb4f64adc3f1",
+        "valid": {
+          "section-0.main": [
+            "Begin by finding the rental agreement or renewal notice tied to your storage unit, whether it is a paper copy or a saved message. Open it to the section that states the current rent, the due date, and the renewal terms. If you have several notices, set aside the most recent one for this check. Read those three details exactly as written, noting the amount, the date, and any stated conditions. Keep this record nearby so the same figures stay in view while you work through the remaining checks."
+          ],
+          "section-0.context": [
+            "Which renewal notice or agreement version are you treating as current for this unit? Once you know that, bring the rent amount, due date, and renewal terms exactly as that record states them. Those confirmed details give the guide its context, so each check can be read against your actual notice rather than a recollection."
+          ],
+          "section-2.main": [
+            "Once you have compared nearby storage prices and unit sizes, note the date and the two or three facilities you actually looked at. If a friend or family member confirmed a price for you, write their name beside that figure. Add the unit size each price covered, since a low rate for a smaller unit is not the same offer. Keep this note with your renewal papers so the comparison stays tied to the notice you are working from."
+          ],
+          "section-2.context": [
+            "Which nearby storage facility and unit size are you using as your comparison point for this renewal? To answer, note the facility name, the unit size, and the quoted price you recorded for that specific option."
+          ]
+        },
+        "attempts": {
+          "section-0.main": 1,
+          "section-0.context": 1,
+          "section-2.main": 1,
+          "section-2.context": 1
+        },
+        "failed": {},
+        "calls": [
+          {
+            "id": "06a6667c762ad7dcdfd3074e6fe5d152b978cc1bac22ebdd7fd1be28eafbbfb3",
+            "slotIds": ["section-0.main"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Begin by finding the rental agreement or renewal notice tied to your storage unit, whether it is a paper copy or a saved message. Open it to the section that states the current rent, the due date, and the renewal terms. If you have several notices, set aside the most recent one for this check. Read those three details exactly as written, noting the amount, the date, and any stated conditions. Keep this record nearby so the same figures stay in view while you work through the remaining checks.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:43:39.584Z",
+              "inputTokens": 1108,
+              "outputTokens": 101,
+              "totalTokens": 1209,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000454,
+              "latencyMs": 1277
+            }
+          },
+          {
+            "id": "4a252010ed07fa87166627cd3c86328203531cacd507d26e6afb66a718d8ae61",
+            "slotIds": ["section-0.main"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.main": "48c13be563ef0e4af27fbb09a49743a103b9df547d29dfbf7e3d568bf5826675"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:43:40.610Z",
+              "inputTokens": 1690,
+              "outputTokens": 5,
+              "totalTokens": 1695,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000513,
+              "latencyMs": 988
+            }
+          },
+          {
+            "id": "f2776cd57883fdfb4254b22b6071c288ccbb17084352929d2456e22fe4e7a718",
+            "slotIds": ["section-0.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Which renewal notice or agreement version are you treating as current for this unit? Once you know that, bring the rent amount, due date, and renewal terms exactly as that record states them. Those confirmed details give the guide its context, so each check can be read against your actual notice rather than a recollection.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:43:41.866Z",
+              "inputTokens": 1225,
+              "outputTokens": 62,
+              "totalTokens": 1287,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000442,
+              "latencyMs": 1224
+            }
+          },
+          {
+            "id": "e6eaa63b0772e7d9c49f83ecd317a4b79f5492ce5f3d35902122b7bae53ca16e",
+            "slotIds": ["section-0.context"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.context": "87aa1728801717245bcf4555a604084a66a37e2324899066f417abf644525c7c"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:43:42.499Z",
+              "inputTokens": 1751,
+              "outputTokens": 5,
+              "totalTokens": 1756,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000531,
+              "latencyMs": 581
+            }
+          },
+          {
+            "id": "700dbcab2ab7993d7617dbe15edebc440b56e385df47e853283cf95af2e0e9c0",
+            "slotIds": ["section-2.main"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Once you have compared nearby storage prices and unit sizes, note the date and the two or three facilities you actually looked at. If a friend or family member confirmed a price for you, write their name beside that figure. Add the unit size each price covered, since a low rate for a smaller unit is not the same offer. Keep this note with your renewal papers so the comparison stays tied to the notice you are working from.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:43:43.938Z",
+              "inputTokens": 1275,
+              "outputTokens": 86,
+              "totalTokens": 1361,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000486,
+              "latencyMs": 1399
+            }
+          },
+          {
+            "id": "7b418ab2594aff3753c6461e451d59adf8413f7664533c0b2b5f6db4ec390502",
+            "slotIds": ["section-2.main"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-2.main": "72ee73b966f8f98bad62f7da0aec590047a5389b2849978505f2a82198529aa6"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:43:44.487Z",
+              "inputTokens": 1827,
+              "outputTokens": 5,
+              "totalTokens": 1832,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000554,
+              "latencyMs": 492
+            }
+          },
+          {
+            "id": "322e95092005b7ed28394819ce55a9d776415f36b1d43a99ee59172fb33fc8b1",
+            "slotIds": ["section-2.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Which nearby storage facility and unit size are you using as your comparison point for this renewal? To answer, note the facility name, the unit size, and the quoted price you recorded for that specific option.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:43:45.449Z",
+              "inputTokens": 1444,
+              "outputTokens": 41,
+              "totalTokens": 1485,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000482,
+              "latencyMs": 917
+            }
+          },
+          {
+            "id": "a9b82aaa71d32f7b61480f8f7acb7006b73238607d6a39d928a9ad0b459c1679",
+            "kind": "SOURCE_REVIEW",
+            "slotIds": ["section-2.context"],
+            "reviewedCopy": {
+              "section-2.context": "159ac792dd215835258991f7855b8ede5ca3f5d76d9355be7a500968418e04c3"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:43:46.315Z",
+              "inputTokens": 1933,
+              "outputTokens": 5,
+              "totalTokens": 1938,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000586,
+              "latencyMs": 803
+            },
+            "failures": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-17",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-17",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-17",
+          "briefId": "canary-brief-ar2-holdout-17",
+          "briefIdentity": "40dd48fc710b1d64ade4224e4ab21ad9050701d623e0d846d783396f7126d0d0"
+        },
+        "topicTitle": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+        "briefSnapshot": {
+          "angle": "Use Weekend Workshop Book, Reconsider, or Skip Decision Rule for the reader task: Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule.",
+          "outline": [
+            {
+              "heading": "Check the decision inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Keep your confirmed input context",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["book, reconsider, or skip? a weekend workshop spending decision rule"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@18",
+            "promiseId": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532",
+            "topicInputHash": "edd7d3915100e2e8284620ebdc285de53f8ef227439d8512080ee149a27a1b30",
+            "readerIntent": "Use Weekend Workshop Book, Reconsider, or Skip Decision Rule to address Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule.",
+            "centralUtilityName": "Weekend Workshop Book, Reconsider, or Skip Decision Rule",
+            "decisionMap": {
+              "version": "decision-map@2",
+              "inputs": [
+                "Workshop fee fits your planned spending",
+                "You can attend on the workshop date"
+              ],
+              "cases": [
+                {
+                  "answers": [true, true],
+                  "choice": "Book"
+                },
+                {
+                  "answers": [true, false],
+                  "choice": "Reconsider"
+                },
+                {
+                  "answers": [false, true],
+                  "choice": "Reconsider"
+                },
+                {
+                  "answers": [false, false],
+                  "choice": "Skip"
+                }
+              ]
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the ordered source rule once without assigning or redefining branches."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["DECISION_BRANCHES"],
+            "authoringVersion": "article-skeleton@3",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["If", "Choose"],
+                "rows": [
+                  [
+                    "Workshop fee fits your planned spending: Yes AND You can attend on the workshop date: Yes",
+                    "Book"
+                  ],
+                  [
+                    "(Workshop fee fits your planned spending: No AND You can attend on the workshop date: Yes) OR (Workshop fee fits your planned spending: Yes AND You can attend on the workshop date: No)",
+                    "Reconsider"
+                  ],
+                  [
+                    "Workshop fee fits your planned spending: No AND You can attend on the workshop date: No",
+                    "Skip"
+                  ]
+                ],
+                "caption": "First match; else unresolved."
+              }
+            }
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "86d25cb61ebe7eb267f01d453dd235cbbfd073d12acbcd2e93aa84cbe92e3683",
+            "name": "Canonical DECISION_RULE: Use Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "First match; else unresolved.",
+              "columns": ["If", "Choose"],
+              "rows": [
+                [
+                  "Workshop fee fits your planned spending: Yes AND You can attend on the workshop date: Yes",
+                  "Book"
+                ],
+                [
+                  "(Workshop fee fits your planned spending: No AND You can attend on the workshop date: Yes) OR (Workshop fee fits your planned spending: Yes AND You can attend on the workshop date: No)",
+                  "Reconsider"
+                ],
+                [
+                  "Workshop fee fits your planned spending: No AND You can attend on the workshop date: No",
+                  "Skip"
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "edd7d3915100e2e8284620ebdc285de53f8ef227439d8512080ee149a27a1b30",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+            "primaryKeyword": "book, reconsider, or skip? a weekend workshop spending decision rule",
+            "secondaryKeywords": [],
+            "notes": "Outcomes: Book; Reconsider; Skip. Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "DECISION_RULE",
+          "subject": "book, reconsider, or skip? a weekend workshop spending decision rule",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 3,
+          "requiredNamedMembers": ["Book", "Reconsider", "Skip"],
+          "requiredOutcomeSubjects": [["book"], ["reconsider"], ["skip"]],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Decision Rule",
+              "start": 55,
+              "end": 68,
+              "kind": "DECISION_RULE",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "decision rule",
+              "start": 55,
+              "end": 68,
+              "kind": "DECISION_RULE",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532"
+        },
+        "selection": {
+          "objectIds": ["bb4401fc8fe8eeea21f7b93d5922971f40637ef405bccfade4bd352ecf11741f"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "f25db0748126d1b78364437889a4574cfba84adf6f1b4a487adeb2d251175133"
+      },
+      "article": {
+        "title": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+        "slug": "book-reconsider-or-skip-a-weekend-workshop-spending-decision-rule",
+        "excerpt": "Use “Weekend Workshop Book, Reconsider, or Skip Decision Rule” below with your own confirmed information.",
+        "seoTitle": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+        "seoDescription": "Use “Weekend Workshop Book, Reconsider, or Skip Decision Rule” below with your own confirmed information.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use “Weekend Workshop Book, Reconsider, or Skip Decision Rule” below with your own confirmed information. Read its complete conditions and outcomes together, including every displayed qualification."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Check the decision inputs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Gather your own records before applying the decision rule. Locate the workshop fee and your planned spending for that weekend, then check whether the fee fits within that planned amount. Also locate the workshop date and your own calendar for that day, and inspect whether you can attend. If either record is missing or unclear, note that gap rather than guessing. Does your planned weekend spending already include the workshop fee, or is that amount separate? Bring your confirmed fee figure, planned spending total, and calendar for the workshop date. Those confirmed inputs let the guide match your situation to one row."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Use Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule"
+          },
+          {
+            "type": "paragraph",
+            "text": "Use confirmed inputs to read the rule from top to bottom. Choose the first condition you confirm as true only after earlier conditions are known not to match. If a needed input is unknown, leave the decision unresolved and check that input; an unknown answer is not a false answer. If none of the visible conditions match, the rule does not select a choice. Keep that case unresolved instead of inventing a fallback."
+          },
+          {
+            "sourceObjectId": "86d25cb61ebe7eb267f01d453dd235cbbfd073d12acbcd2e93aa84cbe92e3683",
+            "type": "table",
+            "caption": "First match; else unresolved.",
+            "columns": ["If", "Choose"],
+            "rows": [
+              [
+                "Workshop fee fits your planned spending: Yes AND You can attend on the workshop date: Yes",
+                "Book"
+              ],
+              [
+                "(Workshop fee fits your planned spending: No AND You can attend on the workshop date: Yes) OR (Workshop fee fits your planned spending: Yes AND You can attend on the workshop date: No)",
+                "Reconsider"
+              ],
+              [
+                "Workshop fee fits your planned spending: No AND You can attend on the workshop date: No",
+                "Skip"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Keep your confirmed input context"
+          },
+          {
+            "type": "paragraph",
+            "text": "Beside your recorded choice, keep the confirmed context you already gathered: the workshop fee, your planned weekend spending, and your calendar for the workshop date. If you want a handoff, copy that confirmed context and your recorded choice into your own notes for later reference. You can also add a short personal note about which figure or date you want to revisit first. Which confirmed figure should you revisit first if you want to question the outcome: the workshop fee or your planned weekend spending? Answer using your own recorded fee amount, planned spending total, and the workshop date from your calendar."
+          }
+        ],
+        "claims": []
+      },
+      "narrativeCheckpoint": {
+        "version": "narrative-checkpoint@3",
+        "skeletonId": "b1dedb373c8f7332c71c3d76e56a4d67586c2e8351f01bf972c5476ca5f0bf9d",
+        "planIdentity": "2a49ad413399ccbb9f98d1269e89f947a66652368044fd9946297eef6cb8cac2",
+        "valid": {
+          "section-0.main": [
+            "Gather your own records before applying the decision rule. Locate the workshop fee and your planned spending for that weekend, then check whether the fee fits within that planned amount. Also locate the workshop date and your own calendar for that day, and inspect whether you can attend. If either record is missing or unclear, note that gap rather than guessing."
+          ],
+          "section-0.context": [
+            "Does your planned weekend spending already include the workshop fee, or is that amount separate? Bring your confirmed fee figure, planned spending total, and calendar for the workshop date. Those confirmed inputs let the guide match your situation to one row."
+          ],
+          "section-2.main": [
+            "Beside your recorded choice, keep the confirmed context you already gathered: the workshop fee, your planned weekend spending, and your calendar for the workshop date. If you want a handoff, copy that confirmed context and your recorded choice into your own notes for later reference. You can also add a short personal note about which figure or date you want to revisit first."
+          ],
+          "section-2.context": [
+            "Which confirmed figure should you revisit first if you want to question the outcome: the workshop fee or your planned weekend spending? Answer using your own recorded fee amount, planned spending total, and the workshop date from your calendar."
+          ]
+        },
+        "rejected": {},
+        "attempts": {
+          "section-0.main": 1,
+          "section-0.context": 2,
+          "section-2.main": 2,
+          "section-2.context": 2
+        },
+        "failed": {},
+        "calls": [
+          {
+            "id": "519cd07deb703200a6294ccb25f64001b3b8bd809f4994b85e41e32df19e970f",
+            "slotIds": ["section-0.main"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Gather your own records before applying the decision rule. Locate the workshop fee and your planned spending for that weekend, then check whether the fee fits within that planned amount. Also locate the workshop date and your own calendar for that day, and inspect whether you can attend. If either record is missing or unclear, note that gap rather than guessing.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:46:26.337Z",
+              "inputTokens": 1188,
+              "outputTokens": 70,
+              "totalTokens": 1258,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.00044,
+              "latencyMs": 1268
+            }
+          },
+          {
+            "id": "178ddc3079b71e82eb63777f9e60865d9fd73809b77ef1a53244d400b7c98eb3",
+            "slotIds": ["section-0.main"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.main": "4eea6acb523cac78e2827817a6708beb922be7e231b801c97ac8edf89f626d9f"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:46:27.376Z",
+              "inputTokens": 1844,
+              "outputTokens": 5,
+              "totalTokens": 1849,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000559,
+              "latencyMs": 977
+            }
+          },
+          {
+            "id": "641fd92b92d64738aa41d36368b4299b281beefe3a88da5431fd4d2b35374474",
+            "slotIds": ["section-0.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Does your planned weekend spending already include the workshop fee, or is that amount separate? Bring your confirmed fee figure, the planned spending total, and your calendar for the workshop date. With those records in hand, the guide can select Book, Reconsider, or Skip.",
+            "failures": {
+              "section-0.context": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review UNSUPPORTED_CLAIM: \"With those records in hand, the guide can select Book, Reconsider, or Skip.\" — Promises that the static guide will select a choice once records are gathered; the decision rule only selects an outcome when confirmed inputs match its conditions, and the guide itself does not perform the selection."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:46:28.288Z",
+              "inputTokens": 1274,
+              "outputTokens": 54,
+              "totalTokens": 1328,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000447,
+              "latencyMs": 861
+            }
+          },
+          {
+            "id": "0e1c82bebbb0557c17e06ca1b842349430eb6a08931e3d8abea9b971ff70a2c2",
+            "slotIds": ["section-0.context"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.context": "9e2e62c6826c5bbe37a49564dec5f486a0d1787151de984713e725d9e8bc93b2"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {
+              "section-0.context": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review UNSUPPORTED_CLAIM: \"With those records in hand, the guide can select Book, Reconsider, or Skip.\" — Promises that the static guide will select a choice once records are gathered; the decision rule only selects an outcome when confirmed inputs match its conditions, and the guide itself does not perform the selection."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:46:29.581Z",
+              "inputTokens": 1897,
+              "outputTokens": 78,
+              "totalTokens": 1975,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000663,
+              "latencyMs": 1220
+            }
+          },
+          {
+            "id": "cda62aeca4f9b36bccb6e6190b4f10079a24ce0f430ef80e97c321ee3bf7e71c",
+            "slotIds": ["section-0.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Does your planned weekend spending already include the workshop fee, or is that amount separate? Bring your confirmed fee figure, planned spending total, and calendar for the workshop date. Those confirmed inputs let the guide match your situation to one row.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:46:30.468Z",
+              "inputTokens": 1398,
+              "outputTokens": 47,
+              "totalTokens": 1445,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000476,
+              "latencyMs": 838
+            }
+          },
+          {
+            "id": "aaf69e60988d33fe2ae2bc89929f8bffb9f939105482b366b0a81ec9657ffd16",
+            "slotIds": ["section-0.context"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.context": "62ac14e34bffa2c879780f2ad2d8e356b56702446731a2ff210a4706457132c1"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:46:31.472Z",
+              "inputTokens": 1890,
+              "outputTokens": 5,
+              "totalTokens": 1895,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000573,
+              "latencyMs": 935
+            }
+          },
+          {
+            "id": "0fcaf1d527788a9aabc63e79a7e11904269942491f5a23fc6d3bafeb47fd5382",
+            "slotIds": ["section-2.main"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Beside your recorded choice, note the confirmed context you used: the workshop fee, your planned weekend spending, and your calendar for the workshop date. Add a short annotation describing how you confirmed each input, such as the source you checked or the date you reviewed it. If you want a handoff, copy that confirmed context and your recorded choice into your own notes for later reference.",
+            "failures": {
+              "section-2.main": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review UNSUPPORTED_CLAIM: \"Add a short annotation describing how you confirmed each input, such as the source you checked or the date you reviewed it.\" — This asserts a new required field—an annotation recording how each input was confirmed—that is not part of the decision rule or the reader’s confirmed input context."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:46:32.526Z",
+              "inputTokens": 1311,
+              "outputTokens": 77,
+              "totalTokens": 1388,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000486,
+              "latencyMs": 998
+            }
+          },
+          {
+            "id": "d5dc98cb0284669a1cdbfea4f0915c29e2bfb438e53b8c6fba24c823ba06a174",
+            "slotIds": ["section-2.main"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-2.main": "e65440e7e0746d4bf38e2915a77a08bd4e3aa75f69bb4ff9288053cb868ea746"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {
+              "section-2.main": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Source review UNSUPPORTED_CLAIM: \"Add a short annotation describing how you confirmed each input, such as the source you checked or the date you reviewed it.\" — This asserts a new required field—an annotation recording how each input was confirmed—that is not part of the decision rule or the reader’s confirmed input context."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:46:33.648Z",
+              "inputTokens": 1957,
+              "outputTokens": 78,
+              "totalTokens": 2035,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000681,
+              "latencyMs": 1046
+            }
+          },
+          {
+            "id": "80f3fbc35af9c205cfdac85dee966dde77f2bf59942369a449f9c38ddd3bc8e6",
+            "slotIds": ["section-2.main"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Beside your recorded choice, keep the confirmed context you already gathered: the workshop fee, your planned weekend spending, and your calendar for the workshop date. If you want a handoff, copy that confirmed context and your recorded choice into your own notes for later reference. You can also add a short personal note about which figure or date you want to revisit first.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:46:34.994Z",
+              "inputTokens": 1458,
+              "outputTokens": 73,
+              "totalTokens": 1531,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000525,
+              "latencyMs": 1290
+            }
+          },
+          {
+            "id": "0e2c1cbf01998989cc1e26dcd6ced7cebeda5acd8678112dac5e2c0c1a0089e3",
+            "slotIds": ["section-2.main"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-2.main": "d2f9d518cc6a534a880ca6c6b6baf188a735c3d3eca9e102e8b447ef9160ea6f"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:46:36.303Z",
+              "inputTokens": 1953,
+              "outputTokens": 5,
+              "totalTokens": 1958,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000592,
+              "latencyMs": 1235
+            }
+          },
+          {
+            "id": "87bb088b3000be935e54fb7942478f6230d4684cd42508a7895041920115b4df",
+            "slotIds": ["section-2.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Does your planned weekend spending already include the workshop fee, or is that amount separate? Bring your confirmed fee figure, planned spending total, and calendar for the workshop date. Those confirmed inputs let the guide match your situation to one row.",
+            "failures": {
+              "section-2.context": {
+                "boundary": "NARRATIVE",
+                "reasons": [
+                  "Narrative repeats a substantial explanatory sentence with only minor wording changes. Give this slot a distinct purpose.",
+                  "Narrative repeats complete explanatory sentences; each section must add reader value.",
+                  "Narrative repeats a complete explanatory sentence across its slots."
+                ]
+              }
+            },
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:46:37.412Z",
+              "inputTokens": 1471,
+              "outputTokens": 47,
+              "totalTokens": 1518,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000498,
+              "latencyMs": 1048
+            }
+          },
+          {
+            "id": "a116d945bd9f60b3571b4336c901eca73c4b539a5b37e98416fd60e38dbdb675",
+            "slotIds": ["section-2.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Which confirmed figure should you revisit first if you want to question the outcome: the workshop fee or your planned weekend spending? Answer using your own recorded fee amount, planned spending total, and the workshop date from your calendar.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:46:38.681Z",
+              "inputTokens": 1565,
+              "outputTokens": 44,
+              "totalTokens": 1609,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000522,
+              "latencyMs": 1193
+            }
+          },
+          {
+            "id": "270aaf07311ae6e0a1e4fe5479050fd1e9c8c2edc10a5c78dbf93c4f4d00b859",
+            "kind": "SOURCE_REVIEW",
+            "slotIds": ["section-2.context"],
+            "reviewedCopy": {
+              "section-2.context": "e8edd9d169ea972ce6c59d3b4a013c605eef52c08dd6f12a52f474fb45e6314c"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:46:39.445Z",
+              "inputTokens": 2066,
+              "outputTokens": 5,
+              "totalTokens": 2071,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000626,
+              "latencyMs": 714
+            },
+            "failures": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-20",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-20",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-20",
+          "briefId": "canary-brief-ar2-holdout-20",
+          "briefIdentity": "aa01d05aeb14efda683244d4fe68d9a8f9fd1dddaae5bf08a4aa9ff9430e7b9e"
+        },
+        "topicTitle": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+        "briefSnapshot": {
+          "angle": "Use Receipt Folder vs Expense Spreadsheet: Three Differences for the reader task: Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison.",
+          "outline": [
+            {
+              "heading": "Prepare the choices you want to compare",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record your own comparison preference",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["receipt folder vs expense spreadsheet: a purchase record comparison"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@18",
+            "promiseId": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6",
+            "topicInputHash": "4ef7e2dd4f919404d5279a0e9b70530298627815246dea2386a327f6b1c2afbf",
+            "readerIntent": "Use Receipt Folder vs Expense Spreadsheet: Three Differences to address Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison.",
+            "centralUtilityName": "Receipt Folder vs Expense Spreadsheet: Three Differences",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["Dimension", "Receipt folder", "Formula-enabled expense spreadsheet"],
+                "rows": [
+                  [
+                    "Purchase detail captured",
+                    "Original receipt documents kept in order",
+                    "Typed purchase fields in chosen columns"
+                  ],
+                  [
+                    "Finding one purchase",
+                    "Manual paging through physical receipts",
+                    "Typed fields can be searched or filtered"
+                  ],
+                  [
+                    "Totals across purchases",
+                    "Manual addition of each receipt amount",
+                    "Reader-entered SUM formulas recalculate totals"
+                  ]
+                ],
+                "caption": "Receipt folder vs formula-enabled expense spreadsheet"
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the exact displayed comparison dimensions without adding option properties."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["SIDE_BY_SIDE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "c0009eb9bfd40bfa9687122889352b42c73c3f7b55642e79f45cdee1e0c04c33",
+            "name": "Canonical COMPARISON: Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Receipt folder vs formula-enabled expense spreadsheet",
+              "columns": ["Dimension", "Receipt folder", "Formula-enabled expense spreadsheet"],
+              "rows": [
+                [
+                  "Purchase detail captured",
+                  "Original receipt documents kept in order",
+                  "Typed purchase fields in chosen columns"
+                ],
+                [
+                  "Finding one purchase",
+                  "Manual paging through physical receipts",
+                  "Typed fields can be searched or filtered"
+                ],
+                [
+                  "Totals across purchases",
+                  "Manual addition of each receipt amount",
+                  "Reader-entered SUM formulas recalculate totals"
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "4ef7e2dd4f919404d5279a0e9b70530298627815246dea2386a327f6b1c2afbf",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+            "primaryKeyword": "receipt folder vs expense spreadsheet: a purchase record comparison",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context. Compare only reader-owned recording functions. No prices, fees or claims about third-party products.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COMPARISON",
+          "subject": "receipt folder vs expense spreadsheet: a purchase record comparison",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 2,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [
+            ["receipt", "folder"],
+            ["expense", "spreadsheet"]
+          ],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "vs",
+              "start": 15,
+              "end": 17,
+              "kind": "COMPARISON",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "Comparison",
+              "start": 57,
+              "end": 67,
+              "kind": "COMPARISON",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "vs",
+              "start": 15,
+              "end": 17,
+              "kind": "COMPARISON",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "comparison",
+              "start": 57,
+              "end": 67,
+              "kind": "COMPARISON",
+              "weight": 8
+            },
+            {
+              "field": "notes",
+              "quote": "Compare",
+              "start": 169,
+              "end": 176,
+              "kind": "COMPARISON",
+              "weight": 12
+            }
+          ],
+          "reasons": [],
+          "id": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6"
+        },
+        "selection": {
+          "objectIds": ["cb041bae000dd3ce994640a7ab6f1911f08a9e284b73a94d1f24d5eaea6ed199"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "98adf05b4e32755f0be25bfb00aee9b1f37ac5d2bfa2da11ffcaa92617e05881"
+      },
+      "article": {
+        "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+        "slug": "receipt-folder-vs-expense-spreadsheet-a-purchase-record-comparison",
+        "excerpt": "Use “Receipt Folder vs Expense Spreadsheet: Three Differences” below with your own confirmed information.",
+        "seoTitle": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+        "seoDescription": "Use “Receipt Folder vs Expense Spreadsheet: Three Differences” below with your own confirmed information.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use “Receipt Folder vs Expense Spreadsheet: Three Differences” below with your own confirmed information. Read its complete options and dimensions together, including every displayed qualification."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Prepare the choices you want to compare"
+          },
+          {
+            "type": "paragraph",
+            "text": "If you keep paper receipts, locate the folder where you file them and check that the original documents sit in order. If you track purchases in a spreadsheet, open the file and inspect the typed fields placed in your chosen columns. Note which purchase details each record actually captures, since that is the specific point you will compare. Set these two records side by side before you continue. What purchase detail does your receipt folder capture for a given transaction? Bring the confirmed information you already hold: the original receipt documents kept in order, and the typed purchase fields in your chosen columns. That confirmed detail is what you can carry into the comparison guide."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison"
+          },
+          {
+            "type": "paragraph",
+            "text": "Read across the same named dimension to compare the alternatives. Keep each option heading beside its values."
+          },
+          {
+            "sourceObjectId": "c0009eb9bfd40bfa9687122889352b42c73c3f7b55642e79f45cdee1e0c04c33",
+            "type": "table",
+            "caption": "Receipt folder vs formula-enabled expense spreadsheet",
+            "columns": ["Dimension", "Receipt folder", "Formula-enabled expense spreadsheet"],
+            "rows": [
+              [
+                "Purchase detail captured",
+                "Original receipt documents kept in order",
+                "Typed purchase fields in chosen columns"
+              ],
+              [
+                "Finding one purchase",
+                "Manual paging through physical receipts",
+                "Typed fields can be searched or filtered"
+              ],
+              [
+                "Totals across purchases",
+                "Manual addition of each receipt amount",
+                "Reader-entered SUM formulas recalculate totals"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Record your own comparison preference"
+          },
+          {
+            "type": "paragraph",
+            "text": "Once you have both records in front of you, decide which total method fits how you actually track spending. If you add each receipt amount by hand, note whether that suits your routine or feels tedious. If you prefer typed SUM formulas that recalculate, record that preference beside the totals dimension. Your choice can reflect how often purchases change and how much you value automatic updates. Write it as your own note, not a verdict on either option. Which total method fits how you track spending: adding each receipt amount by hand, or typed SUM formulas that recalculate? To answer, note how often your purchase entries change and whether you value automatic updates, then write your choice beside the totals dimension as your own preference."
+          }
+        ],
+        "claims": []
+      },
+      "narrativeCheckpoint": {
+        "version": "narrative-checkpoint@3",
+        "skeletonId": "4834fd61fe42e1bf0c4076fe0faa1432783b5a77a96280081e99e781dddfc5d5",
+        "planIdentity": "6de2a071a26712ce6291f58c950f33d2a7bfd5394ff34ef652038315e1a6b56a",
+        "valid": {
+          "section-0.main": [
+            "If you keep paper receipts, locate the folder where you file them and check that the original documents sit in order. If you track purchases in a spreadsheet, open the file and inspect the typed fields placed in your chosen columns. Note which purchase details each record actually captures, since that is the specific point you will compare. Set these two records side by side before you continue."
+          ],
+          "section-0.context": [
+            "What purchase detail does your receipt folder capture for a given transaction? Bring the confirmed information you already hold: the original receipt documents kept in order, and the typed purchase fields in your chosen columns. That confirmed detail is what you can carry into the comparison guide."
+          ],
+          "section-2.main": [
+            "Once you have both records in front of you, decide which total method fits how you actually track spending. If you add each receipt amount by hand, note whether that suits your routine or feels tedious. If you prefer typed SUM formulas that recalculate, record that preference beside the totals dimension. Your choice can reflect how often purchases change and how much you value automatic updates. Write it as your own note, not a verdict on either option."
+          ],
+          "section-2.context": [
+            "Which total method fits how you track spending: adding each receipt amount by hand, or typed SUM formulas that recalculate? To answer, note how often your purchase entries change and whether you value automatic updates, then write your choice beside the totals dimension as your own preference."
+          ]
+        },
+        "attempts": {
+          "section-0.main": 1,
+          "section-0.context": 1,
+          "section-2.main": 1,
+          "section-2.context": 1
+        },
+        "failed": {},
+        "calls": [
+          {
+            "id": "8662e0004ab9d02060b9b67eee20fe777e41f020b85008538e2cb291dad2f507",
+            "slotIds": ["section-0.main"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "If you keep paper receipts, locate the folder where you file them and check that the original documents sit in order. If you track purchases in a spreadsheet, open the file and inspect the typed fields placed in your chosen columns. Note which purchase details each record actually captures, since that is the specific point you will compare. Set these two records side by side before you continue.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:47:27.399Z",
+              "inputTokens": 1139,
+              "outputTokens": 75,
+              "totalTokens": 1214,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000432,
+              "latencyMs": 1460
+            }
+          },
+          {
+            "id": "39c794424687cd8ed7fb40bedfdf80fba4afbc28dc38ebe46f9d4cb234ca4186",
+            "slotIds": ["section-0.main"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.main": "186544fa64fe99aa0029d7eae0dd783923cdd2f87c4abb76d621ea054cc82dab"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:47:28.399Z",
+              "inputTokens": 1905,
+              "outputTokens": 5,
+              "totalTokens": 1910,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000578,
+              "latencyMs": 942
+            }
+          },
+          {
+            "id": "0fab9fc9f521ab56c19a57cea8aea4aeb74c2a25c09310ca7974a5ad95e9ebf8",
+            "slotIds": ["section-0.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "What purchase detail does your receipt folder capture for a given transaction? Bring the confirmed information you already hold: the original receipt documents kept in order, and the typed purchase fields in your chosen columns. That confirmed detail is what you can carry into the comparison guide.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:47:29.467Z",
+              "inputTokens": 1230,
+              "outputTokens": 52,
+              "totalTokens": 1282,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000431,
+              "latencyMs": 1019
+            }
+          },
+          {
+            "id": "5c24fd0da2f9e8a227b73ee5267b35ef483bca74ff2c25f77eed9e1fd4bafd4b",
+            "slotIds": ["section-0.context"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-0.context": "66ce43280227238ca3fece2b2f3f3ac8fae379fbe3279d911547bbda08515d9b"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:47:30.490Z",
+              "inputTokens": 1956,
+              "outputTokens": 5,
+              "totalTokens": 1961,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000593,
+              "latencyMs": 956
+            }
+          },
+          {
+            "id": "d2ec35398669d8108867e0443c3f2f5cc7a227b28bc361f062cc80b1c0aa37e9",
+            "slotIds": ["section-2.main"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Once you have both records in front of you, decide which total method fits how you actually track spending. If you add each receipt amount by hand, note whether that suits your routine or feels tedious. If you prefer typed SUM formulas that recalculate, record that preference beside the totals dimension. Your choice can reflect how often purchases change and how much you value automatic updates. Write it as your own note, not a verdict on either option.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:47:31.831Z",
+              "inputTokens": 1284,
+              "outputTokens": 88,
+              "totalTokens": 1372,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000491,
+              "latencyMs": 1286
+            }
+          },
+          {
+            "id": "cdd5927e2044dbcd517166c9c2a435f56aba1d518deeabcad083518d11aa3242",
+            "slotIds": ["section-2.main"],
+            "kind": "SOURCE_REVIEW",
+            "reviewedCopy": {
+              "section-2.main": "81f2190eb42f47d49fb21ea537b7b1e2e227ee1e98c8abc9b73fc394bc23131b"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:47:32.614Z",
+              "inputTokens": 2041,
+              "outputTokens": 5,
+              "totalTokens": 2046,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000618,
+              "latencyMs": 708
+            }
+          },
+          {
+            "id": "01762e6c48471c4c524437b4f5d8c093225c0bf3096a53011dc953ec5da486d0",
+            "slotIds": ["section-2.context"],
+            "status": "RETURNED",
+            "textReturned": true,
+            "rawText": "Which total method fits how you track spending: adding each receipt amount by hand, or typed SUM formulas that recalculate? To answer, note how often your purchase entries change and whether you value automatic updates, then write your choice beside the totals dimension as your own preference.",
+            "failures": {},
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-narrative-plain-slot@18",
+              "timestamp": "2026-10-07T05:47:33.891Z",
+              "inputTokens": 1451,
+              "outputTokens": 54,
+              "totalTokens": 1505,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.0005,
+              "latencyMs": 1213
+            }
+          },
+          {
+            "id": "2056fa980e161e53cbf0e08e92f7c2165550dfb4a138ebc7735f5b4697049f59",
+            "kind": "SOURCE_REVIEW",
+            "slotIds": ["section-2.context"],
+            "reviewedCopy": {
+              "section-2.context": "41cf5f57ea4868c0a8de135a3ef3a7483c613d690fb84db3dd8bb67ded79b7c5"
+            },
+            "status": "RETURNED",
+            "jsonParsed": true,
+            "meta": {
+              "provider": "deepseek",
+              "model": "deepseek-flash",
+              "promptVersion": "article-source-review@20",
+              "timestamp": "2026-10-07T05:47:34.993Z",
+              "inputTokens": 2156,
+              "outputTokens": 5,
+              "totalTokens": 2161,
+              "imageEvaluations": 0,
+              "tokenUsageSource": "provider",
+              "estimatedCostUsd": 0.000653,
+              "latencyMs": 1020
+            },
+            "failures": {}
+          }
+        ]
+      }
+    }
+  ]
+}

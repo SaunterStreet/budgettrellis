@@ -1,0 +1,17 @@
+{
+  "topics": 40,
+  "positivePromises": 36,
+  "classificationCorrect": 36,
+  "classificationAccuracy": 0.9,
+  "sealedPlanFulfilled": 33,
+  "articleFulfilled": 33,
+  "centralEligible": 29,
+  "centralUtilitySelected": 20,
+  "peripheralSuccessViolations": 0,
+  "honestZeros": 20,
+  "errors": 0,
+  "sourceProviderScope": "Pre-frozen authored source fixtures; real brief schema, catalog/seal, writer assembly, verification, extraction, ranking, presentation and Chromium QA. No live model authoring measured.",
+  "frozenImplementationRevision": "4a2ad53ca40eb23623ca0ae7c8e2491e84d33517",
+  "inputsSha256": "dae032ed7051364b6383b62a3e0a56604cea6b4dbde1a6cbeac1bdb6b3018c99",
+  "oracleSha256": "3789b3b1011ca78f00ebb2763c34a07eabdbdd4fb54e9733113aba9f06393a8f"
+}

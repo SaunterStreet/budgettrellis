@@ -1,0 +1,947 @@
+{
+  "id": "fb824088-869a-464a-823d-25f1bc4c55a8",
+  "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+  "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+  "status": "READY",
+  "content": {
+    "blocks": [
+      {
+        "text": "You check your bank account and notice something unusual: you have extra money. Maybe it's a tax refund, a bonus, a side gig payout, or just a month where you spent less than you expected. It's a good problem to have, but it can also feel surprisingly stressful. Should you save it? Invest it? Finally buy that thing you've been wanting? Pay down debt? The options can feel endless, and the fear of making the \"wrong\" choice can lead to doing nothing at all.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Here's the good news: there's no single right answer. But there is a simple priority plan that can help you decide with confidence. This plan isn't about being perfect with your money. It's about making intentional choices so your extra cash actually improves your life, both now and later.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Let's walk through a practical order of operations. You don't have to follow it rigidly, but it gives you a starting point. Think of it as a flowchart for your brain when you're staring at that extra money.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Start With Your Immediate Needs",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "rows": [
+          ["Bill", ""],
+          ["Amount", ""],
+          ["Due Date", ""],
+          ["Already Covered? (Y/N)", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Bill", "Amount", "Due Date", "Already Covered? (Y/N)"],
+        "sourceObjectId": "1196367d1f798e50c3b066cbf9d06279cb950a5695d792d58c0fbcc9765a8ec1"
+      },
+      {
+        "type": "list",
+        "items": ["Add up the total and compare it to what's currently in checking."],
+        "ordered": true,
+        "sourceObjectId": "599cbd75aa39e2850641cb09d6349156efbacac3a32a0aebf6f8e37385b515f2"
+      },
+      {
+        "type": "list",
+        "items": [
+          "List every goal with a real deadline: a car repair, a trip, a annual insurance premium, a deposit, a replacement laptop."
+        ],
+        "ordered": true,
+        "sourceObjectId": "ac9e46827cde8227cdde95f1b7fd6bb304c66556af2a28c37ec4872007facc35"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 400; months = 4.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": {
+            "monthlyDollars": 100
+          },
+          "inputs": {
+            "months": 4,
+            "goalDollars": 400
+          },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 4,
+            "amountDollars": 100
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$400 \u00f7 4 = $100.00 per month (rounded to cents).",
+        "sourceObjectId": "31b998b7ce69bfd3c978b04c5c3ea4201ad47fcac8501d5c4dd8425ef110eae2"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: monthly contribution = 100; monthly essentials = 1500; months = 3.",
+        "type": "example",
+        "check": {
+          "kind": "emergency-fund",
+          "expect": {
+            "targetDollars": 4500,
+            "starterDollars": 1500
+          },
+          "inputs": {
+            "months": 3,
+            "monthlyEssentials": 1500,
+            "monthlyContribution": 100
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "target: $4500.00; starter target: $1500.00",
+        "sourceObjectId": "9adb04d2f62917aa960de112d78b4b946ad34a2fcf5ecc5e2ffb93a4e23c439a"
+      },
+      {
+        "text": "Before you do anything else, make sure your immediate bases are covered. This means your essential bills for the month are paid or will be paid on time, you have food in the fridge, and you're not about to overdraft. If extra money arrives and you're behind on rent or utilities, that's your first stop. It might not feel exciting, but it's the foundation everything else builds on.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're paid irregularly or your income changes, this step is even more important. You might need to set aside money for bills that are coming later in the month. A simple way to handle this is to list your upcoming bills and their due dates, then compare that total to what's in your checking account. If there's a gap, your extra money fills it first.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Before you allocate a single dollar, ask: Are all my essential bills for this month covered? If not, that's your priority.",
+        "type": "callout",
+        "title": "Quick check",
+        "variant": "tip"
+      },
+      {
+        "text": "Build a Small Emergency Buffer",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Once your immediate needs are handled, the next priority is a starter emergency fund. This is money set aside for the unexpected: a car repair, a medical bill, a sudden trip, or a job loss. Without this buffer, any surprise expense can derail your budget and push you into debt.",
+        "type": "paragraph"
+      },
+      {
+        "text": "In this illustrative calculation, $1500.00 in monthly essentials multiplied by 3 months gives a target of $4500.00.",
+        "type": "paragraph",
+        "quantitativeFactId": "4c649e21602fe96a6f28666608815b3252c61ef2696225c76fa49dcfea78142d"
+      },
+      {
+        "text": "If you're building this fund from scratch, check out our guide on how to build a $1,000 emergency fund without feeling broke. It breaks the process into small, manageable steps.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Where should you keep this money? A separate savings account is ideal. You want it to be accessible enough to use in an emergency, but not so accessible that you're tempted to spend it on a whim. Look for an account with no monthly fees and a decent interest rate.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Tackle High-Interest Debt",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "If you have debt with a high interest rate, like credit cards or payday loans, paying that down is often the next best move. High-interest debt grows faster than most savings accounts can keep up with, so paying it off is like earning a guaranteed return on your money.",
+        "type": "paragraph"
+      },
+      {
+        "text": "You don't have to wipe out the entire balance at once. Even a partial payment reduces the amount of interest you'll pay over time. If you have multiple debts, you can choose to focus on the one with the highest interest rate first (the avalanche method) or the smallest balance first (the snowball method). Both work; the best one is the one you'll stick with.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Some people prefer to split extra money between savings and debt. That's fine too. The key is to make progress on both fronts without spreading yourself too thin.",
+        "type": "callout",
+        "title": "Balance is okay",
+        "variant": "info"
+      },
+      {
+        "text": "Plan for Known Upcoming Expenses",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "After your emergency buffer is started and high-interest debt is under control, turn your attention to expenses you know are coming. These aren't emergencies; they're predictable. Think annual insurance premiums, car registration, holiday gifts, a wedding you're attending, or a laptop that's on its last legs.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This is where sinking funds come in. A sinking fund is money you set aside regularly for a specific upcoming expense. By saving a little each month, you avoid a financial crunch when the bill arrives. If you're new to sinking funds, our article on how to start a sinking fund explains the system in simple terms.",
+        "type": "paragraph"
+      },
+      {
+        "text": "In this illustrative plan, $400.00 divided across 4 contributions is $100.00 per month, rounded to cents.",
+        "type": "paragraph",
+        "quantitativeFactId": "b98e6241ff41071365399a55297e7ab8935b0bd1f28bdb7cbe8499506b303aa3"
+      },
+      {
+        "text": "If you're not sure which expenses to plan for, our list of 15 expenses you should plan for before they become emergencies is a great starting point.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Invest in Your Future",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Once your emergency fund is solid and you're on top of known expenses, you can start thinking about longer-term goals. This might mean investing for retirement, saving for a home down payment, or building wealth for future you. If your employer offers a retirement plan with a match, contributing enough to get that match is often a smart move. It's essentially free money.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're not sure where to start with investing, that's okay. Many young adults feel the same way. The important thing is to not let the unknown stop you from taking a small step. Even a tiny automatic contribution can grow over time. You can always increase it later.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For those who want a structured savings plan, our guide on saving $5,000 in 12 months offers monthly, biweekly, and weekly options. It's a good example of how a big goal becomes manageable when you break it down.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Guilt-Free Spending",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Here's a step many people skip: spending some of your extra money on something you enjoy. Yes, really. Budgeting isn't about depriving yourself; it's about making choices that align with your values. If you've covered your bases and made progress on your goals, using a portion of your extra cash for a treat is perfectly okay.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Maybe it's a nice dinner, a new book, a concert ticket, or a weekend trip. The key is to decide in advance how much you'll spend and then enjoy it without guilt. This helps prevent burnout and keeps your budget sustainable for the long haul.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Name your splurge before you spend it. \"I'm using a set amount of this extra money for a night out\" feels a lot better than vaguely wondering where it went.",
+        "type": "callout",
+        "title": "Make it intentional",
+        "variant": "tip"
+      },
+      {
+        "text": "A Simple Priority Order",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "To recap, here's a simple priority order for your extra money. You can adapt it to your situation, but this sequence works for most people:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Cover immediate needs: Make sure your essential bills for the month are paid or will be paid on time.",
+          "Build a starter emergency fund: Aim for at least one month of essential expenses, then grow it to three months if you can.",
+          "Pay down high-interest debt: Focus on credit cards or other loans with high interest rates.",
+          "Plan for known upcoming expenses: Use sinking funds for annual bills, holidays, and other predictable costs.",
+          "Invest in your future: Contribute to retirement or other long-term goals.",
+          "Spend a little guilt-free: Use a portion for something you enjoy, so you stay motivated."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "Remember, this is a guide, not a rulebook. If you have a high-interest debt that's causing you stress, you might prioritize that before fully funding your emergency buffer. If you have a once-in-a-lifetime trip coming up, you might save for that before investing. The point is to be intentional.",
+        "type": "paragraph"
+      },
+      {
+        "text": "How to Decide When You're Torn",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Sometimes you'll have extra money and multiple priorities pulling at you. Should you save it or spend it? Pay off debt or invest? Here's a simple framework to decide:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ask: What will cause the most stress if I don't handle it? That's often the priority.",
+          "Consider the interest rate: If debt has a high interest rate, paying it down is usually a smart move.",
+          "Think about your timeline: If you need the money soon, keep it accessible. If it's for the distant future, investing may make sense.",
+          "Split the difference: You can always divide your extra money among a few priorities. For example, put some toward debt, some toward savings, and some toward fun."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "There's no perfect answer. The best choice is the one that helps you sleep at night and moves you toward your goals.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Avoid These Common Mistakes",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "When extra money shows up, it's easy to fall into a few traps. Here are some to watch out for:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Lifestyle creep: Suddenly upgrading your everyday spending because you have a little extra. This can eat up your money before you know it.",
+          "Analysis paralysis: Overthinking every option and doing nothing. Sometimes the best move is to just pick one and start.",
+          "Ignoring taxes: If your extra money comes from a bonus or side gig, set aside what you'll owe in taxes before you spend it.",
+          "Forgetting to celebrate: It's okay to enjoy some of your extra money. Depriving yourself can lead to burnout."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "A raise or bonus can quietly disappear if you upgrade your spending without a plan. Decide in advance how much you'll save and how much you'll spend.",
+        "type": "callout",
+        "title": "Watch out for lifestyle creep",
+        "variant": "warning"
+      },
+      {
+        "text": "Make It Automatic",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "One of the easiest ways to handle extra money is to automate your decisions. When you get paid, have a portion automatically transferred to savings, a portion to debt payments, and a portion to spending. That way, you don't have to make the same decision every time.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you want a simple system for splitting your paycheck, our article on paycheck budgeting without percentages walks you through a method that doesn't require math.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For those who want to reset their spending habits, our 7-day no-spend reset is a practical plan for cutting impulse spending and making your money go further.",
+        "type": "paragraph"
+      },
+      {
+        "text": "What If You Have Irregular Income?",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "If your income changes from month to month, handling extra money can feel trickier. You might not know how much you'll earn, so it's hard to plan. The key is to build a buffer for the lean months. When you have a good month, set aside extra to cover the months when you earn less.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Our guide on how to plan your bills when your paycheck changes every time offers strategies for smoothing out irregular income.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The Bottom Line",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Extra money is an opportunity. It's a chance to strengthen your financial foundation, make progress on your goals, and even enjoy a little of your hard work. By following a simple priority plan, you can make decisions with confidence instead of stress.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Start with your immediate needs, build a small emergency buffer, tackle high-interest debt, plan for known expenses, invest in your future, and spend a little guilt-free. Adjust as needed. The most important thing is to be intentional and kind to yourself along the way.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Frequently Asked Questions",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "It depends on the interest rate on your debt and how much of an emergency buffer you have. If your debt has a high interest rate, paying it down often makes sense. But if you have no emergency savings, building a small buffer first can prevent you from going further into debt when surprises happen.",
+            "q": "Should I save extra money or pay off debt first?"
+          },
+          {
+            "a": "There's no set rule. After you've covered your priorities, decide on an amount that feels reasonable and won't derail your progress. Even a small treat can help you stay motivated.",
+            "q": "How much of my extra money should I spend on fun?"
+          },
+          {
+            "a": "You can divide your extra money among them. For example, put some toward your emergency fund, some toward debt, and some toward a sinking fund. Prioritize the ones that are most urgent or cause you the most stress.",
+            "q": "What if I have multiple financial goals?"
+          },
+          {
+            "a": "Not necessarily. Investing is a great long-term move, but only after you've built a solid financial foundation. If you have high-interest debt or no emergency savings, focus on those first.",
+            "q": "Do I need to invest my extra money right away?"
+          },
+          {
+            "a": "Decide in advance how you'll use the money. Automate savings and debt payments so you don't see the extra cash in your checking account. And be mindful of upgrading your spending just because you can.",
+            "q": "How do I avoid lifestyle creep when I get extra money?"
+          }
+        ]
+      },
+      {
+        "text": "Remember, this plan is a guide, not a rule. Your priorities may shift over time, and that's okay. The goal is to make choices that align with your values and help you build a life you don't need to escape from.",
+        "type": "paragraph"
+      }
+    ],
+    "contentPlan": {
+      "id": "994a4f1cb8990ddee319f6c3e3bdf0287b5eeb6e41ab839c9f4ede775550a25c",
+      "owner": {
+        "briefId": "cmuo7twa10043lg07d0og8pp5",
+        "topicId": "cmuo7thbn0019t3012dvrf6bq",
+        "articleId": "fb824088-869a-464a-823d-25f1bc4c55a8",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "219a38e0cd90ec86c5c85a87e189f564d15a22cdac547c5f26095405bbdd06a9"
+      },
+      "claims": [
+        {
+          "claim": "Savings calculation: $400 \u00f7 4 = $100.00 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        },
+        {
+          "claim": "Emergency fund calculation: target $4500.00; starter target $1500.00.",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        }
+      ],
+      "objects": [
+        {
+          "id": "1196367d1f798e50c3b066cbf9d06279cb950a5695d792d58c0fbcc9765a8ec1",
+          "name": "Tracking table 2",
+          "block": {
+            "rows": [
+              ["Bill", ""],
+              ["Amount", ""],
+              ["Due Date", ""],
+              ["Already Covered? (Y/N)", ""]
+            ],
+            "type": "table",
+            "columns": ["Field", "Bill", "Amount", "Due Date", "Already Covered? (Y/N)"]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "599cbd75aa39e2850641cb09d6349156efbacac3a32a0aebf6f8e37385b515f2",
+          "name": "Suggested steps 2",
+          "block": {
+            "type": "list",
+            "items": ["Add up the total and compare it to what's currently in checking."],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "ac9e46827cde8227cdde95f1b7fd6bb304c66556af2a28c37ec4872007facc35",
+          "name": "Suggested steps 4",
+          "block": {
+            "type": "list",
+            "items": [
+              "List every goal with a real deadline: a car repair, a trip, a annual insurance premium, a deposit, a replacement laptop."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "31b998b7ce69bfd3c978b04c5c3ea4201ad47fcac8501d5c4dd8425ef110eae2",
+          "name": "Illustrative calculation 1",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 400; months = 4.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 100
+              },
+              "inputs": {
+                "months": 4,
+                "goalDollars": 400
+              },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 4,
+                "amountDollars": 100
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$400 \u00f7 4 = $100.00 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "9adb04d2f62917aa960de112d78b4b946ad34a2fcf5ecc5e2ffb93a4e23c439a",
+          "name": "Illustrative calculation 2",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: monthly contribution = 100; monthly essentials = 1500; months = 3.",
+            "type": "example",
+            "check": {
+              "kind": "emergency-fund",
+              "expect": {
+                "targetDollars": 4500,
+                "starterDollars": 1500
+              },
+              "inputs": {
+                "months": 3,
+                "monthlyEssentials": 1500,
+                "monthlyContribution": 100
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "target: $4500.00; starter target: $1500.00"
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [5]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "ba2ad2ae6f672ee163fdc34f32240a0d2fc83bd0a02f46652e4e66f3d017e797",
+          "20e5d43a8a6d0eb18bf2ba90f23a514acf36c89e7faa0e35d89c6534a909448c",
+          "458fc74fb98bf36ac4c5e109c44ccb4ff94965570986567a71ca0d1222cad344",
+          "5cbddc8054eb51c155de297a7f0d28d8622b36ccc75d8b937ecaeedfd6e66fad",
+          "9510bf5c0eadf14e4d97379177ea6a4cfa624929b29b1a94bb4495371e38f1d7"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "What Should You Do With Extra Money? A Simple Priority Plan",
+      "wordTarget": 1900,
+      "briefSnapshot": {
+        "angle": "A judgment-free priority ladder for any windfall \u2014 tax refund, bonus, side gig, gifted cash \u2014 that turns 'extra money' into a short ordered checklist: cover the next 30 days, patch the smallest urgent gap, then fund the goal that's actually due soonest. The article's spine is a repeatable decision rule and a fill-in table, so readers finish with a plan they can copy, not a lecture about what they 'should' feel guilty about.",
+        "claims": [
+          {
+            "claim": "Work the priority ladder top to bottom: cover the next 30 days, patch the smallest urgent gap, fund the goal due soonest, then split the remainder between guilt-free spending and long-term saving.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Assign extra money to a bucket the same day it arrives, and write the assignment down, so it doesn't drift unassigned in checking.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "When choosing which urgent gap to close, pick the smallest gap that removes the biggest near-term consequence rather than the largest dollar amount.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "When several goals have deadlines, direct extra money toward the goal with the nearest due date, not the largest amount.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If the extra money is a one-time windfall, choose a larger guilt-free portion; if it's recurring, choose a larger saving portion.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If you don't yet have a starter emergency fund, choose to build that before directing extra money to other goals.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Worked-example assumptions: a $1,200 after-tax bonus, all bills already covered, a $180 urgent gap, a $400 goal due in 4 months, and a 50/50 split of the $620 remainder ($310 guilt-free / $310 saved).",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "An empty step on the ladder is a valid answer \u2014 if no urgent gap exists, skip that row rather than inventing one.",
+            "claimType": "EDITORIAL_ADVICE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Open with the three most common moments extra money shows up: a bonus or raise, a tax refund or rebate, and side-gig or gifted cash \u2014 name them so readers recognize their own situation.",
+              "State the core promise: this is a priority order, not a rule about how much you're allowed to enjoy.",
+              "Define the four buckets you'll sort every dollar into: Buffer, Urgent Gap, Due-Soon Goal, and Guilt-Free Spend.",
+              "Callout: 'Extra money has no built-in job. You assign it one \u2014 and the order matters more than the amount.'"
+            ],
+            "heading": "Extra Money Is Not Automatically 'Savings Money'",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "List every bill, autopay, and known expense due in the next 30 days.",
+              "Add up the total and compare it to what's currently in checking.",
+              "If the total exceeds your checking balance, move extra money there first \u2014 this is the Buffer bucket.",
+              "If the total is already covered, skip to Step 2 and leave the extra money untouched for one more day.",
+              "Provide a table template with columns for Bill, Amount, Due Date, and Already Covered? (Y/N)."
+            ],
+            "heading": "Step 1: Cover the Next 30 Days Before Anything Else",
+            "blockTypes": ["heading", "list", "table", "paragraph"]
+          },
+          {
+            "points": [
+              "Scan for the one gap that costs you the most if ignored: a minimum payment you're about to miss, a bill that would trigger a late fee, or a recurring charge you can't cover.",
+              "Choose the smallest gap that removes the biggest near-term consequence \u2014 not the largest dollar amount.",
+              "If no urgent gap exists, choose nothing here and move on; an empty step is a valid answer.",
+              "If a gap exists, put only enough extra money into it to close it, and route the remainder to Step 3."
+            ],
+            "heading": "Step 2: Patch the Smallest Urgent Gap",
+            "blockTypes": ["heading", "list", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "List every goal with a real deadline: a car repair, a trip, a annual insurance premium, a deposit, a replacement laptop.",
+              "For each, note the amount needed and the date it's due.",
+              "If one goal is due within 90 days, put the remaining extra money there first.",
+              "If several goals are due soon, put the money toward the one with the nearest due date, not the largest amount.",
+              "If no goal has a deadline, move to Step 4 instead of inventing one.",
+              "If you have a goal with a known cost and due date, work out the monthly amount: divide the cost by the number of months until it's due."
+            ],
+            "heading": "Step 3: Fund the Goal That's Due Soonest",
+            "blockTypes": ["heading", "list", "paragraph", "example", "calculator"]
+          },
+          {
+            "points": [
+              "Split whatever remains between Guilt-Free Spend and long-term saving \u2014 the split is yours to choose.",
+              "If the extra money is a one-time windfall, choose a larger Guilt-Free portion; if it's recurring (a raise, a new side gig), choose a larger saving portion.",
+              "If you already have a starter emergency fund, choose to direct the remainder toward the next goal or a sinking fund.",
+              "If you don't have a starter emergency fund yet, choose to build that first.",
+              "Decision rule: If the money is one-time and small, choose to spend most of it guilt-free. If the money is recurring and large, choose to save most of it."
+            ],
+            "heading": "Step 4: Decide What's Left \u2014 Save It or Spend It on Purpose",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Provide a reference table with columns: Priority, Bucket, What Qualifies, and Stop Condition.",
+              "Row 1: Buffer \u2014 bills due in the next 30 days \u2014 stop when checking covers them.",
+              "Row 2: Urgent Gap \u2014 smallest gap with the biggest near-term consequence \u2014 stop when it's closed.",
+              "Row 3: Due-Soon Goal \u2014 nearest deadline within 90 days \u2014 stop when it's funded or the deadline passes.",
+              "Row 4: Guilt-Free Spend + Long-Term Save \u2014 whatever remains \u2014 stop when it's all assigned.",
+              "State the rule in one line: work top to bottom, and don't skip a row just because a lower one is more fun."
+            ],
+            "heading": "The Priority Ladder at a Glance",
+            "blockTypes": ["heading", "table", "paragraph"]
+          },
+          {
+            "points": [
+              "Illustrative assumption: a $1,200 after-tax bonus lands in a month where all bills are already covered.",
+              "Illustrative assumption: one urgent gap of $180 (a bill that would trigger a late fee).",
+              "Illustrative assumption: one goal due in 4 months costing $400.",
+              "Illustrative assumption: the reader chooses a 50/50 split of the remainder between guilt-free spending and long-term saving.",
+              "Walk the ladder: Buffer $0 (already covered), Urgent Gap $180, Due-Soon Goal $400, remainder $620 split $310 / $310.",
+              "Label every number as a worked-example assumption, not a recommendation."
+            ],
+            "heading": "Worked Example: A $1,200 Bonus",
+            "blockTypes": ["heading", "paragraph", "example", "list"]
+          },
+          {
+            "points": [
+              "Trap 1: Treating the whole amount as spendable because it 'wasn't in the budget.'",
+              "Trap 2: Dumping everything into savings and then pulling it back out two weeks later.",
+              "Trap 3: Paying down the largest debt instead of the smallest urgent gap.",
+              "Trap 4: Letting the money sit unassigned in checking until it quietly disappears.",
+              "For each trap, give the one-line fix: assign it the same day, and write down the assignment."
+            ],
+            "heading": "Common Traps When Extra Money Shows Up",
+            "blockTypes": ["heading", "list", "paragraph"]
+          },
+          {
+            "points": [
+              "Minute 0\u20135: Write the amount and the date it arrived.",
+              "Minute 5\u201310: Fill in the 30-day bill table and mark what's covered.",
+              "Minute 10\u201315: List urgent gaps and goals with deadlines, and circle the nearest one.",
+              "Minute 15\u201320: Assign every dollar to a bucket, including the guilt-free portion, and move the savings portion out of checking.",
+              "Provide a fill-in table template with columns: Bucket, Amount Assigned, Where It Lives, Date Assigned."
+            ],
+            "heading": "Your 20-Minute Extra-Money Reset",
+            "blockTypes": ["heading", "list", "table", "callout"]
+          },
+          {
+            "points": [
+              "What if the extra money is smaller than any of my goals? Assign it to the highest open row anyway; small amounts still close gaps.",
+              "Should I use extra money to pay off debt or save it? Use the ladder: urgent gap first, then the due-soon goal, then your chosen split.",
+              "What if I get extra money every month? Treat it as recurring and lean your split toward saving.",
+              "Do I have to save 100% of it? No \u2014 the ladder reserves a guilt-free portion on purpose."
+            ],
+            "heading": "FAQ",
+            "blockTypes": ["heading", "faq", "paragraph"]
+          }
+        ],
+        "keywords": [
+          "what to do with extra money",
+          "how to use extra money",
+          "unexpected money",
+          "bonus money",
+          "extra cash",
+          "saving extra money",
+          "money priorities",
+          "extra income",
+          "windfall priority plan",
+          "extra money checklist"
+        ],
+        "wordTarget": 1900,
+        "calculationRequests": [
+          {
+            "kind": "savings-goal",
+            "inputs": {
+              "months": 4,
+              "goalDollars": 400
+            },
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 3
+          },
+          {
+            "kind": "emergency-fund",
+            "inputs": {
+              "months": 3,
+              "monthlyEssentials": 1500,
+              "monthlyContribution": 100
+            },
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 5
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        },
+        {
+          "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

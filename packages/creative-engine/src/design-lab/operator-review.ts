@@ -1,0 +1,88 @@
+/** Explicit operator decisions in productionization goal, bound to the reviewed golden@1 artifacts.
+ * This record is not itself a production registry. Pending redesigns need a new operator decision. */
+export const GOLDEN_OPERATOR_REVIEW = [
+  {
+    family: 'EDITORIAL_MAGAZINE',
+    designVersion: 'golden@1',
+    decision: 'CERTIFY',
+    reviewedPngSha256: '10da4a987071360902ed230adfabf44043c67b5deeb33cf076e405ea4a842785',
+    referenceHtmlSha256: '2d223e8902faae8a5a01edddd92b83de9e2f7c04d47e48f604ccad67184330cc',
+  },
+  {
+    family: 'CHECKLIST_UTILITY',
+    designVersion: 'golden@1',
+    decision: 'CERTIFY',
+    reviewedPngSha256: '8875c0f4acee8158c8b812a8d32a1121ce2ea42f96c42d04e4e7572747ebd459',
+    referenceHtmlSha256: '0c79e8b63d90ce96aac63e9ef820b71ff386a119ca679537177629a057a68c56',
+  },
+  {
+    family: 'STEP_SEQUENCE',
+    designVersion: 'golden@1',
+    decision: 'CERTIFY',
+    reviewedPngSha256: 'c9165711d0f906dbc0a497643d8c883f1bc3a17ad7424460f4cf10e948157114',
+    referenceHtmlSha256: '7b737f8a98282a82ec976c77225cff307743ef17aefc094ca84ea4758d5a228e',
+  },
+  {
+    family: 'DECISION_TREE',
+    designVersion: 'golden@1',
+    decision: 'CERTIFY',
+    reviewedPngSha256: 'addda25311e94f75693a4aed414f13716cc9d4e339a6a23a49da3e0b222cc899',
+    referenceHtmlSha256: '58b9297d946bdc9d3db6cdb45d6d1ef34df260f4e8b6d39871676f0ed7990a8f',
+  },
+  {
+    family: 'PAYCHECK_PLAN',
+    designVersion: 'golden@1',
+    decision: 'CERTIFY',
+    reviewedPngSha256: '9e2195e2dc07399124a22abeb297631674d09322d1d886f6527711ccc3b40331',
+    referenceHtmlSha256: 'a6a052c612500d897f3776781c9d7d8c391e2ffc1e5187084d549577c44544d9',
+  },
+  {
+    family: 'PROGRESS_JOURNEY',
+    designVersion: 'golden@1',
+    decision: 'CERTIFY',
+    reviewedPngSha256: '20802ab893cbf8a195ac9c320aa4707a742a20337eaa7fb175e239ea76cfeba5',
+    referenceHtmlSha256: '121be2d6105f222463d8d951d798f5a5033bfe4a4bd0fdbfb48183004994e040',
+  },
+  {
+    family: 'COMPARISON',
+    designVersion: 'golden@1',
+    decision: 'REWORK',
+    reviewedPngSha256: '542311e0cfa795e8ed08a07c2f0759cbe2a386d0d25d05f86b2172436a05532b',
+    referenceHtmlSha256: 'f37c9bfb89cff42ed7c61d8944e90466dbc52e71f88bf4ca12d61832c4993f91',
+  },
+  {
+    family: 'RECEIPT_BREAKDOWN',
+    designVersion: 'golden@1',
+    decision: 'CERTIFY',
+    reviewedPngSha256: '3a48251d64ae4b0aa5f5ac3260c16f7a86547dbadb075b0fb5fb7edd7f38fa34',
+    referenceHtmlSha256: '5f90000e1e985751df2e1c7db66323539e11c843527a09ad25908b78d2452cc0',
+  },
+  {
+    family: 'EQUATION_EXPLAINER',
+    designVersion: 'golden@1',
+    decision: 'CERTIFY',
+    reviewedPngSha256: 'e5fb4c1bd6c287c87651d48a460726810a3a996da4d7f6abff8cdb36d5d4a60f',
+    referenceHtmlSha256: 'd22664456eee7b46f74465b8d7403f487c777a2d9aee91568d738f3b90814e96',
+  },
+  {
+    family: 'CALENDAR_PLAN',
+    designVersion: 'golden@1',
+    decision: 'REWORK',
+    reviewedPngSha256: 'b6ce86f5dcf910b34c1010cd2696fe1c60f79f1e2431a933905cfef6bc78f6bc',
+    referenceHtmlSha256: 'd6c5de193521d326881d2f2ede0645ed46980723a4cb456700f0b856d00d2fe9',
+  },
+  {
+    family: 'STAT_DASHBOARD',
+    designVersion: 'golden@1',
+    decision: 'REWORK',
+    reviewedPngSha256: '03e99b4bbb776d18c8a97298409e14dc68c5f86a1f01ba5445ea0de5910a9b95',
+    referenceHtmlSha256: '1f0d3ef7f708e7b505a7225d5d050cf45d0d49b7f37979d650917590bb35a8d4',
+  },
+  {
+    family: 'ENVELOPE_BUDGET',
+    designVersion: 'golden@1',
+    decision: 'REWORK',
+    reviewedPngSha256: 'aa3469ca2f7b5b2514ed58d9680560162b96a0fcbfb40d8bfd2a10ddccd97595',
+    referenceHtmlSha256: '277217ccdc231b546069301a099759c83c22b1b1f29a4897e7fe5217429e9c4c',
+  },
+] as const;

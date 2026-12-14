@@ -1,0 +1,93 @@
+{
+  "id": "repository-fixture:emergency-sizing",
+  "title": "How Much Emergency Fund Do You Need",
+  "content": {
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "An emergency fund is money that exists for exactly one reason: so a flat tire, a broken phone, or a short work week doesn't become credit card debt. The size question has a boring, liberating answer — it's your essential monthly expenses times a number of months you choose."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Size it from your real numbers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ignore generic targets. Multiply the expenses you'd still owe in a bad month — housing, food, utilities, transport, insurance, minimum debt payments — by how many months of cushion you want. Common guidance lands between three and six months; more adds safety, less is still infinitely better than zero."
+      },
+      {
+        "type": "example",
+        "title": "Worked example",
+        "body": "With $2,200 of monthly essentials (a labeled example, not an average), a 3-month target is $6,600.",
+        "result": "Saving $250/month reaches the 1-month starter ($2,200) in 9 months and the full target in 27 months.",
+        "check": {
+          "kind": "emergency-fund",
+          "inputs": {
+            "monthlyEssentials": 2200,
+            "months": 3
+          },
+          "expect": {
+            "targetDollars": 6600
+          }
+        }
+      },
+      {
+        "type": "calculator",
+        "calculatorId": "emergency-fund",
+        "title": "Find your number"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What counts as an emergency"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Unexpected medical or dental costs not covered by insurance.",
+          "Car repairs you need to keep working.",
+          "Essential appliance or home repairs (the fridge, a leaking pipe).",
+          "A gap in income — reduced hours, layoff, first month of a job search.",
+          "NOT: concerts, gifts, vacations, or a phone upgrade. Those are sinking-fund jobs."
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Starter fund first",
+        "text": "If $6,600 feels out of reach, aim for one month of essentials first ($2,200 in this example). Small and finished beats big and abandoned."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to build it without misery"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Open a separate savings account — distance prevents raids.",
+          "Automate a transfer the day after each payday.",
+          "Route every windfall (refund, cashback, gift) at least 50% to the fund.",
+          "Pause extra debt payoff briefly if it means finishing a starter fund faster.",
+          "When you use it, rebuild before any new optional saving."
+        ]
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where should the money sit?",
+            "a": "Somewhat boring and somewhat liquid: a savings account you can reach in a day or two, ideally earning interest. Not invested — emergency money shouldn't be able to drop 20% the week you need it."
+          },
+          {
+            "q": "What if I have debt?",
+            "a": "A common educational approach: build a small starter fund, then direct extra cash to high-interest debt, then grow the fund to three-plus months."
+          }
+        ]
+      }
+    ]
+  }
+}

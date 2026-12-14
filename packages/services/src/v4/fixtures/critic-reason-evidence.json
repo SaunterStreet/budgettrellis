@@ -1,0 +1,45 @@
+{
+  "type": "json_object",
+  "scrollStop": "ADEQUATE",
+  "saveWorthiness": "MEDIUM",
+  "clickWorthiness": "LOW",
+  "oneSecondMessage": "Keep the $5,000 annual savings goal visible",
+  "focalPoint": "CLEAR",
+  "feedReadability": "PASS",
+  "hierarchy": "PASS",
+  "coldViewerContext": "PASS",
+  "informationDensity": "TOO_SPARSE",
+  "visualPolish": "GOOD",
+  "trustworthiness": "PASS",
+  "problems": ["TOO_SPARSE", "LOW_INFORMATION_VALUE", "GENERIC_LAYOUT", "CTA_TOO_WEAK"],
+  "oneSecondClarity": "CLEAR",
+  "informationValue": "LOW",
+  "genericness": "MEDIUM",
+  "familySemanticFidelity": "PASS",
+  "evidence": [
+    {
+      "dimension": "SCROLL_STOP",
+      "observation": "Large serif headline and bold $5,000 block create a clear focal point at feed size."
+    },
+    {
+      "dimension": "INFORMATION_VALUE",
+      "observation": "Only the annual goal is shown; no monthly, weekly, or daily breakdown appears despite being available."
+    },
+    {
+      "dimension": "GENERIC_LAYOUT",
+      "observation": "Split-panel editorial layout with a single number reads as an interchangeable quote card."
+    },
+    {
+      "dimension": "COLD_VIEWER_CONTEXT",
+      "observation": "Brand name, category label, and annual goal context are visible without prior knowledge."
+    },
+    {
+      "dimension": "SAVE_WORTHINESS",
+      "observation": "The card offers a reminder to keep a goal visible but no actionable reference data to save."
+    },
+    {
+      "dimension": "FAMILY_SEMANTIC_FIDELITY",
+      "observation": "Editorial magazine styling and the goal-as-anchor relationship are visibly expressed."
+    }
+  ]
+}

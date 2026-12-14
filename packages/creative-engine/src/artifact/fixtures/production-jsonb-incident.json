@@ -1,0 +1,893 @@
+{
+  "article": {
+    "id": "cmubla2m3000bns07vtdptdyt",
+    "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+    "content": {
+      "blocks": [
+        {
+          "text": "Why $1,000 Is the Magic Number (and Why It's Okay If It's Not)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "A $1,000 emergency fund is a popular starter goal for a simple reason: it covers a lot of common surprises. A car repair, a co-pay, a busted water heater — many of life's mini-crises land somewhere in that range. Having $1,000 set aside turns a potential credit card balance into a non-event.",
+          "type": "paragraph"
+        },
+        {
+          "text": "But here's the no-guilt part: your number might be $500, or $2,000, or something in between. If you're just starting out, any cushion beats no cushion. The goal is momentum, not perfection. Starting small is not failing — it's how most people actually succeed.",
+          "type": "paragraph"
+        },
+        {
+          "text": "One important clarification: $1,000 is a starter fund, not a full emergency fund. Once you hit it, the next milestone is usually several months of essential expenses. But you don't need to think about that today. Today, you just need the first $1,000.",
+          "type": "paragraph"
+        },
+        {
+          "text": "This is a starting line, not a finish line. $1,000 buys you breathing room so a flat tire doesn't become a debt spiral. Full emergency funds come later, one milestone at a time.",
+          "type": "callout",
+          "variant": "info"
+        },
+        {
+          "text": "How to Find Money in Your Current Budget Without Feeling Deprived",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "You don't need a second job or a joyless budget to build your fund. You need to redirect money that's already slipping through the cracks. A quick budget review usually turns up more than people expect.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Audit your subscriptions. Scroll through your bank statement and look for recurring charges you forgot about — streaming services, apps, free trials that quietly converted. Cancel what you don't actively use.",
+            "Use a one-in-one-out rule for non-essentials. Want a new hoodie? Something similar leaves first. This slows spending without banning it.",
+            "Try a no-spend week or month challenge. Pick a window, cover only essentials, and drop everything else into your fund. Even a single no-spend week can add up fast.",
+            "Sell unused items. That bike in the garage, the old phone in a drawer, the kitchen gadget you used twice — turn clutter into your starter fund.",
+            "Ask for bill reductions. Call your phone, internet, and insurance providers and ask about discounts, promotions, or cheaper plans. One honest question — 'What's the best rate available to me?' — costs nothing and often saves real money each month."
+          ],
+          "ordered": false
+        },
+        {
+          "body": "Suppose you run a 7-day no-spend challenge and skip your usual $6/day coffee shop stop plus a $15 takeout night you'd normally order. Redirecting that $57 into your fund gets you over 5% of the way there in one week — without touching your rent, groceries, or anything essential.",
+          "type": "example",
+          "check": {
+            "kind": "challenge-total",
+            "expect": {
+              "totalDollars": 56.98
+            },
+            "inputs": {
+              "days": 7,
+              "dailyDollars": 8.14
+            }
+          },
+          "title": "No-Spend Week Math"
+        },
+        {
+          "text": "Pick the two or three ideas above that feel easiest for you. You don't have to do all of them. Small wins you actually repeat beat big plans you abandon.",
+          "type": "callout",
+          "variant": "tip"
+        },
+        {
+          "text": "Set Up Your Emergency Fund for Success",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Where you keep your emergency fund matters almost as much as how you fill it. The setup should make saving automatic and spending slightly annoying — in a good way. If your fund lives in the same account as your spending money, it will quietly evaporate.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Open a separate savings account. A high-yield savings account is ideal if you have access to one; otherwise, any savings account at your existing bank works. The separation is what counts.",
+            "Automate transfers, even tiny ones. Set a recurring transfer for payday — $10, $25, whatever works. Automation means you never have to remember or rely on willpower.",
+            "Name the account something motivating. 'Peace of Mind Fund' or 'Don't Touch Unless Disaster' hits different than 'Savings 2.'",
+            "Keep it slightly inconvenient to access. No debit card attached. If moving money takes an extra step, you'll only do it for real emergencies."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "The $1,000 Savings Plan: Three Speeds",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "There's no single right pace. Choose the speed that fits your budget right now — you can always speed up later.",
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            [
+              "Medium",
+              "$85/month",
+              "About 12 months",
+              "Modest room in the budget, low-maintenance approach"
+            ],
+            [
+              "Fast",
+              "$250/month",
+              "4 months",
+              "Combining several methods: subscription cuts, selling items, no-spend months"
+            ]
+          ],
+          "type": "table",
+          "columns": [
+            "Slow & steady",
+            "$20/week",
+            "50 weeks (about 1 year)",
+            "Very tight budgets, building the habit first"
+          ]
+        },
+        {
+          "type": "calculator",
+          "calculatorId": "savings-goal"
+        },
+        {
+          "body": "If you can move $85 from your checking account to your emergency fund each month, here's what it takes to reach a $1,000 goal:",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 83.33
+            },
+            "inputs": {
+              "months": 12,
+              "goalDollars": 1000
+            }
+          },
+          "title": "Medium Speed, $1,000 Goal"
+        },
+        {
+          "text": "Rounded numbers keep it simple: about $84/month hits $1,000 in a year. If that's too much, $20 a week works just as well — the habit matters more than the amount.",
+          "type": "callout",
+          "variant": "info"
+        },
+        {
+          "text": "What Counts as an Emergency (and What Doesn't)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Once the money is there, the challenge becomes protecting it. A simple test keeps things honest: a true emergency is unexpected, necessary, and urgent — all three at once.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Counts: car repair you need to get to work, an urgent medical or dental bill, a sudden home repair like a leaking pipe or broken furnace.",
+            "Doesn't count: a sale on something you've been eyeing, a vacation, a friend's birthday trip, routine expenses like oil changes or holiday gifts — those belong in your regular budget, not your fund."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Before you pull money out, use the pause-and-ask rule: wait 24 hours, then ask, 'Is this unexpected, necessary, AND urgent?' If it's only two of the three, it's not an emergency — it's a budgeting conversation.",
+          "type": "callout",
+          "variant": "tip"
+        },
+        {
+          "text": "How to Rebuild If You Have to Use It",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "If you dip into the fund for a genuine emergency, that's not failure — that's the fund doing exactly its job. You had the money when life happened, which is the entire point. Zero guilt. Now the only task is refilling it, and you already know how because you've done it once.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Restart your automatic transfers. If you paused them during the emergency, turn them back on the same day you notice the balance dropped.",
+            "Add a temporary boost. Run one no-spend week or sell a couple of items to speed up the refill — then return to your normal pace.",
+            "Celebrate the win. You handled an emergency without debt. That's a genuine financial milestone, even though the balance is lower now."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Frequently Asked Questions",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "a": "Start with a $1,000 starter fund if that's realistic for you. Once you have that cushion, a common next milestone is several months of essential expenses. Your exact number depends on your income stability, dependents, and monthly costs — your situation, not a universal rule.",
+              "q": "How much emergency fund do I need?"
+            },
+            {
+              "a": "In a separate savings account — ideally a high-yield savings account if you have access to one. The key features are separation from your spending money and easy-but-not-instant access. Don't put it in investments where its value can drop right when you need it.",
+              "q": "Where should I keep my emergency fund?"
+            },
+            {
+              "a": "Start smaller. A $200 or $500 cushion still absorbs many surprises and builds the habit. Adjust the goal to your reality — momentum matters more than hitting a specific number. You can raise the target once saving feels routine.",
+              "q": "What if I can't save $1,000?"
+            },
+            {
+              "a": "Many people find a small starter fund first prevents new debt when surprises hit, then they focus more on paying down balances. The right order depends on your interest costs and your situation — this is educational information, not individualized advice, so consider speaking with a qualified financial professional about your specific case.",
+              "q": "Should I save or pay off debt first?"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "creative": {
+    "id": "59333ab7-cc86-48dd-8eaa-437999297aec",
+    "articleId": "cmubla2m3000bns07vtdptdyt",
+    "templateKey": "artifact@1",
+    "status": "RENDERED",
+    "data": {
+      "artifact": {
+        "id": "66eb5df6409d636b07561eb3",
+        "kind": "DECISION",
+        "payload": {
+          "decision": {
+            "no": "Not all three: budget separately",
+            "yes": "All three: emergency fund",
+            "question": "Is it an emergency?",
+            "conditions": ["Unexpected", "Necessary", "Urgent"]
+          }
+        },
+        "purpose": "Check whether an expense qualifies as an emergency",
+        "sources": [
+          {
+            "hash": "a58f319d81342b902992389be078a761ecf5c515b90d844ce79c31a1b9278315",
+            "blockIndex": 20
+          },
+          {
+            "hash": "5cc4bfaf7830306860721d2a4847f5014cc40aad3bd8bdc798476167b0702f70",
+            "blockIndex": 21
+          }
+        ],
+        "version": "article-artifact@2",
+        "continuation": {
+          "kind": "INSTRUCTIONS",
+          "label": "Compare with the article’s qualifying and non-qualifying examples",
+          "blockIndices": [21]
+        },
+        "articleIdentity": "2d38aa8745e58e912fd26f99db414868c03a8026c98f089eab5555a783c0a3c0",
+        "distinctnessKey": "emergency-eligibility-conjunction"
+      },
+      "presentation": "OBJECT",
+      "artifactArticle": {
+        "id": "cmubla2m3000bns07vtdptdyt",
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "content": {
+          "blocks": [
+            {
+              "text": "Why $1,000 Is the Magic Number (and Why It's Okay If It's Not)",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "A $1,000 emergency fund is a popular starter goal for a simple reason: it covers a lot of common surprises. A car repair, a co-pay, a busted water heater — many of life's mini-crises land somewhere in that range. Having $1,000 set aside turns a potential credit card balance into a non-event.",
+              "type": "paragraph"
+            },
+            {
+              "text": "But here's the no-guilt part: your number might be $500, or $2,000, or something in between. If you're just starting out, any cushion beats no cushion. The goal is momentum, not perfection. Starting small is not failing — it's how most people actually succeed.",
+              "type": "paragraph"
+            },
+            {
+              "text": "One important clarification: $1,000 is a starter fund, not a full emergency fund. Once you hit it, the next milestone is usually several months of essential expenses. But you don't need to think about that today. Today, you just need the first $1,000.",
+              "type": "paragraph"
+            },
+            {
+              "text": "This is a starting line, not a finish line. $1,000 buys you breathing room so a flat tire doesn't become a debt spiral. Full emergency funds come later, one milestone at a time.",
+              "type": "callout",
+              "variant": "info"
+            },
+            {
+              "text": "How to Find Money in Your Current Budget Without Feeling Deprived",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "You don't need a second job or a joyless budget to build your fund. You need to redirect money that's already slipping through the cracks. A quick budget review usually turns up more than people expect.",
+              "type": "paragraph"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Audit your subscriptions. Scroll through your bank statement and look for recurring charges you forgot about — streaming services, apps, free trials that quietly converted. Cancel what you don't actively use.",
+                "Use a one-in-one-out rule for non-essentials. Want a new hoodie? Something similar leaves first. This slows spending without banning it.",
+                "Try a no-spend week or month challenge. Pick a window, cover only essentials, and drop everything else into your fund. Even a single no-spend week can add up fast.",
+                "Sell unused items. That bike in the garage, the old phone in a drawer, the kitchen gadget you used twice — turn clutter into your starter fund.",
+                "Ask for bill reductions. Call your phone, internet, and insurance providers and ask about discounts, promotions, or cheaper plans. One honest question — 'What's the best rate available to me?' — costs nothing and often saves real money each month."
+              ],
+              "ordered": false
+            },
+            {
+              "body": "Suppose you run a 7-day no-spend challenge and skip your usual $6/day coffee shop stop plus a $15 takeout night you'd normally order. Redirecting that $57 into your fund gets you over 5% of the way there in one week — without touching your rent, groceries, or anything essential.",
+              "type": "example",
+              "check": {
+                "kind": "challenge-total",
+                "expect": {
+                  "totalDollars": 56.98
+                },
+                "inputs": {
+                  "days": 7,
+                  "dailyDollars": 8.14
+                }
+              },
+              "title": "No-Spend Week Math"
+            },
+            {
+              "text": "Pick the two or three ideas above that feel easiest for you. You don't have to do all of them. Small wins you actually repeat beat big plans you abandon.",
+              "type": "callout",
+              "variant": "tip"
+            },
+            {
+              "text": "Set Up Your Emergency Fund for Success",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "Where you keep your emergency fund matters almost as much as how you fill it. The setup should make saving automatic and spending slightly annoying — in a good way. If your fund lives in the same account as your spending money, it will quietly evaporate.",
+              "type": "paragraph"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Open a separate savings account. A high-yield savings account is ideal if you have access to one; otherwise, any savings account at your existing bank works. The separation is what counts.",
+                "Automate transfers, even tiny ones. Set a recurring transfer for payday — $10, $25, whatever works. Automation means you never have to remember or rely on willpower.",
+                "Name the account something motivating. 'Peace of Mind Fund' or 'Don't Touch Unless Disaster' hits different than 'Savings 2.'",
+                "Keep it slightly inconvenient to access. No debit card attached. If moving money takes an extra step, you'll only do it for real emergencies."
+              ],
+              "ordered": false
+            },
+            {
+              "text": "The $1,000 Savings Plan: Three Speeds",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "There's no single right pace. Choose the speed that fits your budget right now — you can always speed up later.",
+              "type": "paragraph"
+            },
+            {
+              "rows": [
+                [
+                  "Medium",
+                  "$85/month",
+                  "About 12 months",
+                  "Modest room in the budget, low-maintenance approach"
+                ],
+                [
+                  "Fast",
+                  "$250/month",
+                  "4 months",
+                  "Combining several methods: subscription cuts, selling items, no-spend months"
+                ]
+              ],
+              "type": "table",
+              "columns": [
+                "Slow & steady",
+                "$20/week",
+                "50 weeks (about 1 year)",
+                "Very tight budgets, building the habit first"
+              ]
+            },
+            {
+              "type": "calculator",
+              "calculatorId": "savings-goal"
+            },
+            {
+              "body": "If you can move $85 from your checking account to your emergency fund each month, here's what it takes to reach a $1,000 goal:",
+              "type": "example",
+              "check": {
+                "kind": "savings-goal",
+                "expect": {
+                  "monthlyDollars": 83.33
+                },
+                "inputs": {
+                  "months": 12,
+                  "goalDollars": 1000
+                }
+              },
+              "title": "Medium Speed, $1,000 Goal"
+            },
+            {
+              "text": "Rounded numbers keep it simple: about $84/month hits $1,000 in a year. If that's too much, $20 a week works just as well — the habit matters more than the amount.",
+              "type": "callout",
+              "variant": "info"
+            },
+            {
+              "text": "What Counts as an Emergency (and What Doesn't)",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "Once the money is there, the challenge becomes protecting it. A simple test keeps things honest: a true emergency is unexpected, necessary, and urgent — all three at once.",
+              "type": "paragraph"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Counts: car repair you need to get to work, an urgent medical or dental bill, a sudden home repair like a leaking pipe or broken furnace.",
+                "Doesn't count: a sale on something you've been eyeing, a vacation, a friend's birthday trip, routine expenses like oil changes or holiday gifts — those belong in your regular budget, not your fund."
+              ],
+              "ordered": false
+            },
+            {
+              "text": "Before you pull money out, use the pause-and-ask rule: wait 24 hours, then ask, 'Is this unexpected, necessary, AND urgent?' If it's only two of the three, it's not an emergency — it's a budgeting conversation.",
+              "type": "callout",
+              "variant": "tip"
+            },
+            {
+              "text": "How to Rebuild If You Have to Use It",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "text": "If you dip into the fund for a genuine emergency, that's not failure — that's the fund doing exactly its job. You had the money when life happened, which is the entire point. Zero guilt. Now the only task is refilling it, and you already know how because you've done it once.",
+              "type": "paragraph"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Restart your automatic transfers. If you paused them during the emergency, turn them back on the same day you notice the balance dropped.",
+                "Add a temporary boost. Run one no-spend week or sell a couple of items to speed up the refill — then return to your normal pace.",
+                "Celebrate the win. You handled an emergency without debt. That's a genuine financial milestone, even though the balance is lower now."
+              ],
+              "ordered": false
+            },
+            {
+              "text": "Frequently Asked Questions",
+              "type": "heading",
+              "level": 2
+            },
+            {
+              "type": "faq",
+              "items": [
+                {
+                  "a": "Start with a $1,000 starter fund if that's realistic for you. Once you have that cushion, a common next milestone is several months of essential expenses. Your exact number depends on your income stability, dependents, and monthly costs — your situation, not a universal rule.",
+                  "q": "How much emergency fund do I need?"
+                },
+                {
+                  "a": "In a separate savings account — ideally a high-yield savings account if you have access to one. The key features are separation from your spending money and easy-but-not-instant access. Don't put it in investments where its value can drop right when you need it.",
+                  "q": "Where should I keep my emergency fund?"
+                },
+                {
+                  "a": "Start smaller. A $200 or $500 cushion still absorbs many surprises and builds the habit. Adjust the goal to your reality — momentum matters more than hitting a specific number. You can raise the target once saving feels routine.",
+                  "q": "What if I can't save $1,000?"
+                },
+                {
+                  "a": "Many people find a small starter fund first prevents new debt when surprises hit, then they focus more on paying down balances. The right order depends on your interest costs and your situation — this is educational information, not individualized advice, so consider speaking with a qualified financial professional about your specific case.",
+                  "q": "Should I save or pay off debt first?"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "generationMeta": {
+      "batch": {
+        "passed": true,
+        "violations": []
+      },
+      "board": {
+        "reason": "matched  + category",
+        "boardId": "cmu62ins0000pnx0zk2l82b1y",
+        "boardName": "Saving Money",
+        "confidence": 0.65
+      },
+      "source": "ARTICLE_ARTIFACT",
+      "batchId": "ab43349c-350f-447f-8cdf-afde35e81904",
+      "palette": "sage",
+      "artifact": {
+        "kind": "DECISION",
+        "version": "article-artifact@2",
+        "continuation": {
+          "kind": "INSTRUCTIONS",
+          "label": "Compare with the article’s qualifying and non-qualifying examples",
+          "blockIndices": [21]
+        },
+        "editorialBasis": "Source-bound useful operation with complete source copy in a bounded OBJECT presentation. Render and feed gates establish eligibility for human review, never human approval.",
+        "distinctnessKey": "emergency-eligibility-conjunction"
+      },
+      "batchSeq": 2,
+      "renderQa": {
+        "issues": [],
+        "passed": true,
+        "fontFit": [
+          {
+            "text": 13,
+            "width": 840,
+            "fontPx": 26,
+            "height": 38,
+            "passed": true,
+            "region": "brand",
+            "attempts": 1
+          },
+          {
+            "text": 13,
+            "width": 840,
+            "fontPx": 100,
+            "height": 248,
+            "passed": true,
+            "region": "headline",
+            "attempts": 1
+          },
+          {
+            "text": 23,
+            "width": 840,
+            "fontPx": 40,
+            "height": 68,
+            "passed": true,
+            "region": "instruction",
+            "attempts": 1
+          },
+          {
+            "text": 11,
+            "width": 560,
+            "fontPx": 48,
+            "height": 68,
+            "passed": true,
+            "region": "conditionText0",
+            "attempts": 1
+          },
+          {
+            "text": 10,
+            "width": 560,
+            "fontPx": 48,
+            "height": 68,
+            "passed": true,
+            "region": "conditionText1",
+            "attempts": 1
+          },
+          {
+            "text": 7,
+            "width": 560,
+            "fontPx": 48,
+            "height": 68,
+            "passed": true,
+            "region": "conditionText2",
+            "attempts": 1
+          },
+          {
+            "text": 25,
+            "width": 340,
+            "fontPx": 38,
+            "height": 158,
+            "passed": true,
+            "region": "yesAnswer",
+            "attempts": 1
+          },
+          {
+            "text": 32,
+            "width": 340,
+            "fontPx": 38,
+            "height": 158,
+            "passed": true,
+            "region": "noAnswer",
+            "attempts": 1
+          },
+          {
+            "text": 65,
+            "width": 840,
+            "fontPx": 30,
+            "height": 75,
+            "passed": true,
+            "region": "cta",
+            "attempts": 1
+          },
+          {
+            "text": 17,
+            "width": 840,
+            "fontPx": 26,
+            "height": 38,
+            "passed": true,
+            "region": "url",
+            "attempts": 1
+          }
+        ],
+        "metrics": {
+          "boxiness": 0,
+          "ctaFontPx": 30,
+          "minFontPx": 26,
+          "bodyFontPx": 48,
+          "heroFontPx": null,
+          "usefulUnits": 6,
+          "headlineChars": 13,
+          "headlineLines": 1,
+          "ctaIntegration": 0.95,
+          "feedProofUnits": 6,
+          "focalAreaShare": 0,
+          "headlineFontPx": 100,
+          "hierarchyRatio": 2.1,
+          "silhouetteBands": [0.22, 0.366, 0.414],
+          "whitespaceBalance": 0.806,
+          "contentCoveragePct": 24,
+          "identicalPanelGroups": 0,
+          "decorativeDeadMassShare": 0,
+          "emptySignificantContainers": 0
+        },
+        "regional": {
+          "regions": [
+            {
+              "region": "brand",
+              "inkRatio": 0.2021743812656642
+            },
+            {
+              "region": "headline",
+              "inkRatio": 0.3536270071284562
+            },
+            {
+              "region": "instruction",
+              "inkRatio": 0.3031118697478992
+            },
+            {
+              "region": "conditionText0",
+              "inkRatio": 0.3673717338497899
+            },
+            {
+              "region": "conditionText1",
+              "inkRatio": 0.3190716911764706
+            },
+            {
+              "region": "conditionText2",
+              "inkRatio": 0.2337582884716387
+            },
+            {
+              "region": "yesAnswer",
+              "inkRatio": 0.3245334605361132
+            },
+            {
+              "region": "noAnswer",
+              "inkRatio": 0.3930536811243485
+            },
+            {
+              "region": "cta",
+              "inkRatio": 0.4444032738095238
+            },
+            {
+              "region": "url",
+              "inkRatio": 0.1747483944235589
+            }
+          ],
+          "diagnostics": [],
+          "largestEmptyBand": 120
+        },
+        "specHash": "074aa2babbc23685e7e1ee8ee516d5cad7d0ee5c583204781bb170d515586269",
+        "perceptual": {
+          "dHash": "81c1c1c1c1c1c999",
+          "layoutFingerprint": {
+            "grid": "03ffde79effffc0000000000000",
+            "textAreaRatio": 0.37,
+            "imageAreaRatio": 0,
+            "occupancyRatio": 0.78
+          }
+        },
+        "mediaAssetId": "cmujj68c70001o7078srwi2fo"
+      },
+      "semantic": {
+        "issues": [],
+        "status": "PASS",
+        "promise": null,
+        "version": "artifact-semantic@1",
+        "identity": "1e32c61ceb27ef64a3bba089a3559b569d2295b8fdb907b988ababa94eb197dc",
+        "manifest": {
+          "nodes": [],
+          "family": "concept:artifact-66eb5df6409d636b07561eb3",
+          "version": "concept-semantic@1",
+          "cadences": []
+        },
+        "advisories": [
+          "Source-bound information and destination verified; usefulness still requires human review."
+        ],
+        "applicable": true,
+        "repairMode": null
+      },
+      "mathGuard": {
+        "issues": [],
+        "status": "PASS"
+      },
+      "qaSpecHash": "074aa2babbc23685e7e1ee8ee516d5cad7d0ee5c583204781bb170d515586269",
+      "similarity": {
+        "state": "UNIQUE",
+        "reason": "Source-bound artifact passed current selection and live novelty gates"
+      },
+      "visualCritic": {
+        "state": "AI_VISUAL_QA_UNAVAILABLE"
+      },
+      "selectionMode": "ARTIFACT_SELECTION",
+      "creativeRootId": "59333ab7-cc86-48dd-8eaa-437999297aec",
+      "articleIdentity": "6175539ac216e6801ad7931a39e3fe8a143965ad6cfde09ab70a75b1e4361876",
+      "artifactNovelty": {
+        "result": "NO_EQUIVALENT_LIVE_VALUE",
+        "version": "useful-value@1",
+        "identity": "useful-value@1:455fab7236f89d257fcb038949bbb502e6459791aa49d713f835cee3c251e5b7",
+        "liveRowsChecked": 56
+      },
+      "artifactRequestId": "cmujj639l0000qg01ppbxjtik",
+      "artifactSelection": {
+        "outcome": "SELECTED_FOR_REVIEW",
+        "version": "artifact-selection@1",
+        "rejected": [
+          {
+            "reason": "UNNAMED_SOURCE_OPERATION",
+            "candidateId": "e3f70085ae4c59526c288404"
+          },
+          {
+            "reason": "MATH_BLOCKED",
+            "candidateId": "00326f14c24f3fcd16c60f33"
+          }
+        ],
+        "rendered": 1,
+        "selected": 1,
+        "maxFinals": 3,
+        "considered": 3
+      },
+      "batchCompletedCount": 1,
+      "batchRequestedCount": 1,
+      "structuralSignature": {
+        "ctaZone": "bottom",
+        "gridRows": 1,
+        "cardCount": 0,
+        "gridColumns": 1,
+        "readingFlow": "center-out",
+        "regionCount": 10,
+        "headlineZone": "top",
+        "densityBucket": "LOW",
+        "layoutGrammar": "artifact/COMPARISON",
+        "recipeRegions": [
+          {
+            "x": 80,
+            "y": 83,
+            "role": "dominant",
+            "width": 840,
+            "height": 38,
+            "primitive": "brand"
+          },
+          {
+            "x": 80,
+            "y": 143,
+            "role": "headline",
+            "width": 840,
+            "height": 248,
+            "primitive": "headline"
+          },
+          {
+            "x": 80,
+            "y": 398,
+            "role": "dominant",
+            "width": 840,
+            "height": 68,
+            "primitive": "instruction"
+          },
+          {
+            "x": 220,
+            "y": 533,
+            "role": "dominant",
+            "width": 560,
+            "height": 68,
+            "primitive": "conditionText0"
+          },
+          {
+            "x": 220,
+            "y": 705,
+            "role": "dominant",
+            "width": 560,
+            "height": 68,
+            "primitive": "conditionText1"
+          },
+          {
+            "x": 220,
+            "y": 878,
+            "role": "dominant",
+            "width": 560,
+            "height": 68,
+            "primitive": "conditionText2"
+          },
+          {
+            "x": 105,
+            "y": 1080,
+            "role": "dominant",
+            "width": 340,
+            "height": 158,
+            "primitive": "yesAnswer"
+          },
+          {
+            "x": 555,
+            "y": 1080,
+            "role": "dominant",
+            "width": 340,
+            "height": 158,
+            "primitive": "noAnswer"
+          },
+          {
+            "x": 80,
+            "y": 1313,
+            "role": "cta",
+            "width": 840,
+            "height": 75,
+            "primitive": "cta"
+          },
+          {
+            "x": 80,
+            "y": 1388,
+            "role": "dominant",
+            "width": 840,
+            "height": 38,
+            "primitive": "url"
+          }
+        ],
+        "signatureHash": "frkmlq",
+        "textAreaRatio": 0.25,
+        "backgroundMode": "tinted",
+        "dominantRegion": "number",
+        "heroNumberZone": "center-dominant",
+        "imageAreaRatio": 0,
+        "alignmentPattern": "center",
+        "numberScaleBucket": "none",
+        "headlineScaleBucket": "short",
+        "compositionArchetype": "ARTIFACT_DECISION_OBJECT"
+      }
+    },
+    "mediaAssetId": "cmujj68c70001o7078srwi2fo",
+    "contentHash": "074aa2babbc23685e7e1ee8ee516d5cad7d0ee5c583204781bb170d515586269",
+    "projectId": "cmu62inov0000nx0zx5iru2ke",
+    "family": "PROBLEM_SOLUTION",
+    "hookType": "LIST",
+    "layout": "decision-object",
+    "headline": "An emergency?",
+    "subtitle": "",
+    "cta": "Compare with the article’s qualifying and non-qualifying examples",
+    "mediaAsset": {
+      "id": "cmujj68c70001o7078srwi2fo",
+      "projectId": "cmu62inov0000nx0zx5iru2ke",
+      "kind": "IMAGE",
+      "provider": "local",
+      "model": "html-renderer",
+      "prompt": "",
+      "storageKey": "creatives/59333ab7-cc86-48dd-8eaa-437999297aec/074aa2babbc23685e7e1ee8ee516d5cad7d0ee5c583204781bb170d515586269.png",
+      "url": "/media/creatives/59333ab7-cc86-48dd-8eaa-437999297aec/074aa2babbc23685e7e1ee8ee516d5cad7d0ee5c583204781bb170d515586269.png",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 84278,
+      "mimeType": "image/png",
+      "altText": "An emergency?. ",
+      "generationMeta": null,
+      "costUsd": null,
+      "createdAt": "2026-09-27T08:02:20.983Z"
+    }
+  },
+  "job": {
+    "id": "cmujj639l0000qg01ppbxjtik",
+    "type": "GENERATE_CREATIVE",
+    "status": "COMPLETED",
+    "payload": {
+      "articleId": "cmubla2m3000bns07vtdptdyt",
+      "maxFinals": 3,
+      "operation": "ARTIFACT_BATCH",
+      "v4Progress": {
+        "stage": "PLANNING",
+        "total": 12,
+        "completed": 0
+      },
+      "selectionMode": "ARTIFACT_SELECTION",
+      "articleIdentity": "6175539ac216e6801ad7931a39e3fe8a143965ad6cfde09ab70a75b1e4361876",
+      "candidateBudget": 12,
+      "artifactSelection": {
+        "outcome": "SELECTED_FOR_REVIEW",
+        "version": "artifact-selection@1",
+        "rejected": [
+          {
+            "reason": "UNNAMED_SOURCE_OPERATION",
+            "candidateId": "e3f70085ae4c59526c288404"
+          },
+          {
+            "reason": "MATH_BLOCKED",
+            "candidateId": "00326f14c24f3fcd16c60f33"
+          }
+        ],
+        "rendered": 1,
+        "selected": 1,
+        "maxFinals": 3,
+        "considered": 3
+      }
+    },
+    "attempts": 1,
+    "error": null
+  }
+}

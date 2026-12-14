@@ -1,0 +1,910 @@
+{
+  "id": "df5f47af-d82a-4e14-9e39-b5b666ce15cc",
+  "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+  "content": {
+    "blocks": [
+      {
+        "text": "Paying bills doesn't have to feel like a monthly ambush. If you've ever opened your banking app with a knot in your stomach, wondering what's due, what already came out, and whether you have enough left, you're not alone. Most people juggle bills reactively \u2014 paying whatever shows up, whenever it shows up \u2014 until something slips through the cracks.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A monthly bills checklist changes that. Instead of reacting, you follow a simple routine: pay what's due, review what's changed, and plan for what's coming. Three passes, once a month. That's it.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This guide walks you through building that checklist from scratch. No complicated spreadsheets required. No judgment about how you've handled money before. Just a clear, practical system you can start using this month.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Why a Monthly Bills Checklist Works",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "rows": [
+          ["Bill", ""],
+          ["Amount", ""],
+          ["Due Date", ""],
+          ["Autopay (Y/N)", ""],
+          ["Paid (checkbox)", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Bill", "Amount", "Due Date", "Autopay (Y/N)", "Paid (checkbox)"],
+        "sourceObjectId": "7ea020f2c91a935ea3efe93be383b2b8ea2d41339369be7eccbe50101b0bd2bb"
+      },
+      {
+        "type": "list",
+        "items": ["Set a single 'bill day' or two per month that match your paydays."],
+        "ordered": true,
+        "sourceObjectId": "a29257fd2b2a6d4d2e0146451b8599d0a14fc9c5354ea5427ae663123c925170"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Compare this month's bill amounts to last month's and circle anything that moved.",
+          "Check subscriptions and recurring charges for price changes or forgotten sign-ups."
+        ],
+        "ordered": true,
+        "sourceObjectId": "cfa5adc3e75cc07b7b29d463261f5adeba40d6b78a9b2e39f23ba5313159b9a5"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add a third mini-table for 'Review Flags' with columns for Bill, What Changed, and Action Taken."
+        ],
+        "ordered": true,
+        "sourceObjectId": "6bf2c2a1df49fad17575bc2281cdbda36e13dbb91eed57746514d0ea1e96dc4f"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Week 1: Pay all bills due in the first half of the month and update the Paid column.",
+          "Week 2: Do the Review pass \u2014 compare amounts, check subscriptions, note anything odd.",
+          "Week 3: Do the Plan pass \u2014 update the 12-month view and set aside money for non-monthly bills.",
+          "Week 4: Confirm everything is paid, reconcile the account, and prep the next month's checklist."
+        ],
+        "ordered": true,
+        "sourceObjectId": "3bb92d012631167a4258cc88cc56a024c672bb4a50fad70c8dc84fe779a3f197"
+      },
+      {
+        "text": "The problem with most bill-paying approaches is that they're scattered. A bill here, a subscription there, an annual charge you forgot about until it hit your account. When everything lives in your head, you're always one busy week away from a late fee or an overdraft.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A checklist moves all of that out of your head and onto one page. It gives you a single place to see what's due, what you've paid, and what needs attention. More importantly, it separates three different money tasks that people tend to blur together:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Paying \u2014 making sure the bills that are due actually get paid on time.",
+          "Reviewing \u2014 checking that the amounts are right and nothing unexpected crept in.",
+          "Planning \u2014 setting money aside for bills that aren't due this month but will be soon."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "When you handle all three in one sitting, you stop being surprised. And when you stop being surprised, bills become boring. Boring is the goal.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 1: List Every Bill You Have",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Before you can pay, review, or plan, you need to know what you're dealing with. Start by listing every recurring bill and charge that hits your accounts in a typical month. Don't filter yet \u2014 just write them down.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Go through your last two or three bank and credit card statements line by line. You're looking for anything that repeats: rent, utilities, phone, internet, insurance, loan payments, subscription services, gym memberships, cloud storage, streaming platforms, and anything else that shows up regularly.",
+        "type": "paragraph"
+      },
+      {
+        "text": "You'll likely find a few charges you forgot about. That's normal. The point isn't to feel bad about it \u2014 it's to get everything visible so you can make decisions from a place of clarity.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you share expenses with a partner or roommate, list those bills too and note who pays what. Shared bills are the ones most likely to fall through the cracks.",
+        "type": "callout",
+        "title": "Tip",
+        "variant": "tip"
+      },
+      {
+        "text": "Step 2: Build Your Bill Tracking Table",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Once you have your list, organize it into a simple table. You can do this on paper, in a notes app, or in a spreadsheet \u2014 whatever you'll actually use. The format matters less than the habit of keeping it in one place.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["Bill", ""],
+          ["Amount", ""],
+          ["Due Date", ""],
+          ["Autopay (Y/N)", ""],
+          ["Paid (checkbox)", ""]
+        ],
+        "type": "table",
+        "caption": "Monthly Bills Tracker",
+        "columns": ["Field", "Bill", "Amount", "Due Date", "Autopay (Y/N)", "Paid (checkbox)"]
+      },
+      {
+        "text": "Fill in one row per bill. The columns do specific work:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bill \u2014 the name of the company or service.",
+          "Amount \u2014 what you expect to pay this month. For variable bills like utilities, use your best estimate and update it after the bill arrives.",
+          "Due Date \u2014 the day it's due, not the day you plan to pay it.",
+          "Autopay \u2014 whether it comes out automatically. This matters because autopay bills still need to be reviewed, even though you don't have to manually pay them.",
+          "Paid \u2014 a simple checkbox so you can see at a glance what's done."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "If you want a more visual overview of your whole month, a one-page money map can help you see how bills and income line up. The goal is the same: get everything out of your head and onto one page.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 3: Set a Bill Day (or Two)",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The single biggest upgrade to your bill routine is picking a specific day \u2014 or two \u2014 to handle everything. Random bill-paying leads to missed due dates and mental clutter. A set bill day turns it into a routine.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The best bill days line up with your paydays. If you get paid on the first and the fifteenth, those are natural bill days. If your income is irregular, pick two dates that fall shortly after money typically arrives.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": ["Set a single 'bill day' or two per month that match your paydays."],
+        "ordered": true
+      },
+      {
+        "text": "On each bill day, open your tracker and work through the bills due before your next bill day. Pay them, check them off, and close the app. The whole thing should take a few minutes once you're in the habit.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Irregular income makes bill timing trickier, but the checklist still works. You just prioritize by due date rather than by paycheck. Pay what's due first, then allocate what's left. For a deeper system, see our guide on planning bills when your paycheck changes every time.",
+        "type": "callout",
+        "title": "If your paycheck changes every time",
+        "variant": "info"
+      },
+      {
+        "text": "Step 4: The Review Pass",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Paying bills is only half the job. The review pass is where you catch problems before they get expensive. It's also where you find money you didn't know you were losing.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Once a month \u2014 ideally on your second bill day \u2014 compare this month's bill amounts to last month's. Look for anything that moved. A utility bill that jumped could mean a rate change, a leak, or a billing error. A subscription that increased could mean a quiet price hike.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Compare this month's bill amounts to last month's and circle anything that moved.",
+          "Check subscriptions and recurring charges for price changes or forgotten sign-ups."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "This is also the moment to scan for charges you don't recognize. Recurring charges are easy to miss because they're small and automatic. A subscription you stopped using months ago can quietly drain your account for a long time before you notice.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you find subscriptions you're not using, don't cancel them in a panic. Run a quick subscription audit: decide what to keep, what to cancel, and what to downgrade. Some services are worth keeping. Others aren't. The review pass just makes sure you're choosing rather than defaulting.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Adding a Review Flags Table",
+        "type": "heading",
+        "level": 3
+      },
+      {
+        "text": "If you want to track what you find during the review pass, add a small second table to your checklist. This is where you note anything that changed and what you did about it.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add a third mini-table for 'Review Flags' with columns for Bill, What Changed, and Action Taken."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "This table does two things. First, it gives you a record of what you've already handled, so you don't re-investigate the same charge next month. Second, it surfaces patterns. If the same bill keeps flagging, that's a signal to dig deeper \u2014 maybe call the company, switch plans, or renegotiate.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 5: The Plan Pass",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The plan pass is where you look beyond this month. Most people's bill stress comes not from the bills they see, but from the ones they forget \u2014 the annual insurance premium, the car registration, the holiday season, the back-to-school costs. These aren't emergencies. They're predictable. They just feel like emergencies because they weren't planned for.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Once a month, take a few minutes to look at the next several months. What's coming that isn't a regular monthly bill? Write it down. Then decide how much to set aside each month so it's covered when it arrives.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This is the core idea behind a sinking fund: saving a little each month for a known future expense. It's not about being restrictive. It's about making sure that when the bill arrives, you already have the money \u2014 and it doesn't wreck your month.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're not sure how much to set aside, start with the cost and the due date. Divide the cost by the number of months until it's due. That's your monthly amount. For a more detailed walkthrough, see our guide on how much to put in a sinking fund.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Once you know your monthly sinking fund amount, set up an automatic transfer to a separate savings account on your bill day. You won't miss what you don't see, and the money will be there when you need it.",
+        "type": "callout",
+        "title": "Make it automatic",
+        "variant": "tip"
+      },
+      {
+        "text": "Step 6: Put It on a Monthly Rhythm",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "A checklist only helps if you actually use it. The easiest way to make it stick is to tie each part of the checklist to a specific week of the month. That way, you're never trying to do everything at once.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Week 1: Pay all bills due in the first half of the month and update the Paid column.",
+          "Week 2: Do the Review pass \u2014 compare amounts, check subscriptions, note anything odd.",
+          "Week 3: Do the Plan pass \u2014 update the 12-month view and set aside money for non-monthly bills.",
+          "Week 4: Confirm everything is paid, reconcile the account, and prep the next month's checklist."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "This rhythm spreads the work across the month so no single day feels overwhelming. It also builds in a natural checkpoint at the end of each month, so you start the next one already organized.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you want to go further, a payday reset can help you handle the first few minutes after money arrives \u2014 paying yourself first, covering what's due, and setting aside what's needed for the weeks ahead.",
+        "type": "paragraph"
+      },
+      {
+        "text": "What to Do When Money Is Tight",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Some months, the checklist will show you that there isn't enough to cover everything. That's not a failure of the system \u2014 it's the system doing its job. Seeing the shortfall early gives you options you wouldn't have if you found out when a payment bounced.",
+        "type": "paragraph"
+      },
+      {
+        "text": "When money is tight, prioritize in this order:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Housing and utilities \u2014 keeping a roof over your head and the lights on comes first.",
+          "Food and transportation \u2014 the basics you need to function and earn.",
+          "Minimum payments on debts \u2014 protect your credit and avoid late fees.",
+          "Everything else \u2014 subscriptions, extras, and non-essential spending."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "Then look for breathing room. Call the companies you're struggling with \u2014 many have hardship programs or will adjust due dates. Pause subscriptions. Look for spending swaps that reduce costs without feeling like punishment.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Ignoring a bill doesn't make it go away \u2014 it adds late fees and can damage your credit. Call the company before the due date. Most would rather work out a plan than send you to collections.",
+        "type": "callout",
+        "title": "Don't ignore a bill you can't pay",
+        "variant": "warning"
+      },
+      {
+        "text": "Building a Buffer for the Unexpected",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The monthly bills checklist handles the bills you know about. But life also has bills you don't see coming \u2014 the car repair, the medical copay, the laptop that dies during finals week. Those aren't monthly bills, but they're still real expenses.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A small emergency fund is the buffer that keeps a surprise from turning into a crisis. It doesn't have to be huge to be useful. Even a modest cushion can mean the difference between handling a problem calmly and putting it on a credit card you'll pay off for months.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're starting from zero, our guide on building an emergency fund without feeling broke walks through how to do it in small, sustainable steps. The key is to start before you need it \u2014 not after.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Common Monthly Bills Checklist Mistakes",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Even with a good system, a few habits can undermine your progress. Watch out for these:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Relying on autopay without reviewing. Autopay prevents late payments, but it also hides price increases and forgotten subscriptions. Review every autopay bill at least once a month.",
+          "Paying bills as they arrive instead of on a set day. This keeps you in reactive mode and makes it harder to see your full financial picture.",
+          "Forgetting non-monthly bills. Annual, quarterly, and seasonal expenses are the ones that cause the most stress. Put them on your plan pass.",
+          "Not updating the tracker when things change. A bill that increased or a subscription you cancelled should be reflected in your table. Otherwise your numbers drift from reality.",
+          "Trying to do everything at once. The checklist works best when it's spread across the month, not crammed into one stressful session."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "Making the Checklist Your Own",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The template above is a starting point, not a rulebook. Some people prefer a paper checklist on the fridge. Others use a spreadsheet, a notes app, or a budgeting app. Some want a detailed tracker with every bill listed; others want a simple three-item reminder.",
+        "type": "paragraph"
+      },
+      {
+        "text": "What matters is that your system is:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Visible \u2014 you can see it without digging.",
+          "Current \u2014 it reflects what's actually happening with your bills.",
+          "Simple enough to maintain \u2014 if it's too complicated, you'll stop using it."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "If your income varies a lot, you might build your checklist around due dates rather than paydays. If you share finances with a partner, you might split the checklist into two columns \u2014 one for each person. If you're paid biweekly, a paycheck budgeting approach can help you align bills with each deposit.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The best checklist is the one you'll actually use. Start simple. Add complexity only when you need it.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A Sample Month at a Glance",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Here's what a month might look like once the system is running:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "First bill day: Pay rent, utilities, phone, and internet. Check them off. Note anything due before the next bill day.",
+          "Mid-month review: Compare this month's bills to last month's. Spot a streaming service that went up in price. Decide to downgrade it. Log it in the Review Flags table.",
+          "Plan pass: Notice that car insurance renews in a few months. Set up a monthly transfer to a sinking fund so it's covered.",
+          "End of month: Confirm everything's paid. Reconcile the account. Prep next month's checklist. Done."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "That's the whole system. Pay, review, plan. Repeat each month. Over time, it becomes automatic \u2014 and the stress around bills fades into the background.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Frequently Asked Questions",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "Once a month is enough for most people. The review pass takes a few minutes and catches price changes, forgotten subscriptions, and billing errors before they compound. If your bills change frequently \u2014 variable income, seasonal utilities \u2014 you might review more often.",
+            "q": "How often should I review my bills?"
+          },
+          {
+            "a": "Autopay is great for avoiding late fees, but it's not a substitute for reviewing. Autopay bills still need to be checked each month for price changes and unauthorized charges. Use autopay for convenience, but keep them on your checklist.",
+            "q": "Should I put everything on autopay?"
+          },
+          {
+            "a": "Prioritize housing, utilities, food, and transportation first. Then minimum debt payments. Contact companies you can't pay before the due date \u2014 many have hardship options. Don't ignore bills; that only makes them more expensive.",
+            "q": "What if I can't pay all my bills this month?"
+          },
+          {
+            "a": "Add them to your plan pass. List the expense, the amount, and the due date. Divide the amount by the months until it's due, and set that aside each month in a sinking fund. When the bill arrives, the money is already there.",
+            "q": "How do I handle bills that aren't monthly?"
+          },
+          {
+            "a": "Either works. The format matters less than the habit. Some people prefer paper because it's visible and tactile. Others prefer a spreadsheet or app because it's easy to update. Pick whichever you'll actually maintain.",
+            "q": "Do I need a spreadsheet, or can I use paper?"
+          },
+          {
+            "a": "Build your checklist around due dates rather than paydays. Pay what's due first when money arrives, then allocate what's left. For a deeper system, see our guide on planning bills when your paycheck changes every time.",
+            "q": "What if my income is irregular?"
+          }
+        ]
+      },
+      {
+        "text": "The Bottom Line",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "A monthly bills checklist isn't about restriction or complicated budgeting. It's about replacing guesswork with a simple routine. Pay what's due. Review what's changed. Plan for what's coming.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Do that once a month, and bills stop being a source of dread. They become just another task \u2014 one you handle calmly, on your schedule, with everything in one place.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Start this month. List your bills. Pick a bill day. Run the three passes. Then do it again next month. The routine will do the rest.",
+        "type": "paragraph"
+      }
+    ],
+    "contentPlan": {
+      "id": "c89df6f4f00e4e164a692d7f469d50ce4a7a745c4a3a9f12a448145afb2a8415",
+      "owner": {
+        "briefId": "cmuom8c260014qc07ax833xg3",
+        "topicId": "cmuom82of00mvpr01tbryfzll",
+        "articleId": "df5f47af-d82a-4e14-9e39-b5b666ce15cc",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "caee2a732674fdd0e82b8145ff32c3d58123977280f4923573a9a0137cf0efb9"
+      },
+      "claims": [],
+      "objects": [
+        {
+          "id": "7ea020f2c91a935ea3efe93be383b2b8ea2d41339369be7eccbe50101b0bd2bb",
+          "name": "Tracking table 2",
+          "block": {
+            "rows": [
+              ["Bill", ""],
+              ["Amount", ""],
+              ["Due Date", ""],
+              ["Autopay (Y/N)", ""],
+              ["Paid (checkbox)", ""]
+            ],
+            "type": "table",
+            "columns": ["Field", "Bill", "Amount", "Due Date", "Autopay (Y/N)", "Paid (checkbox)"]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "a29257fd2b2a6d4d2e0146451b8599d0a14fc9c5354ea5427ae663123c925170",
+          "name": "Suggested steps 2",
+          "block": {
+            "type": "list",
+            "items": ["Set a single 'bill day' or two per month that match your paydays."],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "cfa5adc3e75cc07b7b29d463261f5adeba40d6b78a9b2e39f23ba5313159b9a5",
+          "name": "Suggested steps 3",
+          "block": {
+            "type": "list",
+            "items": [
+              "Compare this month's bill amounts to last month's and circle anything that moved.",
+              "Check subscriptions and recurring charges for price changes or forgotten sign-ups."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [2]
+        },
+        {
+          "id": "6bf2c2a1df49fad17575bc2281cdbda36e13dbb91eed57746514d0ea1e96dc4f",
+          "name": "Suggested steps 5",
+          "block": {
+            "type": "list",
+            "items": [
+              "Add a third mini-table for 'Review Flags' with columns for Bill, What Changed, and Action Taken."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [4]
+        },
+        {
+          "id": "3bb92d012631167a4258cc88cc56a024c672bb4a50fad70c8dc84fe779a3f197",
+          "name": "Day-by-day plan 6",
+          "block": {
+            "type": "list",
+            "items": [
+              "Week 1: Pay all bills due in the first half of the month and update the Paid column.",
+              "Week 2: Do the Review pass \u2014 compare amounts, check subscriptions, note anything odd.",
+              "Week 3: Do the Plan pass \u2014 update the 12-month view and set aside money for non-monthly bills.",
+              "Week 4: Confirm everything is paid, reconcile the account, and prep the next month's checklist."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [5]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "0229522470de51102b2560f11c492feaf9932837b83e9def47fcbf155e72773e",
+          "e8d18fb184d876355e651c65b03314c0754eba354d3725e1748f2ab2ad4ff448",
+          "2fc25888c309d1cf7f069bf1ea65f7c1bdc949e632163ca1985f7284c4a19b03",
+          "2cd6d7f90662a42e36517c95390a0f8c0370c6ead0d9ccb7043212b10cbf17a7",
+          "183c07bf8e03470e8344b5fde1980f55e2db6484f22519a9d4ffdac84166099e"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+      "wordTarget": 2000,
+      "briefSnapshot": {
+        "angle": "A printable-feeling monthly bills checklist that walks a young adult through paying what's due, reviewing what changed, and planning for what's coming \u2014 organized as three repeatable passes (Pay, Review, Plan) with a copyable table template and a one-page schedule so the same routine works every month.",
+        "claims": [
+          {
+            "claim": "Organize your monthly bills checklist into three passes: Pay (what's due now), Review (what changed), and Plan (what's coming).",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "List every bill due in the next 30 days with bill name, amount, due date, payment method, and the account it drafts from.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Sort your bill list by due date and mark each one as fixed, variable, or one-time.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Choose one or two bill days per month that line up with your paydays.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Each month, compare this month's bill amounts to last month's and circle anything that changed.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Move annual, quarterly, and seasonal bills onto a 12-month view so they stop arriving as surprises.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Use a copyable table template with columns for Bill, Category, Amount, Due Date, Autopay, Account, Paid, and Notes.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Follow a four-week monthly schedule: Week 1 pay bills, Week 2 review changes, Week 3 plan ahead, Week 4 confirm and prep.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Autopay reduces missed payments but still needs a monthly review so you notice amount changes.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If your income changes every month, use the checklist as a template and adjust the amounts each cycle.",
+            "claimType": "EDITORIAL_ADVICE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Frame the problem: bills arrive at different times, from different accounts, and memory fails under stress.",
+              "Explain the three-pass structure: Pay (what's due now), Review (what changed), Plan (what's coming).",
+              "Note that the checklist is a routine, not a rigid rulebook \u2014 it adapts to your income shape.",
+              "Link to the one-page money map for readers who want a broader monthly view."
+            ],
+            "heading": "Why a Monthly Bills Checklist Beats Trying to Remember Everything",
+            "blockTypes": ["heading", "paragraph", "list"]
+          },
+          {
+            "points": [
+              "List every bill due in the next 30 days with: bill name, amount, due date, payment method, and account it drafts from.",
+              "Sort the list by due date, then mark which ones are fixed, variable, or one-time.",
+              "Set a single 'bill day' or two per month that match your paydays.",
+              "Provide a table template with columns for Bill, Amount, Due Date, Autopay (Y/N), and Paid (checkbox).",
+              "For readers with irregular pay, link to the guide on planning bills when your paycheck changes."
+            ],
+            "heading": "Pass 1 \u2014 Pay: The Bills to Pay Each Month",
+            "blockTypes": ["heading", "paragraph", "list", "table"]
+          },
+          {
+            "points": [
+              "Compare this month's bill amounts to last month's and circle anything that moved.",
+              "Check subscriptions and recurring charges for price changes or forgotten sign-ups.",
+              "Note any bill that was paid late or missed and write down why.",
+              "Link to the subscription audit for a deeper pass on recurring charges."
+            ],
+            "heading": "Pass 2 \u2014 Review: What Changed Since Last Month",
+            "blockTypes": ["heading", "paragraph", "list"]
+          },
+          {
+            "points": [
+              "Move annual, quarterly, and seasonal bills onto a 12-month view so they stop surprising you.",
+              "For each upcoming non-monthly bill, note the amount and the month it's due.",
+              "Link to the annual bills calendar and the sinking fund starter for readers who want to set money aside ahead of time."
+            ],
+            "heading": "Pass 3 \u2014 Plan: What's Coming Next Month and Beyond",
+            "blockTypes": ["heading", "paragraph", "list"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for Bill, Category, Amount, Due Date, Autopay, Account, Paid, and Notes.",
+              "Add a second small table for 'Non-Monthly Bills This Month' with columns for Bill, Amount, Month Due, and Amount Set Aside So Far.",
+              "Add a third mini-table for 'Review Flags' with columns for Bill, What Changed, and Action Taken.",
+              "Tell readers to copy the tables into a notes app, spreadsheet, or paper notebook and reuse them each month."
+            ],
+            "heading": "Your Monthly Bills Checklist: The Copyable Table Template",
+            "blockTypes": ["heading", "table", "list"]
+          },
+          {
+            "points": [
+              "Week 1: Pay all bills due in the first half of the month and update the Paid column.",
+              "Week 2: Do the Review pass \u2014 compare amounts, check subscriptions, note anything odd.",
+              "Week 3: Do the Plan pass \u2014 update the 12-month view and set aside money for non-monthly bills.",
+              "Week 4: Confirm everything is paid, reconcile the account, and prep the next month's checklist."
+            ],
+            "heading": "A Simple Monthly Bills Schedule You Can Follow",
+            "blockTypes": ["heading", "list"]
+          },
+          {
+            "points": [
+              "Paying bills from multiple accounts without tracking which one \u2014 pick one bill-paying account or note the source clearly.",
+              "Ignoring non-monthly bills until the month they hit \u2014 the 12-month view fixes this.",
+              "Skipping the Review pass \u2014 small changes add up and are easiest to catch monthly.",
+              "Treating the checklist as done once bills are paid \u2014 the Plan pass is what prevents next month's scramble."
+            ],
+            "heading": "Common Mistakes and How to Avoid Them",
+            "blockTypes": ["heading", "list"]
+          },
+          {
+            "points": [
+              "What if my income changes every month? Use the checklist as a template and adjust amounts each cycle; link to the irregular-pay guide.",
+              "Should I use autopay for everything? Autopay reduces missed payments but still needs a monthly review so you notice changes.",
+              "How do I handle bills that are due on the same day? Group them into one bill day and pay them together.",
+              "Where do I put annual bills? On the 12-month view, with a monthly set-aside amount."
+            ],
+            "heading": "Frequently Asked Questions",
+            "blockTypes": ["heading", "faq"]
+          }
+        ],
+        "keywords": [
+          "monthly bills checklist",
+          "monthly expenses list",
+          "bills to pay each month",
+          "monthly budget checklist",
+          "household bills",
+          "bill payment schedule",
+          "monthly bill tracker"
+        ],
+        "wordTarget": 2000,
+        "calculationRequests": []
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        },
+        {
+          "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived"
+        },
+        {
+          "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade"
+        },
+        {
+          "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish"
+        },
+        {
+          "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You"
+        },
+        {
+          "path": "/article/how-to-build-a-one-page-monthly-money-map",
+          "slug": "how-to-build-a-one-page-monthly-money-map",
+          "title": "How to Build a One-Page Monthly Money Map"
+        },
+        {
+          "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide",
+          "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+          "title": "Repair It or Replace It? A Simple Money Decision Guide"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.8",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.9",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

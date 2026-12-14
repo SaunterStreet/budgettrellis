@@ -1,0 +1,67 @@
+{
+  "id": "repository-fixture:no-spend",
+  "title": "30-Day No-Spend Challenge",
+  "content": {
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A no-spend challenge is beautifully simple: for 30 days, you buy only true essentials — rent, groceries, transport, bills. Everything else waits. It's a spending reset that shows you exactly where your money leaks, and it works because it has an end date."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "The rules (keep them simple)"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Define \"essential\" before day one. Groceries, rent, utilities, transport, medicine — write the list and stick it on the fridge.",
+          "Decide what happens to the money you don't spend: it goes to a named savings goal the day you save it.",
+          "Allow one cheap \"free pass\" per week (a coffee, a snack) so one slip doesn't end the challenge.",
+          "Track every urge you resisted. The list becomes your personal map of impulse triggers."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Your 30-day tracker"
+      },
+      {
+        "type": "table",
+        "caption": "Print this or copy it into a note",
+        "columns": ["Week", "Focus", "Money moved to savings"],
+        "rows": [
+          ["1", "Observation — buy essentials only, log every urge", "$ ______"],
+          ["2", "Use up pantry and leftovers before buying new", "$ ______"],
+          ["3", "Free fun only — library, walks, borrowed, nature", "$ ______"],
+          ["4", "Finish strong and write down your top 3 leaks", "$ ______"]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "The real prize",
+        "text": "The savings are nice; the self-knowledge is the jackpot. Most people find 2–3 recurring purchases they simply stop making afterwards."
+      },
+      {
+        "type": "calculator",
+        "calculatorId": "weekly-savings",
+        "title": "See what your no-spend savings become"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What counts as an emergency purchase?",
+            "a": "Anything for health, safety, or keeping your job (car repair to get to work). The challenge is about wants, not neglecting needs."
+          },
+          {
+            "q": "Can I do a shorter version?",
+            "a": "Absolutely — one no-spend week per month is a popular easier mode."
+          }
+        ]
+      }
+    ]
+  }
+}

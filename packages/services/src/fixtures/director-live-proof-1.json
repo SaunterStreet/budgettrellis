@@ -1,0 +1,148 @@
+{
+  "directions": [
+    {
+      "id": "monthly_plan_howto",
+      "hookType": "HOW_TO",
+      "creativeIntent": "make the monthly savings plan procedural",
+      "headlineTemplate": "Save {fact:annual_goal} with one monthly transfer",
+      "supportingFactIds": ["annual_goal", "monthly_target"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["STEP_SEQUENCE"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the monthly plan"
+    },
+    {
+      "id": "biweekly_plan_howto",
+      "hookType": "HOW_TO",
+      "creativeIntent": "make the biweekly savings plan procedural",
+      "headlineTemplate": "Save {fact:annual_goal} with every paycheck",
+      "supportingFactIds": ["annual_goal", "biweekly_target"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["PAYCHECK_CARD"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the biweekly plan"
+    },
+    {
+      "id": "weekly_plan_howto",
+      "hookType": "HOW_TO",
+      "creativeIntent": "make the weekly savings plan procedural",
+      "headlineTemplate": "Save {fact:annual_goal} with small weekly wins",
+      "supportingFactIds": ["annual_goal", "weekly_target"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["PROGRESS_TRACKER"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the weekly plan"
+    },
+    {
+      "id": "cadence_comparison",
+      "hookType": "COMPARISON",
+      "creativeIntent": "compare monthly, biweekly, and weekly targets side by side",
+      "headlineTemplate": "Monthly vs biweekly vs weekly: which fits you?",
+      "supportingFactIds": ["monthly_target", "biweekly_target", "weekly_target"],
+      "informationPattern": "comparison",
+      "preferredArchetypes": ["DECISION_TREE"],
+      "density": "HIGH",
+      "backgroundMode": "CODE",
+      "cta": "Compare the three tracks"
+    },
+    {
+      "id": "daily_math_equation",
+      "hookType": "CURIOSITY",
+      "creativeIntent": "show the daily equivalent as a simple equation",
+      "headlineTemplate": "What {fact:daily_target} a day adds up to",
+      "supportingFactIds": ["daily_target", "annual_goal"],
+      "informationPattern": "equation",
+      "preferredArchetypes": ["CALCULATOR_CARD"],
+      "density": "LOW",
+      "backgroundMode": "CODE",
+      "cta": "See the daily math"
+    },
+    {
+      "id": "goal_number_breakdown",
+      "hookType": "NUMBER",
+      "creativeIntent": "break the annual goal into per-period targets",
+      "headlineTemplate": "{fact:annual_goal} a year, broken down",
+      "supportingFactIds": ["annual_goal", "monthly_target", "biweekly_target", "weekly_target"],
+      "informationPattern": "number",
+      "preferredArchetypes": ["STAT_GRID"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the breakdown"
+    },
+    {
+      "id": "which_track_question",
+      "hookType": "QUESTION",
+      "creativeIntent": "help viewers choose a track based on pay cycle",
+      "headlineTemplate": "Which savings track matches your pay cycle?",
+      "supportingFactIds": ["monthly_target", "biweekly_target", "weekly_target"],
+      "informationPattern": "decision",
+      "preferredArchetypes": ["DECISION_TREE"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Find your track"
+    },
+    {
+      "id": "missed_period_recovery",
+      "hookType": "PROBLEM",
+      "creativeIntent": "address what to do if you miss a savings period",
+      "headlineTemplate": "Missed a savings period? Here's the fix",
+      "supportingFactIds": ["monthly_target", "biweekly_target", "weekly_target"],
+      "informationPattern": "reference",
+      "preferredArchetypes": ["CHECKLIST"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the recovery steps"
+    },
+    {
+      "id": "tracker_reference",
+      "hookType": "BENEFIT",
+      "creativeIntent": "provide a fill-in-the-blank tracker as a reference",
+      "headlineTemplate": "Your fill-in-the-blank savings tracker",
+      "supportingFactIds": ["annual_goal", "monthly_target", "biweekly_target", "weekly_target"],
+      "informationPattern": "reference",
+      "preferredArchetypes": ["CHECKLIST"],
+      "density": "HIGH",
+      "backgroundMode": "CODE",
+      "cta": "Copy the tracker"
+    },
+    {
+      "id": "progress_timeline",
+      "hookType": "CHALLENGE",
+      "creativeIntent": "visualize progress over 12 months",
+      "headlineTemplate": "Track your {fact:annual_goal} progress month by month",
+      "supportingFactIds": ["annual_goal", "monthly_target"],
+      "informationPattern": "progress",
+      "preferredArchetypes": ["PROGRESS_TRACKER"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Start tracking"
+    },
+    {
+      "id": "weekly_checklist",
+      "hookType": "LIST",
+      "creativeIntent": "list weekly actions to stay on track",
+      "headlineTemplate": "Weekly checklist to save {fact:annual_goal}",
+      "supportingFactIds": ["annual_goal", "weekly_target"],
+      "informationPattern": "checklist",
+      "preferredArchetypes": ["CHECKLIST"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the checklist"
+    },
+    {
+      "id": "paycheck_allocation",
+      "hookType": "HOW_TO",
+      "creativeIntent": "show how to allocate each paycheck for savings",
+      "headlineTemplate": "Allocate each paycheck to save {fact:annual_goal}",
+      "supportingFactIds": ["annual_goal", "biweekly_target"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["PAYCHECK_CARD"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the allocation"
+    }
+  ]
+}

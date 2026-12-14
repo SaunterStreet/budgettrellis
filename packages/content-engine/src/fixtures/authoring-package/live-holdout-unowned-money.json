@@ -1,0 +1,626 @@
+{
+  "evidence": "First untouched configured-provider holdout at ae60c64; no production persistence.",
+  "topic": {
+    "title": "A 6-Week Schedule for Reviewing Hobby Expenses",
+    "primaryKeyword": "hobby expense review schedule",
+    "secondaryKeywords": ["hobby expense review schedule practical guide"],
+    "notes": "Design a useful article and a complete central schedule. Supporting examples and maintenance are secondary. The central utility must contain exactly 6 periods.",
+    "searchIntent": "informational practical guidance",
+    "pinterestIntent": "PINTEREST_ORIENTED"
+  },
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ap-schedule-2",
+      "projectId": "isolated-live-canary",
+      "topicId": "ap-schedule-2",
+      "briefId": "canary-brief-ap-schedule-2",
+      "briefIdentity": "8563ad5ece049c03a3eeb4d07f592c16fe3732808b96e640c7ff2cd819d8123f"
+    },
+    "topicTitle": "A 6-Week Schedule for Reviewing Hobby Expenses",
+    "briefSnapshot": {
+      "angle": "A calm, six-week walkthrough that turns vague hobby spending into a clear, repeatable review rhythm — one small task per week, ending with a simple keep/adjust/pause decision for each hobby.",
+      "outline": [
+        {
+          "heading": "Why Hobby Spending Slips Past a Normal Budget",
+          "points": [
+            "Explain that hobby costs are often small, recurring, and spread across apps, subscriptions, and one-off buys, so they hide inside general spending categories.",
+            "Frame the six-week schedule as a low-pressure way to look at hobby money once a week instead of all at once.",
+            "Set expectations: this is a review rhythm, not a spending ban, and the goal is clarity plus one small decision per hobby."
+          ],
+          "blockTypes": ["heading", "paragraph", "callout"]
+        },
+        {
+          "heading": "The 6-Week Hobby Expense Review Schedule",
+          "points": [
+            "Present the complete six-week schedule exactly as written in the central source block.",
+            "Keep each week's action short and doable in one sitting.",
+            "Note that the schedule is the spine of the article and the rest of the piece explains how to run each week."
+          ],
+          "blockTypes": ["heading", "list", "paragraph"]
+        },
+        {
+          "heading": "Before Week 1: Gather What You Already Have",
+          "points": [
+            "Suggest listing every hobby you can think of, even ones you only touch occasionally.",
+            "Suggest opening your banking or payment app and filtering for hobby-related merchants, apps, and subscriptions.",
+            "Suggest creating one simple note or spreadsheet with columns for hobby name, what you pay for, and how often it renews."
+          ],
+          "blockTypes": ["heading", "paragraph", "list"]
+        },
+        {
+          "heading": "How to Run Each Week Without Overthinking It",
+          "points": [
+            "Explain the pattern: open the list, do the week's one task, write one sentence about what you noticed, close it.",
+            "Suggest a 15–20 minute timer so the review stays small.",
+            "Suggest pairing the review with something you already do weekly, like a Sunday reset or a coffee break."
+          ],
+          "blockTypes": ["heading", "paragraph", "list"]
+        },
+        {
+          "heading": "What to Do With What You Find",
+          "points": [
+            "Suggest sorting each hobby into one of three simple buckets: keep as-is, adjust the amount or frequency, or pause it for now.",
+            "Explain that 'pause' can mean canceling a subscription, skipping a purchase, or simply not renewing something.",
+            "Suggest writing down the reason for each decision so future-you remembers why."
+          ],
+          "blockTypes": ["heading", "paragraph", "list", "table"]
+        },
+        {
+          "heading": "A Worked Example: One Hobby, One Review",
+          "points": [
+            "Use a clearly labeled illustrative example with round numbers, such as a reader who spends $45 a month on a hobby subscription and $30 on supplies.",
+            "Show how the six-week schedule would surface those two costs and lead to one keep/adjust/pause decision.",
+            "Label all numbers as illustrative assumptions, not typical amounts."
+          ],
+          "blockTypes": ["heading", "example", "paragraph"]
+        },
+        {
+          "heading": "Keeping the Rhythm After Six Weeks",
+          "points": [
+            "Suggest repeating the six-week schedule once a quarter, or whenever a hobby's cost changes.",
+            "Suggest keeping the same list and just updating the numbers instead of starting over.",
+            "Suggest a one-line monthly check-in between full reviews."
+          ],
+          "blockTypes": ["heading", "paragraph", "list"]
+        },
+        {
+          "heading": "Common Snags and How to Get Unstuck",
+          "points": [
+            "If you can't find a cost, suggest estimating it and marking it as an estimate to verify later.",
+            "If a hobby feels too complicated to review, suggest starting with the single biggest cost first.",
+            "If you feel guilty, remind the reader that the point is to spend on purpose, not to spend nothing."
+          ],
+          "blockTypes": ["heading", "paragraph", "list", "faq"]
+        }
+      ],
+      "keywords": [
+        "hobby expense review schedule",
+        "hobby expense review schedule practical guide",
+        "hobby spending review",
+        "six week hobby budget review",
+        "how to review hobby expenses",
+        "hobby budget check-in"
+      ],
+      "wordTarget": 1200,
+      "claims": [
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "Hobby costs often hide inside general spending categories because they are small, recurring, or spread across several apps and merchants."
+        },
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "A six-week schedule works well because it breaks the review into one small task per week instead of one large audit."
+        },
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "Sorting each hobby into keep, adjust, or pause gives the reader a clear decision without requiring a full budget overhaul."
+        },
+        {
+          "claimType": "EXAMPLE",
+          "claim": "Illustrative example: a reader spends $45 a month on a hobby subscription and $30 a month on supplies, and the six-week review surfaces both costs."
+        },
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "Repeating the six-week review once a quarter keeps hobby spending visible without turning it into a constant chore."
+        }
+      ],
+      "utilityPlan": {
+        "promiseId": "d27a959747f82943bfbd93240a7b7e357cffd55fb48cdb97423c6b233d9f8969",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@1",
+        "promiseId": "d27a959747f82943bfbd93240a7b7e357cffd55fb48cdb97423c6b233d9f8969",
+        "topicInputHash": "c74aa831eacc6483e31b209dcdc7eaaa80538d031e010700a65a9e6d12e078b9",
+        "readerIntent": "Readers want a practical, week-by-week schedule for reviewing hobby expenses so they can see what they spend, decide what to keep, and avoid hobby costs quietly draining their budget.",
+        "centralUtilityName": "6-Week Hobby Expense Review Schedule",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Week 1: List every hobby you currently spend money on, including subscriptions, supplies, classes, and one-off purchases.",
+              "Week 2: Add up what you spent on each hobby last month using your bank or payment app.",
+              "Week 3: Sort each hobby into keep, adjust, or pause based on how much you use it and what it costs.",
+              "Week 4: Check for overlapping or forgotten costs, such as duplicate subscriptions or unused memberships.",
+              "Week 5: Set a simple monthly amount for each hobby you are keeping or adjusting.",
+              "Week 6: Review your list, confirm your decisions, and write one sentence about what you will do next month."
+            ]
+          }
+        },
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain why hobby spending is easy to miss and why a short weekly review is more useful than a one-time audit."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Present the complete six-week schedule as the article's main tool, with each week's action clearly stated."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Help readers gather their hobby list and payment information before starting Week 1."
+          },
+          {
+            "sectionIndex": 3,
+            "role": "APPLICATION",
+            "explanationGoal": "Show how to run each weekly task in a short, low-pressure sitting."
+          },
+          {
+            "sectionIndex": 4,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain how to turn findings into keep, adjust, or pause decisions and record the reason."
+          },
+          {
+            "sectionIndex": 5,
+            "role": "SECONDARY",
+            "explanationGoal": "Walk through one clearly labeled illustrative example so readers can see the schedule in action."
+          },
+          {
+            "sectionIndex": 6,
+            "role": "SECONDARY",
+            "explanationGoal": "Suggest how to repeat or maintain the review rhythm after the first six weeks."
+          },
+          {
+            "sectionIndex": 7,
+            "role": "EXPLANATION",
+            "explanationGoal": "Address common snags such as missing costs, complicated hobbies, and guilt around hobby spending."
+          }
+        ],
+        "creativeRepresentations": ["PERIOD_ACTIONS"]
+      },
+      "calculationRequests": [
+        {
+          "kind": "percent",
+          "purpose": "ILLUSTRATIVE_ASSUMPTION",
+          "sourceSection": 5,
+          "inputs": {
+            "value": 75,
+            "total": 300
+          }
+        }
+      ]
+    },
+    "wordTarget": 1500,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "29e46c0e655405482a6142bd71ec2dae1b03b6c2df7fa8e72a680dcbdb29aa6b",
+        "name": "Canonical SCHEDULE: The 6-Week Hobby Expense Review Schedule",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Week 1: List every hobby you currently spend money on, including subscriptions, supplies, classes, and one-off purchases.",
+            "Week 2: Add up what you spent on each hobby last month using your bank or payment app.",
+            "Week 3: Sort each hobby into keep, adjust, or pause based on how much you use it and what it costs.",
+            "Week 4: Check for overlapping or forgotten costs, such as duplicate subscriptions or unused memberships.",
+            "Week 5: Set a simple monthly amount for each hobby you are keeping or adjusting.",
+            "Week 6: Review your list, confirm your decisions, and write one sentence about what you will do next month."
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@2",
+      "inputHash": "c74aa831eacc6483e31b209dcdc7eaaa80538d031e010700a65a9e6d12e078b9",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "A 6-Week Schedule for Reviewing Hobby Expenses",
+        "primaryKeyword": "hobby expense review schedule",
+        "secondaryKeywords": ["hobby expense review schedule practical guide"],
+        "notes": "Design a useful article and a complete central schedule. Supporting examples and maintenance are secondary. The central utility must contain exactly 6 periods.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "SCHEDULE",
+      "subject": "hobby expense review schedule",
+      "cardinality": null,
+      "memberUnit": null,
+      "periodRequirement": {
+        "unit": "WEEK",
+        "count": 6
+      },
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": [],
+      "requiredOutcomeSubjects": [],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "Schedule",
+          "start": 9,
+          "end": 17,
+          "kind": "SCHEDULE",
+          "weight": 12
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "schedule",
+          "start": 21,
+          "end": 29,
+          "kind": "SCHEDULE",
+          "weight": 8
+        },
+        {
+          "field": "secondaryKeywords.0",
+          "quote": "schedule",
+          "start": 21,
+          "end": 29,
+          "kind": "SCHEDULE",
+          "weight": 2
+        },
+        {
+          "field": "notes",
+          "quote": "schedule",
+          "start": 47,
+          "end": 55,
+          "kind": "SCHEDULE",
+          "weight": 18
+        }
+      ],
+      "reasons": [],
+      "id": "d27a959747f82943bfbd93240a7b7e357cffd55fb48cdb97423c6b233d9f8969"
+    },
+    "selection": {
+      "objectIds": ["8895c5630472f1d05885577596ce2ae10fe44391ac8eb226c6484d54b431baa8"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [
+      {
+        "path": "claims.0",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      },
+      {
+        "path": "claims.1",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      },
+      {
+        "path": "claims.2",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      },
+      {
+        "path": "claims.3",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      },
+      {
+        "path": "claims.4",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      }
+    ],
+    "id": "7e03eebb7f0fa0ceed67d4bea85c5fd1565167e389c283f7a7f32e424a9fa1a6"
+  },
+  "article": {
+    "title": "A 6-Week Schedule for Reviewing Hobby Expenses",
+    "slug": "6-week-schedule-reviewing-hobby-expenses",
+    "excerpt": "A simple, low-pressure six-week plan to see what your hobbies actually cost, decide what to keep, and stop hobby spending from quietly draining your budget.",
+    "seoTitle": "A 6-Week Schedule for Reviewing Hobby Expenses",
+    "seoDescription": "Use this six-week hobby expense review schedule to track what you spend, sort each hobby into keep, adjust, or pause, and set a simple monthly amount.",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why Hobby Spending Slips Past a Normal Budget"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hobby spending is easy to miss because it rarely shows up as one big line item. It hides in small recurring charges, one-off supply runs, app subscriptions, class fees, and the occasional upgrade. None of those feel like a budget problem on their own, so they slide past a normal monthly review. Over time, those small amounts can add up to more than you expect, and you may not notice until you sit down and look."
+      },
+      {
+        "type": "paragraph",
+        "text": "A one-time audit can feel overwhelming because it asks you to find everything at once. A short weekly review works better because it spreads the work across six small sittings. You are not trying to ban hobbies or shame yourself. You are building a simple rhythm that gives you clarity and one small decision per hobby. That is the whole point of this schedule."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "The 6-Week Hobby Expense Review Schedule"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Week 1: List every hobby you currently spend money on, including subscriptions, supplies, classes, and one-off purchases.",
+          "Week 2: Add up what you spent on each hobby last month using your bank or payment app.",
+          "Week 3: Sort each hobby into keep, adjust, or pause based on how much you use it and what it costs.",
+          "Week 4: Check for overlapping or forgotten costs, such as duplicate subscriptions or unused memberships.",
+          "Week 5: Set a simple monthly amount for each hobby you are keeping or adjusting.",
+          "Week 6: Review your list, confirm your decisions, and write one sentence about what you will do next month."
+        ],
+        "sourceObjectId": "29e46c0e655405482a6142bd71ec2dae1b03b6c2df7fa8e72a680dcbdb29aa6b"
+      },
+      {
+        "type": "paragraph",
+        "text": "This is the main tool: a six-week schedule that walks you through listing, adding up, sorting, checking, setting amounts, and confirming. Each week has one task. You can do it in a short sitting, and you do not need to finish everything at once. The schedule is designed to be repeated, so you can use it again later without starting from scratch."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Before Week 1: Gather What You Already Have"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before you start Week 1, spend a few minutes gathering what you already know. Open your banking or payment app and look for hobby-related merchants, app stores, and subscription renewals. You do not need to find every single cost right now. You just need a starting list."
+      },
+      {
+        "type": "paragraph",
+        "text": "Create one simple note or spreadsheet with a few columns: hobby name, what you pay for, and how often it renews. If you already use a monthly money map, this list can live there. If you are new to tracking, a single note on your phone is enough. The goal is to have one place to look each week instead of hunting through multiple apps."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Keep it small",
+        "text": "If you can only find three or four hobbies right now, start with those. You can add more as you go."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to Run Each Week Without Overthinking It"
+      },
+      {
+        "type": "paragraph",
+        "text": "Each week follows the same pattern: open your list, do the one task for that week, write one sentence about what you noticed, and close it. That is it. You are not trying to solve everything in one sitting. You are just moving the review forward."
+      },
+      {
+        "type": "paragraph",
+        "text": "Set a timer for fifteen to twenty minutes. When the timer goes off, stop even if you are not finished. You can pick it up next week. Pair the review with something you already do, like a Sunday reset or a coffee break. That way it becomes part of your routine instead of another chore."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "One task per week",
+        "text": "The schedule is built so you never have to do more than one thing at a time. If a week feels heavy, just do the smallest version of that task."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What to Do With What You Find"
+      },
+      {
+        "type": "paragraph",
+        "text": "When you find a cost, sort that hobby into one of three buckets: keep as-is, adjust the amount or frequency, or pause it for now. Pause can mean canceling a subscription, skipping a purchase, or simply not renewing something. There is no wrong answer here. The point is to make a decision on purpose instead of letting the cost continue on autopilot."
+      },
+      {
+        "type": "paragraph",
+        "text": "Write down the reason for each decision. A short note like \"use it weekly\" or \"renewal is in two months\" helps future-you remember why you chose it. If you are adjusting, decide what the new amount or frequency will be. If you are pausing, decide when you will check in again. If you are keeping, you are done with that hobby for now."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "One sentence per hobby",
+        "text": "You do not need a long explanation. One sentence is enough to capture the reason and move on."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A Worked Example: One Hobby, One Review"
+      },
+      {
+        "type": "paragraph",
+        "text": "Here is an illustrative example to show how the schedule works in practice. These numbers are assumptions, not typical amounts. Imagine a reader who spends forty-five dollars a month on a hobby subscription and thirty dollars on supplies. In Week 1, they list the hobby. In Week 2, they add up those two costs. In Week 3, they sort it into keep, adjust, or pause. In Week 4, they check for overlapping or forgotten costs, like a duplicate app or an unused membership. In Week 5, they set a simple monthly amount for what they are keeping or adjusting. In Week 6, they review the list and write one sentence about what they will do next month. The example shows that the schedule does not require a big overhaul. It just surfaces the costs and leads to one clear decision."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keeping the Rhythm After Six Weeks"
+      },
+      {
+        "type": "paragraph",
+        "text": "After the first six weeks, you have a list and a set of decisions. You do not need to start over. Keep the same list and update the numbers when something changes. You can repeat the six-week schedule once a quarter, or whenever a hobby's cost changes. Between full reviews, a one-line monthly check-in is enough to catch new subscriptions or price increases."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you want to connect this to the rest of your budget, you can treat your hobby amounts like a small sinking fund. That way the money is set aside before you spend it. You can read more about that in our guide to sinking funds. If you are also working on emergency savings, our emergency fund guide can help you keep both goals in view."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common Snags and How to Get Unstuck"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you cannot find a cost, estimate it and mark it as an estimate to verify later. You do not need perfect numbers to make a decision. If a hobby feels too complicated to review, start with the single biggest cost first. That one cost often tells you most of what you need to know. If you feel guilty about spending on hobbies, remember that the point is to spend on purpose, not to spend nothing. Hobbies are part of a balanced life. The review just helps you make sure the money is going where you want it to go."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "No guilt needed",
+        "text": "This is a review, not a punishment. You are allowed to keep the hobbies you love."
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Do I need to track every single purchase?",
+            "a": "No. Start with the recurring costs and the biggest one-off purchases. You can add smaller items later if you want a more complete picture."
+          },
+          {
+            "q": "What if I miss a week?",
+            "a": "Just pick up where you left off. The schedule is flexible. You can also combine two weeks into one sitting if that is easier."
+          },
+          {
+            "q": "What if I decide to pause a hobby and then want to start again?",
+            "a": "That is fine. Pausing is not permanent. You can always add it back when it fits your budget and your interest."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Your next step is simple: open your banking or payment app and start your hobby list. That is the only thing you need to do before Week 1. Once you have that list, the rest of the schedule will guide you through one small task at a time."
+      }
+    ],
+    "claims": [
+      {
+        "claimType": "EDITORIAL_ADVICE",
+        "claim": "A short weekly review works better than a one-time audit because it spreads the work across six small sittings."
+      },
+      {
+        "claimType": "EDITORIAL_ADVICE",
+        "claim": "Sort each hobby into keep, adjust, or pause, and write down the reason for each decision."
+      },
+      {
+        "claimType": "EDITORIAL_ADVICE",
+        "claim": "Repeat the six-week schedule once a quarter, or whenever a hobby's cost changes."
+      },
+      {
+        "claimType": "EXAMPLE",
+        "claim": "Illustrative example: a reader spends forty-five dollars a month on a hobby subscription and thirty dollars on supplies. These numbers are assumptions, not typical amounts."
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "directions": [
+    {
+      "id": "paycheck_split_plan",
+      "hookType": "HOW_TO",
+      "creativeIntent": "turn the annual goal into a per-paycheck transfer routine",
+      "headlineTemplate": "Split {fact:annual_goal} across your paychecks",
+      "supportingFactIds": ["annual_goal", "biweekly_target"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["PAYCHECK_CARD"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the paycheck plan"
+    },
+    {
+      "id": "monthly_once_track",
+      "hookType": "HOW_TO",
+      "creativeIntent": "show a once-a-month transfer workflow for the goal",
+      "headlineTemplate": "One monthly transfer toward {fact:annual_goal}",
+      "supportingFactIds": ["annual_goal", "monthly_target"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["STEP_SEQUENCE"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Follow the monthly steps"
+    },
+    {
+      "id": "weekly_small_wins",
+      "hookType": "BENEFIT",
+      "creativeIntent": "frame small weekly transfers as steady progress",
+      "headlineTemplate": "Small weekly moves toward {fact:annual_goal}",
+      "supportingFactIds": ["annual_goal", "weekly_target"],
+      "informationPattern": "progress",
+      "preferredArchetypes": ["PROGRESS_TRACKER"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Track weekly progress"
+    },
+    {
+      "id": "cadence_decision_guide",
+      "hookType": "PROBLEM",
+      "creativeIntent": "help savers choose the cadence that fits their pay cycle",
+      "headlineTemplate": "Not sure which savings cadence fits you?",
+      "supportingFactIds": ["monthly_target", "biweekly_target", "weekly_target"],
+      "informationPattern": "decision",
+      "preferredArchetypes": ["DECISION_TREE"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Pick your cadence"
+    },
+    {
+      "id": "goal_equation_breakdown",
+      "hookType": "NUMBER",
+      "creativeIntent": "show how the annual goal divides into smaller periods",
+      "headlineTemplate": "How {fact:annual_goal} breaks into smaller targets",
+      "supportingFactIds": ["annual_goal", "monthly_target", "weekly_target"],
+      "informationPattern": "equation",
+      "preferredArchetypes": ["CALCULATOR_CARD"],
+      "density": "LOW",
+      "backgroundMode": "CODE",
+      "cta": "See the math"
+    },
+    {
+      "id": "tracker_setup_checklist",
+      "hookType": "LIST",
+      "creativeIntent": "provide a setup checklist for a reusable savings tracker",
+      "headlineTemplate": "Set up a tracker for {fact:annual_goal}",
+      "supportingFactIds": ["annual_goal"],
+      "informationPattern": "checklist",
+      "preferredArchetypes": ["CHECKLIST"],
+      "density": "HIGH",
+      "backgroundMode": "CODE",
+      "cta": "Copy the tracker checklist"
+    },
+    {
+      "id": "missed_period_recovery",
+      "hookType": "CURIOSITY",
+      "creativeIntent": "explain a no-guilt recovery approach after a missed transfer",
+      "headlineTemplate": "Missed a savings period? Here is the fix",
+      "supportingFactIds": ["annual_goal", "monthly_target"],
+      "informationPattern": "question",
+      "preferredArchetypes": ["EDITORIAL_MAGAZINE"],
+      "density": "LOW",
+      "backgroundMode": "CODE",
+      "cta": "Read the recovery approach"
+    },
+    {
+      "id": "daily_micro_transfer",
+      "hookType": "HOW_TO",
+      "creativeIntent": "describe a daily micro-transfer habit toward the goal",
+      "headlineTemplate": "A daily habit toward {fact:annual_goal}",
+      "supportingFactIds": ["annual_goal", "daily_target"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["STEP_SEQUENCE"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Start the daily habit"
+    },
+    {
+      "id": "period_target_receipt",
+      "hookType": "LIST",
+      "creativeIntent": "lay out each period target as a reference breakdown",
+      "headlineTemplate": "Every period target for {fact:annual_goal}",
+      "supportingFactIds": ["annual_goal", "monthly_target", "biweekly_target", "weekly_target"],
+      "informationPattern": "reference",
+      "preferredArchetypes": ["RECEIPT_BREAKDOWN"],
+      "density": "HIGH",
+      "backgroundMode": "CODE",
+      "cta": "Save the target list"
+    },
+    {
+      "id": "twice_monthly_fit",
+      "hookType": "BENEFIT",
+      "creativeIntent": "match twice-monthly earners to a matching transfer rhythm",
+      "headlineTemplate": "Paid twice a month? Try this rhythm",
+      "supportingFactIds": ["twice_monthly_target", "annual_goal"],
+      "informationPattern": "progress",
+      "preferredArchetypes": ["PROGRESS_TRACKER"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the twice-monthly rhythm"
+    },
+    {
+      "id": "start_today_steps",
+      "hookType": "HOW_TO",
+      "creativeIntent": "give first-day setup steps for the savings plan",
+      "headlineTemplate": "Start your {fact:annual_goal} plan today",
+      "supportingFactIds": ["annual_goal"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["STEP_SEQUENCE"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Get the first-day steps"
+    },
+    {
+      "id": "cadence_compare_table",
+      "hookType": "COMPARISON",
+      "creativeIntent": "compare monthly, biweekly, and weekly targets side by side",
+      "headlineTemplate": "Monthly vs biweekly vs weekly targets",
+      "supportingFactIds": ["monthly_target", "biweekly_target", "weekly_target"],
+      "informationPattern": "comparison",
+      "preferredArchetypes": ["EDITORIAL_MAGAZINE"],
+      "density": "LOW",
+      "backgroundMode": "CODE",
+      "cta": "Compare the cadences"
+    }
+  ]
+}

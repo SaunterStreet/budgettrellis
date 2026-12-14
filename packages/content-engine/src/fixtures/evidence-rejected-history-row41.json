@@ -1,0 +1,2394 @@
+{
+  "articleId": "ar2-holdout-41",
+  "originalFailure": { "stage": "WRITER", "type": "ZodError" },
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-41",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-41",
+      "briefId": "canary-brief-ar2-holdout-41",
+      "briefIdentity": "dc2b901776aadfc5ab8d7739fadcc8acfb3a31b80a1d7d1ff49168ca23df5c7e"
+    },
+    "topicTitle": "A 5-Term Reference Guide to a Craft Project Cost Record",
+    "briefSnapshot": {
+      "angle": "Use Craft Project Cost Record: 5-Term Reference Table for the reader task: A 5-Term Reference Guide to a Craft Project Cost Record.",
+      "outline": [
+        { "heading": "Understand the task", "points": [], "blockTypes": ["heading", "paragraph"] },
+        {
+          "heading": "Craft Project Cost Record: 5-Term Reference Table",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Apply it to your situation",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": ["a 5-term reference guide to a craft project cost record"],
+      "wordTarget": 800,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "fa57dc02a961b2612725542a3ac58e4dc4a5b437ad912454ff3a5e6a3899b350",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "promiseId": "fa57dc02a961b2612725542a3ac58e4dc4a5b437ad912454ff3a5e6a3899b350",
+        "topicInputHash": "7cbd71ce02a93fe5706d1d5b6499aa3581c35568afaf6fcd7a052e23a598e49a",
+        "readerIntent": "Use Craft Project Cost Record: 5-Term Reference Table to address A 5-Term Reference Guide to a Craft Project Cost Record.",
+        "centralUtilityName": "Craft Project Cost Record: 5-Term Reference Table",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "table",
+            "columns": ["Term", "Meaning"],
+            "rows": [
+              [
+                "Materials",
+                "The supplies consumed or used up while completing the craft project, such as fabric, yarn, glue, paint, or beads, as recorded in this cost record."
+              ],
+              [
+                "Equipment rental",
+                "The cost recorded in this cost record for temporarily borrowing tools or machines needed for the craft project instead of owning them."
+              ],
+              [
+                "Workspace",
+                "The cost recorded in this cost record for the space used to make the craft project, such as studio, table, or room time set aside for the work."
+              ],
+              [
+                "Delivery",
+                "The cost recorded in this cost record for shipping or transporting craft project items to or from the maker, such as ordered supplies or sent finished pieces."
+              ],
+              [
+                "Unassigned cost",
+                "Any craft project cost recorded in this cost record that does not clearly fit Materials, Equipment rental, Workspace, or Delivery; it stays labeled Unassigned cost until the maker decides where it belongs."
+              ]
+            ],
+            "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+          }
+        },
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain the relevant researched distinction or mechanism that helps the reader understand this task. Use the ledger scope and conditions, rather than recap fields."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Explain how the reader uses and interprets the complete displayed utility in light of the relevant knowledge. Code inserts the source once; do not enumerate it again."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Develop a distinct supported application or reader-owned qualitative situation, and a practical next action. Do not repeat the prior explanation or assume unspecified record capabilities."
+          }
+        ],
+        "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+        "authoringVersion": "article-skeleton@3",
+        "narrativeComposition": "evidence-first@1",
+        "evidencePacket": {
+          "version": "evidence-packet@1",
+          "id": "bbfa4d9ad03a16d4b90101099d5db1999a4361d6a33ec218a222e0782eb79a1b",
+          "owner": {
+            "promiseId": "fa57dc02a961b2612725542a3ac58e4dc4a5b437ad912454ff3a5e6a3899b350",
+            "topicInputHash": "7cbd71ce02a93fe5706d1d5b6499aa3581c35568afaf6fcd7a052e23a598e49a"
+          },
+          "sealedAt": "2026-10-08T06:41:01.077Z",
+          "sources": [
+            {
+              "url": "https://consumer.ftc.gov/articles/online-shopping",
+              "title": "Online Shopping | Consumer Advice",
+              "authority": "GOVERNMENT",
+              "authorityIdentity": "Federal Trade Commission — Consumer Advice",
+              "retrievedAt": "2026-10-08T06:01:54.139Z",
+              "expiresAt": "2026-11-07T06:01:54.139Z",
+              "freshness": "EVERGREEN",
+              "bodySha256": "a5e25f83b5f616e8ff5579d12acf9637daa70036cae5b042438ab7270db53a8d",
+              "textSha256": "e999af6fc7230186c05c9a259f210a6065fcf6ac1eb718bc9590e979c9c1a021",
+              "text": "Before you buy something online, shop around and check out sellers and products. Also, keep records of purchases, like receipts and emails, to make sure you’re able to hold a seller to its promises.\n\nLearn About Sellers and Products\n\nComparison Shopping\n\nDelivery, Return, and Refund Policies\n\nPay by Credit Card When Possible\n\nKeep Records\n\nKnow What Personal Information the Site or App Collects\n\nReport Problems\n\nLearn About Sellers and Products\n\nRead reviews with a critical eye\n\nExpert reviews from trusted websites are a good place to get information about what to buy and who to hire. Focus on sites you trust that offer impartial reviews from real experts.\n\nRead customer reviews about a company or product from a wide variety of review and retailer sites, search engines, app stores, and social media platforms. Check several sources and consider where a review is posted, who wrote the review, and the reviewer’s history. And don’t rely on star ratings alone because some reviews and ratings are fake or misleading. Fake reviews can be positive or negative. Not all fake positive reviews are five stars. Some dishonest competitors place fake negative reviews. Also, it’s not always clear if a reviewer got something, like a free product, in exchange for writing a review. Some — but not all — websites will place a label or badge next to the review when they know that the reviewer got an incentive.\n\nFind out other people’s experiences\n\nSearch online for the product or company name, plus the words “complaint” or “scam.” See what other people are saying about their experience.\n\nComparison Shopping\n\nTo comparison shop for a product, make notes of the item’s manufacturer or model number, plus details like size, color, or shipping fees. Use the information to check comparison shopping sites that list retail stores and online sellers that have the item. Some sites let you sign up to get price alerts when prices change.\n\nNot all comparison shopping sites are the same. Sometimes manufacturers set up sites to promote their own products. Or some companies run sites that only list or rank products if sellers pay them. Focus on comparison shopping sites that are well known and trustworthy.\n\nHow to comparison shop\n\nLearn the total cost of the product, including shipping, handling, delivery, taxes, or other fees.\n\nRead the terms of the advertised “deal.” For example, will you have to buy unwanted products to get the advertised “low price”?\n\nRead the entire product description, including the fine print. Words like \"refurbished,\" \"vintage,\" or \"close-out\" could mean a product is in less-than-perfect condition. If expensive brand-name items are offered for bargain prices, they could be counterfeit or stolen.\n\nSee if a seller has a price-matching policy that guarantees it will match competitors’ prices and match its own in-store price to its online prices. Contact a seller if you want to request a match. Some sellers match or even go lower than their own online prices or a competitor’s prices.\n\nFind out if you’ll be able to get a credit or refund if the item you buy today goes on sale next week. What records or receipts will you need?\n\nDelivery, Return, and Refund Policies\n\nRead the seller’s information about shipping and delivery\n\nAn FTC rule requires sellers to ship items as they promised in their ads . If a seller doesn’t promise a time, it has to ship your order within 30 days after it gets your name, address, and payment, or permission to charge your account. Many sites offer tracking options that let you see exactly where your purchase is and estimate when you’ll get it. If you pay by credit card but don’t get the item, dispute the charge .\n\nCheck the seller’s refund policies\n\nThe site must say whether you’re able to return the item for a full refund. Before you return an item, find out\n\nwho pays the shipping costs for returns?\n\nhow many days do you have to return the item?\n\nwill you have to pay restocking fees?\n\nCheck refund policies for sale items\n\nIf you buy things on sale, doublecheck the return policies. Sellers often have different refund and return policies for sale items, especially clearance merchandise.\n\nPay by Credit Card When Possible\n\nPaying by credit card best protects you and your money in case of a scam, or if something else goes wrong. Make sure the websites where you enter payment information use encryption to protect your information during your transaction. Look for https at the beginning of the URL. The ‘s’ after http means the site is encrypted — but it doesn’t mean it’s a legitimate site. Scammers know how to encrypt sites, too.\n\nIf you pay by credit card and are charged twice for the same item, are billed for merchandise you never got, or get the wrong item or a defective item, you’ll be able to dispute the charge. In those situations, ask your credit card company to temporarily withhold payment while it investigates. To take advantage of this right, call immediately and send a letter to your credit card company that reaches the company within 60 days of the day the company mailed you the first bill showing the error.\n\nNever buy anything from online sellers that insist you can only pay with gift cards, by wire transfers through companies like Western Union or MoneyGram, with a payment app, or with cryptocurrency. Scammers will often ask you to pay in a way that makes it hard for you to get your money back. Find out what to do if you sent money to a scammer .\n\nKeep Records\n\nWhen you buy something online, be sure to keep information about\n\nthe company name and website\n\nwhat you ordered, the date you ordered it, and what you paid\n\nthe seller’s return policy\n\nthe company’s promise to ship, and the date it made the promise\n\nall email, text, and other communication you have with the company\n\nyour credit card or bank account statements that show how you paid\n\nKnow What Personal Information the Site or App Collects\n\nWebsites and shopping apps often ask for personal information like your name, mailing address, phone number, and email. They also may collect information about the things you buy, including how much you paid, along with when, where, and how you paid. They may sell the information to other companies, like data brokers, who may combine it other personal data to develop a detailed profile about you and sell it to other businesses.\n\nMany shopping apps rely on location data. For example, some apps collect information about your location to tell you whether an item is available at a store near you. If you don’t want the app to track your location, use your phone’s privacy settings to control whether the app collects your location.\n\nBefore you use an app or website, also make sure you’re okay with how your information is used, shared, and protected. If you’re not, consider going to a different website or look for another app.\n\nTo find out what personal information a website or an app collects, look at the privacy policy, User Agreement, or Terms of Service. Look for information about what the app developer will do with your data and how it will keep it secure.\n\nReport Problems\n\nIf you have a problem when you shop online, try to work it out directly with the seller or site owner. If that doesn't work, tell the FTC at ReportFraud.ftc.gov .\n\nSearch Terms\n\nonline security\n\nsaving money\n\nshopping\n\nTopics\n\nShopping and Donating\n\nShopping\n\nMay 2023\n\nReturn to top",
+              "scopeTags": [
+                "US",
+                "online-purchase-context",
+                "comparison",
+                "purchase-records",
+                "total-cost"
+              ],
+              "excerpts": [
+                {
+                  "text": "Before you buy something online, shop around and check out sellers and products. Also, keep records of purchases, like receipts and emails, to make sure you’re able to hold a seller to its promises.",
+                  "sourceStart": 0,
+                  "sourceEnd": 198,
+                  "sha256": "ab335dfa2837544ea4b5592dc25ba5b22da2cce543378a779704006a26f90d82",
+                  "id": "39339210e7d9a18751d4eb2574255df3172e25d9421f195908c8c05a128b2e23"
+                },
+                {
+                  "text": "Learn the total cost of the product, including shipping, handling, delivery, taxes, or other fees.",
+                  "sourceStart": 2230,
+                  "sourceEnd": 2328,
+                  "sha256": "ecd41ec199725dc8e446929f90e6e1e2c518d9762a2cc2644a8b38dc305ee829",
+                  "id": "2243e27d0fb8a0c5a356941c736129d7784c6f1038ba590c6a3bb985186b925e"
+                },
+                {
+                  "text": "See if a seller has a price-matching policy that guarantees it will match competitors’ prices and match its own in-store price to its online prices. Contact a seller if you want to request a match. Some sellers match or even go lower than their own online prices or a competitor’s prices.",
+                  "sourceStart": 2730,
+                  "sourceEnd": 3018,
+                  "sha256": "370dd3cb9c27e571665ffe06ef8eca1d35f4c14d21d9c0c403e52276ac5fc857",
+                  "id": "0632bc0a6eacdc90d710700c3da35cccdd857675b81868609e42a0deeea31926"
+                },
+                {
+                  "text": "If you pay by credit card and are charged twice for the same item, are billed for merchandise you never got, or get the wrong item or a defective item, you’ll be able to dispute the charge. In those situations, ask your credit card company to temporarily withhold payment while it investigates. To take advantage of this right, call immediately and send a letter to your credit card company that reaches the company within 60 days of the day the company mailed you the first bill showing the error.",
+                  "sourceStart": 4615,
+                  "sourceEnd": 5113,
+                  "sha256": "38a07e599143f5321b0d54362fb4a4133977e8ffa7c1b27ef55fdd8915088ec4",
+                  "id": "943239fad4d5a96036046088f6d70fa0391e2fca9e1af66b3109548382f6d398"
+                }
+              ],
+              "id": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050"
+            },
+            {
+              "url": "https://www.consumerfinance.gov/owning-a-home/prepare/assess-your-spending/",
+              "title": "Assess your spending",
+              "authority": "GOVERNMENT",
+              "authorityIdentity": "Consumer Financial Protection Bureau",
+              "retrievedAt": "2026-10-08T06:02:01.817Z",
+              "expiresAt": "2026-11-07T06:02:01.817Z",
+              "freshness": "EVERGREEN",
+              "bodySha256": "1b55c878e7277011071bc51e2f2ec118d2aa2ee781ca50c6dcb944bce9172e33",
+              "textSha256": "7d44b80ffee9915341520a30d3a8d5cf2a8a679b4aaac28a924dd6b3051c8648",
+              "text": "Preparing to shop\n\nAssess your spending\n\nBefore you start home shopping, take a close look at your current spending. For most people, buying a new home means taking on new expenses — whether you are currently renting or already own a home.\n\nYou need a clear understanding of how much you’re currently spending to decide what you can comfortably afford to spend on a new home.\n\nWhat to do now\n\nTake a realistic look at your current spending patterns\n\nThere are several ways to look at your current spending.  Choose what works best for you.  Consider one or more of the following:\n\nLook at your checking account and credit card history for the last several months.\n\nConsider signing up for a personal financial management tool to help track your spending, if you don’t currently use one. Several private companies offer online tools, and your bank or credit union may also offer similar tools.\n\nSave your receipts and use our spending tracker to tally them up at the end of the week or month. Or, carry a small notebook with you to record all your expenses. Don’t leave anything out.\n\nActive duty servicemembers can also consult their installation’s personal financial manager (PFM) for questions and help with this step.\n\nDraw up an as-is monthly budget that accurately reflects your current spending\n\nMake sure to include a \"miscellaneous\" category. Whether it is a brake replacement for the car or plane tickets to a best friend's wedding, there's always something out-of-the-ordinary.\n\nIf you make regular savings contributions to an emergency fund or other savings goal, include these in your budget.\n\nLook back over several months to make sure you don’t miss less frequent expenses like insurance payments, medical expenses, school clothes, tuition, support for family members, seasonal and recreational costs, gifts, charity, and vacations.\n\nAdd up all the categories and compare this budget to your monthly take-home pay\n\nHow much is left over?\n\nCheck your bank statements carefully to see whether your budget is realistic. If the amount you typically have left over in your bank account each month doesn’t match the amount your budget says should be left over, re-examine your spending patterns to see if you need to adjust the numbers in your budget.\n\nWhat to know\n\nIf you’ve never done a budget or spending plan before, you’re not alone\n\nAbout half of Americans don’t have a budget. But knowing how you spend your money is an important step in deciding how much you can afford to spend on a home.  Even if you don’t generally like to think about money, it’s doable. It is worth it to spend some time looking at your spending now, as you’re deciding how much you can afford to buy.  Research shows that people who plan carefully for big purchases like a home are much less likely to have financial trouble later.\n\nSign up for the latest financial tips and information right to your inbox.\n\nSign up\n\nHow to avoid pitfalls\n\nDon’t edit your budget to reflect what you “could” or “should” be spending\n\nThe goal here is to assess what you are spending – in the next step you’ll decide what changes you might be able to make in the future.\n\nVisit our  sources page  to learn more about the facts and numbers we reference.\n\nThe process and forms described on this page reflect  mortgage regulations  that apply to most mortgages .\n\nPage last modified Dec. 12, 2024\n@\n\n12:19 PM EST",
+              "scopeTags": [
+                "US",
+                "spending",
+                "records",
+                "home-purchase-context",
+                "irregular-expenses"
+              ],
+              "excerpts": [
+                {
+                  "text": "Save your receipts and use our spending tracker to tally them up at the end of the week or month. Or, carry a small notebook with you to record all your expenses. Don’t leave anything out.",
+                  "sourceStart": 894,
+                  "sourceEnd": 1082,
+                  "sha256": "955751d4509afc8250d11534fb9a8d50f260462435f2a3fe5ad18c46f3ecb24a",
+                  "id": "b5d2a94f11ba3b9b30b27999a06153b8da61e171264780a186774619b1aef7c9"
+                },
+                {
+                  "text": "Active duty servicemembers can also consult their installation’s personal financial manager (PFM) for questions and help with this step.",
+                  "sourceStart": 1084,
+                  "sourceEnd": 1220,
+                  "sha256": "f17bb461c74753b3a1ca2692f9e9ac6e7ffaf6b787576bdee97814a7d6378c10",
+                  "id": "d6c95b67f6c9299eb26e0a4efc86284bb8d91b23fdcf526cb8268f7b39aa083a"
+                },
+                {
+                  "text": "If you make regular savings contributions to an emergency fund or other savings goal, include these in your budget.",
+                  "sourceStart": 1489,
+                  "sourceEnd": 1604,
+                  "sha256": "d0afc5a7f3df023f2090bec592f6fee20834b4f2d7836ca9ddd8458bdfc0a989",
+                  "id": "84a174a8618a3d045d2b78d35a414601fafc150ec4bea7e6d1c47bdc3f53c90d"
+                },
+                {
+                  "text": "Look back over several months to make sure you don’t miss less frequent expenses like insurance payments, medical expenses, school clothes, tuition, support for family members, seasonal and recreational costs, gifts, charity, and vacations.",
+                  "sourceStart": 1606,
+                  "sourceEnd": 1846,
+                  "sha256": "0f95fba28eee55c9e4dbe9e7dfcfe9043efc15b9fea6b11b97a8263d2f44d036",
+                  "id": "3d56b9b03b10c68e4d3d08c304fd9646d434d4bc4f5fd2d79d0e6607ef722cee"
+                }
+              ],
+              "id": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee"
+            },
+            {
+              "url": "https://consumer.gov/your-money/making-budget",
+              "title": "Making a Budget",
+              "authority": "GOVERNMENT",
+              "authorityIdentity": "Federal Trade Commission — Consumer.gov",
+              "retrievedAt": "2026-10-08T06:04:23.230Z",
+              "expiresAt": "2026-11-07T06:04:23.230Z",
+              "freshness": "EVERGREEN",
+              "bodySha256": "be8f8f9e789e8df5b94da3b91834a032e7db806daddb44f7d1dea4e1d9ce10fe",
+              "textSha256": "59bc1320752120ce351159ec324775115cc904bfc5cd8e5ccd6b0569a308874f",
+              "text": "Making a Budget\n\nA budget helps you make sure you’ll have enough money every month. Without a budget, you might run out of money before your next paycheck. A budget can also help you save for your goals or emergencies.\n\nWhat is a budget?\n\nA budget is a plan you write down to decide how you’ll spend your money each month.\n\nA budget shows you:\n\nhow much money you make\n\nhow you spend your money\n\nYou might see that you can spend less money on some things and more money on other things. You also might see ways to save money.\n\nWatch this video to learn about making a budget:\n\nHow do I make a budget?\n\nStart to make a budget by gathering your bills and pay stubs. Use this Budget Worksheet to help you.\n\nWhen you have your bills and pay stubs:\n\nStep 1: Make a list of your bills and other expenses and the amounts. Bills include things like rent, electricity, water, or telephone service. Expenses are things you spend money on, like food, gas, clothes, and entertainment.\n\nStep 2: Use your pay stubs to write down how much money you make each month. This is called income. Also include any other money you get, like child support. Some people don’t get paid every month. If you don’t get paid every month, use your income from last year to estimate your monthly income. Add all your income last year. Then divide that number by 12 to find a monthly income estimate.\n\nStep 3: Subtract your monthly bills and expenses from how much money you make in a month. This number should be more than zero. If the number is less than zero, you’re spending more money than you make. Look for things in your budget you can change.\n\nHow do I use my budget?\n\nA budget is something you use every month.\n\nAt the beginning of the month, make a plan for how you’ll spend your money that month.\n\nThen each day, write down what you spent.\n\nAt the end of the month, see if you spent what you planned.\n\nUse the information to help you plan the next month’s budget. Are there things you want to spend less money on next month?\n\nYou can put leftover money into savings every month — maybe an account at a bank or credit union. Saving money can help you during an emergency, or if you need to pay for something bigger, like a car or trip. You can even make savings one of the expenses you include in your budget.\n\nAugust, 2024\n\nReturn to top",
+              "scopeTags": [
+                "US",
+                "budget",
+                "income",
+                "planned-versus-spent",
+                "spending",
+                "records"
+              ],
+              "excerpts": [
+                {
+                  "text": "A budget helps you make sure you’ll have enough money every month. Without a budget, you might run out of money before your next paycheck. A budget can also help you save for your goals or emergencies.",
+                  "sourceStart": 17,
+                  "sourceEnd": 218,
+                  "sha256": "741165d21338e89f364445919d1911dc0ce96f980310c7e9fc0a84f15ffd0154",
+                  "id": "28d24fb7ceec374621d8ebd4ee6d7215aed008b015f1d03821b7639d08184832"
+                },
+                {
+                  "text": "Start to make a budget by gathering your bills and pay stubs. Use this Budget Worksheet to help you.",
+                  "sourceStart": 602,
+                  "sourceEnd": 702,
+                  "sha256": "c62bfe47c6678f91a55af93d042ef13d16a9ffba799e9c5a5418c9a077cc2ca4",
+                  "id": "260a6b6b160e62ecae62e0165762b05e30bc5f627deb989e37161e9fab38839b"
+                },
+                {
+                  "text": "Step 2: Use your pay stubs to write down how much money you make each month. This is called income. Also include any other money you get, like child support. Some people don’t get paid every month. If you don’t get paid every month, use your income from last year to estimate your monthly income. Add all your income last year. Then divide that number by 12 to find a monthly income estimate.",
+                  "sourceStart": 974,
+                  "sourceEnd": 1366,
+                  "sha256": "95cf19cb7d08faf06eb9bed901cb427cf13f7557fe9f043c6ba7c9718c2ad093",
+                  "id": "d1a1f6765d5ca9596df2b0fb1d4969607ebb03b8767a28ca3baaf02f4012b047"
+                },
+                {
+                  "text": "Step 3: Subtract your monthly bills and expenses from how much money you make in a month. This number should be more than zero. If the number is less than zero, you’re spending more money than you make. Look for things in your budget you can change.",
+                  "sourceStart": 1368,
+                  "sourceEnd": 1617,
+                  "sha256": "9540978bcd0c76acf183b3a8c3d3b734dde0628cdb39d4997469e716cc42f506",
+                  "id": "fc35290e9ab2b22ff16b2ea498cd835cac21c2c25aa76aba8bd894a43a33957b"
+                }
+              ],
+              "id": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b"
+            }
+          ],
+          "policy": {
+            "version": "bounded-primary-evidence@1",
+            "offsets": "UTF16_IN_RETAINED_NORMALIZED_TEXT",
+            "maximumEvergreenAgeDays": 30,
+            "maximumTimeSensitiveAgeDays": 1,
+            "excerptsAreEvidence": "FULL_RELEVANT_EXCERPTS_NOT_SEARCH_SNIPPETS"
+          }
+        },
+        "factLedger": {
+          "version": "fact-ledger@1",
+          "id": "53dfc533f1951999391d66ebcaf270961e3099baf86d4d8b43cfdfc74946a8c5",
+          "pending": {
+            "version": "pending-fact-ledger@1",
+            "id": "e435185e4a1beef9cdfb7482274160ed8ee427ec09362cf1b2824074ddc1c11e",
+            "owner": {
+              "promiseId": "fa57dc02a961b2612725542a3ac58e4dc4a5b437ad912454ff3a5e6a3899b350",
+              "topicInputHash": "7cbd71ce02a93fe5706d1d5b6499aa3581c35568afaf6fcd7a052e23a598e49a"
+            },
+            "packetId": "bbfa4d9ad03a16d4b90101099d5db1999a4361d6a33ec218a222e0782eb79a1b",
+            "createdAt": "2026-10-08T06:41:01.077Z",
+            "evidenceValidUntil": "2026-11-07T06:01:54.139Z",
+            "claims": [
+              {
+                "entity": "Online shoppers",
+                "relation": "are advised to keep records of purchases such as",
+                "object": "receipts and emails",
+                "scope": "FTC consumer advice on online shopping",
+                "condition": "so the buyer is able to hold a seller to its promises",
+                "temporalRoles": ["RECORDED"],
+                "modality": "RECOMMENDATION",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                      "excerptId": "39339210e7d9a18751d4eb2574255df3172e25d9421f195908c8c05a128b2e23"
+                    }
+                  ]
+                },
+                "id": "e6d43a7de44630760c0b15566d3e7ce62c4e58352e38c333eee5da1c70690701"
+              },
+              {
+                "entity": "Online shoppers",
+                "relation": "are advised to learn before buying the total cost of a product including",
+                "object": "shipping, handling, delivery, taxes, or other fees",
+                "scope": "FTC consumer advice on online shopping",
+                "condition": null,
+                "temporalRoles": ["KNOWN", "EXPECTED"],
+                "modality": "RECOMMENDATION",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                      "excerptId": "2243e27d0fb8a0c5a356941c736129d7784c6f1038ba590c6a3bb985186b925e"
+                    }
+                  ]
+                },
+                "id": "0ed25185798c94e23914a570447b3b010a4e158f406658bab31c9424a37cd34d"
+              },
+              {
+                "entity": "Sellers",
+                "relation": "may have a price-matching policy that guarantees matching",
+                "object": "competitors' prices and its own in-store price to its online prices",
+                "scope": "FTC consumer advice on online shopping",
+                "condition": "the buyer contacts the seller to request a match",
+                "temporalRoles": ["AVAILABLE"],
+                "modality": "QUALIFIED_FACT",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                      "excerptId": "0632bc0a6eacdc90d710700c3da35cccdd857675b81868609e42a0deeea31926"
+                    }
+                  ]
+                },
+                "id": "4c33461c6795f8f680a0b23c38bd2c4805ebc8a47fa98b9207d4e17fb5283881"
+              },
+              {
+                "entity": "Credit card users",
+                "relation": "can dispute charges when they are charged twice, billed for merchandise never received, or receive",
+                "object": "the wrong item or a defective item",
+                "scope": "FTC consumer advice on online shopping",
+                "condition": "paid by credit card",
+                "temporalRoles": ["PAID", "RECEIVED"],
+                "modality": "QUALIFIED_FACT",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                      "excerptId": "943239fad4d5a96036046088f6d70fa0391e2fca9e1af66b3109548382f6d398"
+                    }
+                  ]
+                },
+                "id": "ce218912508f6b46c3ef0dd3f3ad6c236b6395351bcbb704170b2d42ebeca239"
+              },
+              {
+                "entity": "Credit card users disputing a charge",
+                "relation": "may ask the credit card company to",
+                "object": "temporarily withhold payment while it investigates",
+                "scope": "FTC consumer advice on online shopping",
+                "condition": "in situations like double charges, undelivered, wrong or defective merchandise",
+                "temporalRoles": ["EXPECTED"],
+                "modality": "QUALIFIED_FACT",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                      "excerptId": "943239fad4d5a96036046088f6d70fa0391e2fca9e1af66b3109548382f6d398"
+                    }
+                  ]
+                },
+                "id": "1c715c246983282d6f49f9034a1cec454f7b0de88dc985822e28b68ee5fad93e"
+              },
+              {
+                "entity": "People assessing their spending",
+                "relation": "are advised to save receipts and tally them up using a spending tracker or record expenses in a",
+                "object": "small notebook carried with them",
+                "scope": "CFPB guidance on assessing your spending",
+                "condition": "don't leave anything out; tally at the end of the week or month",
+                "temporalRoles": ["RECORDED"],
+                "modality": "RECOMMENDATION",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                      "excerptId": "b5d2a94f11ba3b9b30b27999a06153b8da61e171264780a186774619b1aef7c9"
+                    }
+                  ]
+                },
+                "id": "4342627c94c460efc98d6e6f44b801a4f9a3a034ea6965ea87d66fea202b200b"
+              },
+              {
+                "entity": "Active duty servicemembers",
+                "relation": "can consult for help assessing spending their installation's",
+                "object": "personal financial manager (PFM)",
+                "scope": "CFPB guidance on assessing your spending",
+                "condition": null,
+                "temporalRoles": ["AVAILABLE"],
+                "modality": "QUALIFIED_FACT",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                      "excerptId": "d6c95b67f6c9299eb26e0a4efc86284bb8d91b23fdcf526cb8268f7b39aa083a"
+                    }
+                  ]
+                },
+                "id": "d2f00c7931334b7b76754d168dcc41d16de018674d650bdeb8b1853b76c8d5af"
+              },
+              {
+                "entity": "People making a budget",
+                "relation": "are advised to include regular savings contributions to an emergency fund or other savings goal in their",
+                "object": "budget",
+                "scope": "CFPB guidance on assessing your spending",
+                "condition": "if they make such contributions",
+                "temporalRoles": ["PLANNED"],
+                "modality": "RECOMMENDATION",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                      "excerptId": "84a174a8618a3d045d2b78d35a414601fafc150ec4bea7e6d1c47bdc3f53c90d"
+                    }
+                  ]
+                },
+                "id": "03f987c58e9a7fc24106499fbf334070bf6b06a1069f258a025b2d2519bc11ce"
+              },
+              {
+                "entity": "People assessing their spending",
+                "relation": "are advised to look back over several months to avoid missing less frequent expenses such as",
+                "object": "insurance payments, medical expenses, school clothes, tuition, family support, seasonal and recreational costs, gifts, charity, and vacations",
+                "scope": "CFPB guidance on assessing your spending",
+                "condition": null,
+                "temporalRoles": ["SPENT", "RECORDED"],
+                "modality": "RECOMMENDATION",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                      "excerptId": "3d56b9b03b10c68e4d3d08c304fd9646d434d4bc4f5fd2d79d0e6607ef722cee"
+                    }
+                  ]
+                },
+                "id": "ce93fdda36e7e9b2a30b12d2af7ef52c5eaa3ab791f2602b4c3566a3024cb4a6"
+              },
+              {
+                "entity": "A budget",
+                "relation": "helps ensure you will have enough money every month and can help you save for",
+                "object": "your goals or emergencies",
+                "scope": "consumer.gov guidance on making a budget",
+                "condition": "without a budget, you might run out of money before your next paycheck",
+                "temporalRoles": ["PLANNED", "EXPECTED"],
+                "modality": "FACT",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                      "excerptId": "28d24fb7ceec374621d8ebd4ee6d7215aed008b015f1d03821b7639d08184832"
+                    }
+                  ]
+                },
+                "id": "7118c460ebe7a890d603512004468b9ee07106d0edebc7af4575f3ff8f688ddf"
+              },
+              {
+                "entity": "People starting to make a budget",
+                "relation": "are advised to begin by gathering their",
+                "object": "bills and pay stubs",
+                "scope": "consumer.gov guidance on making a budget",
+                "condition": "a Budget Worksheet can help",
+                "temporalRoles": ["RECORDED"],
+                "modality": "RECOMMENDATION",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                      "excerptId": "260a6b6b160e62ecae62e0165762b05e30bc5f627deb989e37161e9fab38839b"
+                    }
+                  ]
+                },
+                "id": "8234409b54318a50143b9ef46ec81810591ab75e796639651120561af3b1164d"
+              },
+              {
+                "entity": "Income",
+                "relation": "is defined as the money you make each month, written down from pay stubs and including",
+                "object": "any other money you get, like child support",
+                "scope": "consumer.gov guidance on making a budget, step 2",
+                "condition": "some people don't get paid every month",
+                "temporalRoles": ["RECEIVED", "ESTIMATED"],
+                "modality": "DEFINITION",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                      "excerptId": "d1a1f6765d5ca9596df2b0fb1d4969607ebb03b8767a28ca3baaf02f4012b047"
+                    }
+                  ]
+                },
+                "id": "9122034b073507b6766b80cad1b8583a24ed0c0079de0345a6b4caac212155e2"
+              },
+              {
+                "entity": "People not paid every month",
+                "relation": "are advised to estimate monthly income using their income from last year divided across the months",
+                "object": "a monthly income estimate",
+                "scope": "consumer.gov guidance on making a budget, step 2",
+                "condition": "when income does not arrive monthly",
+                "temporalRoles": ["ESTIMATED", "KNOWN"],
+                "modality": "RECOMMENDATION",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                      "excerptId": "d1a1f6765d5ca9596df2b0fb1d4969607ebb03b8767a28ca3baaf02f4012b047"
+                    }
+                  ]
+                },
+                "id": "ea77e316f56f6b9fbfb360facc1772b7aa745af7254de99e812598c62752270d"
+              },
+              {
+                "entity": "Budget step 3",
+                "relation": "instructs subtracting monthly bills and expenses from monthly income, and the result should be",
+                "object": "more than zero",
+                "scope": "consumer.gov guidance on making a budget",
+                "condition": "if less than zero, you're spending more than you make and should look for things to change",
+                "temporalRoles": ["PLANNED"],
+                "modality": "RECOMMENDATION",
+                "origin": {
+                  "kind": "EXTERNAL",
+                  "excerpts": [
+                    {
+                      "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                      "excerptId": "fc35290e9ab2b22ff16b2ea498cd835cac21c2c25aa76aba8bd894a43a33957b"
+                    }
+                  ]
+                },
+                "id": "f76240ab7f7a8e001df245a789f07345b2cc385027bb1c8864a6e2c576167c34"
+              }
+            ]
+          },
+          "authorizedClaimIds": [
+            "e6d43a7de44630760c0b15566d3e7ce62c4e58352e38c333eee5da1c70690701",
+            "0ed25185798c94e23914a570447b3b010a4e158f406658bab31c9424a37cd34d",
+            "4c33461c6795f8f680a0b23c38bd2c4805ebc8a47fa98b9207d4e17fb5283881",
+            "ce218912508f6b46c3ef0dd3f3ad6c236b6395351bcbb704170b2d42ebeca239",
+            "1c715c246983282d6f49f9034a1cec454f7b0de88dc985822e28b68ee5fad93e",
+            "4342627c94c460efc98d6e6f44b801a4f9a3a034ea6965ea87d66fea202b200b",
+            "d2f00c7931334b7b76754d168dcc41d16de018674d650bdeb8b1853b76c8d5af",
+            "03f987c58e9a7fc24106499fbf334070bf6b06a1069f258a025b2d2519bc11ce",
+            "ce93fdda36e7e9b2a30b12d2af7ef52c5eaa3ab791f2602b4c3566a3024cb4a6",
+            "7118c460ebe7a890d603512004468b9ee07106d0edebc7af4575f3ff8f688ddf",
+            "8234409b54318a50143b9ef46ec81810591ab75e796639651120561af3b1164d",
+            "9122034b073507b6766b80cad1b8583a24ed0c0079de0345a6b4caac212155e2",
+            "ea77e316f56f6b9fbfb360facc1772b7aa745af7254de99e812598c62752270d",
+            "f76240ab7f7a8e001df245a789f07345b2cc385027bb1c8864a6e2c576167c34"
+          ],
+          "reviewReceipt": {
+            "id": "79c3a081de0bb08184164ae811f16f5c5ed4635f0a7bbf5119c016b7a118869d",
+            "review": {
+              "packetId": "bbfa4d9ad03a16d4b90101099d5db1999a4361d6a33ec218a222e0782eb79a1b",
+              "pendingId": "e435185e4a1beef9cdfb7482274160ed8ee427ec09362cf1b2824074ddc1c11e",
+              "claims": [
+                {
+                  "claimId": "e6d43a7de44630760c0b15566d3e7ce62c4e58352e38c333eee5da1c70690701",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                      "excerptId": "39339210e7d9a18751d4eb2574255df3172e25d9421f195908c8c05a128b2e23"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "0ed25185798c94e23914a570447b3b010a4e158f406658bab31c9424a37cd34d",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                      "excerptId": "2243e27d0fb8a0c5a356941c736129d7784c6f1038ba590c6a3bb985186b925e"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "4c33461c6795f8f680a0b23c38bd2c4805ebc8a47fa98b9207d4e17fb5283881",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                      "excerptId": "0632bc0a6eacdc90d710700c3da35cccdd857675b81868609e42a0deeea31926"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "ce218912508f6b46c3ef0dd3f3ad6c236b6395351bcbb704170b2d42ebeca239",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                      "excerptId": "943239fad4d5a96036046088f6d70fa0391e2fca9e1af66b3109548382f6d398"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "1c715c246983282d6f49f9034a1cec454f7b0de88dc985822e28b68ee5fad93e",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                      "excerptId": "943239fad4d5a96036046088f6d70fa0391e2fca9e1af66b3109548382f6d398"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "4342627c94c460efc98d6e6f44b801a4f9a3a034ea6965ea87d66fea202b200b",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                      "excerptId": "b5d2a94f11ba3b9b30b27999a06153b8da61e171264780a186774619b1aef7c9"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "d2f00c7931334b7b76754d168dcc41d16de018674d650bdeb8b1853b76c8d5af",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                      "excerptId": "d6c95b67f6c9299eb26e0a4efc86284bb8d91b23fdcf526cb8268f7b39aa083a"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "03f987c58e9a7fc24106499fbf334070bf6b06a1069f258a025b2d2519bc11ce",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                      "excerptId": "84a174a8618a3d045d2b78d35a414601fafc150ec4bea7e6d1c47bdc3f53c90d"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "ce93fdda36e7e9b2a30b12d2af7ef52c5eaa3ab791f2602b4c3566a3024cb4a6",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                      "excerptId": "3d56b9b03b10c68e4d3d08c304fd9646d434d4bc4f5fd2d79d0e6607ef722cee"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "7118c460ebe7a890d603512004468b9ee07106d0edebc7af4575f3ff8f688ddf",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                      "excerptId": "28d24fb7ceec374621d8ebd4ee6d7215aed008b015f1d03821b7639d08184832"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "8234409b54318a50143b9ef46ec81810591ab75e796639651120561af3b1164d",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                      "excerptId": "260a6b6b160e62ecae62e0165762b05e30bc5f627deb989e37161e9fab38839b"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "9122034b073507b6766b80cad1b8583a24ed0c0079de0345a6b4caac212155e2",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                      "excerptId": "d1a1f6765d5ca9596df2b0fb1d4969607ebb03b8767a28ca3baaf02f4012b047"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "ea77e316f56f6b9fbfb360facc1772b7aa745af7254de99e812598c62752270d",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                      "excerptId": "d1a1f6765d5ca9596df2b0fb1d4969607ebb03b8767a28ca3baaf02f4012b047"
+                    }
+                  ],
+                  "reason": null
+                },
+                {
+                  "claimId": "f76240ab7f7a8e001df245a789f07345b2cc385027bb1c8864a6e2c576167c34",
+                  "verdict": "SUPPORTED",
+                  "support": [
+                    {
+                      "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                      "excerptId": "fc35290e9ab2b22ff16b2ea498cd835cac21c2c25aa76aba8bd894a43a33957b"
+                    }
+                  ],
+                  "reason": null
+                }
+              ]
+            },
+            "meta": {
+              "provider": "zai",
+              "model": "glm-5.3-flash",
+              "promptVersion": "evidence-ledger-review@1",
+              "timestamp": "2026-10-08T06:41:49.440Z",
+              "inputTokens": 12069,
+              "outputTokens": 2339,
+              "totalTokens": 14408,
+              "thinkingTokens": 58,
+              "estimatedCostUsd": 0.00298,
+              "latencyMs": 27724
+            }
+          }
+        },
+        "semanticClaims": {
+          "version": "semantic-claims@1",
+          "sourceIdentity": "c622e2b45cf58bc1613d1228a971b4054000e4a16611c7f91d6d25e84fcfa5a2",
+          "claims": [
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/e6d43a7de44630760c0b15566d3e7ce62c4e58352e38c333eee5da1c70690701",
+                "sourceHash": "621c17dc7e7521d3fd94d4d70b8dd9fef4dba1eccc7450ab90500cc06c7d1275",
+                "exact": {
+                  "claim": {
+                    "entity": "Online shoppers",
+                    "relation": "are advised to keep records of purchases such as",
+                    "object": "receipts and emails",
+                    "scope": "FTC consumer advice on online shopping",
+                    "condition": "so the buyer is able to hold a seller to its promises",
+                    "temporalRoles": ["RECORDED"],
+                    "modality": "RECOMMENDATION",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                          "excerptId": "39339210e7d9a18751d4eb2574255df3172e25d9421f195908c8c05a128b2e23"
+                        }
+                      ]
+                    },
+                    "id": "e6d43a7de44630760c0b15566d3e7ce62c4e58352e38c333eee5da1c70690701"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://consumer.ftc.gov/articles/online-shopping",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Federal Trade Commission — Consumer Advice",
+                      "retrievedAt": "2026-10-08T06:01:54.139Z",
+                      "sourceHash": "e999af6fc7230186c05c9a259f210a6065fcf6ac1eb718bc9590e979c9c1a021",
+                      "text": "Before you buy something online, shop around and check out sellers and products. Also, keep records of purchases, like receipts and emails, to make sure you’re able to hold a seller to its promises.",
+                      "sourceStart": 0,
+                      "sourceEnd": 198,
+                      "sha256": "ab335dfa2837544ea4b5592dc25ba5b22da2cce543378a779704006a26f90d82",
+                      "id": "39339210e7d9a18751d4eb2574255df3172e25d9421f195908c8c05a128b2e23"
+                    }
+                  ]
+                }
+              },
+              "id": "55186171cf1e8ccb5ab2d5fd2de8fe46b6657e47f6c5c8885286def0ac18614b"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["KNOWN", "EXPECTED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/0ed25185798c94e23914a570447b3b010a4e158f406658bab31c9424a37cd34d",
+                "sourceHash": "2b644d921c4b548cbfd1004f40aa222fe643a4e45f4e50551d7c2fb7ed0cf37d",
+                "exact": {
+                  "claim": {
+                    "entity": "Online shoppers",
+                    "relation": "are advised to learn before buying the total cost of a product including",
+                    "object": "shipping, handling, delivery, taxes, or other fees",
+                    "scope": "FTC consumer advice on online shopping",
+                    "condition": null,
+                    "temporalRoles": ["KNOWN", "EXPECTED"],
+                    "modality": "RECOMMENDATION",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                          "excerptId": "2243e27d0fb8a0c5a356941c736129d7784c6f1038ba590c6a3bb985186b925e"
+                        }
+                      ]
+                    },
+                    "id": "0ed25185798c94e23914a570447b3b010a4e158f406658bab31c9424a37cd34d"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://consumer.ftc.gov/articles/online-shopping",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Federal Trade Commission — Consumer Advice",
+                      "retrievedAt": "2026-10-08T06:01:54.139Z",
+                      "sourceHash": "e999af6fc7230186c05c9a259f210a6065fcf6ac1eb718bc9590e979c9c1a021",
+                      "text": "Learn the total cost of the product, including shipping, handling, delivery, taxes, or other fees.",
+                      "sourceStart": 2230,
+                      "sourceEnd": 2328,
+                      "sha256": "ecd41ec199725dc8e446929f90e6e1e2c518d9762a2cc2644a8b38dc305ee829",
+                      "id": "2243e27d0fb8a0c5a356941c736129d7784c6f1038ba590c6a3bb985186b925e"
+                    }
+                  ]
+                }
+              },
+              "id": "6b71699fde5171daf249491c3d76973d8872091a93d5183b2fc2430fb3bcd059"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["AVAILABLE"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/4c33461c6795f8f680a0b23c38bd2c4805ebc8a47fa98b9207d4e17fb5283881",
+                "sourceHash": "1c66618ca2b5de77efd4de635745a58f7f6582b8ff5bfee656f810e370a9de79",
+                "exact": {
+                  "claim": {
+                    "entity": "Sellers",
+                    "relation": "may have a price-matching policy that guarantees matching",
+                    "object": "competitors' prices and its own in-store price to its online prices",
+                    "scope": "FTC consumer advice on online shopping",
+                    "condition": "the buyer contacts the seller to request a match",
+                    "temporalRoles": ["AVAILABLE"],
+                    "modality": "QUALIFIED_FACT",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                          "excerptId": "0632bc0a6eacdc90d710700c3da35cccdd857675b81868609e42a0deeea31926"
+                        }
+                      ]
+                    },
+                    "id": "4c33461c6795f8f680a0b23c38bd2c4805ebc8a47fa98b9207d4e17fb5283881"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://consumer.ftc.gov/articles/online-shopping",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Federal Trade Commission — Consumer Advice",
+                      "retrievedAt": "2026-10-08T06:01:54.139Z",
+                      "sourceHash": "e999af6fc7230186c05c9a259f210a6065fcf6ac1eb718bc9590e979c9c1a021",
+                      "text": "See if a seller has a price-matching policy that guarantees it will match competitors’ prices and match its own in-store price to its online prices. Contact a seller if you want to request a match. Some sellers match or even go lower than their own online prices or a competitor’s prices.",
+                      "sourceStart": 2730,
+                      "sourceEnd": 3018,
+                      "sha256": "370dd3cb9c27e571665ffe06ef8eca1d35f4c14d21d9c0c403e52276ac5fc857",
+                      "id": "0632bc0a6eacdc90d710700c3da35cccdd857675b81868609e42a0deeea31926"
+                    }
+                  ]
+                }
+              },
+              "id": "2e6779db96d1bb33e9c76560348bda88f08f75176f258359f436c1d7f9d45a67"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["PAID", "RECEIVED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/ce218912508f6b46c3ef0dd3f3ad6c236b6395351bcbb704170b2d42ebeca239",
+                "sourceHash": "30ad1bee8c665fb1fcafd7e2686b27ffa335265680ab3bcf4c5eb3b94f51b953",
+                "exact": {
+                  "claim": {
+                    "entity": "Credit card users",
+                    "relation": "can dispute charges when they are charged twice, billed for merchandise never received, or receive",
+                    "object": "the wrong item or a defective item",
+                    "scope": "FTC consumer advice on online shopping",
+                    "condition": "paid by credit card",
+                    "temporalRoles": ["PAID", "RECEIVED"],
+                    "modality": "QUALIFIED_FACT",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                          "excerptId": "943239fad4d5a96036046088f6d70fa0391e2fca9e1af66b3109548382f6d398"
+                        }
+                      ]
+                    },
+                    "id": "ce218912508f6b46c3ef0dd3f3ad6c236b6395351bcbb704170b2d42ebeca239"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://consumer.ftc.gov/articles/online-shopping",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Federal Trade Commission — Consumer Advice",
+                      "retrievedAt": "2026-10-08T06:01:54.139Z",
+                      "sourceHash": "e999af6fc7230186c05c9a259f210a6065fcf6ac1eb718bc9590e979c9c1a021",
+                      "text": "If you pay by credit card and are charged twice for the same item, are billed for merchandise you never got, or get the wrong item or a defective item, you’ll be able to dispute the charge. In those situations, ask your credit card company to temporarily withhold payment while it investigates. To take advantage of this right, call immediately and send a letter to your credit card company that reaches the company within 60 days of the day the company mailed you the first bill showing the error.",
+                      "sourceStart": 4615,
+                      "sourceEnd": 5113,
+                      "sha256": "38a07e599143f5321b0d54362fb4a4133977e8ffa7c1b27ef55fdd8915088ec4",
+                      "id": "943239fad4d5a96036046088f6d70fa0391e2fca9e1af66b3109548382f6d398"
+                    }
+                  ]
+                }
+              },
+              "id": "1c58b3a7f6157c39106d5d9e7b1ac42f63b9ae36d616e598f58ced2b295028f2"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["EXPECTED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/1c715c246983282d6f49f9034a1cec454f7b0de88dc985822e28b68ee5fad93e",
+                "sourceHash": "6d51f9b7a39e28ad558278c0fa07e9979e61ca2d3fa68934727103918d633f9d",
+                "exact": {
+                  "claim": {
+                    "entity": "Credit card users disputing a charge",
+                    "relation": "may ask the credit card company to",
+                    "object": "temporarily withhold payment while it investigates",
+                    "scope": "FTC consumer advice on online shopping",
+                    "condition": "in situations like double charges, undelivered, wrong or defective merchandise",
+                    "temporalRoles": ["EXPECTED"],
+                    "modality": "QUALIFIED_FACT",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "3e242d0ccc1b4af7914b172721d3df7f2cc950d223c4721c9a98ed42082ad050",
+                          "excerptId": "943239fad4d5a96036046088f6d70fa0391e2fca9e1af66b3109548382f6d398"
+                        }
+                      ]
+                    },
+                    "id": "1c715c246983282d6f49f9034a1cec454f7b0de88dc985822e28b68ee5fad93e"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://consumer.ftc.gov/articles/online-shopping",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Federal Trade Commission — Consumer Advice",
+                      "retrievedAt": "2026-10-08T06:01:54.139Z",
+                      "sourceHash": "e999af6fc7230186c05c9a259f210a6065fcf6ac1eb718bc9590e979c9c1a021",
+                      "text": "If you pay by credit card and are charged twice for the same item, are billed for merchandise you never got, or get the wrong item or a defective item, you’ll be able to dispute the charge. In those situations, ask your credit card company to temporarily withhold payment while it investigates. To take advantage of this right, call immediately and send a letter to your credit card company that reaches the company within 60 days of the day the company mailed you the first bill showing the error.",
+                      "sourceStart": 4615,
+                      "sourceEnd": 5113,
+                      "sha256": "38a07e599143f5321b0d54362fb4a4133977e8ffa7c1b27ef55fdd8915088ec4",
+                      "id": "943239fad4d5a96036046088f6d70fa0391e2fca9e1af66b3109548382f6d398"
+                    }
+                  ]
+                }
+              },
+              "id": "43ec1213d3efe416d2bc5a9bc1a03f0ead0e3e91215e7e1a87ac30855586de2f"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/4342627c94c460efc98d6e6f44b801a4f9a3a034ea6965ea87d66fea202b200b",
+                "sourceHash": "636b03904b63c6f4dc37dde1b3e8b7ebc93783013c1d20f1d85baaa336b1b884",
+                "exact": {
+                  "claim": {
+                    "entity": "People assessing their spending",
+                    "relation": "are advised to save receipts and tally them up using a spending tracker or record expenses in a",
+                    "object": "small notebook carried with them",
+                    "scope": "CFPB guidance on assessing your spending",
+                    "condition": "don't leave anything out; tally at the end of the week or month",
+                    "temporalRoles": ["RECORDED"],
+                    "modality": "RECOMMENDATION",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                          "excerptId": "b5d2a94f11ba3b9b30b27999a06153b8da61e171264780a186774619b1aef7c9"
+                        }
+                      ]
+                    },
+                    "id": "4342627c94c460efc98d6e6f44b801a4f9a3a034ea6965ea87d66fea202b200b"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://www.consumerfinance.gov/owning-a-home/prepare/assess-your-spending/",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Consumer Financial Protection Bureau",
+                      "retrievedAt": "2026-10-08T06:02:01.817Z",
+                      "sourceHash": "7d44b80ffee9915341520a30d3a8d5cf2a8a679b4aaac28a924dd6b3051c8648",
+                      "text": "Save your receipts and use our spending tracker to tally them up at the end of the week or month. Or, carry a small notebook with you to record all your expenses. Don’t leave anything out.",
+                      "sourceStart": 894,
+                      "sourceEnd": 1082,
+                      "sha256": "955751d4509afc8250d11534fb9a8d50f260462435f2a3fe5ad18c46f3ecb24a",
+                      "id": "b5d2a94f11ba3b9b30b27999a06153b8da61e171264780a186774619b1aef7c9"
+                    }
+                  ]
+                }
+              },
+              "id": "b1bfb1fff08a9c62f44b5aadb263733b51938e37bee439c86cc682453fb8c77b"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["AVAILABLE"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/d2f00c7931334b7b76754d168dcc41d16de018674d650bdeb8b1853b76c8d5af",
+                "sourceHash": "1bff4a15b16d3daf00c75936a0e3cb23f23b863e85acc4c45f842dc4d8068a11",
+                "exact": {
+                  "claim": {
+                    "entity": "Active duty servicemembers",
+                    "relation": "can consult for help assessing spending their installation's",
+                    "object": "personal financial manager (PFM)",
+                    "scope": "CFPB guidance on assessing your spending",
+                    "condition": null,
+                    "temporalRoles": ["AVAILABLE"],
+                    "modality": "QUALIFIED_FACT",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                          "excerptId": "d6c95b67f6c9299eb26e0a4efc86284bb8d91b23fdcf526cb8268f7b39aa083a"
+                        }
+                      ]
+                    },
+                    "id": "d2f00c7931334b7b76754d168dcc41d16de018674d650bdeb8b1853b76c8d5af"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://www.consumerfinance.gov/owning-a-home/prepare/assess-your-spending/",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Consumer Financial Protection Bureau",
+                      "retrievedAt": "2026-10-08T06:02:01.817Z",
+                      "sourceHash": "7d44b80ffee9915341520a30d3a8d5cf2a8a679b4aaac28a924dd6b3051c8648",
+                      "text": "Active duty servicemembers can also consult their installation’s personal financial manager (PFM) for questions and help with this step.",
+                      "sourceStart": 1084,
+                      "sourceEnd": 1220,
+                      "sha256": "f17bb461c74753b3a1ca2692f9e9ac6e7ffaf6b787576bdee97814a7d6378c10",
+                      "id": "d6c95b67f6c9299eb26e0a4efc86284bb8d91b23fdcf526cb8268f7b39aa083a"
+                    }
+                  ]
+                }
+              },
+              "id": "6d801bf5c3560aa28d127aa345e10d79fd96ef9916abdd42c817f1a0107fac41"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["PLANNED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/03f987c58e9a7fc24106499fbf334070bf6b06a1069f258a025b2d2519bc11ce",
+                "sourceHash": "ed7aecb20cabaf4b9d4ae8ba1bd48ff468118a8209f13677cb3209cbf6a9bb57",
+                "exact": {
+                  "claim": {
+                    "entity": "People making a budget",
+                    "relation": "are advised to include regular savings contributions to an emergency fund or other savings goal in their",
+                    "object": "budget",
+                    "scope": "CFPB guidance on assessing your spending",
+                    "condition": "if they make such contributions",
+                    "temporalRoles": ["PLANNED"],
+                    "modality": "RECOMMENDATION",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                          "excerptId": "84a174a8618a3d045d2b78d35a414601fafc150ec4bea7e6d1c47bdc3f53c90d"
+                        }
+                      ]
+                    },
+                    "id": "03f987c58e9a7fc24106499fbf334070bf6b06a1069f258a025b2d2519bc11ce"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://www.consumerfinance.gov/owning-a-home/prepare/assess-your-spending/",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Consumer Financial Protection Bureau",
+                      "retrievedAt": "2026-10-08T06:02:01.817Z",
+                      "sourceHash": "7d44b80ffee9915341520a30d3a8d5cf2a8a679b4aaac28a924dd6b3051c8648",
+                      "text": "If you make regular savings contributions to an emergency fund or other savings goal, include these in your budget.",
+                      "sourceStart": 1489,
+                      "sourceEnd": 1604,
+                      "sha256": "d0afc5a7f3df023f2090bec592f6fee20834b4f2d7836ca9ddd8458bdfc0a989",
+                      "id": "84a174a8618a3d045d2b78d35a414601fafc150ec4bea7e6d1c47bdc3f53c90d"
+                    }
+                  ]
+                }
+              },
+              "id": "5c33385037c2f4f97e0d970b6c532addb5cf9d35a471c539d38e0fd75f4e4033"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["SPENT", "RECORDED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/ce93fdda36e7e9b2a30b12d2af7ef52c5eaa3ab791f2602b4c3566a3024cb4a6",
+                "sourceHash": "19d21e820e378a5ae859438ccb6c526f79ef8969bcd199f0d3463b2a7b329753",
+                "exact": {
+                  "claim": {
+                    "entity": "People assessing their spending",
+                    "relation": "are advised to look back over several months to avoid missing less frequent expenses such as",
+                    "object": "insurance payments, medical expenses, school clothes, tuition, family support, seasonal and recreational costs, gifts, charity, and vacations",
+                    "scope": "CFPB guidance on assessing your spending",
+                    "condition": null,
+                    "temporalRoles": ["SPENT", "RECORDED"],
+                    "modality": "RECOMMENDATION",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "67f9c5d7a7be77dc56c51a30278c155589fd0d8d30acb4bae731704574fe93ee",
+                          "excerptId": "3d56b9b03b10c68e4d3d08c304fd9646d434d4bc4f5fd2d79d0e6607ef722cee"
+                        }
+                      ]
+                    },
+                    "id": "ce93fdda36e7e9b2a30b12d2af7ef52c5eaa3ab791f2602b4c3566a3024cb4a6"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://www.consumerfinance.gov/owning-a-home/prepare/assess-your-spending/",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Consumer Financial Protection Bureau",
+                      "retrievedAt": "2026-10-08T06:02:01.817Z",
+                      "sourceHash": "7d44b80ffee9915341520a30d3a8d5cf2a8a679b4aaac28a924dd6b3051c8648",
+                      "text": "Look back over several months to make sure you don’t miss less frequent expenses like insurance payments, medical expenses, school clothes, tuition, support for family members, seasonal and recreational costs, gifts, charity, and vacations.",
+                      "sourceStart": 1606,
+                      "sourceEnd": 1846,
+                      "sha256": "0f95fba28eee55c9e4dbe9e7dfcfe9043efc15b9fea6b11b97a8263d2f44d036",
+                      "id": "3d56b9b03b10c68e4d3d08c304fd9646d434d4bc4f5fd2d79d0e6607ef722cee"
+                    }
+                  ]
+                }
+              },
+              "id": "5146aecfd6988ce9079af3354eeeaf4c2829bc96252b234c9cdf9ef94633e675"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["PLANNED", "EXPECTED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/7118c460ebe7a890d603512004468b9ee07106d0edebc7af4575f3ff8f688ddf",
+                "sourceHash": "d7853fcaaae8de328010a217e26f04746749f2fa93aafc4b26584d9b126fa3b6",
+                "exact": {
+                  "claim": {
+                    "entity": "A budget",
+                    "relation": "helps ensure you will have enough money every month and can help you save for",
+                    "object": "your goals or emergencies",
+                    "scope": "consumer.gov guidance on making a budget",
+                    "condition": "without a budget, you might run out of money before your next paycheck",
+                    "temporalRoles": ["PLANNED", "EXPECTED"],
+                    "modality": "FACT",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                          "excerptId": "28d24fb7ceec374621d8ebd4ee6d7215aed008b015f1d03821b7639d08184832"
+                        }
+                      ]
+                    },
+                    "id": "7118c460ebe7a890d603512004468b9ee07106d0edebc7af4575f3ff8f688ddf"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://consumer.gov/your-money/making-budget",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Federal Trade Commission — Consumer.gov",
+                      "retrievedAt": "2026-10-08T06:04:23.230Z",
+                      "sourceHash": "59bc1320752120ce351159ec324775115cc904bfc5cd8e5ccd6b0569a308874f",
+                      "text": "A budget helps you make sure you’ll have enough money every month. Without a budget, you might run out of money before your next paycheck. A budget can also help you save for your goals or emergencies.",
+                      "sourceStart": 17,
+                      "sourceEnd": 218,
+                      "sha256": "741165d21338e89f364445919d1911dc0ce96f980310c7e9fc0a84f15ffd0154",
+                      "id": "28d24fb7ceec374621d8ebd4ee6d7215aed008b015f1d03821b7639d08184832"
+                    }
+                  ]
+                }
+              },
+              "id": "02b789f518785dc1488ca57603ce98c338f4f6f920ef5894f899bc1ab2e519c2"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/8234409b54318a50143b9ef46ec81810591ab75e796639651120561af3b1164d",
+                "sourceHash": "33cfc488c3a0538682dd07f0255ea80eec2bed48f957a07239bb2e98013028be",
+                "exact": {
+                  "claim": {
+                    "entity": "People starting to make a budget",
+                    "relation": "are advised to begin by gathering their",
+                    "object": "bills and pay stubs",
+                    "scope": "consumer.gov guidance on making a budget",
+                    "condition": "a Budget Worksheet can help",
+                    "temporalRoles": ["RECORDED"],
+                    "modality": "RECOMMENDATION",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                          "excerptId": "260a6b6b160e62ecae62e0165762b05e30bc5f627deb989e37161e9fab38839b"
+                        }
+                      ]
+                    },
+                    "id": "8234409b54318a50143b9ef46ec81810591ab75e796639651120561af3b1164d"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://consumer.gov/your-money/making-budget",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Federal Trade Commission — Consumer.gov",
+                      "retrievedAt": "2026-10-08T06:04:23.230Z",
+                      "sourceHash": "59bc1320752120ce351159ec324775115cc904bfc5cd8e5ccd6b0569a308874f",
+                      "text": "Start to make a budget by gathering your bills and pay stubs. Use this Budget Worksheet to help you.",
+                      "sourceStart": 602,
+                      "sourceEnd": 702,
+                      "sha256": "c62bfe47c6678f91a55af93d042ef13d16a9ffba799e9c5a5418c9a077cc2ca4",
+                      "id": "260a6b6b160e62ecae62e0165762b05e30bc5f627deb989e37161e9fab38839b"
+                    }
+                  ]
+                }
+              },
+              "id": "4bf6c2dbc64fbad00e74472a8641df11b038ec429b50417e73b3360156635a66"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["RECEIVED", "ESTIMATED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/9122034b073507b6766b80cad1b8583a24ed0c0079de0345a6b4caac212155e2",
+                "sourceHash": "91187a828372bdafa479dd18b87d4c0b5ef1290809bcc0dcae54d2006377c4b7",
+                "exact": {
+                  "claim": {
+                    "entity": "Income",
+                    "relation": "is defined as the money you make each month, written down from pay stubs and including",
+                    "object": "any other money you get, like child support",
+                    "scope": "consumer.gov guidance on making a budget, step 2",
+                    "condition": "some people don't get paid every month",
+                    "temporalRoles": ["RECEIVED", "ESTIMATED"],
+                    "modality": "DEFINITION",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                          "excerptId": "d1a1f6765d5ca9596df2b0fb1d4969607ebb03b8767a28ca3baaf02f4012b047"
+                        }
+                      ]
+                    },
+                    "id": "9122034b073507b6766b80cad1b8583a24ed0c0079de0345a6b4caac212155e2"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://consumer.gov/your-money/making-budget",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Federal Trade Commission — Consumer.gov",
+                      "retrievedAt": "2026-10-08T06:04:23.230Z",
+                      "sourceHash": "59bc1320752120ce351159ec324775115cc904bfc5cd8e5ccd6b0569a308874f",
+                      "text": "Step 2: Use your pay stubs to write down how much money you make each month. This is called income. Also include any other money you get, like child support. Some people don’t get paid every month. If you don’t get paid every month, use your income from last year to estimate your monthly income. Add all your income last year. Then divide that number by 12 to find a monthly income estimate.",
+                      "sourceStart": 974,
+                      "sourceEnd": 1366,
+                      "sha256": "95cf19cb7d08faf06eb9bed901cb427cf13f7557fe9f043c6ba7c9718c2ad093",
+                      "id": "d1a1f6765d5ca9596df2b0fb1d4969607ebb03b8767a28ca3baaf02f4012b047"
+                    }
+                  ]
+                }
+              },
+              "id": "022c74b569847839db13b73e666e6275f75125d11629d9994fdae6f6cfe31258"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["ESTIMATED", "KNOWN"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/ea77e316f56f6b9fbfb360facc1772b7aa745af7254de99e812598c62752270d",
+                "sourceHash": "eccf7367989b313797df5e4d8a0c27cf197e5b0070054335ae3917c841346016",
+                "exact": {
+                  "claim": {
+                    "entity": "People not paid every month",
+                    "relation": "are advised to estimate monthly income using their income from last year divided across the months",
+                    "object": "a monthly income estimate",
+                    "scope": "consumer.gov guidance on making a budget, step 2",
+                    "condition": "when income does not arrive monthly",
+                    "temporalRoles": ["ESTIMATED", "KNOWN"],
+                    "modality": "RECOMMENDATION",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                          "excerptId": "d1a1f6765d5ca9596df2b0fb1d4969607ebb03b8767a28ca3baaf02f4012b047"
+                        }
+                      ]
+                    },
+                    "id": "ea77e316f56f6b9fbfb360facc1772b7aa745af7254de99e812598c62752270d"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://consumer.gov/your-money/making-budget",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Federal Trade Commission — Consumer.gov",
+                      "retrievedAt": "2026-10-08T06:04:23.230Z",
+                      "sourceHash": "59bc1320752120ce351159ec324775115cc904bfc5cd8e5ccd6b0569a308874f",
+                      "text": "Step 2: Use your pay stubs to write down how much money you make each month. This is called income. Also include any other money you get, like child support. Some people don’t get paid every month. If you don’t get paid every month, use your income from last year to estimate your monthly income. Add all your income last year. Then divide that number by 12 to find a monthly income estimate.",
+                      "sourceStart": 974,
+                      "sourceEnd": 1366,
+                      "sha256": "95cf19cb7d08faf06eb9bed901cb427cf13f7557fe9f043c6ba7c9718c2ad093",
+                      "id": "d1a1f6765d5ca9596df2b0fb1d4969607ebb03b8767a28ca3baaf02f4012b047"
+                    }
+                  ]
+                }
+              },
+              "id": "c1d63d812b250a11336dcedb03a8235a48778d07149136489deb8df9363237c2"
+            },
+            {
+              "actor": "EXTERNAL_SOURCE",
+              "relation": "EVIDENCED_RELATION",
+              "scope": "RELATION",
+              "modality": "EVIDENCED",
+              "financialRoles": ["PLANNED"],
+              "binding": {
+                "path": "/contentPackage/factLedger/claims/f76240ab7f7a8e001df245a789f07345b2cc385027bb1c8864a6e2c576167c34",
+                "sourceHash": "d1b788f718c449cc193b1b143dd4983b9b5a6ddd572afb5602d2a1abb766a816",
+                "exact": {
+                  "claim": {
+                    "entity": "Budget step 3",
+                    "relation": "instructs subtracting monthly bills and expenses from monthly income, and the result should be",
+                    "object": "more than zero",
+                    "scope": "consumer.gov guidance on making a budget",
+                    "condition": "if less than zero, you're spending more than you make and should look for things to change",
+                    "temporalRoles": ["PLANNED"],
+                    "modality": "RECOMMENDATION",
+                    "origin": {
+                      "kind": "EXTERNAL",
+                      "excerpts": [
+                        {
+                          "sourceId": "16e58a0dfafb839c2dafa8c3676f585a6cb28051d51005f8c7f68030b13f0c4b",
+                          "excerptId": "fc35290e9ab2b22ff16b2ea498cd835cac21c2c25aa76aba8bd894a43a33957b"
+                        }
+                      ]
+                    },
+                    "id": "f76240ab7f7a8e001df245a789f07345b2cc385027bb1c8864a6e2c576167c34"
+                  },
+                  "excerpts": [
+                    {
+                      "url": "https://consumer.gov/your-money/making-budget",
+                      "authority": "GOVERNMENT",
+                      "authorityIdentity": "Federal Trade Commission — Consumer.gov",
+                      "retrievedAt": "2026-10-08T06:04:23.230Z",
+                      "sourceHash": "59bc1320752120ce351159ec324775115cc904bfc5cd8e5ccd6b0569a308874f",
+                      "text": "Step 3: Subtract your monthly bills and expenses from how much money you make in a month. This number should be more than zero. If the number is less than zero, you’re spending more money than you make. Look for things in your budget you can change.",
+                      "sourceStart": 1368,
+                      "sourceEnd": 1617,
+                      "sha256": "9540978bcd0c76acf183b3a8c3d3b734dde0628cdb39d4997469e716cc42f506",
+                      "id": "fc35290e9ab2b22ff16b2ea498cd835cac21c2c25aa76aba8bd894a43a33957b"
+                    }
+                  ]
+                }
+              },
+              "id": "16d9aed5d97a3c131d8fa4ab2c77a362a87102202ba00f3bfc3a1220f4e7d901"
+            },
+            {
+              "actor": "DISPLAYED_UTILITY",
+              "relation": "HAS_COLUMN",
+              "scope": "UTILITY",
+              "modality": "STRUCTURAL",
+              "financialRoles": ["UNKNOWN"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/columns/0",
+                "sourceHash": "f14885fb797f80c38d0210ce0750e74db7acfc1fcbc371c8b95f0a6e494715f8",
+                "exact": { "column": "Term", "columnIndex": 0, "columns": ["Term", "Meaning"] }
+              },
+              "id": "7fb885b1d58a3b70752c5f9e9291a7846a48f0ef2aa9c3f2a0e29d93a77a4e4f"
+            },
+            {
+              "actor": "DISPLAYED_UTILITY",
+              "relation": "HAS_COLUMN",
+              "scope": "UTILITY",
+              "modality": "STRUCTURAL",
+              "financialRoles": ["UNKNOWN"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/columns/1",
+                "sourceHash": "382edde5183ae3adb4c10ce2c5b6c29c5cc2d7e8ba5f2226bc8dfd60a54eb841",
+                "exact": { "column": "Meaning", "columnIndex": 1, "columns": ["Term", "Meaning"] }
+              },
+              "id": "1682888130bba6586a6e1f3b3802ae82906febcd18df1a037ce56e8ce5d74487"
+            },
+            {
+              "actor": "DISPLAYED_UTILITY",
+              "relation": "DEFINES_TERM",
+              "scope": "ROW",
+              "modality": "STRUCTURAL",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/rows/0",
+                "sourceHash": "cc2ae7a6e46d17571d657421fbe906200348b606f4ee6e55c209017f7e22de54",
+                "exact": {
+                  "columns": ["Term", "Meaning"],
+                  "row": [
+                    "Materials",
+                    "The supplies consumed or used up while completing the craft project, such as fabric, yarn, glue, paint, or beads, as recorded in this cost record."
+                  ],
+                  "rowIndex": 0,
+                  "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+                }
+              },
+              "id": "9fbcefba93acc415053fdfa8e8ceda2e29ec7bc1b166c71bf642a833412a8437"
+            },
+            {
+              "actor": "DISPLAYED_UTILITY",
+              "relation": "DEFINES_TERM",
+              "scope": "ROW",
+              "modality": "STRUCTURAL",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/rows/1",
+                "sourceHash": "48867621fc91bc98fd28cb3bf7f23a2379e569cf8917c5e7a3c017c1f19c59b0",
+                "exact": {
+                  "columns": ["Term", "Meaning"],
+                  "row": [
+                    "Equipment rental",
+                    "The cost recorded in this cost record for temporarily borrowing tools or machines needed for the craft project instead of owning them."
+                  ],
+                  "rowIndex": 1,
+                  "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+                }
+              },
+              "id": "ac4489c0b7cafc00fd774d67843fec2f3cefd73daeb579fdf95355e479d2e8ab"
+            },
+            {
+              "actor": "DISPLAYED_UTILITY",
+              "relation": "DEFINES_TERM",
+              "scope": "ROW",
+              "modality": "STRUCTURAL",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/rows/2",
+                "sourceHash": "8259f447cededaf4bfa8f23ddf6aa36eca864cfedd8b1bf42500be82e33503ea",
+                "exact": {
+                  "columns": ["Term", "Meaning"],
+                  "row": [
+                    "Workspace",
+                    "The cost recorded in this cost record for the space used to make the craft project, such as studio, table, or room time set aside for the work."
+                  ],
+                  "rowIndex": 2,
+                  "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+                }
+              },
+              "id": "1710e272051e66051a53f04b41e22e79a0232d1a516e083be7e709727e6191e1"
+            },
+            {
+              "actor": "DISPLAYED_UTILITY",
+              "relation": "DEFINES_TERM",
+              "scope": "ROW",
+              "modality": "STRUCTURAL",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/rows/3",
+                "sourceHash": "f94d2d665d09ea5302f6d4f563e9659e7b14b2277f209641947cf574ba6b4fb5",
+                "exact": {
+                  "columns": ["Term", "Meaning"],
+                  "row": [
+                    "Delivery",
+                    "The cost recorded in this cost record for shipping or transporting craft project items to or from the maker, such as ordered supplies or sent finished pieces."
+                  ],
+                  "rowIndex": 3,
+                  "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+                }
+              },
+              "id": "1c84c7cef797f7373fb387e4fbbf27e6f28f60d965dbfaff13b5b17114f9e566"
+            },
+            {
+              "actor": "DISPLAYED_UTILITY",
+              "relation": "DEFINES_TERM",
+              "scope": "ROW",
+              "modality": "STRUCTURAL",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/rows/4",
+                "sourceHash": "7cf88817c8fb986c34aa91bbdb49faa9f36ca3c8e2bf0526232d0fb65e7402a5",
+                "exact": {
+                  "columns": ["Term", "Meaning"],
+                  "row": [
+                    "Unassigned cost",
+                    "Any craft project cost recorded in this cost record that does not clearly fit Materials, Equipment rental, Workspace, or Delivery; it stays labeled Unassigned cost until the maker decides where it belongs."
+                  ],
+                  "rowIndex": 4,
+                  "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+                }
+              },
+              "id": "9b49433e652150d6b7e580ee091c5f4c864d7970963131f3499988f406d3ca71"
+            },
+            {
+              "actor": "READER",
+              "relation": "MAY_COMPARE_DISPLAYED_CELLS",
+              "scope": "ROW",
+              "modality": "PERSONAL_OPTIONAL",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/rows/0",
+                "sourceHash": "18f4bb1168a09911fc5ba14e5a42f5106d436f8a88a2daddf080f7a2c72f6d84",
+                "exact": {
+                  "columns": ["Term", "Meaning"],
+                  "row": [
+                    "Materials",
+                    "The supplies consumed or used up while completing the craft project, such as fabric, yarn, glue, paint, or beads, as recorded in this cost record."
+                  ],
+                  "rowIndex": 0,
+                  "blankColumns": [],
+                  "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+                }
+              },
+              "id": "bff6b70c9ad9b65980e245852f2be1916107882db99160c0230d07cff8a17348"
+            },
+            {
+              "actor": "READER",
+              "relation": "MAY_COMPARE_DISPLAYED_CELLS",
+              "scope": "ROW",
+              "modality": "PERSONAL_OPTIONAL",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/rows/1",
+                "sourceHash": "665864dc4460da31c1f2e29a179b6feeb581366d699604a5ec38c301e4e0e177",
+                "exact": {
+                  "columns": ["Term", "Meaning"],
+                  "row": [
+                    "Equipment rental",
+                    "The cost recorded in this cost record for temporarily borrowing tools or machines needed for the craft project instead of owning them."
+                  ],
+                  "rowIndex": 1,
+                  "blankColumns": [],
+                  "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+                }
+              },
+              "id": "ebaf5a8b999bf6c7bfa0299e0ff8d01adca613d2325f61d474fc5f81ccc77492"
+            },
+            {
+              "actor": "READER",
+              "relation": "MAY_COMPARE_DISPLAYED_CELLS",
+              "scope": "ROW",
+              "modality": "PERSONAL_OPTIONAL",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/rows/2",
+                "sourceHash": "6872a8e3b5140ae2bc5ccaa8e808036642d8d76232d156f25637d9fde21aec78",
+                "exact": {
+                  "columns": ["Term", "Meaning"],
+                  "row": [
+                    "Workspace",
+                    "The cost recorded in this cost record for the space used to make the craft project, such as studio, table, or room time set aside for the work."
+                  ],
+                  "rowIndex": 2,
+                  "blankColumns": [],
+                  "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+                }
+              },
+              "id": "64acd68cf0888d53b54a073f7419a1f5c7621418a725a470355c76ef4688e193"
+            },
+            {
+              "actor": "READER",
+              "relation": "MAY_COMPARE_DISPLAYED_CELLS",
+              "scope": "ROW",
+              "modality": "PERSONAL_OPTIONAL",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/rows/3",
+                "sourceHash": "a538fe42e786e8299b9c3465e5f001d46f3bbaed439d24db3975a4488b5e9b90",
+                "exact": {
+                  "columns": ["Term", "Meaning"],
+                  "row": [
+                    "Delivery",
+                    "The cost recorded in this cost record for shipping or transporting craft project items to or from the maker, such as ordered supplies or sent finished pieces."
+                  ],
+                  "rowIndex": 3,
+                  "blankColumns": [],
+                  "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+                }
+              },
+              "id": "e73ab48de7180dc3cfb59d0836020ea9c7c489836c6354696633f42ddb1da077"
+            },
+            {
+              "actor": "READER",
+              "relation": "MAY_COMPARE_DISPLAYED_CELLS",
+              "scope": "ROW",
+              "modality": "PERSONAL_OPTIONAL",
+              "financialRoles": ["RECORDED"],
+              "binding": {
+                "path": "/contentPackage/centralSource/block/rows/4",
+                "sourceHash": "bb6f3dc9e8dc5e14fb463b35166c6ca1b5bc3938498e2d39c1ff94edd6318f54",
+                "exact": {
+                  "columns": ["Term", "Meaning"],
+                  "row": [
+                    "Unassigned cost",
+                    "Any craft project cost recorded in this cost record that does not clearly fit Materials, Equipment rental, Workspace, or Delivery; it stays labeled Unassigned cost until the maker decides where it belongs."
+                  ],
+                  "rowIndex": 4,
+                  "blankColumns": [],
+                  "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied."
+                }
+              },
+              "id": "a34b91ed29a746892595ae5da2552b3f7e019ec8c121b371c2ed98fbe0207cc3"
+            },
+            {
+              "actor": "READER",
+              "relation": "MAY_ANNOTATE_PERSONAL_CONTEXT",
+              "scope": "UTILITY",
+              "modality": "PERSONAL_OPTIONAL",
+              "financialRoles": ["PERSONAL_INPUT", "UNKNOWN"],
+              "binding": {
+                "path": "/contentPackage",
+                "sourceHash": "ed05244b19f26e45439c900ffd584daff2955f2b304c0b17107301d688551304",
+                "exact": {
+                  "centralUtilityName": "Craft Project Cost Record: 5-Term Reference Table",
+                  "purpose": "The reader may note their own chosen scope, question or uncertainty beside their personal use of this utility. This establishes no external record capability, agreement, money state or outcome."
+                }
+              },
+              "id": "4be6db2e1c52311ccfc8a5c77a78e59ca1173939f41298ebbfa4c7a2f37351ef"
+            }
+          ],
+          "rules": {
+            "externalCapabilities": "NO_INFERENCE",
+            "unknownInputs": "PRESERVE",
+            "financialRoles": "NO_SUBSTITUTION",
+            "personalActions": "NO_EMBEDDED_FACT_EXCEPTION",
+            "sourceQualifications": "PRESERVE_COMPLETE_SCOPE"
+          },
+          "id": "2c1723a0998707f1cab459b63c722087f5dd57b5ca393db33ab040d5ba1c190b"
+        }
+      }
+    },
+    "wordTarget": 800,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "5b4eb43336056f2ff7ea2d3bb20a15cb78aa8cb19d4c5b0fe8bab03e2acdc065",
+        "name": "Canonical REFERENCE: Craft Project Cost Record: 5-Term Reference Table",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "table",
+          "caption": "The five terms defined in this reader-owned craft project cost record; no accounting standards, legal rights or guarantees are implied.",
+          "columns": ["Term", "Meaning"],
+          "rows": [
+            [
+              "Materials",
+              "The supplies consumed or used up while completing the craft project, such as fabric, yarn, glue, paint, or beads, as recorded in this cost record."
+            ],
+            [
+              "Equipment rental",
+              "The cost recorded in this cost record for temporarily borrowing tools or machines needed for the craft project instead of owning them."
+            ],
+            [
+              "Workspace",
+              "The cost recorded in this cost record for the space used to make the craft project, such as studio, table, or room time set aside for the work."
+            ],
+            [
+              "Delivery",
+              "The cost recorded in this cost record for shipping or transporting craft project items to or from the maker, such as ordered supplies or sent finished pieces."
+            ],
+            [
+              "Unassigned cost",
+              "Any craft project cost recorded in this cost record that does not clearly fit Materials, Equipment rental, Workspace, or Delivery; it stays labeled Unassigned cost until the maker decides where it belongs."
+            ]
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "7cbd71ce02a93fe5706d1d5b6499aa3581c35568afaf6fcd7a052e23a598e49a",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "A 5-Term Reference Guide to a Craft Project Cost Record",
+        "primaryKeyword": "a 5-term reference guide to a craft project cost record",
+        "secondaryKeywords": [],
+        "notes": "Required members: Materials | Equipment rental | Workspace | Delivery | Unassigned cost. Define these labels only within this reader-owned record. No accounting standards, legal rights or guarantees.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "REFERENCE",
+      "subject": "a 5-term reference guide to a craft project cost record",
+      "cardinality": 5,
+      "memberUnit": "term",
+      "periodRequirement": null,
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": [
+        "Materials",
+        "Equipment rental",
+        "Workspace",
+        "Delivery",
+        "Unassigned cost"
+      ],
+      "requiredOutcomeSubjects": [],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "Reference",
+          "start": 9,
+          "end": 18,
+          "kind": "REFERENCE",
+          "weight": 6
+        },
+        {
+          "field": "title",
+          "quote": "5-Term",
+          "start": 2,
+          "end": 8,
+          "kind": "REFERENCE",
+          "weight": 15
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "reference",
+          "start": 9,
+          "end": 18,
+          "kind": "REFERENCE",
+          "weight": 4
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "5-term",
+          "start": 2,
+          "end": 8,
+          "kind": "REFERENCE",
+          "weight": 10
+        }
+      ],
+      "reasons": [],
+      "id": "fa57dc02a961b2612725542a3ac58e4dc4a5b437ad912454ff3a5e6a3899b350"
+    },
+    "selection": {
+      "objectIds": ["f2dcfc114bfe91c62ba28875e95c5ba1acbb28cf08101dbea5cf3b0958667209"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "c7318941cbdf7ac7d5614ae7ccea34443b6cfe3ad2e14f7fcf28db05b183720a"
+  },
+  "checkpoint": {
+    "version": "narrative-checkpoint@3",
+    "skeletonId": "749e30caec215ec20c15239795776d69ad61d4859b39b2cd9aa4990a0a6c7a02",
+    "planIdentity": "86356e785566395c0a79c6ba68ca710134377f85bfa20d66bbe908ac75fc2037",
+    "valid": {
+      "opening": [
+        "Before buying supplies online for a craft project, it helps to know two things the FTC points out: a seller may have a price-matching policy you can request, and if you pay by credit card you can dispute certain problem charges. Knowing these ahead of time shapes how you record and check every cost in your craft project cost record."
+      ],
+      "section-2": [
+        "A practical way to apply the record is to pair it with each online supply purchase: when you buy materials, keep the receipt and email as the FTC recommends so you can hold the seller to its promises, then enter the itemized amount into Materials and any shipping charge into Delivery rather than one blended total. Before ordering a bigger supply item, you can also check whether the seller has a price-matching policy and contact them to request a match, since some sellers match or go lower than their own online prices or a competitor's prices, and recording the result keeps your cost figure honest. If a paid supply order never arrives or shows up wrong or defective and you paid by credit card, the dispute right applies to those situations, and you may ask the card company to temporarily withhold payment while it investigates, using your kept receipts and emails as the record behind the dispute. The CFPB's tallying advice fits the same rhythm: save your receipts and tally them up in a spending tracker at the end of the week or month, or carry a small notebook to record expenses, leaving nothing out, then sort anything you cannot classify into Unassigned cost until you decide its home. A concrete next step is to review your present record once, checking that each entry matches the term that truly describes it and that any uncertain entries are visibly labeled Unassigned cost rather than guessed."
+      ]
+    },
+    "rejected": {
+      "section-1": [
+        "Your craft project cost record organizes spending with a Term and Meaning column, and the five terms work as a sorting decision, not just a list. Materials covers supplies consumed or used up while completing the project, such as fabric, yarn, glue, paint, or beads, as recorded in this cost record, while Equipment rental is specifically the recorded cost of temporarily borrowing tools or machines instead of owning them. Workspace is the recorded cost of the space used to make the project, such as studio, table, or room time set aside for the work, and Delivery is the recorded cost of shipping or transporting project items to or from you, such as ordered supplies or sent finished pieces. The fifth row is the one that protects the accuracy of the other four: Unassigned cost holds anything recorded in this cost record that does not clearly fit the other terms, and it stays labeled that way until you decide where it belongs, so nothing is silently mislabeled. The FTC's total-cost advice maps directly onto these rows, since it tells online shoppers to learn the total cost of a product including shipping, handling, delivery, taxes, or other fees, which is exactly the kind of breakdown your Materials and Delivery rows are designed to separate. Because the caption notes this is a reader-owned record with no accounting standards, legal rights, or guarantees implied, you can annotate your own scope or uncertainty beside your personal use of the utility as you sort each entry."
+      ],
+      "section-0": [
+        "Two of the FTC's shopping protections are conditional, and the conditions change what a buyer should do before and after paying. A seller may have a price-matching policy that guarantees matching competitors' prices and its own in-store price to its online prices, but the buyer must contact the seller to request a match; some sellers match or even go lower than their own online prices or a competitor's prices. The credit-card dispute right is similarly bounded: it applies when a buyer pays by credit card and is charged twice, billed for merchandise never received, or receives the wrong item or a defective item, and in those situations the buyer may ask the card company to temporarily withhold payment while it investigates. Both levers depend on knowing what was agreed and what was charged, which is why the FTC advises online shoppers to keep records of purchases such as receipts and emails so the buyer is able to hold a seller to its promises. That same recording habit appears across the spending guidance: the CFPB advises saving receipts and tallying them in a spending tracker or recording expenses in a small notebook, and active duty servicemembers can consult their installation's personal financial manager (PFM) for help with this step. On the planning side, consumer.gov defines income as the money made each month written down from pay stubs, including any other money received like child support, and a budget helps ensure there will be enough money every month and can help someone save for goals or emergencies. If income does not arrive monthly, people not paid every month are advised to estimate monthly income using last year's income divided across the months. Reading these together, the distinction worth carrying into a craft project cost record is between levers that are available and levers that are exercised: a match exists only if requested, a dispute only in the listed situations, and the record of receipts, emails, and tallies is the shared groundwork the guidance keeps returning to."
+      ]
+    },
+    "attempts": { "opening": 1, "section-0": 2, "section-1": 1, "section-2": 1 },
+    "failed": {
+      "section-1": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Narrative recites every named field or term already displayed in the canonical table. Add a concrete application rather than another complete field list."
+        ]
+      },
+      "section-0": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "The record-keeping advice is evidenced, but the causal claim that it exists because both levers 'depend on knowing what was agreed and what was charged' is not in the source; the FTC condition only says records help the buyer hold a seller to its promises.",
+          "The framing sentence about levers 'available' versus 'exercised' adds an interpretive summary on top of already-stated claims; the paragraph would be tighter without the duplicated synthesis, and the causal 'which is why' bridge in the records sentence is author-invented rather than sourced."
+        ]
+      }
+    },
+    "calls": [
+      {
+        "id": "a0c4b8eda21abdceb9b9d0021ba20c647a5daf11a94286371f2b2debc6ef48cd",
+        "slotIds": ["opening", "section-0", "section-1", "section-2"],
+        "status": "RETURNED",
+        "jsonParsed": true,
+        "semanticDraft": {
+          "paragraphs": [
+            {
+              "id": "opening",
+              "sentences": [
+                {
+                  "text": "Before buying supplies online for a craft project, it helps to know two things the FTC points out: a seller may have a price-matching policy you can request, and if you pay by credit card you can dispute certain problem charges. Knowing these ahead of time shapes how you record and check every cost in your craft project cost record.",
+                  "claimIds": [
+                    "2e6779db96d1bb33e9c76560348bda88f08f75176f258359f436c1d7f9d45a67",
+                    "1c58b3a7f6157c39106d5d9e7b1ac42f63b9ae36d616e598f58ced2b295028f2"
+                  ],
+                  "personalAction": null
+                }
+              ]
+            },
+            {
+              "id": "section-0",
+              "sentences": [
+                {
+                  "text": "The FTC's advice on price matching is conditional in an important way: a seller's policy, where one exists, may guarantee matching competitors' prices and its own in-store price to its online prices, but you have to contact the seller to request a match, and some sellers may even go lower.",
+                  "claimIds": ["2e6779db96d1bb33e9c76560348bda88f08f75176f258359f436c1d7f9d45a67"],
+                  "personalAction": "ASK_SOURCE_OWNER"
+                },
+                {
+                  "text": "On the protection side, the dispute right the FTC describes is also qualified: it applies when you pay by credit card and are charged twice, billed for merchandise you never got, or get the wrong or a defective item, and in those situations you may ask the card company to temporarily withhold payment while it investigates.",
+                  "claimIds": [
+                    "1c58b3a7f6157c39106d5d9e7b1ac42f63b9ae36d616e598f58ced2b295028f2",
+                    "43ec1213d3efe416d2bc5a9bc1a03f0ead0e3e91215e7e1a87ac30855586de2f"
+                  ],
+                  "personalAction": null
+                },
+                {
+                  "text": "This matters for craft budgeting because these levers only work on money that has actually been spent and recorded somewhere you can point to, which is why the FTC advises online shoppers to keep purchase records like receipts and emails so they can hold a seller to its promises.",
+                  "claimIds": ["55186171cf1e8ccb5ab2d5fd2de8fe46b6657e47f6c5c8885286def0ac18614b"],
+                  "personalAction": null
+                },
+                {
+                  "text": "The same recording habit appears in the CFPB's spending guidance, which recommends saving receipts and tallying them in a spending tracker, or carrying a small notebook to record expenses, leaving nothing out.",
+                  "claimIds": ["b1bfb1fff08a9c62f44b5aadb263733b51938e37bee439c86cc682453fb8c77b"],
+                  "personalAction": null
+                },
+                {
+                  "text": "A budget built on that record, consumer.gov explains, helps you make sure you will have enough money each month and can help you save for your goals or emergencies; without one you might run out of money before your next paycheck.",
+                  "claimIds": ["02b789f518785dc1488ca57603ce98c338f4f6f920ef5894f899bc1ab2e519c2"],
+                  "personalAction": null
+                }
+              ]
+            },
+            {
+              "id": "section-1",
+              "sentences": [
+                {
+                  "text": "Your craft project cost record organizes spending with a Term and Meaning column, and the five terms work as a sorting decision, not just a list.",
+                  "claimIds": [
+                    "7fb885b1d58a3b70752c5f9e9291a7846a48f0ef2aa9c3f2a0e29d93a77a4e4f",
+                    "1682888130bba6586a6e1f3b3802ae82906febcd18df1a037ce56e8ce5d74487"
+                  ],
+                  "personalAction": null
+                },
+                {
+                  "text": "Materials covers supplies consumed or used up while completing the project, such as fabric, yarn, glue, paint, or beads, as recorded in this cost record, while Equipment rental is specifically the recorded cost of temporarily borrowing tools or machines instead of owning them.",
+                  "claimIds": [
+                    "9fbcefba93acc415053fdfa8e8ceda2e29ec7bc1b166c71bf642a833412a8437",
+                    "ac4489c0b7cafc00fd774d67843fec2f3cefd73daeb579fdf95355e479d2e8ab"
+                  ],
+                  "personalAction": null
+                },
+                {
+                  "text": "Workspace is the recorded cost of the space used to make the project, such as studio, table, or room time set aside for the work, and Delivery is the recorded cost of shipping or transporting project items to or from you, such as ordered supplies or sent finished pieces.",
+                  "claimIds": [
+                    "1710e272051e66051a53f04b41e22e79a0232d1a516e083be7e709727e6191e1",
+                    "1c84c7cef797f7373fb387e4fbbf27e6f28f60d965dbfaff13b5b17114f9e566"
+                  ],
+                  "personalAction": null
+                },
+                {
+                  "text": "The fifth row is the one that protects the accuracy of the other four: Unassigned cost holds anything recorded in this cost record that does not clearly fit the other terms, and it stays labeled that way until you decide where it belongs, so nothing is silently mislabeled.",
+                  "claimIds": ["9b49433e652150d6b7e580ee091c5f4c864d7970963131f3499988f406d3ca71"],
+                  "personalAction": null
+                },
+                {
+                  "text": "The FTC's total-cost advice maps directly onto these rows, since it tells online shoppers to learn the total cost of a product including shipping, handling, delivery, taxes, or other fees, which is exactly the kind of breakdown your Materials and Delivery rows are designed to separate.",
+                  "claimIds": ["6b71699fde5171daf249491c3d76973d8872091a93d5183b2fc2430fb3bcd059"],
+                  "personalAction": null
+                },
+                {
+                  "text": "Because the caption notes this is a reader-owned record with no accounting standards, legal rights, or guarantees implied, you can annotate your own scope or uncertainty beside your personal use of the utility as you sort each entry.",
+                  "claimIds": ["4be6db2e1c52311ccfc8a5c77a78e59ca1173939f41298ebbfa4c7a2f37351ef"],
+                  "personalAction": "NOTE"
+                }
+              ]
+            },
+            {
+              "id": "section-2",
+              "sentences": [
+                {
+                  "text": "A practical way to apply the record is to pair it with each online supply purchase: when you buy materials, keep the receipt and email as the FTC recommends so you can hold the seller to its promises, then enter the itemized amount into Materials and any shipping charge into Delivery rather than one blended total.",
+                  "claimIds": [
+                    "55186171cf1e8ccb5ab2d5fd2de8fe46b6657e47f6c5c8885286def0ac18614b",
+                    "6b71699fde5171daf249491c3d76973d8872091a93d5183b2fc2430fb3bcd059"
+                  ],
+                  "personalAction": null
+                },
+                {
+                  "text": "Before ordering a bigger supply item, you can also check whether the seller has a price-matching policy and contact them to request a match, since some sellers match or go lower than their own online prices or a competitor's prices, and recording the result keeps your cost figure honest.",
+                  "claimIds": ["2e6779db96d1bb33e9c76560348bda88f08f75176f258359f436c1d7f9d45a67"],
+                  "personalAction": "PREFERENCE"
+                },
+                {
+                  "text": "If a paid supply order never arrives or shows up wrong or defective and you paid by credit card, the dispute right applies to those situations, and you may ask the card company to temporarily withhold payment while it investigates, using your kept receipts and emails as the record behind the dispute.",
+                  "claimIds": [
+                    "1c58b3a7f6157c39106d5d9e7b1ac42f63b9ae36d616e598f58ced2b295028f2",
+                    "43ec1213d3efe416d2bc5a9bc1a03f0ead0e3e91215e7e1a87ac30855586de2f",
+                    "55186171cf1e8ccb5ab2d5fd2de8fe46b6657e47f6c5c8885286def0ac18614b"
+                  ],
+                  "personalAction": null
+                },
+                {
+                  "text": "The CFPB's tallying advice fits the same rhythm: save your receipts and tally them up in a spending tracker at the end of the week or month, or carry a small notebook to record expenses, leaving nothing out, then sort anything you cannot classify into Unassigned cost until you decide its home.",
+                  "claimIds": [
+                    "b1bfb1fff08a9c62f44b5aadb263733b51938e37bee439c86cc682453fb8c77b",
+                    "9b49433e652150d6b7e580ee091c5f4c864d7970963131f3499988f406d3ca71"
+                  ],
+                  "personalAction": "INSPECT_PRESENT_RECORD"
+                },
+                {
+                  "text": "A concrete next step is to review your present record once, checking that each entry matches the term that truly describes it and that any uncertain entries are visibly labeled Unassigned cost rather than guessed.",
+                  "claimIds": [
+                    "bff6b70c9ad9b65980e245852f2be1916107882db99160c0230d07cff8a17348",
+                    "ebaf5a8b999bf6c7bfa0299e0ff8d01adca613d2325f61d474fc5f81ccc77492",
+                    "64acd68cf0888d53b54a073f7419a1f5c7621418a725a470355c76ef4688e193",
+                    "e73ab48de7180dc3cfb59d0836020ea9c7c489836c6354696633f42ddb1da077",
+                    "a34b91ed29a746892595ae5da2552b3f7e019ec8c121b371c2ed98fbe0207cc3"
+                  ],
+                  "personalAction": "QUESTION"
+                }
+              ]
+            }
+          ]
+        },
+        "failures": {
+          "section-1": {
+            "boundary": "NARRATIVE",
+            "reasons": [
+              "Narrative recites every named field or term already displayed in the canonical table. Add a concrete application rather than another complete field list."
+            ]
+          }
+        },
+        "meta": {
+          "provider": "zai",
+          "model": "glm-5.3-flash",
+          "promptVersion": "article-evidence-realization@1",
+          "timestamp": "2026-10-08T06:42:52.034Z",
+          "inputTokens": 27390,
+          "outputTokens": 2548,
+          "totalTokens": 29938,
+          "thinkingTokens": 81,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.005383,
+          "latencyMs": 50001
+        }
+      },
+      {
+        "id": "7e04b9a551a644be18e741bf541a2d07d9948366cbb26f07c1b87015b789ea21",
+        "slotIds": ["opening", "section-0", "section-2"],
+        "kind": "SOURCE_REVIEW",
+        "reviewedCopy": {
+          "opening": "756a4ff71d1376163dba05d16b65cb879289681000dfffecc058daac4667f833",
+          "section-0": "aa84b8359bfaf4249d77e47e1c2dfec7f6be2c302dc48ba4ad18405ad5430b81",
+          "section-2": "5677f8da1d3b9b9472067b76e98abcdad15f68642d7ed9b6aaaa26cd743c0501"
+        },
+        "status": "RETURNED",
+        "jsonParsed": true,
+        "semanticReview": {
+          "paragraphs": [
+            {
+              "id": "opening",
+              "sentences": [
+                {
+                  "sentenceId": "ed6f46fba5e03b068aeb308765593f7386b753c1f744b08d95ce04b78b4819fb",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                }
+              ],
+              "qualityIssue": null
+            },
+            {
+              "id": "section-0",
+              "sentences": [
+                {
+                  "sentenceId": "73f8c192f3411ead6a89dd65b7b9ae72651388938306de0028511eb4a424c582",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "5deda421ffb52018bf56793684a0275cd2d41f56d25a67d66b9ad5cb602af6ce",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "20bbb7e1e3324e357094b2e368585de6c415d76150456515449f968ffa574479",
+                  "supported": false,
+                  "assessment": "UNSUPPORTED",
+                  "reason": "The FTC advice is to keep records so you can hold a seller to its promises; it does not state that price matching or the credit-card dispute right only work on recorded spend, so the added causal condition exceeds the evidenced claims."
+                },
+                {
+                  "sentenceId": "05c9d8817f155f956d898cda67d03c272596642c84e0dbe909626606e678e83a",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "a2215be69eb7d64aafac58b49c21d5a5c7540c630a4b96fd0368fdafa38206fc",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                }
+              ],
+              "qualityIssue": null
+            },
+            {
+              "id": "section-2",
+              "sentences": [
+                {
+                  "sentenceId": "630c12404ea33ddbf46ad16a3e9c183a8fc73bbed430fc1c38ce9e8903921bd2",
+                  "supported": true,
+                  "assessment": "READER_OWNED_OR_CONDITIONAL",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "4896e5147863cf96073993a6154a9678d61a3a0d02ed8169af9e04d6a1f488fb",
+                  "supported": true,
+                  "assessment": "READER_OWNED_OR_CONDITIONAL",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "3c5c85f0f799d7b7fbe5f6ff05ebbe139c2e2fa13d8e94960544110eb7b37fbb",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "2aa680b515014d38208556e54ad23555346874a9fc05a1c2b2493e9c3a3d0575",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "1c0e869c0e86831472d4178245b768e5b8ddfbd47cc75d47f866855fbfeabf91",
+                  "supported": true,
+                  "assessment": "READER_OWNED_OR_CONDITIONAL",
+                  "reason": null
+                }
+              ],
+              "qualityIssue": null
+            }
+          ]
+        },
+        "failures": {
+          "section-0": {
+            "boundary": "NARRATIVE",
+            "reasons": [
+              "The FTC advice is to keep records so you can hold a seller to its promises; it does not state that price matching or the credit-card dispute right only work on recorded spend, so the added causal condition exceeds the evidenced claims."
+            ]
+          }
+        },
+        "meta": {
+          "provider": "zai",
+          "model": "glm-5.3-flash",
+          "promptVersion": "article-evidence-review@1",
+          "timestamp": "2026-10-08T06:43:01.358Z",
+          "inputTokens": 10221,
+          "outputTokens": 1254,
+          "totalTokens": 11475,
+          "thinkingTokens": 276,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.00216,
+          "latencyMs": 9122
+        }
+      },
+      {
+        "id": "117a7ec6270e28f20bf69548174afaa87460f641729a1b10568d660049c0efdf",
+        "slotIds": ["section-0"],
+        "status": "RETURNED",
+        "jsonParsed": true,
+        "semanticDraft": {
+          "paragraphs": [
+            {
+              "id": "section-0",
+              "sentences": [
+                {
+                  "text": "Two of the FTC's shopping protections are conditional, and the conditions change what a buyer should do before and after paying. A seller may have a price-matching policy that guarantees matching competitors' prices and its own in-store price to its online prices, but the buyer must contact the seller to request a match; some sellers match or even go lower than their own online prices or a competitor's prices.",
+                  "claimIds": ["2e6779db96d1bb33e9c76560348bda88f08f75176f258359f436c1d7f9d45a67"],
+                  "personalAction": "QUESTION"
+                },
+                {
+                  "text": "The credit-card dispute right is similarly bounded: it applies when a buyer pays by credit card and is charged twice, billed for merchandise never received, or receives the wrong item or a defective item, and in those situations the buyer may ask the card company to temporarily withhold payment while it investigates.",
+                  "claimIds": [
+                    "1c58b3a7f6157c39106d5d9e7b1ac42f63b9ae36d616e598f58ced2b295028f2",
+                    "43ec1213d3efe416d2bc5a9bc1a03f0ead0e3e91215e7e1a87ac30855586de2f"
+                  ],
+                  "personalAction": null
+                },
+                {
+                  "text": "Both levers depend on knowing what was agreed and what was charged, which is why the FTC advises online shoppers to keep records of purchases such as receipts and emails so the buyer is able to hold a seller to its promises.",
+                  "claimIds": ["55186171cf1e8ccb5ab2d5fd2de8fe46b6657e47f6c5c8885286def0ac18614b"],
+                  "personalAction": "NOTE"
+                },
+                {
+                  "text": "That same recording habit appears across the spending guidance: the CFPB advises saving receipts and tallying them in a spending tracker or recording expenses in a small notebook, and active duty servicemembers can consult their installation's personal financial manager (PFM) for help with this step.",
+                  "claimIds": [
+                    "b1bfb1fff08a9c62f44b5aadb263733b51938e37bee439c86cc682453fb8c77b",
+                    "6d801bf5c3560aa28d127aa345e10d79fd96ef9916abdd42c817f1a0107fac41"
+                  ],
+                  "personalAction": null
+                },
+                {
+                  "text": "On the planning side, consumer.gov defines income as the money made each month written down from pay stubs, including any other money received like child support, and a budget helps ensure there will be enough money every month and can help someone save for goals or emergencies.",
+                  "claimIds": [
+                    "022c74b569847839db13b73e666e6275f75125d11629d9994fdae6f6cfe31258",
+                    "02b789f518785dc1488ca57603ce98c338f4f6f920ef5894f899bc1ab2e519c2"
+                  ],
+                  "personalAction": null
+                },
+                {
+                  "text": "If income does not arrive monthly, people not paid every month are advised to estimate monthly income using last year's income divided across the months.",
+                  "claimIds": ["c1d63d812b250a11336dcedb03a8235a48778d07149136489deb8df9363237c2"],
+                  "personalAction": null
+                },
+                {
+                  "text": "Reading these together, the distinction worth carrying into a craft project cost record is between levers that are available and levers that are exercised: a match exists only if requested, a dispute only in the listed situations, and the record of receipts, emails, and tallies is the shared groundwork the guidance keeps returning to.",
+                  "claimIds": [
+                    "2e6779db96d1bb33e9c76560348bda88f08f75176f258359f436c1d7f9d45a67",
+                    "1c58b3a7f6157c39106d5d9e7b1ac42f63b9ae36d616e598f58ced2b295028f2",
+                    "55186171cf1e8ccb5ab2d5fd2de8fe46b6657e47f6c5c8885286def0ac18614b"
+                  ],
+                  "personalAction": "PREFERENCE"
+                }
+              ]
+            }
+          ]
+        },
+        "meta": {
+          "provider": "zai",
+          "model": "glm-5.3-flash",
+          "promptVersion": "article-evidence-realization@1",
+          "timestamp": "2026-10-08T06:43:21.283Z",
+          "inputTokens": 18503,
+          "outputTokens": 1198,
+          "totalTokens": 19701,
+          "thinkingTokens": 76,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.003374,
+          "latencyMs": 19720
+        }
+      },
+      {
+        "id": "75bdfaa1e1c2487b6cd77aeefb699efcb57265baf6b8ef7825f0e38978cc3e44",
+        "slotIds": ["section-0"],
+        "status": "RETURNED",
+        "kind": "SOURCE_REVIEW",
+        "reviewedCopy": {
+          "section-0": "053a765dd8962c55fb5fa75f799db7294cae5f4f6f4e8f9bc0b4377bdc935818"
+        },
+        "meta": {
+          "provider": "zai",
+          "model": "glm-5.3-flash",
+          "promptVersion": "article-evidence-review@1",
+          "timestamp": "2026-10-08T06:43:30.726Z",
+          "inputTokens": 9488,
+          "outputTokens": 1007,
+          "totalTokens": 10495,
+          "thinkingTokens": 440,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.001927,
+          "latencyMs": 9235
+        },
+        "jsonParsed": true,
+        "semanticReview": {
+          "paragraphs": [
+            {
+              "id": "section-0",
+              "sentences": [
+                {
+                  "sentenceId": "863bd99015692094720f77ed08b293c4fbd6b1c69417dc9367fb02c3e41ecd8b",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "e14c6bd55e7ed8267c99eaa8a4684d41118687f42c289b83a0b0af3bea227402",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "bfe02563a8367910da3157486f9bb3356a77b8516ee7665799f41f72216b927e",
+                  "supported": false,
+                  "assessment": "OVERSTATED",
+                  "reason": "The record-keeping advice is evidenced, but the causal claim that it exists because both levers 'depend on knowing what was agreed and what was charged' is not in the source; the FTC condition only says records help the buyer hold a seller to its promises."
+                },
+                {
+                  "sentenceId": "965258f96a2beea3610172e2c0400ee8797e21b6e259f9dc468e3a0b0518997c",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "c1702ed16c2099abb286715d3582a9c96e04e50a48a65c0451794d9f96b9791b",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "fdf59ab9c64c60d692dac5eae72767d7531c0db1e9b8bfeb66b6137363f59422",
+                  "supported": true,
+                  "assessment": "SUPPORTED",
+                  "reason": null
+                },
+                {
+                  "sentenceId": "06ca0db8fe54ec91505aa9941858da95ee5f0d44711e8da5d349cfbc699a26ce",
+                  "supported": true,
+                  "assessment": "READER_OWNED_OR_CONDITIONAL",
+                  "reason": null
+                }
+              ],
+              "qualityIssue": "The framing sentence about levers 'available' versus 'exercised' adds an interpretive summary on top of already-stated claims; the paragraph would be tighter without the duplicated synthesis, and the causal 'which is why' bridge in the records sentence is author-invented rather than sourced."
+            }
+          ]
+        },
+        "failures": {
+          "section-0": {
+            "boundary": "NARRATIVE",
+            "reasons": [
+              "The record-keeping advice is evidenced, but the causal claim that it exists because both levers 'depend on knowing what was agreed and what was charged' is not in the source; the FTC condition only says records help the buyer hold a seller to its promises.",
+              "The framing sentence about levers 'available' versus 'exercised' adds an interpretive summary on top of already-stated claims; the paragraph would be tighter without the duplicated synthesis, and the causal 'which is why' bridge in the records sentence is author-invented rather than sourced."
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

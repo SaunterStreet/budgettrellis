@@ -1,0 +1,58 @@
+# BudgetTrellis edge. Cloudflare (orange cloud) proxies to this Caddy.
+# Caddy handles TLS for the origin connection (or Cloudflare Origin
+# Certificates can be dropped in /data/caddy/certificates).
+#
+# Local Docker TLS/routing rehearsal: docs/CODEX_AUDIT.md.
+
+{
+	email admin@budgettrellis.com
+	servers {
+		trusted_proxies static 173.245.48.0/20 103.21.244.0/22 103.22.200.0/22 103.31.4.0/22 141.101.64.0/18 108.162.192.0/18 162.158.0.0/15 172.64.0.0/13 131.0.72.0/22 2400:cb00::/32 2606:4700::/32 2803:f800::/32 2405:b500::/32 2405:8100::/32 2a06:98c0::/29 2c0f:f248::/32
+	}
+}
+
+# Canonical apex
+{$SITE_HOST} {
+	encode zstd gzip
+
+	header {
+		# Security headers (mirrors next.config.ts)
+		Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		-Server
+	}
+
+	# Long-cache hashed static assets
+	@static path /_next/static/*
+	header @static Cache-Control "public, max-age=31536000, immutable"
+
+	# Media authorization and cache policy are enforced by the application.
+
+	reverse_proxy web:3000
+
+	log {
+		output file /data/access.log {
+			roll_size 50MiB
+			roll_keep 10
+		}
+	}
+}
+
+# www -> apex
+www.{$SITE_HOST} {
+	redir https://{$SITE_HOST}{uri} permanent
+}
+
+# n8n: orchestration UI — keep behind auth (basic auth set in compose)
+n8n.{$SITE_HOST} {
+	basic_auth {
+		{$N8N_USER} {$N8N_PASSWORD_HASH}
+	}
+	reverse_proxy n8n:5678 {
+		# websockets for the editor
+		header_up Host {upstream_hostport}
+	}
+}

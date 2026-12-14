@@ -1,0 +1,72 @@
+[
+  {
+    "file": "no-spend.json",
+    "kind": "REPOSITORY_DETERMINISTIC_CONTENT_FIXTURE",
+    "source": "packages/content-engine/src/mock-builders.ts",
+    "task": "article.generate",
+    "prompt": "artifact-source-fixture:no-spend",
+    "variables": {
+      "topicTitle": "30-Day No-Spend Challenge",
+      "categoryName": "savings-challenges"
+    },
+    "contentSha256": "db85090993bb5cf8bd3342fcd2d4da320f0a8e62e6ead97baae9a31f5c60e56d",
+    "liveProviderCalls": 0,
+    "productionArticle": false
+  },
+  {
+    "file": "paycheck.json",
+    "kind": "REPOSITORY_DETERMINISTIC_CONTENT_FIXTURE",
+    "source": "packages/content-engine/src/mock-builders.ts",
+    "task": "article.generate",
+    "prompt": "artifact-source-fixture:paycheck",
+    "variables": {
+      "topicTitle": "How to Budget When Paid Every Two Weeks",
+      "categoryName": "paycheck-planning"
+    },
+    "contentSha256": "b9b4afd4769c3abb8192d4882c9afb036d84c070d5999f58b14ddc4cc1b3bc12",
+    "liveProviderCalls": 0,
+    "productionArticle": false
+  },
+  {
+    "file": "emergency-sizing.json",
+    "kind": "REPOSITORY_DETERMINISTIC_CONTENT_FIXTURE",
+    "source": "packages/content-engine/src/mock-builders.ts",
+    "task": "article.generate",
+    "prompt": "artifact-source-fixture:emergency-sizing",
+    "variables": {
+      "topicTitle": "How Much Emergency Fund Do You Need",
+      "categoryName": "emergency-funds"
+    },
+    "contentSha256": "2a82ed654a9874908117d53d4e744413914eb144bc50aca853bf84b74433134c",
+    "liveProviderCalls": 0,
+    "productionArticle": false
+  },
+  {
+    "file": "spending-swaps.json",
+    "kind": "REPOSITORY_DETERMINISTIC_CONTENT_FIXTURE",
+    "source": "packages/content-engine/src/mock-builders.ts",
+    "task": "article.generate",
+    "prompt": "artifact-source-fixture:spending-swaps",
+    "variables": {
+      "topicTitle": "15 Things to Stop Buying to Save Money",
+      "categoryName": "frugal-living"
+    },
+    "contentSha256": "4747fdb31cd5b66a8faf804b87c0e2995b9986bf46b836c9956d25bea598f537",
+    "liveProviderCalls": 0,
+    "productionArticle": false
+  },
+  {
+    "file": "savings-challenge.json",
+    "kind": "REPOSITORY_DETERMINISTIC_CONTENT_FIXTURE",
+    "source": "packages/content-engine/src/mock-builders.ts",
+    "task": "article.generate",
+    "prompt": "artifact-source-fixture:savings-challenge",
+    "variables": {
+      "topicTitle": "$3,000 Savings Challenge",
+      "categoryName": "savings-challenges"
+    },
+    "contentSha256": "836e182570087da448812640b5caafb1e45470648f6fc0c81077cb5e9e8a70f7",
+    "liveProviderCalls": 0,
+    "productionArticle": false
+  }
+]

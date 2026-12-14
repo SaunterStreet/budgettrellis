@@ -1,0 +1,306 @@
+{
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-33",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-33",
+      "briefId": "canary-brief-ar2-holdout-33",
+      "briefIdentity": "ffb9f9c43c582c797c4b3efe7f3b2d034d907dff604d49e87313b9f6528f23b2"
+    },
+    "topicTitle": "Calculate a Monthly Telescope Purchase Savings Goal",
+    "briefSnapshot": {
+      "angle": "Use Monthly Telescope Purchase Savings Goal Calculation for the reader task: Calculate a Monthly Telescope Purchase Savings Goal.",
+      "outline": [
+        {
+          "heading": "Check your calculation inputs",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Calculate a Monthly Telescope Purchase Savings Goal",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Record your calculation context",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": ["calculate a monthly telescope purchase savings goal"],
+      "wordTarget": 800,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "narrativeOutput": "plain-slot@35",
+        "promiseId": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd",
+        "topicInputHash": "4f4c95b35217606da8e866c97ee8f9c86432f8ca81e869277804615773c96100",
+        "readerIntent": "Use Monthly Telescope Purchase Savings Goal Calculation to address Calculate a Monthly Telescope Purchase Savings Goal.",
+        "centralUtilityName": "Monthly Telescope Purchase Savings Goal Calculation",
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Explain reading the named inputs and checked result qualitatively, without recomputing or adding arithmetic."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+          }
+        ],
+        "creativeRepresentations": ["CHECKED_CALCULATION"],
+        "authoringVersion": "article-skeleton@3",
+        "narrativeComposition": "coherent-draft@1"
+      },
+      "calculationRequests": [
+        {
+          "kind": "savings-goal",
+          "purpose": "ILLUSTRATIVE_ASSUMPTION",
+          "sourceSection": 1,
+          "inputs": {
+            "goalDollars": 720,
+            "months": 9
+          },
+          "cadence": "MONTHLY"
+        }
+      ]
+    },
+    "wordTarget": 800,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "5205c556d92f66710e5018002f5549954d42afb11b4155c70ec5794fa3757198",
+        "name": "Illustrative calculation 1",
+        "sourceSections": [1],
+        "verification": "MATH_VERIFIED",
+        "block": {
+          "type": "example",
+          "title": "Illustrative calculation",
+          "body": "Illustrative assumptions, not typical or recommended figures: goal = 720; months = 9.",
+          "result": "$720 ÷ 9 = $80.00 per month (rounded to cents).",
+          "check": {
+            "kind": "savings-goal",
+            "inputs": {
+              "goalDollars": 720,
+              "months": 9
+            },
+            "expect": {
+              "monthlyDollars": 80
+            },
+            "operation": {
+              "name": "Illustrative savings goal",
+              "cadence": "MONTHLY",
+              "periods": 9,
+              "amountDollars": 80
+            }
+          }
+        }
+      }
+    ],
+    "claims": [
+      {
+        "claimType": "CALCULATED_FACT",
+        "claim": "Savings calculation: $720 ÷ 9 = $80.00 per month (rounded to cents).",
+        "title": "Checked calculation"
+      }
+    ],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "4f4c95b35217606da8e866c97ee8f9c86432f8ca81e869277804615773c96100",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "Calculate a Monthly Telescope Purchase Savings Goal",
+        "primaryKeyword": "calculate a monthly telescope purchase savings goal",
+        "secondaryKeywords": [],
+        "notes": "Use one code-checked illustrative assumption: goalDollars=720, months=9. Do not invent additional inputs, typical figures, rates or recommendations.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "CALCULATION",
+      "subject": "calculate a monthly telescope purchase savings goal",
+      "cardinality": null,
+      "memberUnit": null,
+      "periodRequirement": null,
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": [],
+      "requiredOutcomeSubjects": [],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "Calculate",
+          "start": 0,
+          "end": 9,
+          "kind": "CALCULATION",
+          "weight": 12
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "calculate",
+          "start": 0,
+          "end": 9,
+          "kind": "CALCULATION",
+          "weight": 8
+        }
+      ],
+      "reasons": [],
+      "id": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd"
+    },
+    "selection": {
+      "objectIds": ["249927c7a8c89f5dab78960d0adb38afe5f045ba194d64d17c369f695f2045ce"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "f2103abc6945482aabba437059600a06c26b46a78b8bd690d921c10cc6c335b6"
+  },
+  "narrative": {
+    "section-0": [
+      "Before relying on the worked example, gather your own inputs. If you have noted a telescope target amount somewhere, such as a wishlist, a saved product page, or a note in your budgeting app, check the exact figure and wording there. Confirm whether the amount covers only the instrument or also accessories you intend to buy with it. If the record is unclear or outdated, a precise question like 'does this total include the mount?' can settle it before you calculate."
+    ],
+    "section-1": [
+      "In the example, two inputs drive the result: the savings goal and the number of months you plan to spread it over. The goal is the total you want set aside, not the sticker price of a specific telescope and not a general budget line. The months field sets how long you give yourself. Change either one and the monthly figure changes with it, so the checked result only matches the displayed pair of inputs."
+    ],
+    "section-2": [
+      "Beside your own monthly figure, record what the figure is for. Write the telescope or setup you intend to buy, the total you chose, and the number of months you selected, so the annotation matches the calculation that produced the result. Note the scope too, for example whether accessories are part of the total you used. Keep the note with the figure itself rather than in a separate place. If any of these details are still undecided, a precise question such as \"which model did I base this on?\" can pin it down."
+    ]
+  }
+}

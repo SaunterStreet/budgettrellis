@@ -1,0 +1,1079 @@
+{
+  "id": "05dd2b88-a6f3-4739-b5b8-8cfdd23fb3b5",
+  "title": "Repair It or Replace It? A Simple Money Decision Guide",
+  "content": {
+    "blocks": [
+      {
+        "text": "Your laptop starts overheating. Your car makes a noise that wasn't there last week. The washing machine leaks a little puddle onto the floor. Suddenly you're staring at a decision that feels bigger than it should: do you fix it, or do you replace it?",
+        "type": "paragraph"
+      },
+      {
+        "text": "It's a tough call because both options cost money, both involve some uncertainty, and neither comes with a guarantee that you're making the \"right\" choice. But here's the good news: you don't need a crystal ball. You need a simple framework that helps you think clearly, ask the right questions, and make a decision you can feel good about.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This guide walks you through that framework step by step. No jargon, no judgment, just practical thinking you can apply to almost anything that breaks.",
+        "type": "paragraph"
+      },
+      { "text": "Why This Decision Feels So Hard", "type": "heading", "level": 2 },
+      {
+        "type": "list",
+        "items": [
+          "Add two more lines: how often you use it (daily, weekly, rarely) and what breaks if it fails (inconvenience, lost work, safety issue)."
+        ],
+        "ordered": true,
+        "sourceObjectId": "0071f6d941862c6f1ab84fb00f2f662782b4117a55c45904878f2e58d5c951ea"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Decide the target amount and the deadline, then divide to get the monthly or per-paycheck amount."
+        ],
+        "ordered": true,
+        "sourceObjectId": "6d84e57a74b5913bb820d14fcec3eba36081dc43617139798e92e5209a3c4247"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Choose repair when the item is a discontinued model you genuinely love and a specialist can still service it.",
+          "Choose repair when the replacement would require a learning curve, new accessories, or installation costs that erase the savings.",
+          "Choose repair when the repair extends the item's life by at least two years and the repair cost is under one-third of replacement.",
+          "Choose repair when you're in a cash-tight month and a cheap fix buys you time to save for the replacement."
+        ],
+        "ordered": true,
+        "sourceObjectId": "2741dc70df20d907f469d2ed4930109d0ba5fe220f192339a0a3c142f9423745"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Choose replace when the repair is cheap but the item has failed three or more times in the last year.",
+          "Choose replace when the item's ongoing costs (energy, parts, subscriptions) are higher than a replacement's.",
+          "Choose replace when safety, health, or legal compliance is at risk.",
+          "Choose replace when the repair would take longer than you can reasonably go without the item.",
+          "Choose replace when you've already spent more on repairs this year than the item is currently worth."
+        ],
+        "ordered": true,
+        "sourceObjectId": "e0e27c8684accd28034e795dc2809ee03bd454e6b0b9e74b2f8e528954296677"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 750; months = 10.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": { "monthlyDollars": 75 },
+          "inputs": { "months": 10, "goalDollars": 750 },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 10,
+            "amountDollars": 75
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$750 \u00f7 10 = $75.00 per month (rounded to cents).",
+        "sourceObjectId": "4225902b6683ce3a65299b2428830082ca23e01873c8d019fddbbcc1c21d0275"
+      },
+      {
+        "text": "Part of the difficulty is emotional. Maybe you love that car. Maybe the couch was a gift from someone important. Maybe you just really don't want to spend a Saturday researching refrigerators.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Part of it is practical. Repair costs are often unpredictable. Replacement costs vary wildly depending on what you choose. And there's always the fear of spending money on a repair only to have the thing break again next month.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The framework below won't eliminate uncertainty, but it will help you make a decision based on facts and priorities instead of stress and guesswork.",
+        "type": "paragraph"
+      },
+      { "text": "Start With Three Simple Questions", "type": "heading", "level": 2 },
+      {
+        "text": "Before you dive into numbers, get clear on the basics. Grab a piece of paper or open a note on your phone and write down three things about the item in question:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "How often do you use it? (daily, weekly, rarely)",
+          "What breaks if it fails? (inconvenience, lost work, safety issue)",
+          "How old is it, and how long did you expect it to last?"
+        ],
+        "ordered": true
+      },
+      {
+        "text": "These three answers give you context. A daily-use item that affects your income or safety is a very different situation than a rarely-used gadget that's just a minor inconvenience when it stops working.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If the item is critical to your safety, health, or ability to earn money, lean toward replacing it sooner rather than stretching a repair. Peace of mind has real value.",
+        "type": "callout",
+        "title": "Quick tip",
+        "variant": "tip"
+      },
+      { "text": "The Money Math (Without the Overwhelm)", "type": "heading", "level": 2 },
+      {
+        "text": "Once you know how important the item is, it's time to look at the numbers. You don't need to be a math person. You just need to compare a few key figures.",
+        "type": "paragraph"
+      },
+      { "text": "Compare Repair Cost to Replacement Cost", "type": "heading", "level": 3 },
+      {
+        "text": "Get a repair estimate. Then look up what a comparable replacement would cost. If the repair is a small fraction of replacement, repair usually wins. If the repair is close to or more than the cost of something new, replacement starts to make more sense.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A common rule of thumb is that if the repair costs less than a third of replacement, repair is often the better call. But that's a guideline, not a law. Your situation matters more than any rule.",
+        "type": "paragraph"
+      },
+      { "text": "Factor In the Item's Remaining Life", "type": "heading", "level": 3 },
+      {
+        "text": "A cheap repair on something that's already on its last legs might just be delaying the inevitable. Ask yourself: if I fix this, how much longer will it realistically last?",
+        "type": "paragraph"
+      },
+      {
+        "text": "If the repair buys you another couple of years, that's often worth it. If it buys you a few months before the next breakdown, you're probably better off putting that money toward a replacement.",
+        "type": "paragraph"
+      },
+      { "text": "Don't Forget Ongoing Costs", "type": "heading", "level": 3 },
+      {
+        "text": "Sometimes the repair is cheap, but the item is expensive to run. An old appliance might use more energy. An older car might need more frequent maintenance. A device might require a subscription or expensive accessories that a newer model doesn't.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Add up those ongoing costs over a year. They can tip the decision toward replacement even when the repair itself looks affordable.",
+        "type": "paragraph"
+      },
+      { "text": "When Repair Is the Smarter Choice", "type": "heading", "level": 2 },
+      {
+        "text": "Repair isn't just the \"cheap\" option. Sometimes it's genuinely the better decision for your life and your wallet. Here are situations where repair tends to win:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "The item is a discontinued model you genuinely love and a specialist can still service it.",
+          "The replacement would require a learning curve, new accessories, or installation costs that erase the savings.",
+          "The repair extends the item's life by at least two years and the repair cost is under one-third of replacement.",
+          "You're in a cash-tight month and a cheap fix buys you time to save for the replacement."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "Notice that none of these reasons are about being \"cheap.\" They're about being strategic. A good repair can be a bridge that gets you to a better financial position before you take on a bigger expense.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A repair that buys you six months of breathing room is often worth it, even if you know you'll eventually replace the item. That time lets you save intentionally instead of scrambling.",
+        "type": "callout",
+        "title": "Think of it this way",
+        "variant": "info"
+      },
+      { "text": "When Replacement Is the Smarter Choice", "type": "heading", "level": 2 },
+      {
+        "text": "Sometimes replacement is the responsible move, not the indulgent one. Here's when to seriously consider replacing:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "The repair is cheap but the item has failed three or more times in the last year.",
+          "The item's ongoing costs (energy, parts, subscriptions) are higher than a replacement's.",
+          "Safety, health, or legal compliance is at risk.",
+          "The repair would take longer than you can reasonably go without the item.",
+          "You've already spent more on repairs this year than the item is currently worth."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "That last one is a big signal. If you're pouring money into something that keeps breaking, you're not saving money. You're just spreading the cost of replacement across a bunch of frustrating repairs.",
+        "type": "paragraph"
+      },
+      { "text": "The Emotional Side of the Decision", "type": "heading", "level": 2 },
+      {
+        "text": "Money decisions aren't purely logical. They're tangled up with memories, habits, and identity. Maybe you feel guilty about replacing something that still \"kind of\" works. Maybe you feel pressure to keep up with newer things.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Here's a gentle reminder: there's no moral prize for squeezing every last drop out of an item, and there's no shame in replacing something that's genuinely costing you more than it's giving you. The goal is to make a decision that serves your life, not to win an imaginary frugality contest.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If a friend described this exact situation to me, what would I tell them? Sometimes stepping outside your own stress makes the answer obvious.",
+        "type": "callout",
+        "title": "A question to ask yourself",
+        "variant": "tip"
+      },
+      { "text": "How to Plan Ahead So This Decision Gets Easier", "type": "heading", "level": 2 },
+      {
+        "text": "The best time to prepare for a repair-or-replace decision is before it happens. When you know big expenses are coming, you can plan for them instead of reacting to them.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Build a Sinking Fund for Predictable Replacements",
+        "type": "heading",
+        "level": 3
+      },
+      {
+        "text": "A sinking fund is money you set aside regularly for a specific future expense. It's different from an emergency fund because you know the expense is coming, you just don't know exactly when.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Things like car maintenance, appliance replacement, and phone upgrades are perfect candidates for a sinking fund. You're not caught off guard because you've been quietly preparing all along.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're new to sinking funds, our guide on how to start a sinking fund walks you through the basics in a way that won't overwhelm you.",
+        "type": "paragraph"
+      },
+      { "text": "Set a Target and Work Backward", "type": "heading", "level": 3 },
+      {
+        "text": "Once you know roughly what a replacement would cost, decide when you'd want to have the money ready. Then divide the total by the number of months or paychecks you have to save.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For example, if you're planning for a future expense and want to break it into manageable monthly contributions, the math is straightforward: decide the target amount and the deadline, then divide to get the monthly or per-paycheck amount.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Here's an illustrative example to show how this works in practice. These are just example numbers to demonstrate the math, not recommendations:",
+        "type": "paragraph"
+      },
+      {
+        "text": "In this illustrative plan, $750.00 divided across 10 contributions is $75.00 per month, rounded to cents. Each contribution represents approximately 10% of the goal before currency rounding.",
+        "type": "paragraph"
+      },
+      {
+        "text": "That's the whole idea. You pick a target, pick a timeline, and divide. The number you get is your monthly savings goal. It doesn't have to be perfect. It just has to be a starting point.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Setting up an automatic transfer on payday removes the need for willpower. Even a small automatic amount adds up faster than you'd expect.",
+        "type": "callout",
+        "title": "Make it automatic if you can",
+        "variant": "info"
+      },
+      { "text": "Keep a Small Buffer for Surprises", "type": "heading", "level": 3 },
+      {
+        "text": "Even with a sinking fund, life throws curveballs. A small emergency fund gives you a cushion for the unexpected. If you're just starting out, our guide on building an emergency fund without feeling broke is a good place to begin.",
+        "type": "paragraph"
+      },
+      { "text": "A Simple Decision Flow You Can Reuse", "type": "heading", "level": 2 },
+      {
+        "text": "Next time something breaks, run through this quick sequence:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Write down how often you use it and what breaks if it fails.",
+          "Get a repair estimate and look up replacement cost.",
+          "Compare the repair cost to replacement cost and to the item's remaining useful life.",
+          "Check ongoing costs like energy, parts, or subscriptions.",
+          "Consider safety, convenience, and how long you can go without it.",
+          "Decide, and if you choose replacement, start a sinking fund for the next one."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "This flow works for phones, laptops, cars, appliances, furniture, and just about anything else. It's not about getting the \"perfect\" answer. It's about making a thoughtful one.",
+        "type": "paragraph"
+      },
+      { "text": "What If You're Stuck Between the Two?", "type": "heading", "level": 2 },
+      {
+        "text": "Sometimes the numbers don't clearly point one way. When that happens, try these tiebreakers:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Choose the option that reduces stress, even if it costs a little more.",
+          "Choose the option that fits your current cash flow without borrowing.",
+          "Choose the option that you'd feel good about explaining to a friend.",
+          "Choose the option that moves you closer to your bigger financial goals."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "If you're still stuck, give yourself a deadline. Say, \"I'll decide by Friday.\" A short delay can help you separate emotion from logic without letting the decision drag on forever.",
+        "type": "paragraph"
+      },
+      { "text": "Planning for the Next One", "type": "heading", "level": 2 },
+      {
+        "text": "Every repair-or-replace decision is a chance to get better at planning. Once you've made your choice, take five minutes to think about what you'd do differently next time.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Maybe you'll start a sinking fund for your next laptop. Maybe you'll set a calendar reminder to check your car's maintenance schedule. Maybe you'll just keep a running list of things that are getting old so you're not surprised when they finally give out.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you want help mapping out expenses you know are coming, our article on planning for expenses before they become emergencies is a great next read. And if you're working toward a bigger savings goal, our guide on saving a set amount over twelve months breaks it into monthly, biweekly, and weekly plans.",
+        "type": "paragraph"
+      },
+      { "text": "Frequently Asked Questions", "type": "heading", "level": 2 },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "No. Repair is often the better choice when the fix is affordable and extends the item's life significantly. But if the item keeps breaking, costs a lot to run, or poses a safety risk, replacement is usually the smarter move.",
+            "q": "Is it always better to repair instead of replace?"
+          },
+          {
+            "a": "Compare the repair cost to the cost of a comparable replacement. If the repair is a small fraction of replacement and buys you meaningful extra time, it's often worth it. If the repair is close to replacement cost or the item is near the end of its life, replacement may be better.",
+            "q": "How do I know if a repair is worth it?"
+          },
+          {
+            "a": "In that case, a cheap repair that buys you time is often the best short-term move. Use that time to save intentionally for the replacement. Even a small amount set aside each payday adds up.",
+            "q": "What if I can't afford either option right now?"
+          },
+          {
+            "a": "Not at all. If the item is costing you more in repairs, stress, or inefficiency than a replacement would, replacing it is a responsible choice. The goal is to make decisions that serve your life, not to hold onto things out of guilt.",
+            "q": "Should I feel guilty about replacing something that still works?"
+          },
+          {
+            "a": "Start a sinking fund. Decide roughly what a replacement would cost and when you'd want to have the money ready, then divide that amount into monthly or per-paycheck contributions. Even small, regular contributions make a big difference over time.",
+            "q": "How do I plan for future replacements?"
+          }
+        ]
+      },
+      { "text": "The Bottom Line", "type": "heading", "level": 2 },
+      {
+        "text": "Repair or replace isn't a question with one right answer. It's a decision that depends on your money, your priorities, and your life. The framework in this guide gives you a way to think it through without spiraling.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Ask the three questions. Compare the numbers. Consider the emotional side. And when you can, plan ahead so the next breakdown feels less like a crisis and more like a manageable moment.",
+        "type": "paragraph"
+      },
+      { "text": "You've got this.", "type": "paragraph" }
+    ],
+    "contentPlan": {
+      "id": "45b5cb447a5d8c00988f66da52a1dda314a2072fd9bfdadca266dcc0e06e8d88",
+      "owner": {
+        "briefId": "cmuo7m14n001nlg07v4dpjk4a",
+        "topicId": "cmuo7liah000mt301vc2l4xw4",
+        "articleId": "05dd2b88-a6f3-4739-b5b8-8cfdd23fb3b5",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "656f7d102c8431eef4d5051faa291d32649a388afe7bec56d99906c22d38169f"
+      },
+      "claims": [
+        {
+          "claim": "Savings calculation: $750 \u00f7 10 = $75.00 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        }
+      ],
+      "objects": [
+        {
+          "id": "0071f6d941862c6f1ab84fb00f2f662782b4117a55c45904878f2e58d5c951ea",
+          "name": "Suggested steps 2",
+          "block": {
+            "type": "list",
+            "items": [
+              "Add two more lines: how often you use it (daily, weekly, rarely) and what breaks if it fails (inconvenience, lost work, safety issue)."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "6d84e57a74b5913bb820d14fcec3eba36081dc43617139798e92e5209a3c4247",
+          "name": "Suggested steps 6",
+          "block": {
+            "type": "list",
+            "items": [
+              "Decide the target amount and the deadline, then divide to get the monthly or per-paycheck amount."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [5]
+        },
+        {
+          "id": "2741dc70df20d907f469d2ed4930109d0ba5fe220f192339a0a3c142f9423745",
+          "name": "Suggested steps 7",
+          "block": {
+            "type": "list",
+            "items": [
+              "Choose repair when the item is a discontinued model you genuinely love and a specialist can still service it.",
+              "Choose repair when the replacement would require a learning curve, new accessories, or installation costs that erase the savings.",
+              "Choose repair when the repair extends the item's life by at least two years and the repair cost is under one-third of replacement.",
+              "Choose repair when you're in a cash-tight month and a cheap fix buys you time to save for the replacement."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [6]
+        },
+        {
+          "id": "e0e27c8684accd28034e795dc2809ee03bd454e6b0b9e74b2f8e528954296677",
+          "name": "Suggested steps 8",
+          "block": {
+            "type": "list",
+            "items": [
+              "Choose replace when the repair is cheap but the item has failed three or more times in the last year.",
+              "Choose replace when the item's ongoing costs (energy, parts, subscriptions) are higher than a replacement's.",
+              "Choose replace when safety, health, or legal compliance is at risk.",
+              "Choose replace when the repair would take longer than you can reasonably go without the item.",
+              "Choose replace when you've already spent more on repairs this year than the item is currently worth."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [7]
+        },
+        {
+          "id": "4225902b6683ce3a65299b2428830082ca23e01873c8d019fddbbcc1c21d0275",
+          "name": "Illustrative calculation 1",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 750; months = 10.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": { "monthlyDollars": 75 },
+              "inputs": { "months": 10, "goalDollars": 750 },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 10,
+                "amountDollars": 75
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$750 \u00f7 10 = $75.00 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [4]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "11e7802809272bb3fb3db92b652dcf9695d0fd664d15b068d834e8112bb7c7e2",
+          "20d99b30ea5b25e7d7ff51c4621f37139f39d2b89dbdd7f1e272448d3041df9f",
+          "eb577e09fc7030c91791d081442882488538f11a92cda5b9dfa8291ac881113d",
+          "108b27103311d4165404d14b792e7ba54a8eeba8b2620413204165e60e57fb35",
+          "6c0c51b116f6357e5ca80ab7f12afe6244644ad7749879362c267a52a9915b04"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "Repair It or Replace It? A Simple Money Decision Guide",
+      "wordTarget": 2000,
+      "briefSnapshot": {
+        "angle": "A decision-first guide that gives readers explicit if-then rules for choosing repair, replace, or wait \u2014 turning a stressful, guilt-ridden call into a repeatable process they can run in 10 minutes with a worksheet, a replacement-fund plan, and a simple cost-per-year-of-life comparison.",
+        "claims": [
+          {
+            "claim": "Readers should write down the item's facts \u2014 age, original cost, repair quote, replacement cost, usage frequency, and failure impact \u2014 before making a repair-or-replace decision.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If the repair cost is more than half the price of a comparable replacement, choose replace \u2014 unless the item is irreplaceable or has sentimental value you've decided to pay for.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If the repair cost is less than half the replacement price and the item has years of useful life left, choose repair.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If the item has failed the same way twice in the last 12 months, choose replace.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If the repair fixes one problem but the technician flags two or more other components near failure, choose replace.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If the item is under warranty or a service plan still covers it, choose the warranty repair path first.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If the item is safety-critical, choose replace or professional repair \u2014 never defer for cost reasons.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If none of the rules clearly point to one branch, choose the wait-and-save branch: repair the immediate problem only if it's cheap and safe, and start a replacement fund this month.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should compare repair and replacement across upfront cost, remaining useful life, reliability risk, time cost, ongoing costs, resale value, and environmental or sentimental cost.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should open a separate savings bucket labeled with the item name, decide the target amount and deadline, divide to get the monthly or per-paycheck amount, and automate the transfer for the day after payday.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should choose repair when the item is a discontinued model a specialist can still service, when replacement would require costly installation or accessories, when the repair extends life by at least two years and costs under one-third of replacement, when sentimental value is a deliberate choice, or when a cheap fix buys time to save.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should choose replace when the item has failed three or more times in the last year, when the repair only addresses a symptom of an unmanufacturable root cause, when ongoing costs exceed a replacement's, when safety or legal compliance is at risk, when repair downtime is too long, or when repairs this year already exceed the item's current value.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should fill in a worksheet with columns for item details, decision branch, and replacement fund tracking, and set a reminder to re-run the rules if the item fails again or the replacement price changes by more than 10%.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should avoid the traps of sunk-cost reasoning, treating 'new' as always wasteful, waiting for total failure, choosing the cheapest repair, and deferring the decision without a date.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should use remaining useful life and failure history as tiebreakers when the repair quote is exactly half the replacement cost.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should take the wait-and-save branch and look for a low-cost bridge repair or temporary substitute when they can't afford either option right now.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should compare against the like-for-like replacement price first, then decide separately whether an upgrade is worth it.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should re-run the rules whenever the item fails, whenever they get a new quote, or once a year for big-ticket items.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should follow the 10-minute decision process: fill in facts, run the rules, choose the wait-and-save branch if rules conflict, set up the transfer, and record the decision and follow-up date.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "ILLUSTRATIVE_ASSUMPTION: a 7-year-old washing machine; original price $800; repair quote $420; comparable replacement $750; used 4 times a week; new machine would come with a 1-year warranty.",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "ILLUSTRATIVE_ASSUMPTION: saving $750 over 10 months equals $75 per month.",
+            "claimType": "EXAMPLE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Frame the decision as three possible answers \u2014 repair now, replace now, or repair-and-start-saving-for-replacement \u2014 so readers stop treating it as a binary.",
+              "Name the emotional traps that stall the decision: sunk-cost guilt ('I already paid for it'), replacement guilt ('buying new feels wasteful'), and decision fatigue ('I'll deal with it later').",
+              "Set the ground rule: this guide is about decisions, not about being the most frugal person in the room. Both repair and replace can be the frugal choice.",
+              "Preview the 10-minute decision process: list the facts, run the rules, pick the branch, then set up the money move that follows."
+            ],
+            "heading": "Why 'Repair or Replace?' Feels So Hard (And How to Make It Easier)",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "Fill in a five-line fact sheet for the item: what it is, how old it is, what it cost originally, what the repair quote is, and what a comparable replacement costs today.",
+              "Add two more lines: how often you use it (daily, weekly, rarely) and what breaks if it fails (inconvenience, lost work, safety issue).",
+              "Note the warranty or service-plan status and the return window on any replacement you're considering.",
+              "If you don't have a repair quote yet, call or message two repair options and ask for a written estimate before running the rules.",
+              "Write the numbers down in one place \u2014 a note on your phone is fine \u2014 so you're comparing facts, not vibes."
+            ],
+            "heading": "Step 1: Write Down the Facts Before You Decide Anything",
+            "blockTypes": ["heading", "paragraph", "list", "table"]
+          },
+          {
+            "points": [
+              "If the repair cost is more than half the price of a comparable replacement, choose replace \u2014 unless the item is irreplaceable or has sentimental value you've decided to pay for.",
+              "If the repair cost is less than half the replacement price and the item has years of useful life left, choose repair.",
+              "If the item has failed the same way twice in the last 12 months, choose replace \u2014 repeated failures usually signal the end of the item's useful life.",
+              "If the repair fixes one problem but the technician flags two or more other components near failure, choose replace.",
+              "If the item is under warranty or a service plan still covers it, choose the warranty repair path first, then re-run the rules if the claim is denied.",
+              "If the item is a safety-critical device (brakes, smoke detector, car seat, electrical panel), choose replace or professional repair \u2014 never defer for cost reasons.",
+              "If none of the rules clearly point to one branch, choose the wait-and-save branch: repair the immediate problem only if it's cheap and safe, and start a replacement fund this month."
+            ],
+            "heading": "The Repair-or-Replace Decision Rules (Copy These)",
+            "blockTypes": ["heading", "list", "callout", "table"]
+          },
+          {
+            "points": [
+              "Upfront cost vs total cost: Repair vs Replace: repair is a one-time bill; replacement is a purchase plus setup, delivery, or disposal costs.",
+              "Remaining useful life: estimate how many more years each option realistically gives you, and note the assumption you're using.",
+              "Reliability risk: a repair keeps the known machine; a replacement resets the clock but may bring new unknowns.",
+              "Time cost: count the hours of research, shopping, appointments, and waiting each option requires.",
+              "Ongoing costs: compare energy use, consumables, subscriptions, and maintenance schedules for the repaired item vs the replacement.",
+              "Resale or trade-in value: check whether the broken item has any value toward a replacement.",
+              "Environmental and sentimental cost: note whether keeping the item matters to you, and decide what you're willing to pay for that."
+            ],
+            "heading": "Repair vs Replace: The Comparison Dimensions That Actually Matter",
+            "blockTypes": ["heading", "paragraph", "table", "list"]
+          },
+          {
+            "points": [
+              "Use this illustrative scenario to see the process in action \u2014 the numbers are assumptions, not predictions.",
+              "ILLUSTRATIVE_ASSUMPTION: a 7-year-old washing machine; original price $800; repair quote $420; comparable replacement $750; you use it 4 times a week; a new machine would come with a 1-year warranty.",
+              "Rule check 1 \u2014 repair is more than half of replacement ($420 vs $375 threshold): this points toward replace.",
+              "Rule check 2 \u2014 the item is not under warranty and the failure is the first in 12 months: this points toward repair.",
+              "Rule check 3 \u2014 no other components were flagged: no strong signal either way.",
+              "Resolution: because the rules conflict, take the wait-and-save branch \u2014 pay for a cheap short-term fix if one exists, and start a replacement fund this month.",
+              "ILLUSTRATIVE_ASSUMPTION: you decide to save $750 over 10 months, which is $75 per month.",
+              "Write your own version of this table with your item's numbers so the rules produce a clear branch."
+            ],
+            "heading": "Worked Example: Run the Rules on a Real Decision",
+            "blockTypes": ["heading", "paragraph", "table", "example", "calculator"]
+          },
+          {
+            "points": [
+              "Open a separate savings bucket labeled with the item name so the money doesn't get absorbed into everyday spending.",
+              "Decide the target amount and the deadline, then divide to get the monthly or per-paycheck amount.",
+              "Automate the transfer for the day after payday so the decision is already made.",
+              "If the item fails before the fund is full, use the balance plus the repair-vs-replace rules again to decide whether to buy now or bridge with a repair.",
+              "Revisit the fund amount once a year or whenever the replacement price changes."
+            ],
+            "heading": "The Money Move: Fund the Replacement Before You Need It",
+            "blockTypes": ["heading", "list", "calculator", "callout"]
+          },
+          {
+            "points": [
+              "Choose repair when the item is a discontinued model you genuinely love and a specialist can still service it.",
+              "Choose repair when the replacement would require a learning curve, new accessories, or installation costs that erase the savings.",
+              "Choose repair when the repair extends the item's life by at least two years and the repair cost is under one-third of replacement.",
+              "Choose repair when the item has strong sentimental value and you've decided that value is worth paying for \u2014 just name it as a choice, not a rationalization.",
+              "Choose repair when you're in a cash-tight month and a cheap fix buys you time to save for the replacement."
+            ],
+            "heading": "When to Repair Instead of Replace (Even If the Math Says Replace)",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Choose replace when the repair is cheap but the item has failed three or more times in the last year.",
+              "Choose replace when the repair only addresses a symptom and the root cause is a part that's no longer manufactured.",
+              "Choose replace when the item's ongoing costs (energy, parts, subscriptions) are higher than a replacement's.",
+              "Choose replace when safety, health, or legal compliance is at risk.",
+              "Choose replace when the repair would take longer than you can reasonably go without the item.",
+              "Choose replace when you've already spent more on repairs this year than the item is currently worth."
+            ],
+            "heading": "When to Replace Instead of Repair (Even If the Repair Is Cheap)",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for: Item, Age, Original cost, Repair quote, Replacement cost, Repair \u00f7 Replacement, Times failed in 12 months, Under warranty?, Safety-critical?, Rule branch, Decision.",
+              "Provide a second table template with columns for: Replacement fund target, Target date, Months to save, Monthly amount, Per-paycheck amount, Transfer date, Current balance.",
+              "Provide a third table template with columns for: Date, Item, Decision made (repair / replace / wait-and-save), Reason, Follow-up date.",
+              "Fill in the first row with the item you're deciding about today.",
+              "Set a reminder to re-run the rules if the item fails again or the replacement price changes by more than 10%."
+            ],
+            "heading": "Your Repair-or-Replace Worksheet (Save This)",
+            "blockTypes": ["heading", "table", "list"]
+          },
+          {
+            "points": [
+              "Trap: 'I already spent $300 on repairs, so I should keep going.' Past spending is gone; decide based on what's ahead.",
+              "Trap: 'New is always wasteful.' Sometimes new is the cheaper long-run choice; sometimes repair is. Run the rules.",
+              "Trap: 'I'll just wait until it fully dies.' Waiting can turn a planned replacement into an emergency purchase at the worst time.",
+              "Trap: 'The cheapest repair is the frugal choice.' The cheapest repair that fails again in three months is the most expensive option.",
+              "Trap: 'I'll decide later.' Set a decision date and put it on your calendar so the choice doesn't drift."
+            ],
+            "heading": "Common Traps That Push People Into the Wrong Choice",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "What if the repair quote is exactly half the replacement cost? Use the tiebreaker: remaining useful life and failure history.",
+              "What if I can't afford either option right now? Take the wait-and-save branch and look for a low-cost bridge repair or a temporary substitute.",
+              "What if the item is a gift or hand-me-down? Sentimental value is a valid input \u2014 just name it and decide what you're willing to pay for it.",
+              "What if the replacement would be an upgrade, not a like-for-like swap? Compare against the like-for-like replacement price first, then decide separately whether the upgrade is worth it.",
+              "How often should I re-run the rules? Whenever the item fails, whenever you get a new quote, or once a year for big-ticket items."
+            ],
+            "heading": "Frequently Asked Questions",
+            "blockTypes": ["heading", "faq", "paragraph"]
+          },
+          {
+            "points": [
+              "Minute 1\u20132: Fill in the fact sheet.",
+              "Minute 3\u20135: Run the decision rules and note which branch they point to.",
+              "Minute 6\u20137: If the rules conflict, choose the wait-and-save branch and set the replacement fund target.",
+              "Minute 8\u20139: Set up or adjust the automatic transfer.",
+              "Minute 10: Write the decision and the follow-up date in your worksheet.",
+              "Save the worksheet so the next decision takes five minutes instead of a week of second-guessing."
+            ],
+            "heading": "Putting It All Together: Your 10-Minute Decision",
+            "blockTypes": ["heading", "list", "callout"]
+          }
+        ],
+        "keywords": [
+          "repair or replace",
+          "repair vs replace",
+          "when to replace instead of repair",
+          "repair replacement decision",
+          "repair or buy new",
+          "frugal spending decisions",
+          "replacement decision",
+          "repair or replace worksheet",
+          "decision rules for repair or replace",
+          "cost per year of life",
+          "replacement fund",
+          "frugal living decision guide"
+        ],
+        "wordTarget": 2000,
+        "calculationRequests": [
+          {
+            "kind": "savings-goal",
+            "inputs": { "months": 10, "goalDollars": 750 },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 4
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.7",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.10.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.10.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.10.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.10.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.10.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.11.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.11.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.11.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.11.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.11.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.11.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.8",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.9",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.10",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.11",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.12",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.13",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.14",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.15",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.16",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.17",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.18",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.19",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.20",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

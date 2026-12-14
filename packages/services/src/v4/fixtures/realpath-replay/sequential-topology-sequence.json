@@ -1,0 +1,90 @@
+{
+  "sequence": [
+    {
+      "article": "prod:extra-money",
+      "topologies": []
+    },
+    {
+      "article": "prod:build-savings-or-pay-debt",
+      "topologies": ["steps-action-cards", "decision-condition-cards"]
+    },
+    {
+      "article": "prod:emergency-fund",
+      "topologies": ["worksheet-fill-in-card"]
+    },
+    {
+      "article": "prod:biweekly-paycheck",
+      "topologies": ["numbered-steps"]
+    },
+    {
+      "article": "corpus:payday-reset",
+      "topologies": ["two-step-split"]
+    },
+    {
+      "article": "corpus:bills-calendar",
+      "topologies": ["steps-flow"]
+    },
+    {
+      "article": "corpus:money-map",
+      "topologies": ["numbered-steps"]
+    },
+    {
+      "article": "corpus:paycheck-budgeting",
+      "topologies": ["steps-action-cards"]
+    },
+    {
+      "article": "corpus:expense-groups",
+      "topologies": ["worksheet-ledger-split"]
+    },
+    {
+      "article": "corpus:no-spend",
+      "topologies": ["tracker"]
+    },
+    {
+      "article": "corpus:savings-challenge",
+      "topologies": []
+    },
+    {
+      "article": "corpus:spending-swaps",
+      "topologies": ["two-step-flow"]
+    },
+    {
+      "article": "corpus:emergency-sizing",
+      "topologies": []
+    },
+    {
+      "article": "fixture:nospend-plan",
+      "topologies": ["challenge-equation-hero"]
+    },
+    {
+      "article": "fixture:expenses-plan",
+      "topologies": ["category-grid"]
+    },
+    {
+      "article": "fixture:paycheck-plan",
+      "topologies": []
+    },
+    {
+      "article": "fixture:sinking-fund",
+      "topologies": ["worksheet", "comparison", "ideas-list"]
+    }
+  ],
+  "released": [
+    "steps-action-cards",
+    "decision-condition-cards",
+    "worksheet-fill-in-card",
+    "numbered-steps",
+    "two-step-split",
+    "steps-flow",
+    "numbered-steps",
+    "steps-action-cards",
+    "worksheet-ledger-split",
+    "tracker",
+    "two-step-flow",
+    "challenge-equation-hero",
+    "category-grid",
+    "worksheet",
+    "comparison",
+    "ideas-list"
+  ]
+}

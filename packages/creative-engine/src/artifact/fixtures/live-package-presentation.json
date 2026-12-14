@@ -1,0 +1,1673 @@
+[
+  {
+    "id": "ap-worksheet-4",
+    "title": "A Gift Budget Planning Page for a Large Family",
+    "content": {
+      "contentPlan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ap-worksheet-4",
+          "projectId": "isolated-live-canary",
+          "topicId": "ap-worksheet-4",
+          "briefId": "canary-brief-ap-worksheet-4",
+          "briefIdentity": "37758aabfa845691b18349659aecf40e548a9cdf18ea93d976bac618d3ca38cd"
+        },
+        "topicTitle": "A Gift Budget Planning Page for a Large Family",
+        "briefSnapshot": {
+          "angle": "A practical, non-judgmental guide to building a one-page family gift budget planning worksheet for large families, with blank fields for recipients, gift ideas, spending caps, and a running total so gift-giving stays planned rather than panicked.",
+          "outline": [
+            {
+              "heading": "Why a Gift Budget Planning Page Helps Large Families",
+              "points": [
+                "Explain that large families often have many gift-giving occasions across the year, and a single planning page keeps names, ideas, and amounts in one place.",
+                "Introduce the central worksheet as a blank, reusable page the reader fills in with their own people and numbers.",
+                "Set a friendly, non-judgmental tone: the goal is a plan that fits the reader's real budget, not a perfect spreadsheet."
+              ],
+              "blockTypes": ["heading", "paragraph", "callout"]
+            },
+            {
+              "heading": "What to Put on Your Family Gift Budget Planning Page",
+              "points": [
+                "Present the complete blank worksheet fields: Recipient, Occasion, Gift idea, Planned amount, Actual amount, Notes.",
+                "Explain that each row is one person or one gift occasion, and that the reader can add or remove rows as needed.",
+                "Keep the fields blank so the reader enters their own family details."
+              ],
+              "blockTypes": ["heading", "paragraph", "table"]
+            },
+            {
+              "heading": "How to Fill In the Worksheet Step by Step",
+              "points": [
+                "List every person or occasion the reader plans to give a gift to, using the Recipient and Occasion fields.",
+                "Add a gift idea or a placeholder like 'to decide' in the Gift idea field.",
+                "Set a planned amount for each row before shopping, then update the actual amount after buying.",
+                "Use the Notes field for sizes, colors, group gift splits, or shipping reminders."
+              ],
+              "blockTypes": ["heading", "list", "paragraph"]
+            },
+            {
+              "heading": "Keeping the Page Useful All Year",
+              "points": [
+                "Suggest reviewing the page before each gift-giving season and updating amounts as plans change.",
+                "Recommend keeping the page with the reader's monthly budget or bill calendar so gift spending is visible.",
+                "Mention that a sinking fund can hold money set aside for gifts ahead of time."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "Common Questions About Family Gift Budget Planning",
+              "points": [
+                "Answer whether the page should include birthdays, holidays, or both.",
+                "Answer how to handle group gifts and shared expenses.",
+                "Answer what to do when the planned amount is higher than the reader wants to spend."
+              ],
+              "blockTypes": ["heading", "faq", "paragraph"]
+            }
+          ],
+          "keywords": [
+            "family gift budget planning page",
+            "family gift budget planning page practical guide",
+            "gift budget worksheet for large family",
+            "family gift budget template",
+            "large family gift planning"
+          ],
+          "wordTarget": 1100,
+          "claims": [
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "A single planning page can help large families keep gift recipients, ideas, and amounts in one visible place."
+            },
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "Readers can set a planned amount per gift before shopping and update the actual amount afterward to see how the plan compares."
+            },
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "Reviewing the gift budget page before each gift-giving season can help the reader adjust plans before spending."
+            },
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "A sinking fund can be used to set money aside ahead of time for planned gift expenses."
+            }
+          ],
+          "utilityPlan": {
+            "promiseId": "556a9b516d912e2741eb21b6c8b203c6e0cb954db5afa162bf0a93dc4d7b1393",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@1",
+            "promiseId": "556a9b516d912e2741eb21b6c8b203c6e0cb954db5afa162bf0a93dc4d7b1393",
+            "topicInputHash": "e03385732c7b8996a929590613b04a28736e0ff68c2fa5eab25e1a9f2caa74c6",
+            "readerIntent": "The reader wants a practical, blank family gift budget planning page they can fill in for a large family, with fields for recipients, occasions, gift ideas, planned and actual amounts, and notes.",
+            "centralUtilityName": "Family Gift Budget Planning Page",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["Field", "Your entry"],
+                "rows": [
+                  ["Recipient", ""],
+                  ["Occasion", ""],
+                  ["Gift idea", ""],
+                  ["Planned amount", ""],
+                  ["Actual amount", ""],
+                  ["Notes", ""]
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain why a single gift budget planning page is useful for a large family and introduce the blank worksheet."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Present the complete blank worksheet fields the reader will fill in for each gift recipient or occasion."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Walk through how to fill in each field and use the page before and after shopping."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "SECONDARY",
+                "explanationGoal": "Suggest simple maintenance habits for keeping the page useful across the year."
+              },
+              {
+                "sectionIndex": 4,
+                "role": "EXPLANATION",
+                "explanationGoal": "Answer common questions about using the gift budget planning page for different occasions and group gifts."
+              }
+            ],
+            "creativeRepresentations": ["FILL_IN_FIELDS"]
+          }
+        },
+        "wordTarget": 1500,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "0a8a0df34b62a406572df14cd9f8e099f582e90a071b49df97ee7e91835f8ecd",
+            "name": "Canonical WORKSHEET: What to Put on Your Family Gift Budget Planning Page",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "columns": ["Field", "Your entry"],
+              "rows": [
+                ["Recipient", ""],
+                ["Occasion", ""],
+                ["Gift idea", ""],
+                ["Planned amount", ""],
+                ["Actual amount", ""],
+                ["Notes", ""]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@2",
+          "inputHash": "e03385732c7b8996a929590613b04a28736e0ff68c2fa5eab25e1a9f2caa74c6",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "A Gift Budget Planning Page for a Large Family",
+            "primaryKeyword": "family gift budget planning page",
+            "secondaryKeywords": ["family gift budget planning page practical guide"],
+            "notes": "Design a useful article and a complete central worksheet. Supporting examples and maintenance are secondary. Blank reader entry fields only; no fabricated filled-in data.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "WORKSHEET",
+          "subject": "family gift budget planning page",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "notes",
+              "quote": "worksheet",
+              "start": 47,
+              "end": 56,
+              "kind": "WORKSHEET",
+              "weight": 18
+            }
+          ],
+          "reasons": [],
+          "id": "556a9b516d912e2741eb21b6c8b203c6e0cb954db5afa162bf0a93dc4d7b1393"
+        },
+        "selection": {
+          "objectIds": ["d679743d4c49f34894beee05641bd3c03ee7879adaa5999909877938512b14ff"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [
+          {
+            "path": "claims.0",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          },
+          {
+            "path": "claims.1",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          },
+          {
+            "path": "claims.2",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          },
+          {
+            "path": "claims.3",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          }
+        ],
+        "id": "ae69d48102276123da7bbc4466ff380e1827ab15c0fc80f5be223c5d1d031fc3"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why a Gift Budget Planning Page Helps Large Families"
+        },
+        {
+          "type": "paragraph",
+          "text": "A large family means a long gift list. Birthdays, holidays, graduations, weddings, baby showers, and just-because gifts can pile up until you are guessing at every purchase. A single gift budget planning page keeps the whole picture in one place: who you are buying for, what the occasion is, what you have in mind, what you plan to spend, what you actually spent, and any details you do not want to forget."
+        },
+        {
+          "type": "paragraph",
+          "text": "The page below is blank on purpose. It is a reusable worksheet you fill in with your own people and your own numbers. You do not need a perfect spreadsheet or a complicated system. You need one page that tells you the truth about your gift plans before you shop, and keeps a record after you shop. That is enough to make gift spending feel calmer and more intentional."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Start with your real list",
+          "text": "Write down every person or occasion you expect to give a gift to this year, even the maybes. It is easier to remove a row later than to forget someone and scramble at the last minute."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to Put on Your Family Gift Budget Planning Page"
+        },
+        {
+          "type": "table",
+          "columns": ["Field", "Your entry"],
+          "rows": [
+            ["Recipient", ""],
+            ["Occasion", ""],
+            ["Gift idea", ""],
+            ["Planned amount", ""],
+            ["Actual amount", ""],
+            ["Notes", ""]
+          ],
+          "sourceObjectId": "0a8a0df34b62a406572df14cd9f8e099f582e90a071b49df97ee7e91835f8ecd"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use this worksheet as the core of your planning page. Each row is one gift recipient or one gift occasion. Fill in the fields as you go, and leave fields blank until you have an answer. The goal is not to fill every cell immediately; it is to have a place to put information as it comes to you."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Recipient field is the person or group receiving the gift. The Occasion field is the reason, such as a birthday or holiday. The Gift idea field is where you jot down what you are thinking of giving, even if it is just a category like \"something cozy\" or \"to decide.\" The Planned amount is what you intend to spend before you shop. The Actual amount is what you really spent. The Notes field holds anything else: sizes, colors, group gift splits, shipping deadlines, or a reminder to ask someone what they want."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How to Fill In the Worksheet Step by Step"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start by listing every person or occasion you plan to give a gift to. Use the Recipient and Occasion fields for this. If you buy for a household rather than an individual, you can list the household as the recipient and note the occasion. If you are not sure whether you will give a gift, add the row anyway and mark it in the Notes field as a maybe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Next, add a gift idea for each row. If you do not have one yet, write \"to decide\" or a broad category. This keeps the row from feeling empty and gives you a starting point when you are ready to shop. You can always change the idea later."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before you buy anything, set a planned amount for each row. This is your intention, not a promise. It gives you a number to aim for and a way to see whether your total gift plan fits your budget. If the total feels too high, you can adjust the planned amounts before you spend, not after."
+        },
+        {
+          "type": "paragraph",
+          "text": "After you shop, update the actual amount for each row. This turns the page into a record. You can see where you stayed close to your plan and where you went over. That information helps you plan better next time. Use the Notes field for anything that will help you later: a size, a color preference, a reminder that a gift is a group contribution, or a shipping date."
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Use the page before and after shopping",
+          "text": "Before shopping, the page is a plan. After shopping, it is a record. Both uses matter. The plan keeps you from overspending in the moment, and the record helps you make better choices next season."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you want to set money aside for gifts ahead of time, a sinking fund is a simple way to do it. You can read more about how to start a sinking fund for expenses you know are coming, and how to build a plan from cost and due date. That way, gift spending does not have to compete with your regular monthly bills."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Keeping the Page Useful All Year"
+        },
+        {
+          "type": "paragraph",
+          "text": "A gift budget planning page works best when you review it before each gift-giving season, not just once. Before a birthday month or a holiday, open the page and update the planned amounts. Add new recipients as they come into your life. Remove rows for people you no longer exchange gifts with. A quick review keeps the page accurate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep the page with your monthly budget or bill calendar so gift spending stays visible. If it lives in a drawer or a forgotten folder, it will not help you. If it sits next to the numbers you already check, you are more likely to use it. You can also keep a running note on your phone for gift ideas that pop up between reviews."
+        },
+        {
+          "type": "paragraph",
+          "text": "A sinking fund can hold money set aside for gifts ahead of time. If you know you will give gifts throughout the year, setting aside a small amount regularly can smooth out the cost. You can read more about sinking fund categories worth planning for ahead of time and how much to put in a sinking fund based on cost and due date. The point is to make gift spending predictable rather than a surprise."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Review before you shop, not after",
+          "text": "A quick look at your page before a shopping trip is more useful than a detailed review after you have already spent. Check your planned amounts and your notes first."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Common Questions About Family Gift Budget Planning"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should the page include birthdays, holidays, or both?",
+              "a": "Include whatever occasions you actually give gifts for. If you give birthday gifts and holiday gifts, list both. If you only give holiday gifts, you can skip birthdays. The page should match your real life, not an ideal version of it."
+            },
+            {
+              "q": "How do I handle group gifts and shared expenses?",
+              "a": "List the group as the recipient, or list the main recipient and note the group in the Notes field. In the Planned amount, put your share of the group gift. In the Notes field, write who else is contributing and how the money is being collected. That way your page reflects what you personally are spending."
+            },
+            {
+              "q": "What if the planned amount is higher than I want to spend?",
+              "a": "Change it. The planned amount is yours to set. If a number feels too high, lower it before you shop. You can also change the gift idea to something that fits the new amount. The page is a tool for making decisions, not a record of obligations."
+            },
+            {
+              "q": "Can I use this page for a gift exchange or Secret Santa?",
+              "a": "Yes. List the exchange as the occasion and the person you are buying for as the recipient. If you do not know who you are buying for yet, add a row with the occasion and leave the recipient blank until you draw a name."
+            },
+            {
+              "q": "How often should I update the actual amounts?",
+              "a": "Update them as soon as you buy the gift, or at the end of a shopping trip. If you wait too long, you may forget what you spent. A quick update keeps the page honest and useful."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Your next step is simple: open a blank page, copy the worksheet fields, and fill in one row for the next gift you plan to give. Start with one person and one occasion. Once that row is done, add the next. The page grows with you, and it gets easier every time you use it."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ap-tracker-2",
+    "title": "A 5-Week Hobby Spending Tracker",
+    "content": {
+      "contentPlan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ap-tracker-2",
+          "projectId": "isolated-live-canary",
+          "topicId": "ap-tracker-2",
+          "briefId": "canary-brief-ap-tracker-2",
+          "briefIdentity": "a8cf7f3cfe79c6170c8a1da813f83655653dba38a3c8c23c7508fc81441cdccf"
+        },
+        "topicTitle": "A 5-Week Hobby Spending Tracker",
+        "briefSnapshot": {
+          "angle": "A five-week hobby spending tracker that turns vague 'fun money' into a visible weekly rhythm, so readers can see what their hobbies actually cost and decide what to keep, trim, or plan for next month.",
+          "outline": [
+            {
+              "heading": "Why a 5-week hobby tracker beats a vague 'fun money' budget",
+              "points": [
+                "Open with the familiar problem: hobby spending is easy to lose track of because it happens in small, irregular amounts.",
+                "Explain that a five-week window is long enough to catch patterns but short enough to finish.",
+                "Introduce the tracker as a simple weekly log, not a judgment on what you enjoy.",
+                "Preview that the article will give the exact five-week tracker and then show how to read it."
+              ],
+              "blockTypes": ["heading", "paragraph", "callout"]
+            },
+            {
+              "heading": "The 5-week hobby spending tracker",
+              "points": [
+                "Present the complete five-week tracker as the central utility.",
+                "Each week asks the reader to record hobby spending and a short note about what it was for.",
+                "Keep the tracker standalone so a reader can copy it into a notes app or notebook."
+              ],
+              "blockTypes": ["heading", "list", "callout"]
+            },
+            {
+              "heading": "How to fill in each week without overthinking it",
+              "points": [
+                "Explain that the goal is a quick weekly entry, not perfect categorization.",
+                "Suggest choosing a consistent day and time to log the week's hobby spending.",
+                "Show how to use the note column to capture the reason, not just the amount.",
+                "Mention that if a week has no hobby spending, the reader still marks it complete."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "What to look for after five weeks",
+              "points": [
+                "Guide readers to compare the five weekly totals and notice which weeks were higher or lower.",
+                "Suggest looking for repeated categories or triggers, such as a sale, a new release, or a social event.",
+                "Encourage readers to separate one-time hobby costs from ongoing ones.",
+                "Frame the review as information gathering, not a pass/fail test."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "Turning the tracker into a simple next-month plan",
+              "points": [
+                "Show how to use the five-week total to set a rough monthly hobby amount.",
+                "Suggest choosing one or two adjustments, such as pausing a subscription or setting a weekly cap.",
+                "Recommend planning ahead for known hobby expenses using a sinking fund.",
+                "Link to the sinking fund guide only if the section genuinely matches that topic."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "Keeping the tracker going without it becoming a chore",
+              "points": [
+                "Offer a lightweight maintenance routine: a two-minute weekly check-in and a five-minute monthly review.",
+                "Suggest repeating the five-week tracker once a quarter or whenever hobby spending feels out of control.",
+                "Remind readers that the tracker is a tool, not a permanent restriction."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            }
+          ],
+          "keywords": [
+            "hobby spending tracker",
+            "hobby spending tracker practical guide",
+            "5-week hobby spending tracker",
+            "track hobby spending",
+            "hobby budget tracker"
+          ],
+          "wordTarget": 1100,
+          "claims": [
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "A five-week tracker gives readers a short, finite window to observe hobby spending patterns without committing to a year-long budget."
+            },
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "Logging hobby spending once a week is usually easier to maintain than tracking every purchase in the moment."
+            },
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "After five weeks, readers can use their total hobby spending to set a rough monthly amount and choose one or two adjustments."
+            },
+            {
+              "claimType": "EXAMPLE",
+              "claim": "If a reader logs $20 in week 1, $35 in week 2, $0 in week 3, $50 in week 4, and $15 in week 5, the five-week total is $120."
+            }
+          ],
+          "utilityPlan": {
+            "promiseId": "922a9a978017067424bbe3d95e9a76b5aea44137fe93177b8c9ce4c208bd1599",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@1",
+            "promiseId": "922a9a978017067424bbe3d95e9a76b5aea44137fe93177b8c9ce4c208bd1599",
+            "topicInputHash": "ed3c81b38e600f6ec98f4bda738bffebb4db1fae2aefbc7e0b035434aa93fa07",
+            "readerIntent": "A reader wants a practical, ready-to-use five-week tracker to see where their hobby money goes and make a simple plan from it.",
+            "centralUtilityName": "5-Week Hobby Spending Tracker",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                  "Week 1: Record total hobby spending and a short note about what it was for.",
+                  "Week 2: Record total hobby spending and a short note about what it was for.",
+                  "Week 3: Record total hobby spending and a short note about what it was for.",
+                  "Week 4: Record total hobby spending and a short note about what it was for.",
+                  "Week 5: Record total hobby spending and a short note about what it was for."
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain why hobby spending is hard to see and why a five-week tracker is a useful, low-pressure way to make it visible."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Present the complete five-week tracker as the main tool the reader can copy and use."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Show how to fill in each week quickly and consistently without overthinking categories or amounts."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "APPLICATION",
+                "explanationGoal": "Guide readers through reviewing the five weekly entries to spot patterns, triggers, and one-time versus ongoing costs."
+              },
+              {
+                "sectionIndex": 4,
+                "role": "APPLICATION",
+                "explanationGoal": "Show how to turn the five-week total into a simple next-month hobby plan with one or two adjustments."
+              },
+              {
+                "sectionIndex": 5,
+                "role": "SECONDARY",
+                "explanationGoal": "Offer a lightweight maintenance routine for keeping the tracker useful without making it a chore."
+              }
+            ],
+            "creativeRepresentations": ["PERIOD_ACTIONS"]
+          },
+          "calculationRequests": [
+            {
+              "kind": "percent",
+              "purpose": "ILLUSTRATIVE_ASSUMPTION",
+              "sourceSection": 3,
+              "inputs": {
+                "value": 120,
+                "total": 500
+              }
+            }
+          ]
+        },
+        "wordTarget": 1500,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "344af2ba1321b9de4e94b937fdf5a3e38ac206d8b1c7c089d0dcdea3d5ff484f",
+            "name": "Canonical TRACKER: The 5-week hobby spending tracker",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Week 1: Record total hobby spending and a short note about what it was for.",
+                "Week 2: Record total hobby spending and a short note about what it was for.",
+                "Week 3: Record total hobby spending and a short note about what it was for.",
+                "Week 4: Record total hobby spending and a short note about what it was for.",
+                "Week 5: Record total hobby spending and a short note about what it was for."
+              ]
+            }
+          },
+          {
+            "id": "ef98453a8e9cb8a12a456c1baafb4e6739f128322d639323c704ec9c8d268184",
+            "name": "Illustrative calculation 1",
+            "sourceSections": [3],
+            "verification": "MATH_VERIFIED",
+            "block": {
+              "type": "example",
+              "title": "Illustrative calculation",
+              "body": "Illustrative assumptions, not typical or recommended figures: total = 500; value = 120.",
+              "result": "percentage: 24%",
+              "check": {
+                "kind": "percent",
+                "inputs": {
+                  "value": 120,
+                  "total": 500
+                },
+                "expect": {
+                  "percent": 24
+                }
+              }
+            }
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Percentage calculation: percentage 24%.",
+            "title": "Checked calculation"
+          }
+        ],
+        "readerPromise": {
+          "version": "reader-promise@2",
+          "inputHash": "ed3c81b38e600f6ec98f4bda738bffebb4db1fae2aefbc7e0b035434aa93fa07",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "A 5-Week Hobby Spending Tracker",
+            "primaryKeyword": "hobby spending tracker",
+            "secondaryKeywords": ["hobby spending tracker practical guide"],
+            "notes": "Design a useful article and a complete central tracker. Supporting examples and maintenance are secondary. The central utility must contain exactly 5 periods.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "TRACKER",
+          "subject": "hobby spending tracker",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": {
+            "unit": "WEEK",
+            "count": 5
+          },
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Tracker",
+              "start": 24,
+              "end": 31,
+              "kind": "TRACKER",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "tracker",
+              "start": 15,
+              "end": 22,
+              "kind": "TRACKER",
+              "weight": 8
+            },
+            {
+              "field": "secondaryKeywords.0",
+              "quote": "tracker",
+              "start": 15,
+              "end": 22,
+              "kind": "TRACKER",
+              "weight": 2
+            },
+            {
+              "field": "notes",
+              "quote": "tracker",
+              "start": 47,
+              "end": 54,
+              "kind": "TRACKER",
+              "weight": 18
+            }
+          ],
+          "reasons": [],
+          "id": "922a9a978017067424bbe3d95e9a76b5aea44137fe93177b8c9ce4c208bd1599"
+        },
+        "selection": {
+          "objectIds": [
+            "bdbf4f9c5879443c213eb01f081a3e39b60da6144e348001956a41a168fd48c3",
+            "c6f2f593b91701785035d8e445e638ac3e917ed51b49fe35fae42def8ba43f76"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [
+          {
+            "path": "claims.0",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          },
+          {
+            "path": "claims.1",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          },
+          {
+            "path": "claims.2",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          },
+          {
+            "path": "claims.3",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          }
+        ],
+        "id": "04b182567e91d2dda4ed1ccd8fa7ec65965eb194caa91fd41f03343db4bcd2fa"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why a 5-week hobby tracker beats a vague 'fun money' budget"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hobby spending is one of the easiest things to lose track of. It rarely arrives as one big bill. It shows up as a small pack of cards here, a new set of paints there, a subscription you forgot you had, or a weekend event you didn't plan for. Because the amounts are small and irregular, they slip past a normal budget without ever feeling like a problem."
+        },
+        {
+          "type": "paragraph",
+          "text": "A vague 'fun money' category doesn't help much either. It tells you there is a limit, but not where the money actually went. You end up guessing, and guessing usually makes you feel either guilty or confused. Neither is useful."
+        },
+        {
+          "type": "paragraph",
+          "text": "A five-week tracker fixes that by making the invisible visible. Five weeks is long enough to catch a pattern, like a recurring subscription or a payday treat, but short enough that you will actually finish it. It is not a judgment on what you enjoy. It is just a record. Once you can see the numbers, you can decide what to keep, what to change, and what to plan for."
+        },
+        {
+          "type": "paragraph",
+          "text": "This article gives you the exact tracker, then shows you how to fill it in, what to look for after five weeks, and how to turn it into a simple plan for next month."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The 5-week hobby spending tracker"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Week 1: Record total hobby spending and a short note about what it was for.",
+            "Week 2: Record total hobby spending and a short note about what it was for.",
+            "Week 3: Record total hobby spending and a short note about what it was for.",
+            "Week 4: Record total hobby spending and a short note about what it was for.",
+            "Week 5: Record total hobby spending and a short note about what it was for."
+          ],
+          "sourceObjectId": "344af2ba1321b9de4e94b937fdf5a3e38ac206d8b1c7c089d0dcdea3d5ff484f"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the full tracker. Copy it into a notes app, a spreadsheet, or a piece of paper. Each week, you record one total and one short note. That's it. The goal is not perfect bookkeeping. The goal is a clear picture of what your hobby spending actually looks like over a normal month and a bit."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How to fill in each week without overthinking it"
+        },
+        {
+          "type": "paragraph",
+          "text": "The biggest risk with any tracker is that you try to make it too precise. You start building categories, splitting receipts, and chasing every last cent. That is how trackers die. For this one, keep it simple: one total per week, one short note. If you spent nothing on hobbies that week, write zero and move on. A zero week is still a completed week."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pick a consistent day and time to log your week. Sunday evening works for a lot of people because it closes out the week and sets up the next one. It doesn't matter which day you choose, only that you choose one and stick to it. Set a phone reminder if that helps. The whole entry should take less than two minutes."
+        },
+        {
+          "type": "paragraph",
+          "text": "The note is the part that makes the tracker useful later. Don't just write 'supplies.' Write 'replacement brushes' or 'new release I'd been waiting for' or 'split a pack with a friend.' The note captures the reason, and the reason is what you will look for when you review the five weeks. Amounts tell you what happened. Notes tell you why."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Keep it visible",
+          "text": "Put the tracker somewhere you will see it, like your phone's home screen or the back of a notebook you use daily. Out of sight really does mean out of mind."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you miss a week, don't restart. Just fill it in from memory as best you can and keep going. A slightly fuzzy week is still better than no tracker at all. The point is the pattern across five weeks, not a perfect record."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to look for after five weeks"
+        },
+        {
+          "type": "example",
+          "title": "Illustrative calculation",
+          "body": "Illustrative assumptions, not typical or recommended figures: total = 500; value = 120.",
+          "result": "percentage: 24%",
+          "check": {
+            "kind": "percent",
+            "inputs": {
+              "value": 120,
+              "total": 500
+            },
+            "expect": {
+              "percent": 24
+            }
+          },
+          "sourceObjectId": "ef98453a8e9cb8a12a456c1baafb4e6739f128322d639323c704ec9c8d268184"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once you have five entries, sit down with them for a few minutes. Start by comparing the weekly totals. Which weeks were higher? Which were lower? Was there a week that surprised you? Often the highest week lines up with something specific: a sale, a new release, a trip, or a social event. That is a trigger, and triggers are useful to know about."
+        },
+        {
+          "type": "paragraph",
+          "text": "Next, read your notes together. Look for anything that repeats. A subscription that shows up every week. A habit of buying something small whenever you are bored. A one-time purchase that felt big but hasn't come back. Repetition is where the real information is."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then separate one-time costs from ongoing ones. A single piece of equipment is different from a monthly membership. One-time costs are usually easy to plan for because they don't repeat. Ongoing costs are the ones that quietly add up, and they are the best candidates for a small change."
+        },
+        {
+          "type": "paragraph",
+          "text": "In this illustrative calculation, 120 divided by 500 is approximately 24%, rounded to two decimal places.",
+          "quantitativeFactId": "e2d5d0a1d49eda58ccdbbf68255b5c845d0c63dd2e9e6552d5baf31a62c07a70"
+        },
+        {
+          "type": "paragraph",
+          "text": "Finally, resist the urge to grade yourself. This is information gathering, not a pass or fail. You are not trying to spend less. You are trying to spend on purpose."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Turning the tracker into a simple next-month plan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Now that you can see five weeks of real spending, you can set a rough monthly hobby amount. Add up your five weekly totals and divide by five to get a weekly average, then multiply by four for a rough monthly figure. Or, if your spending is uneven, just take the middle week as your starting point. The number doesn't have to be perfect. It just has to be based on reality instead of a guess."
+        },
+        {
+          "type": "paragraph",
+          "text": "From there, pick one or two adjustments. Not five. One or two. Maybe you pause a subscription you barely use. Maybe you set a weekly cap and check in on it. Maybe you decide to plan ahead for a known expense, like a convention or a seasonal release, instead of letting it surprise you."
+        },
+        {
+          "type": "paragraph",
+          "text": "For known expenses, a sinking fund is a good fit. That is a small amount set aside regularly for something you know is coming. If you want a simple system for that, see How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming. It pairs well with this tracker because the tracker shows you what is coming, and the sinking fund helps you prepare for it."
+        },
+        {
+          "type": "paragraph",
+          "text": "If your hobby spending tends to spike around payday, you might also find Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages helpful. It gives you a way to assign money before it disappears into small purchases."
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "One change is enough",
+          "text": "You don't need to overhaul everything at once. Pick the single adjustment that would make the biggest difference, try it for a month, and see how it feels."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Keeping the tracker going without it becoming a chore"
+        },
+        {
+          "type": "paragraph",
+          "text": "The five-week tracker is a snapshot, not a life sentence. Once you have your picture, you can drop back to a lighter routine. A two-minute weekly check-in is usually enough to stay aware. Once a month, spend five minutes reviewing the totals and notes. That is the whole maintenance plan."
+        },
+        {
+          "type": "paragraph",
+          "text": "If hobby spending starts to feel out of control again, or if your situation changes, repeat the full five-week tracker. A new season, a new hobby, or a new income level can all shift your patterns. Running the tracker again is a quick way to reset your view."
+        },
+        {
+          "type": "paragraph",
+          "text": "Remember that the tracker is a tool, not a restriction. Its job is to show you where your money goes so you can decide what you want to keep doing. You are allowed to enjoy your hobbies. The point is to enjoy them without the nagging feeling that you don't know what you spent."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you want to build on this, the next step is to look at your other irregular spending. The Annual Bills Calendar: Plan for Expenses Before They Surprise You can help you spot the bigger, less frequent costs that don't show up in a five-week window."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do I need to track every single purchase?",
+              "a": "No. One weekly total and a short note is enough. The pattern matters more than the precision."
+            },
+            {
+              "q": "What if I forget a week?",
+              "a": "Fill it in from memory as best you can and keep going. Don't restart the whole tracker."
+            },
+            {
+              "q": "What if I spend nothing on hobbies one week?",
+              "a": "Write zero and mark the week complete. A zero week is useful information too."
+            },
+            {
+              "q": "How often should I repeat the tracker?",
+              "a": "Once a quarter, or whenever your hobby spending feels unclear or out of control."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ap-reference-2",
+    "title": "A 7-Term Reference Guide to Savings Goal Labels",
+    "content": {
+      "contentPlan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ap-reference-2",
+          "projectId": "isolated-live-canary",
+          "topicId": "ap-reference-2",
+          "briefId": "canary-brief-ap-reference-2",
+          "briefIdentity": "a4937679443cea7036a588197ee1628626eb25866894a4ce7209dbe0db34eca2"
+        },
+        "topicTitle": "A 7-Term Reference Guide to Savings Goal Labels",
+        "briefSnapshot": {
+          "angle": "A plain-English glossary that gives seven reusable savings goal labels, so readers can name, sort, and track every goal without inventing new wording each time.",
+          "outline": [
+            {
+              "heading": "Why Savings Goal Labels Make Budgeting Easier",
+              "points": [
+                "Explain that labels are short names for the job a pile of money is doing, not rigid rules.",
+                "Show how one label can cover several goals and how labels make accounts, envelopes, or app buckets easier to scan.",
+                "Introduce the 7-term reference as a menu to borrow from, not a required setup."
+              ],
+              "blockTypes": ["heading", "paragraph", "callout"]
+            },
+            {
+              "heading": "The 7 Savings Goal Labels Reference",
+              "points": [
+                "Present the complete 7-term reference with each label and a concise useful detail.",
+                "Keep the labels as named reference members, not as commands or steps.",
+                "Use the list as the article's central utility."
+              ],
+              "blockTypes": ["heading", "list", "callout"]
+            },
+            {
+              "heading": "How to Choose the Right Label for a Goal",
+              "points": [
+                "Walk through a short decision filter: when is the money needed, what triggers spending it, and is the amount fixed or flexible?",
+                "Match common situations to one of the seven labels without adding new terms.",
+                "Encourage readers to rename or merge labels if their situation changes."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "Putting Labels to Work in a Simple Budget",
+              "points": [
+                "Show how to add the chosen labels to a paycheck split, a one-page money map, or a savings transfer schedule.",
+                "Suggest a light monthly review: check balances by label, move money only when the label's job has changed, and retire labels that no longer apply.",
+                "Keep the focus on using the reference, not on building a complex system."
+              ],
+              "blockTypes": ["heading", "paragraph", "list", "example"]
+            },
+            {
+              "heading": "Common Labeling Mistakes to Avoid",
+              "points": [
+                "Warn against using vague labels like 'savings' for everything, because it hides what the money is for.",
+                "Suggest avoiding too many labels at once; start with the few that match current goals.",
+                "Remind readers that a label is a tool, not a judgment about their progress."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "Frequently Asked Questions About Savings Goal Labels",
+              "points": [
+                "Answer whether labels should match bank account names.",
+                "Answer how often to review or rename labels.",
+                "Answer whether one goal can have more than one label."
+              ],
+              "blockTypes": ["heading", "faq"]
+            }
+          ],
+          "keywords": [
+            "savings goal labels reference",
+            "savings goal labels reference practical guide",
+            "savings goal labels",
+            "savings categories",
+            "budget labels",
+            "savings goal names",
+            "how to label savings goals",
+            "savings buckets"
+          ],
+          "wordTarget": 1100,
+          "claims": [
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "Use short, specific labels so you can tell at a glance what each savings balance is for."
+            },
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "Start with only the labels that match your current goals, then add more later if needed."
+            },
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "Review your labels monthly and rename or merge them when a goal changes."
+            },
+            {
+              "claimType": "EDITORIAL_ADVICE",
+              "claim": "A label is a tool for organizing money, not a grade on your progress."
+            },
+            {
+              "claimType": "EXAMPLE",
+              "claim": "If you are saving for a car repair, a holiday gift fund, and a quarterly insurance bill, you might use three different labels so each balance stays separate."
+            }
+          ],
+          "utilityPlan": {
+            "promiseId": "f818004a2b15f2edec33b96f3dcce2ac1dd2536f96609f60831f0d13f08d7cea",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@1",
+            "promiseId": "f818004a2b15f2edec33b96f3dcce2ac1dd2536f96609f60831f0d13f08d7cea",
+            "topicInputHash": "6b6062175859eeb9aa06c845b2dff9c2ac7d6346f466d5c0960c3ec1f0d58f62",
+            "readerIntent": "Readers want a practical reference of savings goal labels they can use to name and organize their savings without starting from scratch.",
+            "centralUtilityName": "7 Savings Goal Labels Reference",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Emergency Fund \u2014 money set aside for unexpected necessary expenses.",
+                  "Sinking Fund \u2014 money saved gradually for a known future expense.",
+                  "Short-Term Goal \u2014 money for something you plan to buy or pay for within the next few months.",
+                  "Long-Term Goal \u2014 money for something you plan to buy or pay for years from now.",
+                  "Debt Payoff Fund \u2014 money set aside specifically to pay down a debt balance.",
+                  "Income Replacement Fund \u2014 money set aside to cover essential bills if your income drops.",
+                  "Fun Money \u2014 money set aside for guilt-free spending or small treats."
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain why naming savings goals with labels makes budgeting clearer and less intimidating."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Deliver the complete 7-term savings goal labels reference as the article's main utility."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Help readers choose which label fits a goal by considering timing, trigger, and flexibility."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "APPLICATION",
+                "explanationGoal": "Show how to add chosen labels to a paycheck split, money map, or savings transfer schedule."
+              },
+              {
+                "sectionIndex": 4,
+                "role": "SECONDARY",
+                "explanationGoal": "Warn against common labeling mistakes and keep the system simple."
+              },
+              {
+                "sectionIndex": 5,
+                "role": "SECONDARY",
+                "explanationGoal": "Answer common questions about using, reviewing, and renaming savings goal labels."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"]
+          }
+        },
+        "wordTarget": 1500,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "f393b1e27deabaa2ef9846ed312d11bc8078cf82716406b81b7d406825744171",
+            "name": "Canonical REFERENCE: The 7 Savings Goal Labels Reference",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Emergency Fund \u2014 money set aside for unexpected necessary expenses.",
+                "Sinking Fund \u2014 money saved gradually for a known future expense.",
+                "Short-Term Goal \u2014 money for something you plan to buy or pay for within the next few months.",
+                "Long-Term Goal \u2014 money for something you plan to buy or pay for years from now.",
+                "Debt Payoff Fund \u2014 money set aside specifically to pay down a debt balance.",
+                "Income Replacement Fund \u2014 money set aside to cover essential bills if your income drops.",
+                "Fun Money \u2014 money set aside for guilt-free spending or small treats."
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@2",
+          "inputHash": "6b6062175859eeb9aa06c845b2dff9c2ac7d6346f466d5c0960c3ec1f0d58f62",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "A 7-Term Reference Guide to Savings Goal Labels",
+            "primaryKeyword": "savings goal labels reference",
+            "secondaryKeywords": ["savings goal labels reference practical guide"],
+            "notes": "Design a useful article and a complete central reference. Supporting examples and maintenance are secondary. The central utility must contain exactly 7 terms.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "REFERENCE",
+          "subject": "savings goal labels reference",
+          "cardinality": 7,
+          "memberUnit": "term",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Reference",
+              "start": 9,
+              "end": 18,
+              "kind": "REFERENCE",
+              "weight": 6
+            },
+            {
+              "field": "title",
+              "quote": "7-Term",
+              "start": 2,
+              "end": 8,
+              "kind": "REFERENCE",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "reference",
+              "start": 20,
+              "end": 29,
+              "kind": "REFERENCE",
+              "weight": 4
+            },
+            {
+              "field": "secondaryKeywords.0",
+              "quote": "reference",
+              "start": 20,
+              "end": 29,
+              "kind": "REFERENCE",
+              "weight": 1
+            },
+            {
+              "field": "notes",
+              "quote": "reference",
+              "start": 47,
+              "end": 56,
+              "kind": "REFERENCE",
+              "weight": 9
+            },
+            {
+              "field": "notes",
+              "quote": "7 terms",
+              "start": 150,
+              "end": 157,
+              "kind": "REFERENCE",
+              "weight": 15
+            }
+          ],
+          "reasons": [],
+          "id": "f818004a2b15f2edec33b96f3dcce2ac1dd2536f96609f60831f0d13f08d7cea"
+        },
+        "selection": {
+          "objectIds": ["fa7fad1afdbb65c9fdde751e84148227a7cbdf85fe763d82f77aac3d568990b1"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [
+          {
+            "path": "claims.0",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          },
+          {
+            "path": "claims.1",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          },
+          {
+            "path": "claims.2",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          },
+          {
+            "path": "claims.3",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          },
+          {
+            "path": "claims.4",
+            "reason": "Brief claim labels are not evidence; not admitted to the plan"
+          }
+        ],
+        "id": "423a796da9bd5f8304a9ef32e813b8f0f846e6a4fbe3040a74adef1c8762f60d"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Savings goal labels are short names that describe the job a pile of money is doing. Instead of one vague \"savings\" bucket, you give each pot a label that tells you what it is for and when you might use it. This guide gives you a complete reference of seven labels you can borrow from, then shows how to choose the right one and add it to a simple budget."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why Savings Goal Labels Make Budgeting Easier"
+        },
+        {
+          "type": "paragraph",
+          "text": "Labels turn a shapeless savings balance into a set of small, understandable jobs. When you can see that one pot is for emergencies and another is for a known upcoming expense, you stop wondering whether you are allowed to spend the money. You are not guessing anymore, because the label answers the question for you."
+        },
+        {
+          "type": "paragraph",
+          "text": "A label is not a rule or a contract. It is a short name for the job a pile of money is doing right now. One label can cover several goals if they share the same purpose, and you can rename a label whenever your situation changes. The point is to make your accounts, envelopes, or app buckets easier to scan at a glance."
+        },
+        {
+          "type": "paragraph",
+          "text": "Treat the seven labels below as a menu to borrow from, not a required setup. You do not need all seven, and you do not need to use them exactly as written. Pick the ones that match what you are actually saving for, and leave the rest for later."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The 7 Savings Goal Labels Reference"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Emergency Fund \u2014 money set aside for unexpected necessary expenses.",
+            "Sinking Fund \u2014 money saved gradually for a known future expense.",
+            "Short-Term Goal \u2014 money for something you plan to buy or pay for within the next few months.",
+            "Long-Term Goal \u2014 money for something you plan to buy or pay for years from now.",
+            "Debt Payoff Fund \u2014 money set aside specifically to pay down a debt balance.",
+            "Income Replacement Fund \u2014 money set aside to cover essential bills if your income drops.",
+            "Fun Money \u2014 money set aside for guilt-free spending or small treats."
+          ],
+          "sourceObjectId": "f393b1e27deabaa2ef9846ed312d11bc8078cf82716406b81b7d406825744171"
+        },
+        {
+          "type": "paragraph",
+          "text": "This is the core reference: seven labels, each describing a different job your money can do. Read through them once, then keep the list nearby when you name a new savings pot. You can also use it to check whether an existing label still fits."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How to Choose the Right Label for a Goal"
+        },
+        {
+          "type": "paragraph",
+          "text": "When you are not sure which label fits, ask three quick questions about the goal. First, when is the money needed? Second, what triggers spending it? Third, is the amount fixed or flexible? The answers usually point to one label without much debate."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the money is for something unexpected and necessary, an emergency fund label fits. If it is for a known expense that is coming gradually, a sinking fund label fits. If the timing is within the next few months, a short-term goal label works. If it is years away, a long-term goal label works. If the money is specifically for paying down a balance, a debt payoff fund label fits. If it is meant to cover essential bills when income drops, an income replacement fund label fits. And if it is for guilt-free spending or small treats, a fun money label fits."
+        },
+        {
+          "type": "paragraph",
+          "text": "You can always rename or merge labels later. If a short-term goal turns into something you are saving for over years, move it to a long-term goal label. If two small pots are doing the same job, merge them under one label. The reference is there to help you decide, not to lock you in."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Start with the trigger",
+          "text": "If you are stuck between two labels, ask what would make you spend the money. The trigger usually reveals the right label faster than the amount or the deadline."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Putting Labels to Work in a Simple Budget"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once you have chosen your labels, add them to the way you already move money. If you split your paycheck into buckets, give each savings bucket a label. If you keep a one-page money map, list your labels down the side. If you set up automatic transfers, name each transfer after its label. The label is what makes the transfer meaningful later."
+        },
+        {
+          "type": "paragraph",
+          "text": "A light monthly review keeps the system honest. Check the balance in each label, move money only when the label's job has changed, and retire labels that no longer apply. You do not need to track every deposit or build a complex spreadsheet. The goal is to keep the labels useful, not to turn them into a second job."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you want a structure to hang these labels on, a paycheck split or a one-page money map gives you a natural place to put them. For a paycheck-based approach, see [Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages](/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages). For a single-page overview, see [How to Build a One-Page Monthly Money Map](/article/how-to-build-a-one-page-monthly-money-map)."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Common Labeling Mistakes to Avoid"
+        },
+        {
+          "type": "paragraph",
+          "text": "The most common trap is using one vague label, like \"savings,\" for everything. That hides what the money is for and makes it easy to raid a pot that was meant for something else. If a label does not tell you its job, it is not doing much work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another mistake is creating too many labels at once. Start with the few that match your current goals, and add more only when a new job appears. A short list you actually use beats a long list you ignore."
+        },
+        {
+          "type": "paragraph",
+          "text": "Finally, remember that a label is a tool, not a judgment. A small balance under a clear label is still progress. The label tells you what the money is for, not how well you are doing."
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "title": "Keep it scannable",
+          "text": "If you cannot tell what a label means at a glance, it is too vague. Rename it so the job is obvious."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Frequently Asked Questions About Savings Goal Labels"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should my labels match my bank account names?",
+              "a": "Not necessarily. Bank account names are often generic, so you can use labels in your own tracking even if the account name stays the same. If your bank lets you rename accounts, matching them can make scanning easier, but it is optional."
+            },
+            {
+              "q": "How often should I review or rename my labels?",
+              "a": "A light monthly check is usually enough. Look at each label, confirm the job still fits, and rename or retire it if your situation has changed. There is no required schedule beyond what keeps the labels useful to you."
+            },
+            {
+              "q": "Can one goal have more than one label?",
+              "a": "It can, but it is usually simpler to pick one primary label. If a goal genuinely has two jobs, you can split it into two pots with two labels, or choose the label that best describes the main purpose."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pick one savings pot you already have and give it a label from the reference today. That single rename is enough to make your next transfer clearer."
+        }
+      ]
+    }
+  }
+]

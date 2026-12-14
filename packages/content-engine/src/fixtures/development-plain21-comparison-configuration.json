@@ -1,0 +1,128 @@
+{
+  "topic": {
+    "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+    "primaryKeyword": "receipt folder vs expense spreadsheet: a purchase record comparison",
+    "secondaryKeywords": [],
+    "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context. Compare only reader-owned recording functions. No prices, fees or claims about third-party products.",
+    "searchIntent": "informational practical guidance",
+    "pinterestIntent": "PINTEREST_ORIENTED"
+  },
+  "promise": {
+    "version": "reader-promise@7",
+    "inputHash": "4ef7e2dd4f919404d5279a0e9b70530298627815246dea2386a327f6b1c2afbf",
+    "origin": "TOPIC",
+    "topicSnapshot": {
+      "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+      "primaryKeyword": "receipt folder vs expense spreadsheet: a purchase record comparison",
+      "secondaryKeywords": [],
+      "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context. Compare only reader-owned recording functions. No prices, fees or claims about third-party products.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED",
+      "briefIntent": ""
+    },
+    "kind": "COMPARISON",
+    "subject": "receipt folder vs expense spreadsheet: a purchase record comparison",
+    "cardinality": null,
+    "memberUnit": null,
+    "periodRequirement": null,
+    "minimumOutcomes": 2,
+    "requiredNamedMembers": [],
+    "requiredOutcomeSubjects": [
+      ["receipt", "folder"],
+      ["expense", "spreadsheet"]
+    ],
+    "standalone": true,
+    "provenance": "CERTIFIED_SOURCE_ONLY",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "vs",
+        "start": 15,
+        "end": 17,
+        "kind": "COMPARISON",
+        "weight": 12
+      },
+      {
+        "field": "title",
+        "quote": "Comparison",
+        "start": 57,
+        "end": 67,
+        "kind": "COMPARISON",
+        "weight": 12
+      },
+      {
+        "field": "primaryKeyword",
+        "quote": "vs",
+        "start": 15,
+        "end": 17,
+        "kind": "COMPARISON",
+        "weight": 8
+      },
+      {
+        "field": "primaryKeyword",
+        "quote": "comparison",
+        "start": 57,
+        "end": 67,
+        "kind": "COMPARISON",
+        "weight": 8
+      },
+      {
+        "field": "notes",
+        "quote": "Compare",
+        "start": 169,
+        "end": 176,
+        "kind": "COMPARISON",
+        "weight": 12
+      }
+    ],
+    "reasons": [],
+    "id": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6"
+  },
+  "response": {
+    "id": 126,
+    "topicId": "ar2-holdout-20",
+    "task": "brief.generate",
+    "promptVersion": "brief-package-design-retry@3",
+    "startedAt": "2026-10-07T14:03:56.957Z",
+    "state": "IN_FLIGHT",
+    "meta": {
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "promptVersion": "brief-package-design-retry@3",
+      "timestamp": "2026-10-07T14:04:02.755Z",
+      "inputTokens": 2412,
+      "outputTokens": 1211,
+      "totalTokens": 3623,
+      "thinkingTokens": 1073,
+      "imageEvaluations": 0,
+      "tokenUsageSource": "provider",
+      "estimatedCostUsd": 0.002177,
+      "latencyMs": 5797
+    },
+    "data": {
+      "centralUtilityName": "Receipt Folder vs Expense Spreadsheet Comparison",
+      "centralSource": {
+        "type": "table",
+        "columns": ["Dimension", "Receipt Folder", "Expense Spreadsheet"],
+        "rows": [
+          [
+            "Record storage form",
+            "Physical paper receipts in one place",
+            "Digital rows typed into a file"
+          ],
+          [
+            "Obtaining spending totals",
+            "Manual counting or calculator use",
+            "Reader-built formulas total the rows"
+          ],
+          [
+            "Locating a past purchase",
+            "Flip through physical papers",
+            "Reader sorts or searches digital rows"
+          ]
+        ],
+        "caption": "Receipt Folder vs Expense Spreadsheet"
+      }
+    }
+  }
+}

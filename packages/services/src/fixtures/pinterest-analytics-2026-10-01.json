@@ -1,0 +1,5095 @@
+{
+  "capturedAt": "2026-10-01T12:47:44.300Z",
+  "from": "2026-09-02",
+  "to": "2026-10-01",
+  "responses": [
+    {
+      "pinId": "cmucm8zg20001qs2mjz2l2qu3",
+      "externalId": "1089308228655358326",
+      "path": "/v5/pins/1089308228655358326/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "PIN_CLICK": 5,
+            "OUTBOUND_CLICK": 2,
+            "SAVE": 0,
+            "IMPRESSION": 77
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 3,
+                "OUTBOUND_CLICK": 2,
+                "SAVE": 0,
+                "IMPRESSION": 21
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 1,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 18
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 11
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 6
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 5
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 1,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 7
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 3
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 6
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "IMPRESSION": 0,
+                "SAVE": 0,
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "IMPRESSION": 0,
+                "SAVE": 0,
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmucm8zi50003qs2mfik7vodc",
+      "externalId": "1089308228655380216",
+      "path": "/v5/pins/1089308228655380216/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "IMPRESSION": 40,
+            "OUTBOUND_CLICK": 0,
+            "SAVE": 0,
+            "PIN_CLICK": 1
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 11,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 8,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 5,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 7,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 1
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 3,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "IMPRESSION": 6,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmucm8zk40005qs2mb56miisc",
+      "externalId": "1089308228655401618",
+      "path": "/v5/pins/1089308228655401618/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "OUTBOUND_CLICK": 0,
+            "SAVE": 0,
+            "IMPRESSION": 41,
+            "PIN_CLICK": 1
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 11,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 8,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 5,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 7,
+                "PIN_CLICK": 1
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 4,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 6,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "SAVE": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmueezqw1000dro01daa76ea4",
+      "externalId": "1089308228655465001",
+      "path": "/v5/pins/1089308228655465001/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "PIN_CLICK": 1,
+            "IMPRESSION": 31,
+            "OUTBOUND_CLICK": 0,
+            "SAVE": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 8,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 7,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 1,
+                "IMPRESSION": 7,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 3,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 6,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmueezqy9000fro01btoskt5h",
+      "externalId": "1089308228655465115",
+      "path": "/v5/pins/1089308228655465115/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "OUTBOUND_CLICK": 1,
+            "SAVE": 0,
+            "IMPRESSION": 44,
+            "PIN_CLICK": 1
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 2,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 10,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 8,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 7,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 1,
+                "SAVE": 0,
+                "IMPRESSION": 7,
+                "PIN_CLICK": 1
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 3,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 7,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "SAVE": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "SAVE": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmufr4rks0001k901x0mtmmxy",
+      "externalId": "1089308228655543414",
+      "path": "/v5/pins/1089308228655543414/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "PIN_CLICK": 1,
+            "IMPRESSION": 24,
+            "OUTBOUND_CLICK": 0,
+            "SAVE": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 7,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 1,
+                "IMPRESSION": 7,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 3,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 7,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmuk56v9j0002s001z6cjtqjh",
+      "externalId": "1089308228655809280",
+      "path": "/v5/pins/1089308228655809280/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "PIN_CLICK": 0,
+            "IMPRESSION": 6,
+            "OUTBOUND_CLICK": 0,
+            "SAVE": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 6,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmuk56vfs0004s001b325sawr",
+      "externalId": "1089308228655825908",
+      "path": "/v5/pins/1089308228655825908/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "SAVE": 0,
+            "PIN_CLICK": 0,
+            "IMPRESSION": 9,
+            "OUTBOUND_CLICK": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 2,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 7,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmuk56vlu0006s001trb1n1x9",
+      "externalId": "1089308228655816858",
+      "path": "/v5/pins/1089308228655816858/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "OUTBOUND_CLICK": 0,
+            "SAVE": 0,
+            "IMPRESSION": 7,
+            "PIN_CLICK": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 7,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmunepai2000imt010y9ku7lu",
+      "externalId": "1089308228656003562",
+      "path": "/v5/pins/1089308228656003562/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "SAVE": 0,
+            "PIN_CLICK": 0,
+            "IMPRESSION": 0,
+            "OUTBOUND_CLICK": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmuneparr000kmt01vush3n3p",
+      "externalId": "1089308228656015833",
+      "path": "/v5/pins/1089308228656015833/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "SAVE": 0,
+            "IMPRESSION": 0,
+            "PIN_CLICK": 0,
+            "OUTBOUND_CLICK": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmunepb3g000mmt01kh3ayam5",
+      "externalId": "1089308228656009627",
+      "path": "/v5/pins/1089308228656009627/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "PIN_CLICK": 0,
+            "IMPRESSION": 0,
+            "OUTBOUND_CLICK": 0,
+            "SAVE": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "OUTBOUND_CLICK": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmuoce8s0000po6013bg6i32t",
+      "externalId": "1089308228656061578",
+      "path": "/v5/pins/1089308228656061578/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "PIN_CLICK": 0,
+            "IMPRESSION": 0,
+            "OUTBOUND_CLICK": 0,
+            "SAVE": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "SAVE": 0,
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "IMPRESSION": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmuoce908000ro601hmgs0t1t",
+      "externalId": "1089308228656070293",
+      "path": "/v5/pins/1089308228656070293/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "OUTBOUND_CLICK": 0,
+            "PIN_CLICK": 0,
+            "SAVE": 0,
+            "IMPRESSION": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "SAVE": 0,
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "SAVE": 0,
+                "OUTBOUND_CLICK": 0,
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmuoce99y000to601nqhjwzeq",
+      "externalId": "1089308228656083933",
+      "path": "/v5/pins/1089308228656083933/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "OUTBOUND_CLICK": 0,
+            "SAVE": 0,
+            "IMPRESSION": 0,
+            "PIN_CLICK": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0,
+                "IMPRESSION": 0,
+                "PIN_CLICK": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    },
+    {
+      "pinId": "cmuoce9m7000vo601uggxb3w6",
+      "externalId": "1089308228656077816",
+      "path": "/v5/pins/1089308228656077816/analytics?start_date=2026-09-02&end_date=2026-10-01&metric_types=IMPRESSION%2CSAVE%2CPIN_CLICK%2COUTBOUND_CLICK",
+      "raw": {
+        "all": {
+          "summary_metrics": {
+            "PIN_CLICK": 0,
+            "IMPRESSION": 0,
+            "OUTBOUND_CLICK": 0,
+            "SAVE": 0
+          },
+          "daily_metrics": [
+            {
+              "date": "2026-09-02",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-03",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-04",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-05",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-06",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-07",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-08",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-09",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-10",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-11",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-12",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-13",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-14",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-15",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-16",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-17",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-18",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-19",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-20",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-21",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-22",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-23",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-24",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-25",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-26",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-27",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-28",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-29",
+              "data_status": "READY",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "IMPRESSION": 0,
+                "OUTBOUND_CLICK": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-09-30",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "IMPRESSION": 0,
+                "SAVE": 0
+              }
+            },
+            {
+              "date": "2026-10-01",
+              "data_status": "PROCESSING",
+              "metrics": {
+                "PIN_CLICK": 0,
+                "OUTBOUND_CLICK": 0,
+                "IMPRESSION": 0,
+                "SAVE": 0
+              }
+            }
+          ],
+          "lifetime_metrics": {}
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3176 @@
+{
+  "sourceRun": "content-factory20-flash-02",
+  "sourceReportSha256": "13cfbeac98e91d3477f6557ac9569c506535a199b88078d3f61955ccbec9393b",
+  "cases": [
+    {
+      "id": "package-dev-01",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "package-dev-01",
+          "projectId": "isolated-live-canary",
+          "topicId": "package-dev-01",
+          "briefId": "canary-brief-package-dev-01",
+          "briefIdentity": "e39ec36011466e3151dbdd402fee3b08aa042d675799e4f4fa03d3e62a36c15a"
+        },
+        "topicTitle": "7 Costs to Plan for When Starting Music Lessons",
+        "briefSnapshot": {
+          "angle": "Use 7 Possible Music Lesson Costs to Plan For for the reader task: 7 Costs to Plan for When Starting Music Lessons.",
+          "outline": [
+            {
+              "heading": "Starting Music Lessons: Why Costs Vary",
+              "points": [
+                "Lesson costs depend on how, where and how often someone learns.",
+                "Not every learner pays every cost on the list; each item is a possibility to check, not a certainty.",
+                "Which costs apply depends on choices like instrument type, lesson format and practice goals."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "The Seven Possible Music Lesson Costs",
+              "points": [
+                "Walk through the seven-item cost list as a set of items worth checking, in any order.",
+                "For each item, note whether it applies to the learner's situation.",
+                "Treat the list as a prompt for questions to ask instructors, rental shops or schools."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "How to Use the Budget Planning Card",
+              "points": [
+                "Use the blank planning card alongside the cost list to mark which costs apply.",
+                "Add personal notes about each cost's source, such as a quote from a teacher or shop.",
+                "Return to the card as circumstances change, like switching instruments or lesson formats."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Limitations: What This List Does Not Claim",
+              "points": [
+                "The list names possible costs; it does not state typical amounts or that all learners pay all items.",
+                "Local prices, teacher rates and instrument availability vary, so amounts come from personal research.",
+                "Some learners find ways to avoid certain costs, such as borrowed instruments or group lessons."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Blank Music Lesson Budget Planning Card",
+              "points": ["Explain how this supporting object helps the same reader task."],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["music lesson costs"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "19e7a61e6671e6c7fda93c919da3e552e122341015d76cce14968e7894160009",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "19e7a61e6671e6c7fda93c919da3e552e122341015d76cce14968e7894160009",
+            "topicInputHash": "6dbf9b2188ec2f0f9082e5087e360026aeb611ebc169a603f5e754e5d09db3fd",
+            "readerIntent": "Use 7 Possible Music Lesson Costs to Plan For to address 7 Costs to Plan for When Starting Music Lessons.",
+            "centralUtilityName": "7 Possible Music Lesson Costs to Plan For",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Lesson tuition or instructor fees",
+                  "Instrument purchase or rental",
+                  "Instrument accessories and consumables",
+                  "Sheet music, method books and learning materials",
+                  "Travel or commuting costs to lessons",
+                  "Instrument maintenance, repairs and tuning",
+                  "Exam, recital or performance fees"
+                ]
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 4,
+                "block": {
+                  "type": "table",
+                  "columns": ["Cost to check", "May apply?", "Notes"],
+                  "rows": [
+                    ["Lesson tuition or instructor fees", "", ""],
+                    ["Instrument purchase or rental", "", ""],
+                    ["Accessories and consumables", "", ""],
+                    ["Books and learning materials", "", ""],
+                    ["Travel to lessons", "", ""],
+                    ["Maintenance and tuning", "", ""],
+                    ["Exam or performance fees", "", ""]
+                  ],
+                  "caption": "Fill in only the costs that apply to your situation; leave the rest blank."
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Lesson costs depend on how, where and how often someone learns. Not every learner pays every cost on the list; each item is a possibility to check, not a certainty. Which costs apply depends on choices like instrument type, lesson format and practice goals."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Walk through the seven-item cost list as a set of items worth checking, in any order. For each item, note whether it applies to the learner's situation. Treat the list as a prompt for questions to ask instructors, rental shops or schools."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Use the blank planning card alongside the cost list to mark which costs apply. Add personal notes about each cost's source, such as a quote from a teacher or shop. Return to the card as circumstances change, like switching instruments or lesson formats."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "APPLICATION",
+                "explanationGoal": "The list names possible costs; it does not state typical amounts or that all learners pay all items. Local prices, teacher rates and instrument availability vary, so amounts come from personal research. Some learners find ways to avoid certain costs, such as borrowed instruments or group lessons."
+              },
+              {
+                "sectionIndex": 4,
+                "role": "SECONDARY",
+                "explanationGoal": "Explain how this supporting object helps the same reader task."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "articleWriting": "WHOLE_ARTICLE",
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          }
+        ],
+        "objects": [
+          {
+            "id": "f9baf581048c9ddc653cac1bb8e414e873a80db4da37176cf1cbd91799d63498",
+            "name": "Canonical COUNTED_LIST: The Seven Possible Music Lesson Costs",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Lesson tuition or instructor fees",
+                "Instrument purchase or rental",
+                "Instrument accessories and consumables",
+                "Sheet music, method books and learning materials",
+                "Travel or commuting costs to lessons",
+                "Instrument maintenance, repairs and tuning",
+                "Exam, recital or performance fees"
+              ]
+            }
+          },
+          {
+            "id": "a88d623170de1323bf98eaae545d2260e75e501744610d90146464e3202a2e4c",
+            "name": "Secondary reader utility: Blank Music Lesson Budget Planning Card",
+            "sourceSections": [4],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Fill in only the costs that apply to your situation; leave the rest blank.",
+              "columns": ["Cost to check", "May apply?", "Notes"],
+              "rows": [
+                ["Lesson tuition or instructor fees", "", ""],
+                ["Instrument purchase or rental", "", ""],
+                ["Accessories and consumables", "", ""],
+                ["Books and learning materials", "", ""],
+                ["Travel to lessons", "", ""],
+                ["Maintenance and tuning", "", ""],
+                ["Exam or performance fees", "", ""]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "6dbf9b2188ec2f0f9082e5087e360026aeb611ebc169a603f5e754e5d09db3fd",
+          "origin": "TOPIC_PACKAGE",
+          "topicSnapshot": {
+            "title": "7 Costs to Plan for When Starting Music Lessons",
+            "primaryKeyword": "music lesson costs",
+            "secondaryKeywords": [],
+            "notes": "Central utility is a seven-item cost list for someone starting music lessons. Cover real costs they may need to check, such as lessons, an instrument or access to one, supplies and travel. Items are possible costs, not a claim that every learner pays all of them. A useful secondary planning card is welcome.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COUNTED_LIST",
+          "subject": "music lesson costs",
+          "cardinality": 7,
+          "memberUnit": "costs",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "7 Costs",
+              "start": 0,
+              "end": 7,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            },
+            {
+              "field": "notes",
+              "quote": "list",
+              "start": 37,
+              "end": 41,
+              "kind": "REFERENCE",
+              "weight": 9
+            },
+            {
+              "field": "notes",
+              "quote": "seven-item",
+              "start": 21,
+              "end": 31,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            }
+          ],
+          "reasons": [],
+          "id": "19e7a61e6671e6c7fda93c919da3e552e122341015d76cce14968e7894160009"
+        },
+        "selection": {
+          "objectIds": [
+            "3381a88ff60f572f251052af0dac7f88edcee0d07b0efa3449bff7491b866d5b",
+            "463059ae9e7f24c2e7d45914346cd2b8a6f7a4454aa1eb2c51b8b6f9ee980628"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "a6aa5788e4e6c81c6a2f3571bb7a3f4662d406e7535a0d1df089d85c09eb37e1"
+      },
+      "article": {
+        "title": "7 Costs to Plan for When Starting Music Lessons",
+        "slug": "7-costs-to-plan-for-when-starting-music-lessons",
+        "excerpt": "Before you or your child signs up for music lessons, walk through these seven possible costs — from tuition to instrument maintenance — so nothing catches you by surprise.",
+        "seoTitle": "7 Costs to Plan for When Starting Music Lessons",
+        "seoDescription": "Before you or your child signs up for music lessons, walk through these seven possible costs — from tuition to instrument maintenance — so nothing catches you by surprise.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Signing up for music lessons is exciting — whether it is for you or your child. But the price of lessons is only one piece of the picture. Between instruments, books, and getting to and from lessons, the true cost of learning an instrument is made up of several parts, and not all of them show up on a teacher's price list. This article walks through seven costs worth checking before you commit, so your budget reflects reality instead of wishful thinking."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Starting Music Lessons: Why Costs Vary"
+          },
+          {
+            "type": "paragraph",
+            "text": "Two learners taking the same instrument can end up with very different bills. One rents an instrument month to month, takes group lessons at a community centre and walks there; another buys an instrument outright, books private weekly lessons and drives across town. Neither approach is wrong — they simply carry different cost profiles."
+          },
+          {
+            "type": "paragraph",
+            "text": "That is why this article is framed as a checklist of possibilities rather than a fixed bill. You may not pay every item on the list, and that is the point: each one is a question to ask — of the teacher, the school, the rental shop or yourself — before money changes hands. Which costs apply depends on your choices around lesson format, instrument type and how seriously you plan to pursue the hobby."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "The Seven Possible Music Lesson Costs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Here is the full list. Treat it as a set of prompts, not a mandatory shopping list — for each item, ask whether it applies to your situation and get a real quote or estimate for your area."
+          },
+          {
+            "sourceObjectId": "f9baf581048c9ddc653cac1bb8e414e873a80db4da37176cf1cbd91799d63498",
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Lesson tuition or instructor fees",
+              "Instrument purchase or rental",
+              "Instrument accessories and consumables",
+              "Sheet music, method books and learning materials",
+              "Travel or commuting costs to lessons",
+              "Instrument maintenance, repairs and tuning",
+              "Exam, recital or performance fees"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Let's look at each one and what questions to ask."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "1. Lesson tuition or instructor fees"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is the cost most people expect. Fees vary widely depending on the teacher's qualifications, whether lessons are private or in a group, lesson length, and whether you pay per session or per term. Ask how payment works — some teachers bill monthly, others by school term — and whether there is a cancellation policy that could still charge you for a missed lesson."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "2. Instrument purchase or rental"
+          },
+          {
+            "type": "paragraph",
+            "text": "You need access to an instrument, but buying is not your only option. Renting, rent-to-own schemes, school loaner programs and borrowing from family are all common, especially for beginners. If a purchase is on the table, remember that used instruments can be a sensible route for a first year — our guide to deciding whether to repair it or replace it applies to second-hand instruments too."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "3. Instrument accessories and consumables"
+          },
+          {
+            "type": "paragraph",
+            "text": "Depending on the instrument, this might include reeds, strings, valve oil, drumsticks, picks, straps or a decent case. These are small, recurring purchases that add up quietly, so it is worth asking the teacher which consumables are genuinely needed in the first few months and which can wait."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "4. Sheet music, method books and learning materials"
+          },
+          {
+            "type": "paragraph",
+            "text": "Most teachers will ask you to buy one or more method books, and later, exam repertoire. Ask upfront which books are required and whether a starter bundle exists. Some teachers supply their own materials; others expect you to source everything yourself."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "5. Travel or commuting costs to lessons"
+          },
+          {
+            "type": "paragraph",
+            "text": "If lessons are in person, getting there costs money — fuel, parking or public transport fares. The alternative is online lessons, which remove the commute entirely, though they may not suit every learner or instrument. Compare formats with the travel cost included, not just the headline fee."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "6. Instrument maintenance, repairs and tuning"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pianos need periodic tuning; woodwinds need servicing; strings and guitar setups are routine. Ask your teacher or a local technician how often your instrument typically needs attention. Even if the first year is usually trouble-free, knowing what a routine service involves helps you plan rather than panic when a string snaps the week before a lesson."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "7. Exam, recital or performance fees"
+          },
+          {
+            "type": "paragraph",
+            "text": "If your learner is working toward a graded exam or a recital, there may be entry fees, accompanist fees or costume and venue costs. None of these are guaranteed — plenty of learners play purely for fun — but if exams are part of the plan, add them to the calendar ahead of time. Our annual bills calendar approach is a good fit for these one-off, predictable costs."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "How to Use the Budget Planning Card"
+          },
+          {
+            "type": "paragraph",
+            "text": "A checklist only helps if it connects to your actual budget. The planning card below turns the seven-item list into a worksheet: mark which costs apply to you, then note where each figure came from — a teacher's quote, a rental shop's rate sheet, or your own research. Keeping the source with the number makes it easy to update later if you switch instruments, move to a different teacher, or change lesson format."
+          },
+          {
+            "type": "callout",
+            "variant": "tip",
+            "text": "Before your first paid lesson, call or email the teacher with three questions: what materials are required, what happens when a lesson is missed, and whether they recommend renting or buying for a beginner. The answers usually fill in several rows of the card at once."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Limitations: What This List Does Not Claim"
+          },
+          {
+            "type": "paragraph",
+            "text": "This list names seven costs that may apply when starting music lessons. It does not claim that every learner pays all of them, and it deliberately avoids quoting typical amounts — local prices, teacher rates and instrument availability vary too much for a single national figure to be useful. The dollar amounts on your planning card should come from quotes and research specific to your area and situation."
+          },
+          {
+            "type": "paragraph",
+            "text": "It is also worth remembering that some learners avoid certain costs entirely: borrowed instruments, group lessons, walking to a nearby teacher, or practising purely for enjoyment with no exams in sight. An item left blank on your card is not an error — it is simply a cost that does not apply to you."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Blank Music Lesson Budget Planning Card"
+          },
+          {
+            "type": "paragraph",
+            "text": "If you are the kind of person who plans on paper, print or copy the card above and work through it with a pen before your first lesson. For a first year of learning, a simple weekly or monthly savings target for the total you land on can make the whole commitment feel manageable — our weekly savings planner is a gentle way to build that amount alongside your regular budget."
+          },
+          {
+            "sourceObjectId": "a88d623170de1323bf98eaae545d2260e75e501744610d90146464e3202a2e4c",
+            "type": "table",
+            "caption": "Fill in only the costs that apply to your situation; leave the rest blank.",
+            "columns": ["Cost to check", "May apply?", "Notes"],
+            "rows": [
+              ["Lesson tuition or instructor fees", "", ""],
+              ["Instrument purchase or rental", "", ""],
+              ["Accessories and consumables", "", ""],
+              ["Books and learning materials", "", ""],
+              ["Travel to lessons", "", ""],
+              ["Maintenance and tuning", "", ""],
+              ["Exam or performance fees", "", ""]
+            ]
+          },
+          {
+            "type": "faq",
+            "items": [
+              {
+                "q": "Do I need to buy an instrument before my first lesson?",
+                "a": "Not always. Many teachers recommend renting or borrowing for the first few months, and some can advise on what to get. Ask before you buy."
+              },
+              {
+                "q": "Are all seven costs on the list guaranteed?",
+                "a": "No. Each one is a possibility to check. Some learners pay only tuition and access to an instrument; others encounter most or all of the list over time."
+              },
+              {
+                "q": "How often should I update the planning card?",
+                "a": "Whenever circumstances change — a new teacher, a different instrument, a switch between online and in-person lessons, or an exam on the horizon."
+              }
+            ]
+          }
+        ],
+        "claims": []
+      }
+    },
+    {
+      "id": "package-dev-03",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "package-dev-03",
+          "projectId": "isolated-live-canary",
+          "topicId": "package-dev-03",
+          "briefId": "canary-brief-package-dev-03",
+          "briefIdentity": "fce27c3737efd8ecbf8c199e7d780986cfe9ea17df5d9357eb9abe7baea3df84"
+        },
+        "topicTitle": "Before Booking Swimming Lessons: A Budget Checklist",
+        "briefSnapshot": {
+          "angle": "Use Swimming Lesson Budget Checklist: 8 Pre-Booking Checks for the reader task: Before Booking Swimming Lessons: A Budget Checklist.",
+          "outline": [
+            {
+              "heading": "Why Costs Add Up Before the First Lesson",
+              "points": [
+                "The headline price is only part of what a swim course can cost",
+                "Where a budget checklist helps before you commit",
+                "Why verifying details yourself matters more than assumptions"
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Your Swimming Lesson Budget Checklist",
+              "points": [
+                "How to use the eight checks in order of convenience",
+                "Confirming the quote: what to ask and what to write down",
+                "Matching the schedule and travel plan to your real week",
+                "Sorting gear you own from gear you would need to buy"
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Comparing Quotes Without Missing the Fine Print",
+              "points": [
+                "Using the comparison worksheet side by side",
+                "Terms worth checking: makeup lessons, cancellation, refunds",
+                "Only treating a fee or purchase as required once the provider confirms it"
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Limits of a Checklist and When to Recheck",
+              "points": [
+                "Prices and terms can change, so confirm close to booking",
+                "What a checklist cannot tell you about teaching quality",
+                "Deciding when the verified numbers justify going ahead"
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Quote Comparison Worksheet",
+              "points": ["Explain how this supporting object helps the same reader task."],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["swimming lesson budget checklist"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "790e9e3e59eed8e15526e3779850cb1f3cd401ee9e514bce87a46e70dfd65588",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "790e9e3e59eed8e15526e3779850cb1f3cd401ee9e514bce87a46e70dfd65588",
+            "topicInputHash": "0e227839170f79348a10c7718f0aa2a704b1a62af09e8e91efa8ea95cfe672d6",
+            "readerIntent": "Use Swimming Lesson Budget Checklist: 8 Pre-Booking Checks to address Before Booking Swimming Lessons: A Budget Checklist.",
+            "centralUtilityName": "Swimming Lesson Budget Checklist: 8 Pre-Booking Checks",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Confirm the full quoted price per lesson term",
+                  "Ask what the quote excludes before booking",
+                  "Check lesson times against your weekly schedule",
+                  "Verify makeup lesson options and any conditions",
+                  "List gear you already own versus still needed",
+                  "Plan travel time and cost to the pool",
+                  "Compare total cost across shortlisted providers",
+                  "Note cancellation and refund terms in writing"
+                ]
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 4,
+                "block": {
+                  "type": "table",
+                  "columns": ["Detail to record", "Provider A", "Provider B"],
+                  "rows": [
+                    ["Quoted price and what it covers", "", ""],
+                    ["Lesson day, time and length", "", ""],
+                    ["Gear needed and who supplies it", "", ""],
+                    ["Travel route, time and cost", "", ""],
+                    ["Makeup, cancellation and refund terms", "", ""]
+                  ],
+                  "caption": "Fill one column per provider before you decide"
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "The headline price is only part of what a swim course can cost Where a budget checklist helps before you commit Why verifying details yourself matters more than assumptions"
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "How to use the eight checks in order of convenience Confirming the quote: what to ask and what to write down Matching the schedule and travel plan to your real week Sorting gear you own from gear you would need to buy"
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Using the comparison worksheet side by side Terms worth checking: makeup lessons, cancellation, refunds Only treating a fee or purchase as required once the provider confirms it"
+              },
+              {
+                "sectionIndex": 3,
+                "role": "APPLICATION",
+                "explanationGoal": "Prices and terms can change, so confirm close to booking What a checklist cannot tell you about teaching quality Deciding when the verified numbers justify going ahead"
+              },
+              {
+                "sectionIndex": 4,
+                "role": "SECONDARY",
+                "explanationGoal": "Explain how this supporting object helps the same reader task."
+              }
+            ],
+            "creativeRepresentations": ["ORDERED_ACTIONS", "COMPLETE_LIST"],
+            "articleWriting": "WHOLE_ARTICLE",
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          }
+        ],
+        "objects": [
+          {
+            "id": "78db2e4f7449bdc240f755a01613cd063c3099dd1e594514aef9a9c6e3b6cfba",
+            "name": "Canonical CHECKLIST: Your Swimming Lesson Budget Checklist",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Confirm the full quoted price per lesson term",
+                "Ask what the quote excludes before booking",
+                "Check lesson times against your weekly schedule",
+                "Verify makeup lesson options and any conditions",
+                "List gear you already own versus still needed",
+                "Plan travel time and cost to the pool",
+                "Compare total cost across shortlisted providers",
+                "Note cancellation and refund terms in writing"
+              ]
+            }
+          },
+          {
+            "id": "6eeca85ab863c58e1b1a0b8f1689fef9287a2caf34e85cda6d7106e3859f77ef",
+            "name": "Secondary reader utility: Quote Comparison Worksheet",
+            "sourceSections": [4],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Fill one column per provider before you decide",
+              "columns": ["Detail to record", "Provider A", "Provider B"],
+              "rows": [
+                ["Quoted price and what it covers", "", ""],
+                ["Lesson day, time and length", "", ""],
+                ["Gear needed and who supplies it", "", ""],
+                ["Travel route, time and cost", "", ""],
+                ["Makeup, cancellation and refund terms", "", ""]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "0e227839170f79348a10c7718f0aa2a704b1a62af09e8e91efa8ea95cfe672d6",
+          "origin": "TOPIC_PACKAGE",
+          "topicSnapshot": {
+            "title": "Before Booking Swimming Lessons: A Budget Checklist",
+            "primaryKeyword": "swimming lesson budget checklist",
+            "secondaryKeywords": [],
+            "notes": "Central utility is a practical checklist to use before booking swimming lessons. Help readers check the actual quote, lesson schedule, equipment they personally need and travel arrangements. Do not assert a provider requires a fee or purchase unless the reader verifies it.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CHECKLIST",
+          "subject": "swimming lesson budget checklist",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Checklist",
+              "start": 42,
+              "end": 51,
+              "kind": "CHECKLIST",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "checklist",
+              "start": 23,
+              "end": 32,
+              "kind": "CHECKLIST",
+              "weight": 8
+            },
+            {
+              "field": "notes",
+              "quote": "checklist",
+              "start": 31,
+              "end": 40,
+              "kind": "CHECKLIST",
+              "weight": 18
+            }
+          ],
+          "reasons": [],
+          "id": "790e9e3e59eed8e15526e3779850cb1f3cd401ee9e514bce87a46e70dfd65588"
+        },
+        "selection": {
+          "objectIds": [
+            "ab0432016282c2a9a97ef5a27f777a722ddea526a7ed138cdcd8c47feeb0b6b3",
+            "4b677357e4ff4780f0e515eb3e89fd446068fcf8b51293299fa8a2b58e9340da"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "20e2c5e34fef75ac29dfc3c3a9d3a7634872ae97baee40cc8b262e6b977741ea"
+      },
+      "article": {
+        "title": "Before Booking Swimming Lessons: A Budget Checklist",
+        "slug": "before-booking-swimming-lessons-a-budget-checklist",
+        "excerpt": "Swimming lessons cost more than the headline price once schedule clashes, gear and travel come in. Run this eight-point checklist before you book so the quote you agree to is the cost you actually pay.",
+        "seoTitle": "Before Booking Swimming Lessons: A Budget Checklist",
+        "seoDescription": "Swimming lessons cost more than the headline price once schedule clashes, gear and travel come in. Run this eight-point checklist before you book so the quote you agree to is the cost you actually pay.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Swimming lessons look simple from the outside: one price, one class, one weekly commitment. In practice, the amount you actually spend depends on a handful of details that are easy to overlook until money has already changed hands. This swimming lesson budget checklist gives you eight concrete checks to run through before you book, so the price you agree to is the price you end up paying."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Why Costs Add Up Before the First Lesson"
+          },
+          {
+            "type": "paragraph",
+            "text": "The headline price is only part of what a swim course can cost. A quoted term fee might not cover equipment, travel, or conditions attached to missed lessons. Some providers include gear in the price; others expect you to bring your own. Travel to a pool across town can quietly become a recurring weekly cost in both money and time. None of these are hidden charges in a sneaky sense — they are simply items the headline number does not describe."
+          },
+          {
+            "type": "paragraph",
+            "text": "That is where a checklist helps. Instead of relying on memory or a phone call impression, you write down what each provider actually said, compare it against your real week and your real budget, and only then commit. It also keeps you honest about verification: a fee or purchase counts as required only once the provider confirms it, not because you assume it must be so."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Your Swimming Lesson Budget Checklist"
+          },
+          {
+            "type": "paragraph",
+            "text": "Work through the eight checks in whatever order is most convenient, but do not book until every line has an answer you have verified yourself. Email is your friend here — written replies give you something to point back to if terms are later disputed."
+          },
+          {
+            "sourceObjectId": "78db2e4f7449bdc240f755a01613cd063c3099dd1e594514aef9a9c6e3b6cfba",
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Confirm the full quoted price per lesson term",
+              "Ask what the quote excludes before booking",
+              "Check lesson times against your weekly schedule",
+              "Verify makeup lesson options and any conditions",
+              "List gear you already own versus still needed",
+              "Plan travel time and cost to the pool",
+              "Compare total cost across shortlisted providers",
+              "Note cancellation and refund terms in writing"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Confirming the Quote: What to Ask and What to Write Down"
+          },
+          {
+            "type": "paragraph",
+            "text": "When a provider quotes a price, ask two things: what exactly the quote covers, and what it excludes. Write the answer down in the provider's own words. For example, if a term fee covers the weekly group lessons but excludes goggles, swimwear and any enrollment step, you want that stated plainly. If the reply is vague — \"just the lessons\" — ask specifically whether there are registration steps, assessment requirements or items you must supply yourself. Keep the whole quoted figure as one number; if the provider sends separate amounts for different categories, record each category amount separately rather than merging them into a single guessed total."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Matching the Schedule and Travel Plan to Your Real Week"
+          },
+          {
+            "type": "paragraph",
+            "text": "A lesson time that works on paper can fail in practice. Check the class day and time against an actual week of your calendar — school runs, work shifts, the other children's activities. Then plan the trip: how long it takes to reach the pool, where you will park or which bus you will take, and what that trip costs you each visit. Recurring travel is a real cost even when it feels small, and a cheaper class across town can work out less convenient once you count the journey every week."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Sorting Gear You Own From Gear You Would Need to Buy"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you price anything new, inventory what you already have: swimwear that fits, goggles that do not leak, a towel, a bag. Whatever survives that check is free to you. Whatever is missing becomes a genuine additional cost outside the lesson fee — one you should price separately rather than folding into the course cost in your head. Some providers supply equipment for lessons; others do not. Treat any gear requirement as confirmed only when the provider states it."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Comparing Quotes Without Missing the Fine Print"
+          },
+          {
+            "type": "paragraph",
+            "text": "Once two or three providers have answered your questions, put their answers side by side using the worksheet below. The point of the side-by-side layout is that it forces an apples-to-apples comparison: the same questions, the same recorded details, for every provider. A provider who is easy to reach with clear written answers during booking is often easier to deal with later, too."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pay particular attention to the terms row. Makeup lesson policies vary: some providers offer a replacement class, some offer credit, some offer nothing. Ask what conditions apply — notice periods, caps on how many missed lessons can be made up, expiry rules. Cancellation and refund terms deserve the same treatment: get them in writing before you pay, not after a schedule change forces the question. And again, if a provider charges a fee you were not expecting, treat it as an additional cost only once they confirm it — do not assume every provider charges the same extras."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Limits of a Checklist and When to Recheck"
+          },
+          {
+            "type": "paragraph",
+            "text": "A checklist organizes your verification; it cannot replace it. Prices and terms can change between the time you research and the time you book, so run your checks close to the booking date, not weeks ahead. A checklist also cannot tell you about teaching quality — whether an instructor connects with your child or how well a class is run. Reviews and a trial or observation session, where offered, are the better tools for that question."
+          },
+          {
+            "type": "paragraph",
+            "text": "The decision point is simple: when the verified numbers — quote, gear, travel and terms — fit comfortably into your budget alongside your other commitments, you can book with confidence. If they do not, you have lost nothing but an evening of questions, and you know exactly what would need to change for the course to work."
+          },
+          {
+            "type": "callout",
+            "variant": "tip",
+            "text": "If the full term fee is a stretch, check whether the provider offers payment in installments — but confirm the arrangement in writing before paying the first installment, so the total and the schedule are both documented."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Quote Comparison Worksheet"
+          },
+          {
+            "type": "paragraph",
+            "text": "Use the worksheet above as your working document. Print it or copy it into a note, one column per provider, and fill every row from the provider's own written answers rather than from memory. When every row is filled, the comparison makes the decision almost mechanical: you are choosing between documented offers instead of impressions, and the costs you counted are the costs you will actually face."
+          },
+          {
+            "sourceObjectId": "6eeca85ab863c58e1b1a0b8f1689fef9287a2caf34e85cda6d7106e3859f77ef",
+            "type": "table",
+            "caption": "Fill one column per provider before you decide",
+            "columns": ["Detail to record", "Provider A", "Provider B"],
+            "rows": [
+              ["Quoted price and what it covers", "", ""],
+              ["Lesson day, time and length", "", ""],
+              ["Gear needed and who supplies it", "", ""],
+              ["Travel route, time and cost", "", ""],
+              ["Makeup, cancellation and refund terms", "", ""]
+            ]
+          }
+        ],
+        "claims": []
+      }
+    },
+    {
+      "id": "package-dev-07",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "package-dev-07",
+          "projectId": "isolated-live-canary",
+          "topicId": "package-dev-07",
+          "briefId": "canary-brief-package-dev-07",
+          "briefIdentity": "e247668a2b23ea5437606f6dd55fa68c07ad5cbad90b2388c83137bb3ca43aad"
+        },
+        "topicTitle": "Tutoring Side Jobs: A Cost Planning Worksheet",
+        "briefSnapshot": {
+          "angle": "Use Tutoring Side Job Cost Worksheet (Before You Set a Price) for the reader task: Tutoring Side Jobs: A Cost Planning Worksheet.",
+          "outline": [
+            {
+              "heading": "Why Plan Tutoring Costs Before You Agree a Price",
+              "points": [
+                "A quoted payment is not the same as what you keep once your own costs are paid.",
+                "Planning costs first helps you judge whether a tutoring side job is worth accepting.",
+                "No tax or employment-status advice is covered here; this is cost planning only."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Using the Tutoring Side Job Cost Worksheet",
+              "points": [
+                "Fill in the quoted payment exactly as offered, before any deductions.",
+                "Separate travel, materials and other costs so each can be checked on its own.",
+                "Add your estimated costs, then subtract from the quoted payment for an estimated net.",
+                "All entries are your estimates to confirm — not paid amounts or guaranteed income."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Separating Quoted Payment from Your Own Costs",
+              "points": [
+                "Travel costs: verify how you will get there and what it costs you per session.",
+                "Materials and platform costs: list only what you pay yourself.",
+                "Other costs: anything job-specific, listed individually so nothing is hidden."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Confirming Estimates Before You Commit",
+              "points": [
+                "Check each estimated cost against real sources such as fare information or supplier listings.",
+                "Re-do the worksheet if the schedule, location or quoted payment changes.",
+                "Use the Pre-Agreement Cost Checklist to keep the steps in order."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Limits of This Worksheet",
+              "points": [
+                "Results are estimates for planning, not predictions of earnings.",
+                "It does not cover tax, deductions or employment status — seek qualified advice for those.",
+                "Only costs you can verify should be treated as firm."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Pre-Agreement Cost Checklist",
+              "points": ["Explain how this supporting object helps the same reader task."],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["tutoring side job cost worksheet"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "2d733352be4742449c7f80cd0e320ac7fe1c2273770319eb70c03da29d59d54f",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "2d733352be4742449c7f80cd0e320ac7fe1c2273770319eb70c03da29d59d54f",
+            "topicInputHash": "7d1c3747cb5e2e4c520e03323af135bb22a1de46f7117825eea433911199acfc",
+            "readerIntent": "Use Tutoring Side Job Cost Worksheet (Before You Set a Price) to address Tutoring Side Jobs: A Cost Planning Worksheet.",
+            "centralUtilityName": "Tutoring Side Job Cost Worksheet (Before You Set a Price)",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["Field", "Your entry"],
+                "rows": [
+                  ["Quoted payment for the job (as offered)", ""],
+                  ["Estimated travel cost per session", ""],
+                  ["Estimated materials or platform costs per session", ""],
+                  ["Any other expected costs (list each)", ""],
+                  ["Total estimated costs per session", ""],
+                  ["Estimated net per session (quoted payment minus total costs)", ""]
+                ],
+                "caption": "Blank planning worksheet: fill in your own estimates before agreeing a price. Estimates are not paid amounts or guaranteed income."
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 5,
+                "block": {
+                  "type": "list",
+                  "ordered": true,
+                  "items": [
+                    "Confirm what the quoted payment covers before planning your costs.",
+                    "Check how you will travel and note the cost to verify per session.",
+                    "List materials or platform fees you would pay yourself.",
+                    "Total your estimated costs and compare with the quoted payment.",
+                    "Decide whether the estimated net is acceptable before agreeing a price."
+                  ]
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "A quoted payment is not the same as what you keep once your own costs are paid. Planning costs first helps you judge whether a tutoring side job is worth accepting. No tax or employment-status advice is covered here; this is cost planning only."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Fill in the quoted payment exactly as offered, before any deductions. Separate travel, materials and other costs so each can be checked on its own. Add your estimated costs, then subtract from the quoted payment for an estimated net. All entries are your estimates to confirm — not paid amounts or guaranteed income."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Travel costs: verify how you will get there and what it costs you per session. Materials and platform costs: list only what you pay yourself. Other costs: anything job-specific, listed individually so nothing is hidden."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "APPLICATION",
+                "explanationGoal": "Check each estimated cost against real sources such as fare information or supplier listings. Re-do the worksheet if the schedule, location or quoted payment changes. Use the Pre-Agreement Cost Checklist to keep the steps in order."
+              },
+              {
+                "sectionIndex": 4,
+                "role": "APPLICATION",
+                "explanationGoal": "Results are estimates for planning, not predictions of earnings. It does not cover tax, deductions or employment status — seek qualified advice for those. Only costs you can verify should be treated as firm."
+              },
+              {
+                "sectionIndex": 5,
+                "role": "SECONDARY",
+                "explanationGoal": "Explain how this supporting object helps the same reader task."
+              }
+            ],
+            "creativeRepresentations": ["FILL_IN_FIELDS"],
+            "articleWriting": "WHOLE_ARTICLE",
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          }
+        ],
+        "objects": [
+          {
+            "id": "65442a4e9c76c2f1d233dfead36d40571b5177225d81438280b7119bcb86ba0c",
+            "name": "Canonical WORKSHEET: Using the Tutoring Side Job Cost Worksheet",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Blank planning worksheet: fill in your own estimates before agreeing a price. Estimates are not paid amounts or guaranteed income.",
+              "columns": ["Field", "Your entry"],
+              "rows": [
+                ["Quoted payment for the job (as offered)", ""],
+                ["Estimated travel cost per session", ""],
+                ["Estimated materials or platform costs per session", ""],
+                ["Any other expected costs (list each)", ""],
+                ["Total estimated costs per session", ""],
+                ["Estimated net per session (quoted payment minus total costs)", ""]
+              ]
+            }
+          },
+          {
+            "id": "05318e6948e98e9687fa2ac8fbdd760108910b6e2b0ad8945026d34f23f79086",
+            "name": "Secondary reader utility: Pre-Agreement Cost Checklist",
+            "sourceSections": [5],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Confirm what the quoted payment covers before planning your costs.",
+                "Check how you will travel and note the cost to verify per session.",
+                "List materials or platform fees you would pay yourself.",
+                "Total your estimated costs and compare with the quoted payment.",
+                "Decide whether the estimated net is acceptable before agreeing a price."
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "7d1c3747cb5e2e4c520e03323af135bb22a1de46f7117825eea433911199acfc",
+          "origin": "TOPIC_PACKAGE",
+          "topicSnapshot": {
+            "title": "Tutoring Side Jobs: A Cost Planning Worksheet",
+            "primaryKeyword": "tutoring side job cost worksheet",
+            "secondaryKeywords": [],
+            "notes": "Central utility is a blank worksheet for planning the costs of a tutoring job before agreeing a price. Help readers separate the quoted job payment from their own travel, materials and other costs to confirm. Estimates are not paid amounts or guaranteed income. No tax or employment-status advice.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "WORKSHEET",
+          "subject": "tutoring side job cost worksheet",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Worksheet",
+              "start": 36,
+              "end": 45,
+              "kind": "WORKSHEET",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "worksheet",
+              "start": 23,
+              "end": 32,
+              "kind": "WORKSHEET",
+              "weight": 8
+            },
+            {
+              "field": "notes",
+              "quote": "worksheet",
+              "start": 27,
+              "end": 36,
+              "kind": "WORKSHEET",
+              "weight": 18
+            }
+          ],
+          "reasons": [],
+          "id": "2d733352be4742449c7f80cd0e320ac7fe1c2273770319eb70c03da29d59d54f"
+        },
+        "selection": {
+          "objectIds": [
+            "0f3eaf76b8a1204fa721be2411bf1c4edf8a5efd04546123224790407c5599d4",
+            "c0b63bc12c4d1e688a9890505d184e04431257d4dcc768f52ea9f47934c3a153"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "9667444e4660810829788ef71289b2e1f9b3c0d7f522f05ba4445311aff666bd"
+      },
+      "article": {
+        "title": "Tutoring Side Jobs: A Cost Planning Worksheet",
+        "slug": "tutoring-side-jobs-a-cost-planning-worksheet",
+        "excerpt": "Before you agree to a tutoring side job, work out what you will actually keep. This blank cost planning worksheet helps you separate the quoted payment from your own travel, materials and other costs.",
+        "seoTitle": "Tutoring Side Jobs: A Cost Planning Worksheet",
+        "seoDescription": "Before you agree to a tutoring side job, work out what you will actually keep. This blank cost planning worksheet helps you separate the quoted payment from your own travel, materials and other costs.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A tutoring side job can look straightforward from the outside: someone offers a rate, you show up, you get paid. But the number that is quoted to you is not the same as the number you keep. Between getting there, bringing what you need, and anything else the job requires, your own costs sit between the offer and your pocket. This article gives you a blank cost planning worksheet to fill in before you agree a price, so the decision is based on your estimated net rather than the headline offer."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Why Plan Tutoring Costs Before You Agree a Price"
+          },
+          {
+            "type": "paragraph",
+            "text": "The most common mistake with side jobs of any kind is treating the quoted payment as the take-home amount. A session that pays well on paper can look very different once you subtract the bus fare, the printed materials, or the subscription you signed up for to find the gig in the first place. Planning the costs first does two things: it tells you whether the job is genuinely worth accepting, and it gives you a basis for negotiating if the estimated net looks thin."
+          },
+          {
+            "type": "paragraph",
+            "text": "One note on scope: this worksheet is purely about cost planning. It does not cover tax, deductions, or your employment status, and it is not advice on those topics. If those questions matter for your situation, speak to a qualified professional. What this worksheet does is help you answer a simpler question with clear numbers: after your own costs, is this job still worth your time?"
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Using the Tutoring Side Job Cost Worksheet"
+          },
+          {
+            "type": "paragraph",
+            "text": "The worksheet below is deliberately blank. Fill in the quoted payment exactly as offered, before any deductions, then work down the rows with your own estimates. Each cost gets its own line so nothing hides inside a vague total. When you reach the bottom, the estimated net is simply the quoted payment minus your total estimated costs per session."
+          },
+          {
+            "sourceObjectId": "65442a4e9c76c2f1d233dfead36d40571b5177225d81438280b7119bcb86ba0c",
+            "type": "table",
+            "caption": "Blank planning worksheet: fill in your own estimates before agreeing a price. Estimates are not paid amounts or guaranteed income.",
+            "columns": ["Field", "Your entry"],
+            "rows": [
+              ["Quoted payment for the job (as offered)", ""],
+              ["Estimated travel cost per session", ""],
+              ["Estimated materials or platform costs per session", ""],
+              ["Any other expected costs (list each)", ""],
+              ["Total estimated costs per session", ""],
+              ["Estimated net per session (quoted payment minus total costs)", ""]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "title": "Estimates, not earnings",
+            "text": "Every figure you enter is an estimate you have written down to check, not a paid amount and not guaranteed income. Treat only the costs you can verify against a real source as firm."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Separating Quoted Payment from Your Own Costs"
+          },
+          {
+            "type": "paragraph",
+            "text": "The value of the worksheet comes from keeping each cost category separate. When everything is bundled into one guess, it is easy to underestimate. Split into three groups instead."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Travel costs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Start by confirming how you will actually get to each session. Will you take the bus, drive, cycle, or walk? Look up the real fare or estimate your fuel cost for the route, and note it per session rather than per week so it lines up with the worksheet. If the location changes between students, estimate for each and use the one you will face most often, or list both."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Materials and platform costs"
+          },
+          {
+            "type": "paragraph",
+            "text": "List only what you pay yourself. That might be printing worksheets, buying workbooks, or a fee charged by the platform you found the job through. If the student's family supplies the materials, that line is a known zero for you — writing 'none, provided' is more useful than leaving it blank, because it records that you checked."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Other job-specific costs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Anything else the particular job requires goes here, listed individually: a specific background check you must pay for, specialist equipment for an online session, or extra travel for a one-off induction. Listing each item on its own line means you can verify or drop them one at a time rather than debating a lump sum."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Confirming Estimates Before You Commit"
+          },
+          {
+            "type": "paragraph",
+            "text": "Once the worksheet is filled in, go back through each row and check it against a real source: the transit operator's fare page, a supplier listing for the workbook, the platform's published fee schedule. An estimate backed by a source you can point to is in a different category from a guess. Anything you cannot verify should stay flagged as unconfirmed rather than quietly treated as settled."
+          },
+          {
+            "type": "paragraph",
+            "text": "The worksheet is also a living document. If the schedule changes, the location moves, or the person offering the job revises the quoted payment, re-do it. A revised offer is a new offer, and the estimated net can shift in either direction. Keeping the same worksheet format makes the before-and-after comparison quick."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Limits of This Worksheet"
+          },
+          {
+            "type": "paragraph",
+            "text": "Be clear about what the finished worksheet does and does not tell you. It produces an estimated net per session for planning purposes. It does not predict your earnings, and it says nothing about how many sessions you will actually get. A blank field on the worksheet does not mean the cost is zero — it means you have not checked yet. And it deliberately excludes tax, deductions and employment status, which need qualified advice rather than a cost worksheet."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Pre-Agreement Cost Checklist"
+          },
+          {
+            "type": "paragraph",
+            "text": "If the worksheet is the tool, this checklist is the order of operations. It walks the same task step by step, so you can confirm you have covered everything before you say yes to a price."
+          },
+          {
+            "sourceObjectId": "05318e6948e98e9687fa2ac8fbdd760108910b6e2b0ad8945026d34f23f79086",
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Confirm what the quoted payment covers before planning your costs.",
+              "Check how you will travel and note the cost to verify per session.",
+              "List materials or platform fees you would pay yourself.",
+              "Total your estimated costs and compare with the quoted payment.",
+              "Decide whether the estimated net is acceptable before agreeing a price."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Ten minutes with a worksheet is a small investment next to the hours a side job asks of you. Fill it in honestly, verify what you can, and let the estimated net — not the quoted rate — make the decision for you."
+          }
+        ],
+        "claims": []
+      }
+    },
+    {
+      "id": "package-dev-14",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "package-dev-14",
+          "projectId": "isolated-live-canary",
+          "topicId": "package-dev-14",
+          "briefId": "canary-brief-package-dev-14",
+          "briefIdentity": "39c4324035b4d9e1a2e41285dbfbd312d58a55050b54b78412c32e97be35dfeb"
+        },
+        "topicTitle": "12 Costs to Check Before a Music Festival Weekend",
+        "briefSnapshot": {
+          "angle": "Use 12 Costs to Check Before a Music Festival Weekend for the reader task: 12 Costs to Check Before a Music Festival Weekend.",
+          "outline": [
+            {
+              "heading": "Why Festival Weekends Cost More Than the Ticket",
+              "points": [
+                "Weekend spending usually spreads across travel, lodging, food and extras beyond admission.",
+                "Not every festival charges every cost on the list; what applies depends on your plans.",
+                "How to use the reference list: check each item against your actual tickets, travel and choices."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "The Twelve Costs to Check Before a Music Festival Weekend",
+              "points": [
+                "The complete reference list, from admission and transport to food and optional extras.",
+                "Each cost explained: when it typically applies and when you can skip it.",
+                "Grouped category view for a faster scan of where your spending clusters."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Matching Costs to Your Own Travel and Lodging Choices",
+              "points": [
+                "Day trips versus overnight stays change which transport and accommodation items apply.",
+                "Camping festivals add gear questions that hotel weekends do not.",
+                "Checking official ticket and travel listings before assuming a cost exists."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Optional Extras and Where Spending Creeps",
+              "points": [
+                "Upgrades, merchandise, lockers and charging services are choices, not fixed requirements.",
+                "Deposit and cup schemes can return money if you follow the rules on site.",
+                "Deciding your optional list before the weekend makes on-site choices easier."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Festival Weekend Cost Categories at a Glance",
+              "points": ["Explain how this supporting object helps the same reader task."],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["music festival weekend cost reference list"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "f462d320b87ddd12fc8659cbeae268800e39104ea573fc7e67e3358a924e2109",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "f462d320b87ddd12fc8659cbeae268800e39104ea573fc7e67e3358a924e2109",
+            "topicInputHash": "095406b1cbdbed906dd6bf19a20d3a02322033dc36907d8657b4c64bf2f4b939",
+            "readerIntent": "Use 12 Costs to Check Before a Music Festival Weekend to address 12 Costs to Check Before a Music Festival Weekend.",
+            "centralUtilityName": "12 Costs to Check Before a Music Festival Weekend",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Festival admission ticket",
+                  "Tiered or VIP ticket upgrade",
+                  "Booking and delivery fees",
+                  "Travel to the festival area",
+                  "Local shuttles or rideshares",
+                  "Parking pass",
+                  "Camping or accommodation booking",
+                  "Gear rental for campers",
+                  "Food and drink inside the grounds",
+                  "Reusable cup or deposit schemes",
+                  "Merchandise and band souvenirs",
+                  "Lockers, charging and phone services"
+                ]
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 4,
+                "block": {
+                  "type": "table",
+                  "columns": ["Category", "Costs from the reference list"],
+                  "rows": [
+                    ["Entry", "Admission ticket; tiered or VIP upgrade; booking and delivery fees"],
+                    [
+                      "Getting there and around",
+                      "Travel to the festival area; local shuttles or rideshares; parking pass"
+                    ],
+                    ["Staying over", "Camping or accommodation booking; gear rental for campers"],
+                    [
+                      "On-site extras",
+                      "Food and drink inside the grounds; reusable cup or deposit schemes; merchandise and band souvenirs; lockers, charging and phone services"
+                    ]
+                  ],
+                  "caption": "The same twelve costs grouped by category; no group applies to every festival."
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Weekend spending usually spreads across travel, lodging, food and extras beyond admission. Not every festival charges every cost on the list; what applies depends on your plans. How to use the reference list: check each item against your actual tickets, travel and choices."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "The complete reference list, from admission and transport to food and optional extras. Each cost explained: when it typically applies and when you can skip it. Grouped category view for a faster scan of where your spending clusters."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Day trips versus overnight stays change which transport and accommodation items apply. Camping festivals add gear questions that hotel weekends do not. Checking official ticket and travel listings before assuming a cost exists."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "APPLICATION",
+                "explanationGoal": "Upgrades, merchandise, lockers and charging services are choices, not fixed requirements. Deposit and cup schemes can return money if you follow the rules on site. Deciding your optional list before the weekend makes on-site choices easier."
+              },
+              {
+                "sectionIndex": 4,
+                "role": "SECONDARY",
+                "explanationGoal": "Explain how this supporting object helps the same reader task."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "articleWriting": "WHOLE_ARTICLE",
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          }
+        ],
+        "objects": [
+          {
+            "id": "2e7f85f196cb5e612774dde6821d43d8369408245ef705f56afd2bb160ba42b7",
+            "name": "Canonical COUNTED_LIST: The Twelve Costs to Check Before a Music Festival Weekend",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Festival admission ticket",
+                "Tiered or VIP ticket upgrade",
+                "Booking and delivery fees",
+                "Travel to the festival area",
+                "Local shuttles or rideshares",
+                "Parking pass",
+                "Camping or accommodation booking",
+                "Gear rental for campers",
+                "Food and drink inside the grounds",
+                "Reusable cup or deposit schemes",
+                "Merchandise and band souvenirs",
+                "Lockers, charging and phone services"
+              ]
+            }
+          },
+          {
+            "id": "4d399ea2930b8eb052d83a27be8c9356f02391579e8ec96e29689efc74d9247b",
+            "name": "Secondary reader utility: Festival Weekend Cost Categories at a Glance",
+            "sourceSections": [4],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "The same twelve costs grouped by category; no group applies to every festival.",
+              "columns": ["Category", "Costs from the reference list"],
+              "rows": [
+                ["Entry", "Admission ticket; tiered or VIP upgrade; booking and delivery fees"],
+                [
+                  "Getting there and around",
+                  "Travel to the festival area; local shuttles or rideshares; parking pass"
+                ],
+                ["Staying over", "Camping or accommodation booking; gear rental for campers"],
+                [
+                  "On-site extras",
+                  "Food and drink inside the grounds; reusable cup or deposit schemes; merchandise and band souvenirs; lockers, charging and phone services"
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "095406b1cbdbed906dd6bf19a20d3a02322033dc36907d8657b4c64bf2f4b939",
+          "origin": "TOPIC_PACKAGE",
+          "topicSnapshot": {
+            "title": "12 Costs to Check Before a Music Festival Weekend",
+            "primaryKeyword": "music festival weekend cost reference list",
+            "secondaryKeywords": [],
+            "notes": "Central utility is a complete twelve-item reference list of possible music-festival weekend costs. Include admission, transport, food, accommodation when relevant and genuinely useful optional costs. Use compact plain cost names and explain applicability in the article. Readers check actual tickets, travel plans and choices; do not assert that every festival charges each cost. A grouped category view may be a useful secondary object.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COUNTED_LIST",
+          "subject": "music festival weekend cost reference list",
+          "cardinality": 12,
+          "memberUnit": "costs",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "12 Costs",
+              "start": 0,
+              "end": 8,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "reference list",
+              "start": 28,
+              "end": 42,
+              "kind": "REFERENCE",
+              "weight": 4
+            },
+            {
+              "field": "notes",
+              "quote": "reference list",
+              "start": 42,
+              "end": 56,
+              "kind": "REFERENCE",
+              "weight": 9
+            },
+            {
+              "field": "notes",
+              "quote": "twelve-item",
+              "start": 30,
+              "end": 41,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            }
+          ],
+          "reasons": [],
+          "id": "f462d320b87ddd12fc8659cbeae268800e39104ea573fc7e67e3358a924e2109"
+        },
+        "selection": {
+          "objectIds": [
+            "e5def32de203ad2f427d3f512682fc240fa69c87207eedd0e7021451364bcb5a",
+            "6c9c607c24744cf5cf41944a3d182791767ba2cf5f91165fd1febe7601d29c08"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "ede77182336e844e12db3d7eef59748dce61d18a7636c8ccb61b210e292113a4"
+      },
+      "article": {
+        "title": "12 Costs to Check Before a Music Festival Weekend",
+        "slug": "12-costs-to-check-before-a-music-festival-weekend",
+        "excerpt": "Before you buy anything for a festival weekend, run through this twelve-item cost reference list and check each one against your actual tickets, travel plans and choices.",
+        "seoTitle": "12 Costs to Check Before a Music Festival Weekend",
+        "seoDescription": "Before you buy anything for a festival weekend, run through this twelve-item cost reference list and check each one against your actual tickets, travel plans and choices.",
+        "blocks": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Why Festival Weekends Cost More Than the Ticket"
+          },
+          {
+            "type": "paragraph",
+            "text": "A festival weekend rarely costs what the ticket page says it does. Admission is usually the largest single line, but the real weekend bill spreads across travel, lodging, food and a string of small extras that only appear once you are on site. That is why a cost reference list is useful: it turns a vague feeling of \"festival weekends are pricey\" into a concrete set of items you can check off one by one."
+          },
+          {
+            "type": "paragraph",
+            "text": "One important caveat before you start: not every festival charges every cost on this list. Some events include shuttle rides in the ticket, some let you bring your own food, and some have no camping at all. What applies depends entirely on your plans and the specific event. Use the list as a checklist against your actual situation, not as a bill you must pay in full."
+          },
+          {
+            "type": "paragraph",
+            "text": "The way to use it is simple. Read the twelve items, then for each one ask: does my festival charge this, does my travel plan trigger it, and do I actually want it? Ten minutes with the official ticket and travel pages will tell you which items are real costs for your weekend and which you can cross off."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "The Twelve Costs to Check Before a Music Festival Weekend"
+          },
+          {
+            "type": "paragraph",
+            "text": "Here is the complete reference list. Below it, each cost is explained in terms of when it typically applies and when you can reasonably skip it."
+          },
+          {
+            "sourceObjectId": "2e7f85f196cb5e612774dde6821d43d8369408245ef705f56afd2bb160ba42b7",
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Festival admission ticket",
+              "Tiered or VIP ticket upgrade",
+              "Booking and delivery fees",
+              "Travel to the festival area",
+              "Local shuttles or rideshares",
+              "Parking pass",
+              "Camping or accommodation booking",
+              "Gear rental for campers",
+              "Food and drink inside the grounds",
+              "Reusable cup or deposit schemes",
+              "Merchandise and band souvenirs",
+              "Lockers, charging and phone services"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Admission, Upgrades and Fees"
+          },
+          {
+            "type": "paragraph",
+            "text": "The festival admission ticket is the one cost almost every attendee pays. Tiered or VIP ticket upgrades apply only if you choose a higher tier; they are optional and often sell out early, so decide before the price ladder climbs. Booking and delivery fees are added at checkout and vary by seller and delivery method, so it is worth comparing official sellers before you commit. None of these are avoidable once you want in, but the upgrade and the fee side of them can usually be reduced with a bit of timing."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Getting There and Around"
+          },
+          {
+            "type": "paragraph",
+            "text": "Travel to the festival area depends on distance and mode: fuel, train fares or flights all count, and carpooling splits the cost between people. Local shuttles or rideshares cover the last stretch from your accommodation or station to the gates; some festivals bundle a shuttle pass into the ticket, others sell it separately. A parking pass applies only if you drive and the site charges for parking — some day-trip layouts make driving worthwhile, while city festivals make it pointless. Check the travel pages rather than assuming any of these exist."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Staying Over"
+          },
+          {
+            "type": "paragraph",
+            "text": "A camping or accommodation booking only applies to overnight plans. Camping passes are often sold separately from admission, and hotels or rentals near popular festivals raise rates around event dates, so booking early matters. Gear rental for campers applies if you want to camp but do not own a tent or sleeping kit; if you already own gear, this cost drops to zero for you."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "On-Site Extras"
+          },
+          {
+            "type": "paragraph",
+            "text": "Food and drink inside the grounds is usually the biggest variable of the weekend. Some festivals allow outside food in certain areas; many do not, so check the rules before you plan around it. Reusable cup or deposit schemes charge a small refundable deposit per cup or container — this is money that comes back if you follow the on-site return rules, so keep your cups and tokens. Merchandise and band souvenirs are pure choices, as are lockers, charging and phone services; all three are convenient but none are required."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Festival Weekend Cost Categories at a Glance"
+          },
+          {
+            "type": "paragraph",
+            "text": "If the twelve items feel like a lot to hold in your head, this grouped view shows where the same costs cluster, which makes it faster to see which categories even apply to your weekend. No group applies to every festival."
+          },
+          {
+            "sourceObjectId": "4d399ea2930b8eb052d83a27be8c9356f02391579e8ec96e29689efc74d9247b",
+            "type": "table",
+            "caption": "The same twelve costs grouped by category; no group applies to every festival.",
+            "columns": ["Category", "Costs from the reference list"],
+            "rows": [
+              ["Entry", "Admission ticket; tiered or VIP upgrade; booking and delivery fees"],
+              [
+                "Getting there and around",
+                "Travel to the festival area; local shuttles or rideshares; parking pass"
+              ],
+              ["Staying over", "Camping or accommodation booking; gear rental for campers"],
+              [
+                "On-site extras",
+                "Food and drink inside the grounds; reusable cup or deposit schemes; merchandise and band souvenirs; lockers, charging and phone services"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Matching Costs to Your Own Travel and Lodging Choices"
+          },
+          {
+            "type": "paragraph",
+            "text": "Your itinerary decides which transport and accommodation items are real. A day trip on public transport can eliminate parking, camping and gear rental entirely, while an overnight camping trip activates the whole \"staying over\" group and likely some shuttle or rideshare costs too. Neither plan is automatically cheaper — a day trip still carries travel costs, and a camping weekend may replace two nights of hotel spend — so compare your own combinations rather than a general rule."
+          },
+          {
+            "type": "paragraph",
+            "text": "Camping festivals add gear questions that hotel weekends simply do not have. If your kit is incomplete, either rent before arriving or borrow, because on-site rental is typically the most expensive version of the same gear. And whatever your plan, confirm each cost on the festival's official ticket and travel listings before budgeting for it: prices, inclusions and rules change between events and between years."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Optional Extras and Where Spending Creeps"
+          },
+          {
+            "type": "paragraph",
+            "text": "Upgrades, merchandise, lockers and charging services are all choices, not requirements, and they are precisely where weekend budgets quietly expand. None of them are wrong — a locker can genuinely make a long day easier — but they are the costs to decide in advance rather than in the moment, when the queue and the sun are doing the deciding for you."
+          },
+          {
+            "type": "paragraph",
+            "text": "Deposit and cup schemes work in the opposite direction: they are small amounts that can come back to you. Follow the on-site return rules, hold onto your cups and tokens until you claim the refund, and treat the deposit as refundable rather than spent. If a scheme's rules are unclear, ask staff early in the weekend, not as you leave."
+          },
+          {
+            "type": "callout",
+            "variant": "tip",
+            "title": "Pre-decide your optional list",
+            "text": "Write down which optional extras you are choosing before you arrive. On site, you are then executing a decision instead of making one, which is much easier on both your budget and your willpower."
+          },
+          {
+            "type": "paragraph",
+            "text": "If you want to fold festival costs into a broader system, a sinking fund is a natural fit — setting money aside ahead of a known expense. Our guide to sinking fund categories covers how to plan for events like this alongside other predictable costs, and the annual bills calendar helps you see the whole year at once."
+          }
+        ],
+        "claims": []
+      }
+    },
+    {
+      "id": "package-dev-15",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "package-dev-15",
+          "projectId": "isolated-live-canary",
+          "topicId": "package-dev-15",
+          "briefId": "canary-brief-package-dev-15",
+          "briefIdentity": "e4447faf0af5ed03f78acf54e42b8601451266a383a84ed08cb75305dcafb9b1"
+        },
+        "topicTitle": "Baking for a Group: A Shopping Cost Checklist",
+        "briefSnapshot": {
+          "angle": "Use Group Baking Shopping Cost Checklist for the reader task: Baking for a Group: A Shopping Cost Checklist.",
+          "outline": [
+            {
+              "heading": "Baking for a Group Starts Before the Store",
+              "points": [
+                "Why group baking costs get out of hand without a plan.",
+                "How a checklist turns a big bake into a controllable trip.",
+                "What this guide does and does not decide for you."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Your Group Baking Shopping Cost Checklist",
+              "points": [
+                "The full checklist and what each step achieves.",
+                "How to move through the checks before and during the trip.",
+                "Using the inventory and budget tracker cards alongside it."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Checking Quantity, On-Hand Items and Needed Purchases",
+              "points": [
+                "Deciding the quantity you want to make first, so lists follow from it.",
+                "Building the pantry and supply inventory card honestly.",
+                "Turning the gaps into a sectioned buy list."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Keeping to Your Own Spending Limit",
+              "points": [
+                "Setting your limit before you shop, not at the register.",
+                "Tracking running totals with the budget tracker card.",
+                "What to remove, swap or pause when the total passes your limit."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Pantry and Supply Inventory Card",
+              "points": ["Explain how this supporting object helps the same reader task."],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Shopping Trip Budget Tracker",
+              "points": ["Explain how this supporting object helps the same reader task."],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["group baking shopping cost checklist"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "29baf66ea70b0607d9589d179d543d83d6a8cea0d56492c7f7412def793f650c",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "29baf66ea70b0607d9589d179d543d83d6a8cea0d56492c7f7412def793f650c",
+            "topicInputHash": "6caed2b0768ffa164886c1f7e6e747cc28aacc4d93c147b2c6c42e3848221084",
+            "readerIntent": "Use Group Baking Shopping Cost Checklist to address Baking for a Group: A Shopping Cost Checklist.",
+            "centralUtilityName": "Group Baking Shopping Cost Checklist",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Confirm how many items you want to make.",
+                  "List every ingredient and supply the plan needs.",
+                  "Check what you already have on hand.",
+                  "Mark what must be purchased for the trip.",
+                  "Group needed purchases by store section.",
+                  "Write your own spending limit before shopping.",
+                  "Compare the running total to your limit.",
+                  "Remove or swap items that break the limit."
+                ]
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 4,
+                "block": {
+                  "type": "table",
+                  "columns": ["Item", "On hand?", "Enough for the batch?"],
+                  "rows": [
+                    ["", "", ""],
+                    ["", "", ""],
+                    ["", "", ""],
+                    ["", "", ""],
+                    ["", "", ""]
+                  ],
+                  "caption": "Fill in each item before making your buy list."
+                }
+              },
+              {
+                "sectionIndex": 5,
+                "block": {
+                  "type": "table",
+                  "columns": ["Needed purchase", "Estimate or shelf price", "Running total"],
+                  "rows": [
+                    ["", "", ""],
+                    ["", "", ""],
+                    ["", "", ""],
+                    ["", "", ""],
+                    ["", "", ""]
+                  ],
+                  "caption": "Compare each running total against your own limit."
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Why group baking costs get out of hand without a plan. How a checklist turns a big bake into a controllable trip. What this guide does and does not decide for you."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "The full checklist and what each step achieves. How to move through the checks before and during the trip. Using the inventory and budget tracker cards alongside it."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Deciding the quantity you want to make first, so lists follow from it. Building the pantry and supply inventory card honestly. Turning the gaps into a sectioned buy list."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "APPLICATION",
+                "explanationGoal": "Setting your limit before you shop, not at the register. Tracking running totals with the budget tracker card. What to remove, swap or pause when the total passes your limit."
+              },
+              {
+                "sectionIndex": 4,
+                "role": "SECONDARY",
+                "explanationGoal": "Explain how this supporting object helps the same reader task."
+              },
+              {
+                "sectionIndex": 5,
+                "role": "SECONDARY",
+                "explanationGoal": "Explain how this supporting object helps the same reader task."
+              }
+            ],
+            "creativeRepresentations": ["ORDERED_ACTIONS", "COMPLETE_LIST"],
+            "articleWriting": "WHOLE_ARTICLE",
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          }
+        ],
+        "objects": [
+          {
+            "id": "e948579d1bd2139899589ed1d041bc34970a6d4c7abb7e9b392760430940f32e",
+            "name": "Canonical CHECKLIST: Your Group Baking Shopping Cost Checklist",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Confirm how many items you want to make.",
+                "List every ingredient and supply the plan needs.",
+                "Check what you already have on hand.",
+                "Mark what must be purchased for the trip.",
+                "Group needed purchases by store section.",
+                "Write your own spending limit before shopping.",
+                "Compare the running total to your limit.",
+                "Remove or swap items that break the limit."
+              ]
+            }
+          },
+          {
+            "id": "ac71f33737315273f7589ea65d13b6118be4465a544e85fdd831dbccb0050c4c",
+            "name": "Secondary reader utility: Pantry and Supply Inventory Card",
+            "sourceSections": [4],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Fill in each item before making your buy list.",
+              "columns": ["Item", "On hand?", "Enough for the batch?"],
+              "rows": [
+                ["", "", ""],
+                ["", "", ""],
+                ["", "", ""],
+                ["", "", ""],
+                ["", "", ""]
+              ]
+            }
+          },
+          {
+            "id": "bdb6c0d1e7922e0485acbb6fedfa03546fd9172783a2128bc8118ee9ea1188ac",
+            "name": "Secondary reader utility: Shopping Trip Budget Tracker",
+            "sourceSections": [5],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Compare each running total against your own limit.",
+              "columns": ["Needed purchase", "Estimate or shelf price", "Running total"],
+              "rows": [
+                ["", "", ""],
+                ["", "", ""],
+                ["", "", ""],
+                ["", "", ""],
+                ["", "", ""]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "6caed2b0768ffa164886c1f7e6e747cc28aacc4d93c147b2c6c42e3848221084",
+          "origin": "TOPIC_PACKAGE",
+          "topicSnapshot": {
+            "title": "Baking for a Group: A Shopping Cost Checklist",
+            "primaryKeyword": "group baking shopping cost checklist",
+            "secondaryKeywords": [],
+            "notes": "Central utility is a checklist for planning a baking shopping trip for a group. Help readers check the quantity they want to make, ingredients and supplies already on hand, needed purchases and how they will keep to their own limit. Do not provide food-safety rules or invented recipe quantities.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CHECKLIST",
+          "subject": "group baking shopping cost checklist",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Checklist",
+              "start": 36,
+              "end": 45,
+              "kind": "CHECKLIST",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "checklist",
+              "start": 27,
+              "end": 36,
+              "kind": "CHECKLIST",
+              "weight": 8
+            },
+            {
+              "field": "notes",
+              "quote": "checklist",
+              "start": 21,
+              "end": 30,
+              "kind": "CHECKLIST",
+              "weight": 18
+            }
+          ],
+          "reasons": [],
+          "id": "29baf66ea70b0607d9589d179d543d83d6a8cea0d56492c7f7412def793f650c"
+        },
+        "selection": {
+          "objectIds": [
+            "08b2b42a9b8ac98e6c138bea1c467877d2e5151e3a68f85b9f029c01cac27149",
+            "731d6dbf8746f9fbead334b9a2ca8c186157941d830571f0ce80b942c42b06ad",
+            "e935226ec87f2d50dd2a09e8e4f4f9d01df6f3187ddee94ba882ce93cff9af8a"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "30e6298977d3efc11760c1f044b66f217a638ba7e1386947a2f1972f237855fd"
+      },
+      "article": {
+        "title": "Baking for a Group: A Shopping Cost Checklist",
+        "slug": "baking-for-a-group-a-shopping-cost-checklist",
+        "excerpt": "Turn a big group bake into a calm, controllable shopping trip with a checklist that covers quantity, pantry inventory, needed purchases, and your own spending limit.",
+        "seoTitle": "Baking for a Group: A Shopping Cost Checklist",
+        "seoDescription": "Turn a big group bake into a calm, controllable shopping trip with a checklist that covers quantity, pantry inventory, needed purchases, and your own spending limit.",
+        "blocks": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Baking for a Group Starts Before the Store"
+          },
+          {
+            "type": "paragraph",
+            "text": "Baking for a group sounds joyful right up until you are standing in the baking aisle with a cart full of things you half-remember needing. Group bakes are bigger than everyday cooking, so the ingredient list multiplies quickly, and impulse additions — a nicer pan, decorative toppings, an extra flavor — stack on top. Without a plan, the trip ends with a receipt that surprises you and a pantry overflowing with leftovers you did not mean to buy."
+          },
+          {
+            "type": "paragraph",
+            "text": "A checklist changes that dynamic. Instead of deciding what you need while shopping, you decide before you leave the house: how much you are making, what you already own, what you actually have to buy, and how much you are willing to spend. The store trip becomes execution rather than discovery. This guide gives you that checklist plus two simple cards — a pantry and supply inventory and a budget tracker — that slot directly into the process."
+          },
+          {
+            "type": "paragraph",
+            "text": "What this guide does not do is decide quantities for you or hand you a fixed budget number. Your bake, your kitchen, and your wallet are specific to you. The checklist structures your decisions; you supply the answers."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Your Group Baking Shopping Cost Checklist"
+          },
+          {
+            "type": "paragraph",
+            "text": "Here is the full checklist. Work through the first five steps at home and the last three in the store. Each step exists for a reason: the early ones make sure your buy list reflects a real plan, and the final ones keep the trip inside the limit you set for yourself."
+          },
+          {
+            "sourceObjectId": "e948579d1bd2139899589ed1d041bc34970a6d4c7abb7e9b392760430940f32e",
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Confirm how many items you want to make.",
+              "List every ingredient and supply the plan needs.",
+              "Check what you already have on hand.",
+              "Mark what must be purchased for the trip.",
+              "Group needed purchases by store section.",
+              "Write your own spending limit before shopping.",
+              "Compare the running total to your limit.",
+              "Remove or swap items that break the limit."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Steps one through four are the planning core. Confirming the quantity first means every later decision scales from something concrete rather than a vague idea of \"a lot of cookies.\" Listing ingredients and supplies, then honestly checking them against your pantry and cabinets, prevents the classic double-buy — the second bag of flour you forgot you had. Steps five through eight handle the money side: a sectioned list keeps the trip efficient, and a pre-written limit plus a running total keeps spending a deliberate choice instead of a checkout-lane surprise."
+          },
+          {
+            "type": "paragraph",
+            "text": "The two cards in the sections below are the working tools for this checklist. The inventory card supports steps two through four, and the budget tracker supports steps six through eight."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Checking Quantity, On-Hand Items and Needed Purchases"
+          },
+          {
+            "type": "paragraph",
+            "text": "Start with the quantity. \"Baking for a group\" can mean two dozen cupcakes for an office party or trays of brownies for a family reunion, and those are very different shopping trips. Decide the number of items you want to make first, and write it down. Everything on your ingredient list should trace back to that number, which makes it easy to spot the extras that crept in for no reason."
+          },
+          {
+            "type": "paragraph",
+            "text": "Next, build your inventory honestly. It is tempting to assume you have enough vanilla or that the powdered sugar bag is half full — check instead. Open the containers, note partial amounts, and be honest about whether what remains covers the batch you just sized. Overestimating your pantry is one of the quietest ways a shopping trip grows."
+          },
+          {
+            "type": "paragraph",
+            "text": "Finally, turn the gaps into a sectioned buy list. Anything marked \"not on hand\" or \"not enough for the batch\" becomes a needed purchase. Grouping those items by store section — baking goods, dairy, produce, supplies — saves backtracking in the store and makes it easier to see where your money is concentrated. If most of the list sits in one section, that is also where a swap or substitution has the most impact on your total."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Keeping to Your Own Spending Limit"
+          },
+          {
+            "type": "paragraph",
+            "text": "The limit works only if it exists before you shop. Decide, at home, how much this bake is worth to you, and write that number down. A limit chosen at the register is not a limit — it is a post-hoc description of whatever is already in the cart. Your limit does not need to match anyone else's; it just needs to be a number you actually want to keep."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the store, track a running total. Estimate from shelf prices or enter the actual price as items go into the cart, and keep the additions visible. The budget tracker card below is built for exactly this: one line per needed purchase, one column for the price, one for the running total against your limit."
+          },
+          {
+            "type": "paragraph",
+            "text": "When the running total passes your limit, you have three honest options. Remove an item that is genuinely optional, such as a decorative topping. Swap an item for a lower-cost version of the same thing. Or pause and reconsider — sometimes that means trimming the quantity you planned, which is a legitimate outcome of the checklist, not a failure. What the checklist rules out is quietly exceeding the limit and calling it a rounding error."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Pantry and Supply Inventory Card"
+          },
+          {
+            "type": "paragraph",
+            "text": "This card is where steps two through four of the checklist live. Before the trip, list every ingredient and supply your bake needs, then walk your kitchen and fill in the two questions for each: do you have it, and do you have enough for the batch? Anything marked \"no\" in either column moves straight onto your buy list. Filling this in honestly takes a few minutes and routinely saves both money and a second trip to the store."
+          },
+          {
+            "sourceObjectId": "ac71f33737315273f7589ea65d13b6118be4465a544e85fdd831dbccb0050c4c",
+            "type": "table",
+            "caption": "Fill in each item before making your buy list.",
+            "columns": ["Item", "On hand?", "Enough for the batch?"],
+            "rows": [
+              ["", "", ""],
+              ["", "", ""],
+              ["", "", ""],
+              ["", "", ""],
+              ["", "", ""]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Shopping Trip Budget Tracker"
+          },
+          {
+            "type": "paragraph",
+            "text": "This card carries steps six through eight of the checklist. Write your spending limit at the top before you leave, then log each needed purchase with its shelf price or your estimate, and keep the running total visible as you shop. The moment the total approaches your limit, use the remove-swap-pause decision from the previous section. A blank line does not mean free — only record prices for items actually going into the cart."
+          },
+          {
+            "sourceObjectId": "bdb6c0d1e7922e0485acbb6fedfa03546fd9172783a2128bc8118ee9ea1188ac",
+            "type": "table",
+            "caption": "Compare each running total against your own limit.",
+            "columns": ["Needed purchase", "Estimate or shelf price", "Running total"],
+            "rows": [
+              ["", "", ""],
+              ["", "", ""],
+              ["", "", ""],
+              ["", "", ""],
+              ["", "", ""]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Used together, the three tools turn a group bake from an open-ended expense into a planned one: a known quantity, a known buy list, and a known limit — with the trip simply filling in the last column."
+          },
+          {
+            "type": "callout",
+            "variant": "tip",
+            "text": "Save your completed inventory card after the trip. Next time you bake for a group, many of the on-hand answers are already filled in, and the checklist starts half-finished."
+          }
+        ],
+        "claims": []
+      }
+    },
+    {
+      "id": "package-dev-17",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "package-dev-17",
+          "projectId": "isolated-live-canary",
+          "topicId": "package-dev-17",
+          "briefId": "canary-brief-package-dev-17",
+          "briefIdentity": "2cf07ab547c8405c02410f310ff2ed237a2f6746fcf7873c9b4263e4ff7e4530"
+        },
+        "topicTitle": "Your First Road Race: A Race-Day Budget Worksheet",
+        "briefSnapshot": {
+          "angle": "Use First Road Race Budget Worksheet for the reader task: Your First Road Race: A Race-Day Budget Worksheet.",
+          "outline": [
+            {
+              "heading": "Why a Blank Worksheet for Your First Road Race",
+              "points": [
+                "First local road races come with costs that vary by event and by your choices.",
+                "This worksheet stays blank so you fill in figures you confirm for your own race.",
+                "Registration, getting there and optional extras are separated so nothing is guessed."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Using the First Road Race Budget Worksheet",
+              "points": [
+                "Start with the race name and date so your totals stay tied to one event.",
+                "Enter registration and travel costs only from sources you check, such as the event's own pages.",
+                "List optional costs you actually choose, not items you assume you need.",
+                "Add your entries for a total planned race-day spend."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Confirming Each Figure Before You Enter It",
+              "points": [
+                "Treat the event's own entry listing, venue guidance and add-on menus as the detail sources.",
+                "Leave a field blank until you have a confirmed figure rather than estimating.",
+                "Recheck entries if the event updates its details."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "What This Worksheet Does Not Decide",
+              "points": [
+                "It records costs you confirm; it does not set or predict typical race fees.",
+                "It is not advice on required gear, finish times or any medical or training matter.",
+                "Your total is a planning snapshot for the day you enter, not a guarantee of what you will spend."
+              ],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Cost Confirmation Checklist Before You Pay",
+              "points": ["Explain how this supporting object helps the same reader task."],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["first road race budget worksheet"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "cf3a0ee6c184c8ad279fabcf3c4884c7287a747ba26ed89690aacae24ba71e0c",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "cf3a0ee6c184c8ad279fabcf3c4884c7287a747ba26ed89690aacae24ba71e0c",
+            "topicInputHash": "00afb016a1c26d6399aa76ed4178f438192b6212f3ef4d0c0123791f03bca36a",
+            "readerIntent": "Use First Road Race Budget Worksheet to address Your First Road Race: A Race-Day Budget Worksheet.",
+            "centralUtilityName": "First Road Race Budget Worksheet",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["Field", "Your entry"],
+                "rows": [
+                  ["Race name and date", ""],
+                  ["Registration cost (check your event's entry listing)", ""],
+                  ["Travel to the start line (fare, fuel, parking or transit)", ""],
+                  ["Travel home after the race", ""],
+                  [
+                    "Optional costs you choose to confirm (e.g. items or add-ons you decide on)",
+                    ""
+                  ],
+                  ["Total planned race-day spend (your entries above)", ""]
+                ],
+                "caption": "Blank worksheet: enter your own race details and costs you confirm, then add them up."
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 4,
+                "block": {
+                  "type": "list",
+                  "ordered": true,
+                  "items": [
+                    "Confirm the event's own entry listing for what registration covers.",
+                    "Check the event's travel and parking guidance for the start-line venue.",
+                    "Note any optional add-ons or extras the event offers and decide which you want.",
+                    "Write each confirmed figure into the worksheet before totaling."
+                  ]
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "First local road races come with costs that vary by event and by your choices. This worksheet stays blank so you fill in figures you confirm for your own race. Registration, getting there and optional extras are separated so nothing is guessed."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Start with the race name and date so your totals stay tied to one event. Enter registration and travel costs only from sources you check, such as the event's own pages. List optional costs you actually choose, not items you assume you need. Add your entries for a total planned race-day spend."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Treat the event's own entry listing, venue guidance and add-on menus as the detail sources. Leave a field blank until you have a confirmed figure rather than estimating. Recheck entries if the event updates its details."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "APPLICATION",
+                "explanationGoal": "It records costs you confirm; it does not set or predict typical race fees. It is not advice on required gear, finish times or any medical or training matter. Your total is a planning snapshot for the day you enter, not a guarantee of what you will spend."
+              },
+              {
+                "sectionIndex": 4,
+                "role": "SECONDARY",
+                "explanationGoal": "Explain how this supporting object helps the same reader task."
+              }
+            ],
+            "creativeRepresentations": ["FILL_IN_FIELDS"],
+            "articleWriting": "WHOLE_ARTICLE",
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          }
+        ],
+        "objects": [
+          {
+            "id": "fae9073daa5bf7173c62a2126133929f80f9fed86053e64883fbae3a0f80dfc9",
+            "name": "Canonical WORKSHEET: Using the First Road Race Budget Worksheet",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Blank worksheet: enter your own race details and costs you confirm, then add them up.",
+              "columns": ["Field", "Your entry"],
+              "rows": [
+                ["Race name and date", ""],
+                ["Registration cost (check your event's entry listing)", ""],
+                ["Travel to the start line (fare, fuel, parking or transit)", ""],
+                ["Travel home after the race", ""],
+                ["Optional costs you choose to confirm (e.g. items or add-ons you decide on)", ""],
+                ["Total planned race-day spend (your entries above)", ""]
+              ]
+            }
+          },
+          {
+            "id": "ddc466260bef298129a4311e46106cbbe1a8eb1e5483a0a573018313e8309fa9",
+            "name": "Secondary reader utility: Cost Confirmation Checklist Before You Pay",
+            "sourceSections": [4],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Confirm the event's own entry listing for what registration covers.",
+                "Check the event's travel and parking guidance for the start-line venue.",
+                "Note any optional add-ons or extras the event offers and decide which you want.",
+                "Write each confirmed figure into the worksheet before totaling."
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "00afb016a1c26d6399aa76ed4178f438192b6212f3ef4d0c0123791f03bca36a",
+          "origin": "TOPIC_PACKAGE",
+          "topicSnapshot": {
+            "title": "Your First Road Race: A Race-Day Budget Worksheet",
+            "primaryKeyword": "first road race budget worksheet",
+            "secondaryKeywords": [],
+            "notes": "Central utility is a blank race-day budget worksheet for someone planning their first local road race. Separate registration, getting there and any other costs they actually choose or need to confirm. No typical race fee, medical advice, required gear claim or guaranteed finish-time claim.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "WORKSHEET",
+          "subject": "first road race budget worksheet",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Worksheet",
+              "start": 40,
+              "end": 49,
+              "kind": "WORKSHEET",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "worksheet",
+              "start": 23,
+              "end": 32,
+              "kind": "WORKSHEET",
+              "weight": 8
+            },
+            {
+              "field": "notes",
+              "quote": "worksheet",
+              "start": 43,
+              "end": 52,
+              "kind": "WORKSHEET",
+              "weight": 18
+            }
+          ],
+          "reasons": [],
+          "id": "cf3a0ee6c184c8ad279fabcf3c4884c7287a747ba26ed89690aacae24ba71e0c"
+        },
+        "selection": {
+          "objectIds": [
+            "0dfc09a855899e3b6ba639d622dd4777ccb114353a3b17d3085d034d26af19fa",
+            "14527190ed361c66d08673bb48cb10c5473227b6a6bfb354640eeddcfbd1af21"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "d84d5773954f26e096fd6517cdae7e84b3602a4345196e670f955ac1808c6198"
+      },
+      "article": {
+        "title": "Your First Road Race: A Race-Day Budget Worksheet",
+        "slug": "your-first-road-race-a-race-day-budget-worksheet",
+        "excerpt": "Entering your first local road race? This blank race-day budget worksheet helps you separate registration, getting there and optional extras, so every figure comes from sources you confirm rather than guesses.",
+        "seoTitle": "Your First Road Race: A Race-Day Budget Worksheet",
+        "seoDescription": "Entering your first local road race? This blank race-day budget worksheet helps you separate registration, getting there and optional extras, so every figure comes from sources you confirm rather than guesses.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Signing up for your first local road race is exciting, and it also comes with a small cluster of costs that vary from event to event and from runner to runner. The registration amount, how you get to the start line, and whatever extras you decide on are all specific to your race and your choices. That is exactly why a blank worksheet works better here than a list of someone else's numbers. This first road race budget worksheet stays empty until you fill it in with figures you confirm yourself."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Why a Blank Worksheet for Your First Road Race"
+          },
+          {
+            "type": "paragraph",
+            "text": "No two local races price things the same way, and no two runners spend the same on race day. One person walks to a neighborhood start line; another drives across town and parks. One runner picks up an add-on at registration; another skips all extras. Any pre-filled dollar amounts would be guesses about your event. The worksheet below keeps registration, getting there and optional extras in separate rows so each figure is sourced from your own race's details, and nothing gets lumped together or assumed."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Using the First Road Race Budget Worksheet"
+          },
+          {
+            "type": "paragraph",
+            "text": "Start by writing in the race name and date at the top of your entry, so the totals you calculate stay tied to one specific event. Then work through the rows one at a time: registration first, then travel to the start, travel home, and finally any optional costs you have actively chosen to look into. When every row you plan to use has a confirmed figure, add your entries together for your total planned race-day spend."
+          },
+          {
+            "sourceObjectId": "fae9073daa5bf7173c62a2126133929f80f9fed86053e64883fbae3a0f80dfc9",
+            "type": "table",
+            "caption": "Blank worksheet: enter your own race details and costs you confirm, then add them up.",
+            "columns": ["Field", "Your entry"],
+            "rows": [
+              ["Race name and date", ""],
+              ["Registration cost (check your event's entry listing)", ""],
+              ["Travel to the start line (fare, fuel, parking or transit)", ""],
+              ["Travel home after the race", ""],
+              ["Optional costs you choose to confirm (e.g. items or add-ons you decide on)", ""],
+              ["Total planned race-day spend (your entries above)", ""]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "tip",
+            "title": "Keep your filled-in copy",
+            "text": "Save or screenshot your completed worksheet. If the event updates its details later, you will have a clear record of what you planned and what changed."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Confirming Each Figure Before You Enter It"
+          },
+          {
+            "type": "paragraph",
+            "text": "The most reliable sources for your worksheet are the event's own materials: its entry listing for what registration costs and covers, and its venue or travel guidance for how to reach the start line. If the event offers add-ons or extras, its own pages will list those too. Until you have a confirmed figure from a source like that, leave the field blank. A blank row is simply a figure you have not confirmed yet — it is not a zero, and treating it as one would understate your total."
+          },
+          {
+            "type": "paragraph",
+            "text": "It is also worth rechecking your entries if the event updates its details between when you plan and when the race happens. Entry listings, parking arrangements and add-on availability can all change, so a quick recheck before you pay keeps your worksheet accurate."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "What This Worksheet Does Not Decide"
+          },
+          {
+            "type": "paragraph",
+            "text": "This worksheet is a planning tool, not an oracle. It records the costs you confirm for your event; it does not set or predict what races typically charge, because that varies by event. It is also not advice on required gear, finish times, or any medical or training matter — those questions belong with the event's own guidance and the appropriate professionals. Finally, your total is a snapshot for the day you fill it in. It is a planning figure, not a guarantee of exactly what you will end up spending."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "title": "Bundled costs",
+            "text": "If a race fee bundles several things together — for example, registration that includes multiple items — and the event does not document a per-item breakdown, record the whole fee in the registration row rather than splitting it by guesswork."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Cost Confirmation Checklist Before You Pay"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you enter anything into the worksheet or hand over money, a short checklist keeps the process honest. It walks the same reader task as the worksheet — confirming real figures for your real race — in the order you are likely to need it."
+          },
+          {
+            "sourceObjectId": "ddc466260bef298129a4311e46106cbbe1a8eb1e5483a0a573018313e8309fa9",
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Confirm the event's own entry listing for what registration covers.",
+              "Check the event's travel and parking guidance for the start-line venue.",
+              "Note any optional add-ons or extras the event offers and decide which you want.",
+              "Write each confirmed figure into the worksheet before totaling."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Once your worksheet is filled in and paid, the same habit of planning ahead for known expenses carries over nicely to the rest of your money life. If you want a simple system for setting money aside before costs arrive, our guide on how to start a sinking fund is a natural next read. And if your race falls in a month with other planned expenses, the annual bills calendar can help you see the whole picture at once."
+          },
+          {
+            "type": "faq",
+            "items": [
+              {
+                "q": "What if I can't find a confirmed figure for one of the rows?",
+                "a": "Leave it blank. A blank means the figure is not yet confirmed, not that it costs nothing. Check the event's own listing or contact the organizers, then fill it in before you total your plan."
+              },
+              {
+                "q": "Should I estimate travel costs if I'm not sure yet?",
+                "a": "Better to leave the field blank until you know how you are getting there. Once you know your route and mode, the event's travel guidance and your own transit or fuel details will give you a figure you can actually rely on."
+              },
+              {
+                "q": "Does the worksheet include gear or training costs?",
+                "a": "No. The worksheet covers registration, getting there and home, and optional extras you choose to confirm. It does not make claims about required gear, and training matters are outside its scope."
+              },
+              {
+                "q": "When should I recheck my entries?",
+                "a": "Whenever the event updates its details, and again shortly before you pay. Entry listings and venue arrangements can change, so a fresh check keeps your total current."
+              }
+            ]
+          }
+        ],
+        "claims": []
+      }
+    }
+  ]
+}

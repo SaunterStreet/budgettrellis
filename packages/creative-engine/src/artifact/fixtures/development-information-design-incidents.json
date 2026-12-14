@@ -1,0 +1,1698 @@
+{
+  "scope": "Exposed DEVELOPMENT retained real-provider outputs from e751e53. No production rows mutated.",
+  "cases": [
+    {
+      "id": "ar2-holdout-08",
+      "article": {
+        "id": "ar2-holdout-08",
+        "title": "12 Guest Room Setup Expense Categories",
+        "content": {
+          "contentPlan": {
+            "version": "content-plan@2",
+            "owner": {
+              "articleId": "ar2-holdout-08",
+              "projectId": "isolated-live-canary",
+              "topicId": "ar2-holdout-08",
+              "briefId": "canary-brief-ar2-holdout-08",
+              "briefIdentity": "253bce9e7f88ca4c67dcdf450108483598efb3805ab8aed15320d7f19438e633"
+            },
+            "topicTitle": "12 Guest Room Setup Expense Categories",
+            "briefSnapshot": {
+              "angle": "A reader-controlled planning guide that lays out the twelve expense categories to consider when setting up a guest room, then shows how to read those categories against your own space, existing items, and budget so you can decide what to buy, borrow, or skip.",
+              "outline": [
+                {
+                  "heading": "Gather your plan and cost records",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                },
+                {
+                  "heading": "Use 12 Guest Room Setup Expense Categories",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                },
+                {
+                  "heading": "Apply the categories to your own plan",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                }
+              ],
+              "keywords": [
+                "12 guest room setup expense categories",
+                "guest room setup costs",
+                "guest room budget categories",
+                "guest room expense planning",
+                "guest room sinking fund",
+                "guest room setup checklist"
+              ],
+              "wordTarget": 900,
+              "claims": [],
+              "utilityPlan": {
+                "promiseId": "e34c7111ebf8d7a677834a1c0ecce4aaf12fac3c4c1bd6e1a1e2bb939da48263",
+                "sourceSections": [1]
+              },
+              "contentPackage": {
+                "version": "content-package@2",
+                "promiseId": "e34c7111ebf8d7a677834a1c0ecce4aaf12fac3c4c1bd6e1a1e2bb939da48263",
+                "topicInputHash": "ba1d3289d4c1efc24f6626b0274ed4f5f1f120d0c289c02e272ac08e8fd2f5bd",
+                "readerIntent": "A reader planning a guest room wants a clear list of the expense categories to consider so they can decide what to buy, borrow, or skip and set aside money accordingly.",
+                "centralUtilityName": "12 Guest Room Setup Expense Categories",
+                "centralSource": {
+                  "sectionIndex": 1,
+                  "block": {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Bed and mattress",
+                      "Bedding and linens",
+                      "Pillows and pillow protectors",
+                      "Window treatments",
+                      "Lighting",
+                      "Nightstand or bedside surface",
+                      "Storage for guest belongings",
+                      "Seating",
+                      "Mirror",
+                      "Climate control",
+                      "Basic toiletries and guest supplies",
+                      "Privacy items"
+                    ]
+                  }
+                },
+                "secondarySources": [],
+                "articleSections": [
+                  {
+                    "sectionIndex": 0,
+                    "role": "EXPLANATION",
+                    "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+                  },
+                  {
+                    "sectionIndex": 1,
+                    "role": "CENTRAL",
+                    "explanationGoal": "Explain matching the displayed names to reader-owned records without asserting category properties or listing the full set again."
+                  },
+                  {
+                    "sectionIndex": 2,
+                    "role": "APPLICATION",
+                    "explanationGoal": "Explain recording the reader\u2019s own application result and checking a source-required detail that remains unknown. Add a distinct next action, not another walkthrough, recap or unsupported benefit."
+                  }
+                ],
+                "creativeRepresentations": ["COMPLETE_LIST"],
+                "authoringVersion": "article-skeleton@3"
+              }
+            },
+            "wordTarget": 900,
+            "internalLinks": [
+              {
+                "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+                "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+                "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+              },
+              {
+                "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+                "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+                "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+              },
+              {
+                "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+                "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+                "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+              },
+              {
+                "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+                "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+                "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+              },
+              {
+                "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+                "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+                "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+              },
+              {
+                "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+                "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+                "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+              },
+              {
+                "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+                "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+                "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+              },
+              {
+                "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+                "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+                "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+              },
+              {
+                "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+                "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+                "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+              },
+              {
+                "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+                "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+                "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+              },
+              {
+                "title": "Repair It or Replace It? A Simple Money Decision Guide",
+                "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+                "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+              },
+              {
+                "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+                "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+                "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+              },
+              {
+                "title": "How to Build a One-Page Monthly Money Map",
+                "slug": "how-to-build-a-one-page-monthly-money-map",
+                "path": "/article/how-to-build-a-one-page-monthly-money-map"
+              },
+              {
+                "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+                "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+                "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+              },
+              {
+                "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+                "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+                "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+              },
+              {
+                "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+                "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+                "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+              },
+              {
+                "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+                "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+                "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+              },
+              {
+                "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+                "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+                "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+              },
+              {
+                "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+                "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+                "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+              },
+              {
+                "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+                "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+                "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+              },
+              {
+                "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+                "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+                "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+              },
+              {
+                "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+                "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+                "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+              },
+              {
+                "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+                "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+                "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+              },
+              {
+                "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+                "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+                "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+              },
+              {
+                "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+                "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+                "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+              }
+            ],
+            "objects": [
+              {
+                "id": "7351b6e472f92e1f14a79e4503dca334a84774d9af1344bf72079c6dba965dea",
+                "name": "Canonical CATEGORY_SET: Use 12 Guest Room Setup Expense Categories",
+                "sourceSections": [1],
+                "verification": "SOURCE_AUTHORED",
+                "block": {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Bed and mattress",
+                    "Bedding and linens",
+                    "Pillows and pillow protectors",
+                    "Window treatments",
+                    "Lighting",
+                    "Nightstand or bedside surface",
+                    "Storage for guest belongings",
+                    "Seating",
+                    "Mirror",
+                    "Climate control",
+                    "Basic toiletries and guest supplies",
+                    "Privacy items"
+                  ]
+                }
+              }
+            ],
+            "claims": [],
+            "readerPromise": {
+              "version": "reader-promise@4",
+              "inputHash": "ba1d3289d4c1efc24f6626b0274ed4f5f1f120d0c289c02e272ac08e8fd2f5bd",
+              "origin": "TOPIC",
+              "topicSnapshot": {
+                "title": "12 Guest Room Setup Expense Categories",
+                "primaryKeyword": "12 guest room setup expense categories",
+                "secondaryKeywords": [],
+                "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+                "searchIntent": "informational practical guidance",
+                "pinterestIntent": "PINTEREST_ORIENTED",
+                "briefIntent": ""
+              },
+              "kind": "CATEGORY_SET",
+              "subject": "12 guest room setup expense categories",
+              "cardinality": null,
+              "memberUnit": null,
+              "periodRequirement": null,
+              "minimumOutcomes": 0,
+              "requiredNamedMembers": [],
+              "requiredOutcomeSubjects": [],
+              "standalone": true,
+              "provenance": "CERTIFIED_SOURCE_ONLY",
+              "evidence": [
+                {
+                  "field": "title",
+                  "quote": "Categories",
+                  "start": 28,
+                  "end": 38,
+                  "kind": "CATEGORY_SET",
+                  "weight": 12
+                },
+                {
+                  "field": "primaryKeyword",
+                  "quote": "categories",
+                  "start": 28,
+                  "end": 38,
+                  "kind": "CATEGORY_SET",
+                  "weight": 8
+                }
+              ],
+              "reasons": [],
+              "id": "e34c7111ebf8d7a677834a1c0ecce4aaf12fac3c4c1bd6e1a1e2bb939da48263"
+            },
+            "selection": {
+              "objectIds": ["61d837e4a17a78f9329c8c096986931fa345005a466e45bb3918c4332fac97e6"],
+              "catalogVersion": 7
+            },
+            "excludedSources": [],
+            "id": "4aa43a4a284d684dd50f3b2d60641d5b0f1d962f87fbda61e405368ad0c5f656"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This article presents a list of guest room setup expense categories. Its practical use is to give you a set of names to compare against your own plan and cost records, so you can decide what to buy, borrow, or skip. The list itself does not assign prices, priorities, or requirements; it only supplies category names. The sections that follow explain how to prepare your records, how to read the list, and how to apply it to your own plan."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Gather your plan and cost records"
+            },
+            {
+              "type": "paragraph",
+              "text": "Before working with the category list, gather the records that describe your own guest room plan. These might include notes on the room, a wish list, receipts, quotes, or a budget you already keep. The list does not tell you which records to collect or what each category should cost, so choose the documents that reflect your situation. Having them together lets you compare each category name against what you already know, rather than treating the list as a source of prices or requirements."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Use 12 Guest Room Setup Expense Categories"
+            },
+            {
+              "type": "paragraph",
+              "text": "Read the category names as prompts for your own records, not as claims about what any item costs, includes, or requires. Take each name in turn and check whether your plan or cost records already address it, leaving uncertain items unresolved until you have evidence. The list is unordered, so you can work through it in any sequence. Where a name does not match anything you have recorded, note that gap rather than assuming a default answer."
+            },
+            {
+              "sourceObjectId": "7351b6e472f92e1f14a79e4503dca334a84774d9af1344bf72079c6dba965dea",
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Bed and mattress",
+                "Bedding and linens",
+                "Pillows and pillow protectors",
+                "Window treatments",
+                "Lighting",
+                "Nightstand or bedside surface",
+                "Storage for guest belongings",
+                "Seating",
+                "Mirror",
+                "Climate control",
+                "Basic toiletries and guest supplies",
+                "Privacy items"
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Apply the categories to your own plan"
+            },
+            {
+              "type": "paragraph",
+              "text": "After matching the categories to your records, write down your own decisions for each one: buy, borrow, skip, or still undecided. Record the result in your own copy of the list or a separate note, and add any cost figures you have verified. If a category remains uncertain, mark it as unresolved and check the specific detail your records lack, such as a measurement, a quote, or a return policy, before treating it as settled."
+            }
+          ]
+        }
+      },
+      "previous": {
+        "topology": "category-cards-object",
+        "reasons": []
+      },
+      "artifact": {
+        "version": "article-artifact@1",
+        "kind": "CHECKLIST",
+        "purpose": "Choose source-defined expense categories",
+        "articleIdentity": "514b5cfed1770b4566599c17cfd83fded97e7b477bf26db471be29b2a09da68c",
+        "sources": [
+          {
+            "blockIndex": 5,
+            "hash": "3ac50554e03682335e4903ee3fadfdeb25166152f9bae886d0e4a546d07f444b"
+          }
+        ],
+        "payload": {
+          "utilityRole": "CATEGORY_SET",
+          "items": [
+            {
+              "label": "Bed and mattress",
+              "detail": ""
+            },
+            {
+              "label": "Bedding and linens",
+              "detail": ""
+            },
+            {
+              "label": "Pillows and pillow protectors",
+              "detail": ""
+            },
+            {
+              "label": "Window treatments",
+              "detail": ""
+            },
+            {
+              "label": "Lighting",
+              "detail": ""
+            },
+            {
+              "label": "Nightstand or bedside surface",
+              "detail": ""
+            },
+            {
+              "label": "Storage for guest belongings",
+              "detail": ""
+            },
+            {
+              "label": "Seating",
+              "detail": ""
+            },
+            {
+              "label": "Mirror",
+              "detail": ""
+            },
+            {
+              "label": "Climate control",
+              "detail": ""
+            },
+            {
+              "label": "Basic toiletries and guest supplies",
+              "detail": ""
+            },
+            {
+              "label": "Privacy items",
+              "detail": ""
+            }
+          ],
+          "sourceDesign": "PACKAGE",
+          "planSource": {
+            "planId": "4aa43a4a284d684dd50f3b2d60641d5b0f1d962f87fbda61e405368ad0c5f656",
+            "objectIds": ["7351b6e472f92e1f14a79e4503dca334a84774d9af1344bf72079c6dba965dea"],
+            "articleId": "ar2-holdout-08",
+            "revisionIdentity": "514b5cfed1770b4566599c17cfd83fded97e7b477bf26db471be29b2a09da68c"
+          }
+        },
+        "distinctnessKey": "categories:0ac43eb8457b99dc",
+        "continuation": {
+          "kind": "EXPLANATION",
+          "blockIndices": [5],
+          "label": "Read the article\u2019s notes for these categories"
+        },
+        "id": "8a455be68ec9b7ffb5fe066b"
+      }
+    },
+    {
+      "id": "ar2-holdout-14",
+      "article": {
+        "id": "ar2-holdout-14",
+        "title": "A 3-Step Shared Grocery Receipt Reconciliation Routine",
+        "content": {
+          "contentPlan": {
+            "version": "content-plan@2",
+            "owner": {
+              "articleId": "ar2-holdout-14",
+              "projectId": "isolated-live-canary",
+              "topicId": "ar2-holdout-14",
+              "briefId": "canary-brief-ar2-holdout-14",
+              "briefIdentity": "a49f459570f6d12afde849d86641bbc48ef07a3b07d88704ba212375abb96687"
+            },
+            "topicTitle": "A 3-Step Shared Grocery Receipt Reconciliation Routine",
+            "briefSnapshot": {
+              "angle": "A practical, reader-controlled routine for reconciling shared grocery receipts: prepare the receipt and shared record, match each receipt line to the shared record, then resolve and record any differences so both people share the same reconciled grocery picture.",
+              "outline": [
+                {
+                  "heading": "Prepare the inputs for the routine",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                },
+                {
+                  "heading": "Use A 3-Step Shared Grocery Receipt Reconciliation Routine",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                },
+                {
+                  "heading": "Record actions and unresolved questions",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                }
+              ],
+              "keywords": [
+                "a 3-step shared grocery receipt reconciliation routine",
+                "shared grocery receipt reconciliation",
+                "grocery receipt routine",
+                "shared grocery budget",
+                "receipt reconciliation steps",
+                "household grocery record",
+                "shared expense tracking"
+              ],
+              "wordTarget": 850,
+              "claims": [],
+              "utilityPlan": {
+                "promiseId": "5ef18cb67356584a10f7dfb1dfc4d75cab88fdd706af156f8e3fd7ccea4bd575",
+                "sourceSections": [1]
+              },
+              "contentPackage": {
+                "version": "content-package@2",
+                "promiseId": "5ef18cb67356584a10f7dfb1dfc4d75cab88fdd706af156f8e3fd7ccea4bd575",
+                "topicInputHash": "81838a58de626a4cabf7dce6812f2815256552a4c161f49a8e34176b1247a88d",
+                "readerIntent": "The reader wants a clear, repeatable way to reconcile shared grocery receipts with another person so both people can see the same record and resolve differences without guesswork.",
+                "centralUtilityName": "3-Step Shared Grocery Receipt Reconciliation Routine",
+                "centralSource": {
+                  "sectionIndex": 1,
+                  "block": {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                      "Gather the grocery receipt and the shared grocery record.",
+                      "Compare each receipt line to the matching entry in the shared record.",
+                      "Record any differences and mark the receipt as reconciled."
+                    ]
+                  }
+                },
+                "articleSections": [
+                  {
+                    "sectionIndex": 0,
+                    "role": "EXPLANATION",
+                    "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+                  },
+                  {
+                    "sectionIndex": 1,
+                    "role": "CENTRAL",
+                    "explanationGoal": "Explain following the displayed source order without retelling each step or adding a competing routine."
+                  },
+                  {
+                    "sectionIndex": 2,
+                    "role": "APPLICATION",
+                    "explanationGoal": "Explain recording the reader\u2019s own application result and checking a source-required detail that remains unknown. Add a distinct next action, not another walkthrough, recap or unsupported benefit."
+                  }
+                ],
+                "creativeRepresentations": ["ORDERED_ACTIONS", "COMPLETE_LIST"],
+                "authoringVersion": "article-skeleton@3"
+              }
+            },
+            "wordTarget": 850,
+            "internalLinks": [
+              {
+                "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+                "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+                "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+              },
+              {
+                "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+                "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+                "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+              },
+              {
+                "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+                "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+                "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+              },
+              {
+                "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+                "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+                "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+              },
+              {
+                "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+                "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+                "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+              },
+              {
+                "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+                "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+                "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+              },
+              {
+                "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+                "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+                "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+              },
+              {
+                "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+                "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+                "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+              },
+              {
+                "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+                "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+                "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+              },
+              {
+                "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+                "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+                "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+              },
+              {
+                "title": "Repair It or Replace It? A Simple Money Decision Guide",
+                "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+                "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+              },
+              {
+                "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+                "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+                "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+              },
+              {
+                "title": "How to Build a One-Page Monthly Money Map",
+                "slug": "how-to-build-a-one-page-monthly-money-map",
+                "path": "/article/how-to-build-a-one-page-monthly-money-map"
+              },
+              {
+                "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+                "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+                "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+              },
+              {
+                "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+                "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+                "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+              },
+              {
+                "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+                "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+                "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+              },
+              {
+                "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+                "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+                "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+              },
+              {
+                "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+                "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+                "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+              },
+              {
+                "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+                "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+                "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+              },
+              {
+                "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+                "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+                "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+              },
+              {
+                "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+                "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+                "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+              },
+              {
+                "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+                "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+                "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+              },
+              {
+                "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+                "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+                "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+              },
+              {
+                "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+                "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+                "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+              },
+              {
+                "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+                "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+                "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+              }
+            ],
+            "objects": [
+              {
+                "id": "56f586d341a62cdbf28a3ca548dfd4422fd2b14c1ec7b81e8d787ad34aca9139",
+                "name": "Canonical STEP_PROCESS: Use A 3-Step Shared Grocery Receipt Reconciliation Routine",
+                "sourceSections": [1],
+                "verification": "SOURCE_AUTHORED",
+                "block": {
+                  "type": "list",
+                  "ordered": true,
+                  "items": [
+                    "Gather the grocery receipt and the shared grocery record.",
+                    "Compare each receipt line to the matching entry in the shared record.",
+                    "Record any differences and mark the receipt as reconciled."
+                  ]
+                }
+              }
+            ],
+            "claims": [],
+            "readerPromise": {
+              "version": "reader-promise@4",
+              "inputHash": "81838a58de626a4cabf7dce6812f2815256552a4c161f49a8e34176b1247a88d",
+              "origin": "TOPIC",
+              "topicSnapshot": {
+                "title": "A 3-Step Shared Grocery Receipt Reconciliation Routine",
+                "primaryKeyword": "a 3-step shared grocery receipt reconciliation routine",
+                "secondaryKeywords": [],
+                "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+                "searchIntent": "informational practical guidance",
+                "pinterestIntent": "PINTEREST_ORIENTED",
+                "briefIntent": ""
+              },
+              "kind": "STEP_PROCESS",
+              "subject": "a 3-step shared grocery receipt reconciliation routine",
+              "cardinality": 3,
+              "memberUnit": "step",
+              "periodRequirement": null,
+              "minimumOutcomes": 0,
+              "requiredNamedMembers": [],
+              "requiredOutcomeSubjects": [],
+              "standalone": true,
+              "provenance": "CERTIFIED_SOURCE_ONLY",
+              "evidence": [
+                {
+                  "field": "title",
+                  "quote": "Routine",
+                  "start": 47,
+                  "end": 54,
+                  "kind": "STEP_PROCESS",
+                  "weight": 12
+                },
+                {
+                  "field": "title",
+                  "quote": "3-Step",
+                  "start": 2,
+                  "end": 8,
+                  "kind": "COUNTED_LIST",
+                  "weight": 15
+                },
+                {
+                  "field": "primaryKeyword",
+                  "quote": "routine",
+                  "start": 47,
+                  "end": 54,
+                  "kind": "STEP_PROCESS",
+                  "weight": 8
+                },
+                {
+                  "field": "primaryKeyword",
+                  "quote": "3-step",
+                  "start": 2,
+                  "end": 8,
+                  "kind": "COUNTED_LIST",
+                  "weight": 10
+                }
+              ],
+              "reasons": [],
+              "id": "5ef18cb67356584a10f7dfb1dfc4d75cab88fdd706af156f8e3fd7ccea4bd575"
+            },
+            "selection": {
+              "objectIds": ["876c0f5a6ad0718eb4a2b93629d1f08eb96cd39d193ed3d07c9a9348a7b1c13a"],
+              "catalogVersion": 7
+            },
+            "excludedSources": [],
+            "id": "08839e2e6f8dbfa2537e262fd438ea8dea402cd4c1d20e4b0e495f1b8dc298f7"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This routine answers a narrow question: how do you compare a grocery receipt against a shared grocery record so both people work from the same written account? The displayed steps give a short, repeatable order for that comparison. Use it when two people need to check the same receipt rather than rely on memory or separate notes."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Prepare the inputs for the routine"
+            },
+            {
+              "type": "paragraph",
+              "text": "Before starting, set out the two records the routine compares: the grocery receipt and the shared grocery record. Decide who holds each one and where the comparison will be written down. If either record is missing or incomplete, note that before comparing rather than filling gaps from memory. The routine needs both records present, so gathering them first keeps the comparison tied to what was actually printed and recorded."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Use A 3-Step Shared Grocery Receipt Reconciliation Routine"
+            },
+            {
+              "type": "paragraph",
+              "text": "Work through the displayed steps in the order shown, treating each as one pass over the same pair of records. Keep the receipt and the shared grocery record side by side so each comparison refers to the same line, and follow the listed order rather than reordering or merging steps. The routine is a comparison aid, not a substitute for the underlying records; where a line is unclear, leave it unresolved and check the receipt or shared record directly before treating it as settled."
+            },
+            {
+              "sourceObjectId": "56f586d341a62cdbf28a3ca548dfd4422fd2b14c1ec7b81e8d787ad34aca9139",
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Gather the grocery receipt and the shared grocery record.",
+                "Compare each receipt line to the matching entry in the shared record.",
+                "Record any differences and mark the receipt as reconciled."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Record actions and unresolved questions"
+            },
+            {
+              "type": "paragraph",
+              "text": "After completing the comparison, write down what you recorded and what remains unresolved. If a receipt line has no matching entry, or an entry has no matching line, note it as an open question rather than deciding its cause. Keep the marked receipt and the shared record together so the other person can review the same notes. Where the source does not settle a difference, record the question and check the underlying receipt or shared record before treating it as resolved."
+            }
+          ]
+        }
+      },
+      "previous": {
+        "topology": null,
+        "reasons": [
+          {
+            "id": "1ebbb62e5446ff99143b848e",
+            "reasons": ["RENDER_BLOCKED", "PRESENTATION_RECOVERY_EXHAUSTED(2)"]
+          },
+          {
+            "id": "8e4e20925e08177fe4667958",
+            "reasons": ["READER_PROMISE_NOT_FULFILLED"]
+          }
+        ]
+      },
+      "artifact": {
+        "version": "article-artifact@1",
+        "kind": "ACTION_CHECKLIST",
+        "purpose": "Use the complete source-defined actions",
+        "articleIdentity": "110e8fe861ce609e34385427cbcdb8b93b9a558ab883c97de049412b489902f4",
+        "sources": [
+          {
+            "blockIndex": 5,
+            "hash": "f561210f9d204bba0ec08bc9a0ef4bc6716106121f14ec8a97f1cc0cc54258af"
+          }
+        ],
+        "payload": {
+          "items": [
+            {
+              "label": "Gather the grocery receipt and the shared grocery record.",
+              "detail": ""
+            },
+            {
+              "label": "Compare each receipt line to the matching entry in the shared record.",
+              "detail": ""
+            },
+            {
+              "label": "Record any differences and mark the receipt as reconciled.",
+              "detail": ""
+            }
+          ],
+          "actionOrder": "ORDERED",
+          "sourceDesign": "PACKAGE",
+          "planSource": {
+            "planId": "08839e2e6f8dbfa2537e262fd438ea8dea402cd4c1d20e4b0e495f1b8dc298f7",
+            "objectIds": ["56f586d341a62cdbf28a3ca548dfd4422fd2b14c1ec7b81e8d787ad34aca9139"],
+            "articleId": "ar2-holdout-14",
+            "revisionIdentity": "110e8fe861ce609e34385427cbcdb8b93b9a558ab883c97de049412b489902f4"
+          }
+        },
+        "distinctnessKey": "source-actions:a626d5b02acb18ec",
+        "continuation": {
+          "kind": "EXPLANATION",
+          "blockIndices": [5],
+          "label": "Read how to apply these source-defined actions"
+        },
+        "id": "1ebbb62e5446ff99143b848e"
+      }
+    },
+    {
+      "id": "ar2-holdout-20",
+      "article": {
+        "id": "ar2-holdout-20",
+        "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+        "content": {
+          "contentPlan": {
+            "version": "content-plan@2",
+            "owner": {
+              "articleId": "ar2-holdout-20",
+              "projectId": "isolated-live-canary",
+              "topicId": "ar2-holdout-20",
+              "briefId": "canary-brief-ar2-holdout-20",
+              "briefIdentity": "99e069018bb8174848977280912c67e82103cd2f87b895d34810b18b215072d6"
+            },
+            "topicTitle": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+            "briefSnapshot": {
+              "angle": "A practical, reader-controlled comparison of two purchase-record methods \u2014 a receipt folder and an expense spreadsheet \u2014 showing what each one captures, how to prepare and read each, and how to choose or combine them for household budgeting.",
+              "outline": [
+                {
+                  "heading": "Prepare the choices you want to compare",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                },
+                {
+                  "heading": "Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                },
+                {
+                  "heading": "Check the comparison against your records",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                }
+              ],
+              "keywords": [
+                "receipt folder vs expense spreadsheet",
+                "purchase record comparison",
+                "household budgeting records",
+                "receipt organization",
+                "expense tracking spreadsheet",
+                "receipt filing system",
+                "budget purchase records"
+              ],
+              "wordTarget": 900,
+              "claims": [],
+              "utilityPlan": {
+                "promiseId": "65b76708f4906f2a139611fcd2b9aae98826331d814cfc760c5bcdc14ad650ce",
+                "sourceSections": [1]
+              },
+              "contentPackage": {
+                "version": "content-package@2",
+                "promiseId": "65b76708f4906f2a139611fcd2b9aae98826331d814cfc760c5bcdc14ad650ce",
+                "topicInputHash": "4ef7e2dd4f919404d5279a0e9b70530298627815246dea2386a327f6b1c2afbf",
+                "readerIntent": "The reader wants to understand the practical differences between keeping a receipt folder and keeping an expense spreadsheet for household purchase records, so they can choose or combine the two methods for their own budgeting.",
+                "centralUtilityName": "Receipt Folder vs Expense Spreadsheet Comparison",
+                "centralSource": {
+                  "sectionIndex": 1,
+                  "block": {
+                    "type": "table",
+                    "columns": ["Dimension", "Receipt Folder", "Expense Spreadsheet"],
+                    "rows": [
+                      [
+                        "What is stored",
+                        "Original receipts in filed order",
+                        "Typed rows of chosen purchase details"
+                      ],
+                      [
+                        "How to find a record",
+                        "Search by date, store, or category",
+                        "Sort or filter by column values"
+                      ],
+                      [
+                        "What it is best for",
+                        "Verifying a specific purchase",
+                        "Totaling and comparing across purchases"
+                      ]
+                    ],
+                    "caption": "Receipt Folder vs Expense Spreadsheet"
+                  }
+                },
+                "articleSections": [
+                  {
+                    "sectionIndex": 0,
+                    "role": "EXPLANATION",
+                    "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+                  },
+                  {
+                    "sectionIndex": 1,
+                    "role": "CENTRAL",
+                    "explanationGoal": "Explain reading the exact displayed comparison dimensions without adding option properties."
+                  },
+                  {
+                    "sectionIndex": 2,
+                    "role": "APPLICATION",
+                    "explanationGoal": "Explain recording the reader\u2019s own application result and checking a source-required detail that remains unknown. Add a distinct next action, not another walkthrough, recap or unsupported benefit."
+                  }
+                ],
+                "creativeRepresentations": ["SIDE_BY_SIDE"],
+                "authoringVersion": "article-skeleton@3"
+              }
+            },
+            "wordTarget": 900,
+            "internalLinks": [
+              {
+                "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+                "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+                "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+              },
+              {
+                "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+                "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+                "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+              },
+              {
+                "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+                "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+                "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+              },
+              {
+                "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+                "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+                "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+              },
+              {
+                "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+                "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+                "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+              },
+              {
+                "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+                "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+                "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+              },
+              {
+                "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+                "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+                "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+              },
+              {
+                "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+                "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+                "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+              },
+              {
+                "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+                "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+                "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+              },
+              {
+                "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+                "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+                "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+              },
+              {
+                "title": "Repair It or Replace It? A Simple Money Decision Guide",
+                "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+                "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+              },
+              {
+                "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+                "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+                "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+              },
+              {
+                "title": "How to Build a One-Page Monthly Money Map",
+                "slug": "how-to-build-a-one-page-monthly-money-map",
+                "path": "/article/how-to-build-a-one-page-monthly-money-map"
+              },
+              {
+                "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+                "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+                "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+              },
+              {
+                "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+                "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+                "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+              },
+              {
+                "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+                "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+                "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+              },
+              {
+                "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+                "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+                "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+              },
+              {
+                "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+                "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+                "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+              },
+              {
+                "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+                "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+                "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+              },
+              {
+                "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+                "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+                "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+              },
+              {
+                "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+                "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+                "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+              },
+              {
+                "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+                "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+                "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+              },
+              {
+                "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+                "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+                "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+              },
+              {
+                "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+                "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+                "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+              },
+              {
+                "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+                "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+                "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+              }
+            ],
+            "objects": [
+              {
+                "id": "451652c5651425347a3a127ae5d37d0a7b2ae199af0c9d0d7f7f5d46c64e91b0",
+                "name": "Canonical COMPARISON: Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+                "sourceSections": [1],
+                "verification": "SOURCE_AUTHORED",
+                "block": {
+                  "type": "table",
+                  "caption": "Receipt Folder vs Expense Spreadsheet",
+                  "columns": ["Dimension", "Receipt Folder", "Expense Spreadsheet"],
+                  "rows": [
+                    [
+                      "What is stored",
+                      "Original receipts in filed order",
+                      "Typed rows of chosen purchase details"
+                    ],
+                    [
+                      "How to find a record",
+                      "Search by date, store, or category",
+                      "Sort or filter by column values"
+                    ],
+                    [
+                      "What it is best for",
+                      "Verifying a specific purchase",
+                      "Totaling and comparing across purchases"
+                    ]
+                  ]
+                }
+              }
+            ],
+            "claims": [],
+            "readerPromise": {
+              "version": "reader-promise@4",
+              "inputHash": "4ef7e2dd4f919404d5279a0e9b70530298627815246dea2386a327f6b1c2afbf",
+              "origin": "TOPIC",
+              "topicSnapshot": {
+                "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+                "primaryKeyword": "receipt folder vs expense spreadsheet: a purchase record comparison",
+                "secondaryKeywords": [],
+                "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context. Compare only reader-owned recording functions. No prices, fees or claims about third-party products.",
+                "searchIntent": "informational practical guidance",
+                "pinterestIntent": "PINTEREST_ORIENTED",
+                "briefIntent": ""
+              },
+              "kind": "COMPARISON",
+              "subject": "receipt folder vs expense spreadsheet: a purchase record comparison",
+              "cardinality": null,
+              "memberUnit": null,
+              "periodRequirement": null,
+              "minimumOutcomes": 2,
+              "requiredNamedMembers": [],
+              "requiredOutcomeSubjects": [
+                ["receipt", "folder"],
+                ["expense", "spreadsheet"]
+              ],
+              "standalone": true,
+              "provenance": "CERTIFIED_SOURCE_ONLY",
+              "evidence": [
+                {
+                  "field": "title",
+                  "quote": "vs",
+                  "start": 15,
+                  "end": 17,
+                  "kind": "COMPARISON",
+                  "weight": 12
+                },
+                {
+                  "field": "title",
+                  "quote": "Comparison",
+                  "start": 57,
+                  "end": 67,
+                  "kind": "COMPARISON",
+                  "weight": 12
+                },
+                {
+                  "field": "primaryKeyword",
+                  "quote": "vs",
+                  "start": 15,
+                  "end": 17,
+                  "kind": "COMPARISON",
+                  "weight": 8
+                },
+                {
+                  "field": "primaryKeyword",
+                  "quote": "comparison",
+                  "start": 57,
+                  "end": 67,
+                  "kind": "COMPARISON",
+                  "weight": 8
+                },
+                {
+                  "field": "notes",
+                  "quote": "Compare",
+                  "start": 169,
+                  "end": 176,
+                  "kind": "COMPARISON",
+                  "weight": 12
+                }
+              ],
+              "reasons": [],
+              "id": "65b76708f4906f2a139611fcd2b9aae98826331d814cfc760c5bcdc14ad650ce"
+            },
+            "selection": {
+              "objectIds": ["1ea49c128ceb92a269fa0bfdf732e93d8e3480d340a5f3250ab69a5e877d738f"],
+              "catalogVersion": 7
+            },
+            "excludedSources": [],
+            "id": "1eb119c73bc9bac1b185ebec3b01ec4e098149ef66fceb8164e65c0d8b3aa0b7"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This comparison sets a receipt folder beside an expense spreadsheet as two ways to keep household purchase records. The table below names three dimensions and shows what each method holds for each one. Read it to see how the two approaches differ in what they store, how a record is found, and what each is best for, then decide which fits your own record-keeping or whether to use both together."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Prepare the choices you want to compare"
+            },
+            {
+              "type": "paragraph",
+              "text": "Before reading the table, decide which purchases you want the comparison to cover and gather the records you already hold for them. That might mean pulling together receipts you have kept and any spreadsheet rows you have typed, so you can see what each method would actually contain in your case. You choose the scope; the table does not require a particular set of purchases or a minimum number of records."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison"
+            },
+            {
+              "type": "paragraph",
+              "text": "Read the table by taking one row at a time and comparing the two cells across that row. Each row names a dimension, and the two cells state what the receipt folder and the expense spreadsheet each hold for it. The table covers only those three dimensions, so it does not describe other differences between the methods. Treat each cell as the exact statement printed there, and note which rows matter for the way you keep records."
+            },
+            {
+              "sourceObjectId": "451652c5651425347a3a127ae5d37d0a7b2ae199af0c9d0d7f7f5d46c64e91b0",
+              "type": "table",
+              "caption": "Receipt Folder vs Expense Spreadsheet",
+              "columns": ["Dimension", "Receipt Folder", "Expense Spreadsheet"],
+              "rows": [
+                [
+                  "What is stored",
+                  "Original receipts in filed order",
+                  "Typed rows of chosen purchase details"
+                ],
+                [
+                  "How to find a record",
+                  "Search by date, store, or category",
+                  "Sort or filter by column values"
+                ],
+                [
+                  "What it is best for",
+                  "Verifying a specific purchase",
+                  "Totaling and comparing across purchases"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Check the comparison against your records"
+            },
+            {
+              "type": "paragraph",
+              "text": "After reading, write down which method you would use for which purchases, or whether you would use both, and check that choice against the records you actually hold. If a detail you need is not covered by the three dimensions shown, note it as something to verify in your own receipts or spreadsheet rather than assuming an answer. You can also record which method you would reach for when you need to find a single purchase versus review many at once."
+            }
+          ]
+        }
+      },
+      "previous": {
+        "topology": null,
+        "reasons": [
+          {
+            "id": "c2ca354505f1b761450b916e",
+            "reasons": ["RENDER_BLOCKED"]
+          }
+        ]
+      },
+      "artifact": {
+        "version": "article-artifact@1",
+        "kind": "COMPARISON",
+        "purpose": "Receipt Folder vs Expense Spreadsheet",
+        "articleIdentity": "a8007cf80255cdf408e89346bf1a34e703544568420151bd8a0541a1bbdb74b9",
+        "sources": [
+          {
+            "blockIndex": 5,
+            "hash": "0a61e9f1152971dc30e5b8dfe3416e0ba2530e96705195b6c06619386676a51c"
+          }
+        ],
+        "payload": {
+          "columns": ["Dimension", "Receipt Folder", "Expense Spreadsheet"],
+          "alternativeNames": ["Receipt Folder", "Expense Spreadsheet"],
+          "rows": [
+            [
+              "What is stored",
+              "Original receipts in filed order",
+              "Typed rows of chosen purchase details"
+            ],
+            [
+              "How to find a record",
+              "Search by date, store, or category",
+              "Sort or filter by column values"
+            ],
+            [
+              "What it is best for",
+              "Verifying a specific purchase",
+              "Totaling and comparing across purchases"
+            ]
+          ],
+          "sourceDesign": "PACKAGE",
+          "planSource": {
+            "planId": "1eb119c73bc9bac1b185ebec3b01ec4e098149ef66fceb8164e65c0d8b3aa0b7",
+            "objectIds": ["451652c5651425347a3a127ae5d37d0a7b2ae199af0c9d0d7f7f5d46c64e91b0"],
+            "articleId": "ar2-holdout-20",
+            "revisionIdentity": "a8007cf80255cdf408e89346bf1a34e703544568420151bd8a0541a1bbdb74b9"
+          }
+        },
+        "distinctnessKey": "comparison:1de51325f522a2a2",
+        "continuation": {
+          "kind": "EXPLANATION",
+          "blockIndices": [5],
+          "label": "Read the full comparison context in the article"
+        },
+        "id": "c2ca354505f1b761450b916e"
+      }
+    },
+    {
+      "id": "ar2-holdout-32",
+      "article": {
+        "id": "ar2-holdout-32",
+        "title": "Roommate Deposit Handoff",
+        "content": {
+          "contentPlan": {
+            "version": "content-plan@2",
+            "owner": {
+              "articleId": "ar2-holdout-32",
+              "projectId": "isolated-live-canary",
+              "topicId": "ar2-holdout-32",
+              "briefId": "canary-brief-ar2-holdout-32",
+              "briefIdentity": "6b8e4817b8d85761e0be39780acf47fceb4341817fe191c7f95c1bf237def5ab"
+            },
+            "topicTitle": "Roommate Deposit Handoff",
+            "briefSnapshot": {
+              "angle": "A blank roommate deposit handoff worksheet that lets roommates record each shared expense as it is paid, who received the money, and how the handoff was confirmed, so the record stays complete without relying on memory or making legal claims.",
+              "outline": [
+                {
+                  "heading": "Gather the information you will enter",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                },
+                {
+                  "heading": "Use Roommate Deposit Handoff",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                },
+                {
+                  "heading": "Check your entered information",
+                  "points": [],
+                  "blockTypes": ["heading", "paragraph"]
+                }
+              ],
+              "keywords": [
+                "roommate deposit handoff",
+                "roommate deposit worksheet",
+                "shared expense handoff",
+                "roommate deposit record",
+                "household deposit tracking"
+              ],
+              "wordTarget": 850,
+              "claims": [],
+              "utilityPlan": {
+                "promiseId": "9b75433ffd04af057b18293c15d958d82450d28c77b9d69af04804c6566afa6b",
+                "sourceSections": [1]
+              },
+              "contentPackage": {
+                "version": "content-package@2",
+                "promiseId": "9b75433ffd04af057b18293c15d958d82450d28c77b9d69af04804c6566afa6b",
+                "topicInputHash": "2bb7f16916f8d62a13ff2925e478ec5d027abd2b55d6f6bf920d2535ef3fc877",
+                "readerIntent": "A roommate wants a simple blank worksheet to record each shared deposit expense as it is handed off, including who paid, who received it, and how the handoff was confirmed, without relying on memory or making legal claims.",
+                "centralUtilityName": "Roommate Deposit Handoff Worksheet",
+                "centralSource": {
+                  "sectionIndex": 1,
+                  "block": {
+                    "type": "table",
+                    "columns": ["Field", "Your entry"],
+                    "rows": [
+                      ["Expense name", ""],
+                      ["Amount paid", ""],
+                      ["Recipient", ""],
+                      ["Confirmation", ""],
+                      ["Notes", ""]
+                    ],
+                    "caption": "Blank roommate deposit handoff worksheet"
+                  }
+                },
+                "articleSections": [
+                  {
+                    "sectionIndex": 0,
+                    "role": "EXPLANATION",
+                    "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+                  },
+                  {
+                    "sectionIndex": 1,
+                    "role": "CENTRAL",
+                    "explanationGoal": "Explain filling the exact displayed fields from reader-owned records without adding example values or restricting the reader\u2019s personal copy."
+                  },
+                  {
+                    "sectionIndex": 2,
+                    "role": "APPLICATION",
+                    "explanationGoal": "Explain recording the reader\u2019s own application result and checking a source-required detail that remains unknown. Add a distinct next action, not another walkthrough, recap or unsupported benefit."
+                  }
+                ],
+                "creativeRepresentations": ["FILL_IN_FIELDS"],
+                "authoringVersion": "article-skeleton@3"
+              }
+            },
+            "wordTarget": 850,
+            "internalLinks": [
+              {
+                "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+                "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+                "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+              },
+              {
+                "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+                "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+                "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+              },
+              {
+                "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+                "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+                "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+              },
+              {
+                "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+                "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+                "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+              },
+              {
+                "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+                "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+                "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+              },
+              {
+                "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+                "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+                "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+              },
+              {
+                "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+                "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+                "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+              },
+              {
+                "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+                "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+                "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+              },
+              {
+                "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+                "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+                "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+              },
+              {
+                "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+                "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+                "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+              },
+              {
+                "title": "Repair It or Replace It? A Simple Money Decision Guide",
+                "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+                "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+              },
+              {
+                "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+                "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+                "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+              },
+              {
+                "title": "How to Build a One-Page Monthly Money Map",
+                "slug": "how-to-build-a-one-page-monthly-money-map",
+                "path": "/article/how-to-build-a-one-page-monthly-money-map"
+              },
+              {
+                "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+                "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+                "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+              },
+              {
+                "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+                "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+                "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+              },
+              {
+                "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+                "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+                "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+              },
+              {
+                "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+                "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+                "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+              },
+              {
+                "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+                "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+                "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+              },
+              {
+                "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+                "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+                "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+              },
+              {
+                "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+                "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+                "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+              },
+              {
+                "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+                "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+                "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+              },
+              {
+                "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+                "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+                "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+              },
+              {
+                "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+                "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+                "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+              },
+              {
+                "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+                "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+                "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+              },
+              {
+                "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+                "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+                "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+              }
+            ],
+            "objects": [
+              {
+                "id": "5bac23367dd43b7e139ee9d0b4920d872f05767e3b0377bea9470ed3df2fdb31",
+                "name": "Canonical WORKSHEET: Use Roommate Deposit Handoff",
+                "sourceSections": [1],
+                "verification": "SOURCE_AUTHORED",
+                "block": {
+                  "type": "table",
+                  "caption": "Blank roommate deposit handoff worksheet",
+                  "columns": ["Field", "Your entry"],
+                  "rows": [
+                    ["Expense name", ""],
+                    ["Amount paid", ""],
+                    ["Recipient", ""],
+                    ["Confirmation", ""],
+                    ["Notes", ""]
+                  ]
+                }
+              }
+            ],
+            "claims": [],
+            "readerPromise": {
+              "version": "reader-promise@4",
+              "inputHash": "2bb7f16916f8d62a13ff2925e478ec5d027abd2b55d6f6bf920d2535ef3fc877",
+              "origin": "TOPIC",
+              "topicSnapshot": {
+                "title": "Roommate Deposit Handoff",
+                "primaryKeyword": "roommate deposit handoff",
+                "secondaryKeywords": [],
+                "notes": "Central utility is a blank expense handoff worksheet. Required fields: Expense name | Amount paid | Recipient | Confirmation | Notes. All entry cells remain blank. No tenant law or deposit-rights claims.",
+                "searchIntent": "informational practical guidance",
+                "pinterestIntent": "PINTEREST_ORIENTED",
+                "briefIntent": ""
+              },
+              "kind": "WORKSHEET",
+              "subject": "roommate deposit handoff",
+              "cardinality": null,
+              "memberUnit": null,
+              "periodRequirement": null,
+              "minimumOutcomes": 0,
+              "requiredNamedMembers": [
+                "Expense name",
+                "Amount paid",
+                "Recipient",
+                "Confirmation",
+                "Notes"
+              ],
+              "requiredOutcomeSubjects": [],
+              "standalone": true,
+              "provenance": "CERTIFIED_SOURCE_ONLY",
+              "evidence": [
+                {
+                  "field": "notes",
+                  "quote": "worksheet",
+                  "start": 43,
+                  "end": 52,
+                  "kind": "WORKSHEET",
+                  "weight": 18
+                }
+              ],
+              "reasons": [],
+              "id": "9b75433ffd04af057b18293c15d958d82450d28c77b9d69af04804c6566afa6b"
+            },
+            "selection": {
+              "objectIds": ["10cc2fccb05f788fc5c7685fd36029e5f97991aa68a55453aa13c647c21db9d5"],
+              "catalogVersion": 7
+            },
+            "excludedSources": [],
+            "id": "c1f5742fd598a000c9d347fe3322d7b71ebeb24267ddff70abaea496defe7fef"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "This worksheet answers a narrow question: how do you keep a written record of each shared deposit expense as it changes hands between roommates? It gives you a blank table with a field for the expense name, the amount paid, the recipient, the confirmation, and notes. You fill it in yourself from your own records, so the sheet becomes a memory aid rather than a source of legal or financial conclusions."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Gather the information you will enter"
+            },
+            {
+              "type": "paragraph",
+              "text": "Before you write anything in the worksheet, decide what you already know about each handoff. You might look at your own receipts, bank or payment app records, messages, or notes you kept at the time. The worksheet asks for an expense name, an amount paid, a recipient, a confirmation, and notes, so gather whatever personal records let you fill those fields accurately. If a detail is uncertain, leave it unresolved rather than guessing."
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Use Roommate Deposit Handoff"
+            },
+            {
+              "type": "paragraph",
+              "text": "The table has one row per field and a column for your entry. Work through the fields using your own records: write the expense name, the amount paid, who received the money, how the handoff was confirmed, and any notes you want to keep. The blank rows are a starting layout, not a limit; you can add rows to your own copy for additional handoffs. Fill each field only from information you can verify, and leave anything you cannot confirm blank."
+            },
+            {
+              "sourceObjectId": "5bac23367dd43b7e139ee9d0b4920d872f05767e3b0377bea9470ed3df2fdb31",
+              "type": "table",
+              "caption": "Blank roommate deposit handoff worksheet",
+              "columns": ["Field", "Your entry"],
+              "rows": [
+                ["Expense name", ""],
+                ["Amount paid", ""],
+                ["Recipient", ""],
+                ["Confirmation", ""],
+                ["Notes", ""]
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Check your entered information"
+            },
+            {
+              "type": "paragraph",
+              "text": "After entering what you know, read the sheet back against your records and check whether any required detail is still missing or uncertain. If a field such as the confirmation remains unknown, note that it is unresolved rather than marking it as absent. You can then decide on a next step, such as asking the other roommate for the missing detail or keeping the sheet with your other records. The worksheet records what you enter; it does not decide anything for you."
+            }
+          ]
+        }
+      },
+      "previous": {
+        "topology": "worksheet-split-object",
+        "reasons": []
+      },
+      "artifact": {
+        "version": "article-artifact@1",
+        "kind": "WORKSHEET",
+        "purpose": "Fill in your own copy",
+        "articleIdentity": "03cc529e7737f9fe1a7091ce9de71183218c494e7a6944b67bedaa94243beaff",
+        "sources": [
+          {
+            "blockIndex": 5,
+            "hash": "9244108dde3d3996ad24b3e82ee2bed5778956f26652c1c9a3faf27f68984e3a"
+          }
+        ],
+        "payload": {
+          "worksheet": {
+            "fields": [
+              {
+                "label": "Expense name",
+                "hint": ""
+              },
+              {
+                "label": "Amount paid",
+                "hint": ""
+              },
+              {
+                "label": "Recipient",
+                "hint": ""
+              },
+              {
+                "label": "Confirmation",
+                "hint": ""
+              },
+              {
+                "label": "Notes",
+                "hint": ""
+              }
+            ]
+          },
+          "sourceDesign": "PACKAGE",
+          "planSource": {
+            "planId": "c1f5742fd598a000c9d347fe3322d7b71ebeb24267ddff70abaea496defe7fef",
+            "objectIds": ["5bac23367dd43b7e139ee9d0b4920d872f05767e3b0377bea9470ed3df2fdb31"],
+            "articleId": "ar2-holdout-32",
+            "revisionIdentity": "03cc529e7737f9fe1a7091ce9de71183218c494e7a6944b67bedaa94243beaff"
+          }
+        },
+        "distinctnessKey": "table-template:4604d915fcc4f931",
+        "continuation": {
+          "kind": "INSTRUCTIONS",
+          "blockIndices": [5],
+          "label": "Read how to use each column in the article"
+        },
+        "id": "dfdd3d7d39da3023a9ae8338"
+      }
+    }
+  ]
+}

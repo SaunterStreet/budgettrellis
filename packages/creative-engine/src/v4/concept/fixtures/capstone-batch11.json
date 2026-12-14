@@ -1,0 +1,680 @@
+{
+  "provenance": "Immutable public Batch 11 CODE specifications at e3313e5; no DB identifiers, lifecycle, private article or provider metadata.",
+  "specs": [
+    {
+      "templateKey": "v4.3.concept",
+      "headline": "The myth about $1,200",
+      "subtitle": "one giant figure that debunks the windfall story",
+      "layout": "myth-vs-math",
+      "data": {
+        "facts": {
+          "total": 1200,
+          "months": 12,
+          "targets": [
+            {
+              "amount": 100,
+              "source": "example-check",
+              "cadence": "MONTHLY",
+              "periods": 12
+            },
+            {
+              "amount": 50,
+              "source": "derived",
+              "cadence": "TWICE_MONTHLY",
+              "periods": 24
+            },
+            {
+              "amount": 46.15,
+              "source": "derived",
+              "cadence": "BIWEEKLY",
+              "periods": 26
+            },
+            {
+              "amount": 23.08,
+              "source": "derived",
+              "cadence": "WEEKLY",
+              "periods": 52
+            },
+            {
+              "amount": 3.29,
+              "source": "derived",
+              "cadence": "DAILY",
+              "periods": 365
+            }
+          ],
+          "currency": "USD",
+          "goalDollars": 1200
+        },
+        "concept": {
+          "angle": "MYTH_FACT",
+          "ctaType": "THE_MATH",
+          "texture": "DOT_MATRIX",
+          "seedSalt": "347d10ddf9975e1ca92dbaee",
+          "topology": "STATS",
+          "conceptId": "myth-vs-math",
+          "territory": "DIGITAL_UI",
+          "typography": "DASHBOARD_SANS",
+          "composition": "BOTTOM_HEAVY",
+          "ctaTemplate": "See the real math",
+          "ctaTreatment": "PILL_BOTTOM",
+          "densityClass": "MEDIUM",
+          "factBindings": [
+            {
+              "ref": "annual_goal",
+              "role": "DOMINANT"
+            },
+            {
+              "ref": "annual_goal",
+              "role": "SUPPORT"
+            }
+          ],
+          "avoidPatterns": [
+            "centered logo chip",
+            "identical pill CTA",
+            "same headline band as every other pin"
+          ],
+          "brandTreatment": "MASTHEAD_CENTER",
+          "dominantObject": "myth-busting figure",
+          "mediaTreatment": "CODE",
+          "visualMetaphor": "one giant figure that debunks the windfall story",
+          "primaryHookKind": "NUMBER",
+          "supportTemplate": "What a {fact:annual_goal} year is actually made of",
+          "headlineTemplate": "The myth about {fact:annual_goal}",
+          "communicationMode": "CURIOSITY_GAP",
+          "scrollStopMechanism": "one figure that contradicts the assumption"
+        },
+        "density": "MEDIUM",
+        "recipeId": "v4.3.concept",
+        "topology": "STATS",
+        "visualMode": "CODE",
+        "composition": "BOTTOM_HEAVY",
+        "conceptSalt": "347d10ddf9975e1ca92dbaee",
+        "grammarVersion": "concept-grammar@v4.3",
+        "visualStrategy": "CONCEPT_STATS"
+      },
+      "hookType": "CURIOSITY",
+      "family": "NUMBER_HOOK",
+      "palette": "espresso",
+      "cta": "See the truth"
+    },
+    {
+      "templateKey": "v4.3.concept",
+      "headline": "Month by month, funded",
+      "subtitle": "twelve month cards stacking toward the total",
+      "layout": "deposit-cards",
+      "data": {
+        "facts": {
+          "total": 1200,
+          "months": 12,
+          "targets": [
+            {
+              "amount": 100,
+              "source": "example-check",
+              "cadence": "MONTHLY",
+              "periods": 12
+            },
+            {
+              "amount": 50,
+              "source": "derived",
+              "cadence": "TWICE_MONTHLY",
+              "periods": 24
+            },
+            {
+              "amount": 46.15,
+              "source": "derived",
+              "cadence": "BIWEEKLY",
+              "periods": 26
+            },
+            {
+              "amount": 23.08,
+              "source": "derived",
+              "cadence": "WEEKLY",
+              "periods": 52
+            },
+            {
+              "amount": 3.29,
+              "source": "derived",
+              "cadence": "DAILY",
+              "periods": 365
+            }
+          ],
+          "currency": "USD",
+          "goalDollars": 1200
+        },
+        "concept": {
+          "angle": "TRANSFORMATION",
+          "ctaType": "FULL_BREAKDOWN",
+          "texture": "RECEIPT_JAGGED",
+          "seedSalt": "347d10ddf9975e1ca92dbaee",
+          "topology": "LEDGER",
+          "conceptId": "deposit-cards",
+          "territory": "FINANCIAL_OBJECT",
+          "typography": "RECEIPT_MONO",
+          "composition": "STACKED_CARDS",
+          "ctaTemplate": "See every month",
+          "ctaTreatment": "ARROW_LED",
+          "densityClass": "HIGH",
+          "factBindings": [
+            {
+              "ref": "monthly_target",
+              "role": "DOMINANT"
+            },
+            {
+              "ref": "annual_goal",
+              "role": "SUPPORT"
+            }
+          ],
+          "avoidPatterns": [
+            "centered logo chip",
+            "identical pill CTA",
+            "same headline band as every other pin"
+          ],
+          "brandTreatment": "MASTHEAD_TOP",
+          "dominantObject": "stacked month cards",
+          "mediaTreatment": "CODE",
+          "visualMetaphor": "twelve month cards stacking toward the total",
+          "primaryHookKind": "NUMBER",
+          "supportTemplate": "Each card is one deposit, kept",
+          "headlineTemplate": "Month by month, funded",
+          "communicationMode": "PARTIAL_REVEAL",
+          "scrollStopMechanism": "a satisfying stack of kept deposits"
+        },
+        "density": "HIGH",
+        "recipeId": "v4.3.concept",
+        "topology": "LEDGER",
+        "visualMode": "CODE",
+        "composition": "STACKED_CARDS",
+        "conceptSalt": "347d10ddf9975e1ca92dbaee",
+        "grammarVersion": "concept-grammar@v4.3",
+        "visualStrategy": "CONCEPT_LEDGER"
+      },
+      "hookType": "PROBLEM",
+      "family": "TABLE",
+      "palette": "midnight",
+      "cta": "See every month"
+    },
+    {
+      "templateKey": "v4.3.concept",
+      "headline": "Two rhythms, one goal",
+      "subtitle": "two deposit rhythms face to face in one column",
+      "layout": "two-paths-two-weeks",
+      "data": {
+        "facts": {
+          "total": 1200,
+          "months": 12,
+          "targets": [
+            {
+              "amount": 100,
+              "source": "example-check",
+              "cadence": "MONTHLY",
+              "periods": 12
+            },
+            {
+              "amount": 50,
+              "source": "derived",
+              "cadence": "TWICE_MONTHLY",
+              "periods": 24
+            },
+            {
+              "amount": 46.15,
+              "source": "derived",
+              "cadence": "BIWEEKLY",
+              "periods": 26
+            },
+            {
+              "amount": 23.08,
+              "source": "derived",
+              "cadence": "WEEKLY",
+              "periods": 52
+            },
+            {
+              "amount": 3.29,
+              "source": "derived",
+              "cadence": "DAILY",
+              "periods": 365
+            }
+          ],
+          "currency": "USD",
+          "goalDollars": 1200
+        },
+        "concept": {
+          "angle": "COMPARISON",
+          "ctaType": "COMPARE_OPTIONS",
+          "texture": "FLAT",
+          "seedSalt": "347d10ddf9975e1ca92dbaee",
+          "topology": "COMPARISON",
+          "conceptId": "two-paths-two-weeks",
+          "territory": "DATA_INFOGRAPHIC",
+          "typography": "NUMERIC_DOMINANT",
+          "composition": "LEFT_RAIL",
+          "ctaTemplate": "Compare the rhythms",
+          "ctaTreatment": "ARROW_LED",
+          "densityClass": "MEDIUM",
+          "factBindings": [
+            {
+              "ref": "monthly_target",
+              "role": "DOMINANT"
+            },
+            {
+              "ref": "annual_goal",
+              "role": "SUPPORT"
+            }
+          ],
+          "avoidPatterns": [
+            "centered logo chip",
+            "identical pill CTA",
+            "same headline band as every other pin"
+          ],
+          "brandTreatment": "MASTHEAD_TOP",
+          "dominantObject": "versus pair",
+          "mediaTreatment": "CODE",
+          "visualMetaphor": "two deposit rhythms face to face in one column",
+          "primaryHookKind": "STATEMENT",
+          "supportTemplate": "Same {fact:annual_goal} goal, two very different rhythms",
+          "headlineTemplate": "Two rhythms, one goal",
+          "communicationMode": "COMPARISON_TEASE",
+          "scrollStopMechanism": "two numbers in a face-off down the page"
+        },
+        "density": "MEDIUM",
+        "recipeId": "v4.3.concept",
+        "topology": "COMPARISON",
+        "visualMode": "CODE",
+        "composition": "LEFT_RAIL",
+        "conceptSalt": "347d10ddf9975e1ca92dbaee",
+        "grammarVersion": "concept-grammar@v4.3",
+        "visualStrategy": "CONCEPT_COMPARISON"
+      },
+      "hookType": "COMPARISON",
+      "family": "COMPARISON",
+      "palette": "sandstone",
+      "cta": "Compare the rhythms"
+    },
+    {
+      "templateKey": "v4.3.concept",
+      "headline": "The plan, taped to the wall",
+      "subtitle": "a scrapbook plan taped to a wall",
+      "layout": "collage-plan",
+      "data": {
+        "facts": {
+          "total": 1200,
+          "months": 12,
+          "targets": [
+            {
+              "amount": 100,
+              "source": "example-check",
+              "cadence": "MONTHLY",
+              "periods": 12
+            },
+            {
+              "amount": 50,
+              "source": "derived",
+              "cadence": "TWICE_MONTHLY",
+              "periods": 24
+            },
+            {
+              "amount": 46.15,
+              "source": "derived",
+              "cadence": "BIWEEKLY",
+              "periods": 26
+            },
+            {
+              "amount": 23.08,
+              "source": "derived",
+              "cadence": "WEEKLY",
+              "periods": 52
+            },
+            {
+              "amount": 3.29,
+              "source": "derived",
+              "cadence": "DAILY",
+              "periods": 365
+            }
+          ],
+          "currency": "USD",
+          "goalDollars": 1200
+        },
+        "concept": {
+          "angle": "MINI_WORKSHEET",
+          "ctaType": "BUILD_PLAN",
+          "texture": "COLLAGE_TAPED",
+          "seedSalt": "347d10ddf9975e1ca92dbaee",
+          "topology": "WORKSHEET",
+          "conceptId": "collage-plan",
+          "territory": "COLLAGE_COMPOSITION",
+          "typography": "CONDENSED_LABEL",
+          "composition": "MODULAR_GRID",
+          "ctaTemplate": "Build your version",
+          "ctaTreatment": "BUTTON_IN_PANEL",
+          "densityClass": "MEDIUM",
+          "factBindings": [
+            {
+              "ref": "monthly_target",
+              "role": "DOMINANT"
+            },
+            {
+              "ref": "annual_goal",
+              "role": "SUPPORT"
+            }
+          ],
+          "avoidPatterns": [
+            "centered logo chip",
+            "identical pill CTA",
+            "same headline band as every other pin"
+          ],
+          "brandTreatment": "CHIP_ON_PANEL",
+          "dominantObject": "taped cards",
+          "mediaTreatment": "CODE",
+          "visualMetaphor": "a scrapbook plan taped to a wall",
+          "primaryHookKind": "STATEMENT",
+          "supportTemplate": "Three cards carry the whole {fact:annual_goal} year",
+          "headlineTemplate": "The plan, taped to the wall",
+          "communicationMode": "PROCESS_PREVIEW",
+          "scrollStopMechanism": "taped paper cards with real amounts"
+        },
+        "density": "MEDIUM",
+        "recipeId": "v4.3.concept",
+        "topology": "WORKSHEET",
+        "visualMode": "CODE",
+        "composition": "MODULAR_GRID",
+        "conceptSalt": "347d10ddf9975e1ca92dbaee",
+        "grammarVersion": "concept-grammar@v4.3",
+        "visualStrategy": "CONCEPT_WORKSHEET"
+      },
+      "hookType": "HOW_TO",
+      "family": "CHECKLIST",
+      "palette": "sage",
+      "cta": "Build your own"
+    },
+    {
+      "templateKey": "v4.3.concept",
+      "headline": "The five-minute savings check",
+      "subtitle": "a sticky-note checklist of quick savings wins",
+      "layout": "save-more-list",
+      "data": {
+        "facts": {
+          "total": 1200,
+          "months": 12,
+          "targets": [
+            {
+              "amount": 100,
+              "source": "example-check",
+              "cadence": "MONTHLY",
+              "periods": 12
+            },
+            {
+              "amount": 50,
+              "source": "derived",
+              "cadence": "TWICE_MONTHLY",
+              "periods": 24
+            },
+            {
+              "amount": 46.15,
+              "source": "derived",
+              "cadence": "BIWEEKLY",
+              "periods": 26
+            },
+            {
+              "amount": 23.08,
+              "source": "derived",
+              "cadence": "WEEKLY",
+              "periods": 52
+            },
+            {
+              "amount": 3.29,
+              "source": "derived",
+              "cadence": "DAILY",
+              "periods": 365
+            }
+          ],
+          "currency": "USD",
+          "goalDollars": 1200
+        },
+        "concept": {
+          "angle": "CHECKLIST",
+          "ctaType": "FULL_CHECKLIST",
+          "texture": "STICKY_NOTES",
+          "seedSalt": "347d10ddf9975e1ca92dbaee",
+          "topology": "CHECKLIST",
+          "conceptId": "save-more-list",
+          "territory": "PAPER_ANALOG",
+          "typography": "WORKSHEET_HIERARCHY",
+          "composition": "TOP_HEAVY",
+          "ctaTemplate": "Get the checklist",
+          "ctaTreatment": "ARROW_LED",
+          "densityClass": "HIGH",
+          "factBindings": [
+            {
+              "ref": "monthly_target",
+              "role": "DOMINANT"
+            },
+            {
+              "ref": "annual_goal",
+              "role": "SUPPORT"
+            }
+          ],
+          "avoidPatterns": [
+            "centered logo chip",
+            "identical pill CTA",
+            "same headline band as every other pin"
+          ],
+          "brandTreatment": "MASTHEAD_TOP",
+          "dominantObject": "savings checklist",
+          "mediaTreatment": "CODE",
+          "visualMetaphor": "a sticky-note checklist of quick savings wins",
+          "primaryHookKind": "STATEMENT",
+          "supportTemplate": "A five-minute check that finds real money",
+          "headlineTemplate": "The five-minute savings check",
+          "communicationMode": "CHECKLIST_PREVIEW",
+          "scrollStopMechanism": "a checklist you can run before coffee"
+        },
+        "density": "HIGH",
+        "recipeId": "v4.3.concept",
+        "topology": "CHECKLIST",
+        "visualMode": "CODE",
+        "composition": "TOP_HEAVY",
+        "conceptSalt": "347d10ddf9975e1ca92dbaee",
+        "grammarVersion": "concept-grammar@v4.3",
+        "visualStrategy": "CONCEPT_CHECKLIST"
+      },
+      "hookType": "LIST",
+      "family": "CHECKLIST",
+      "palette": "forest",
+      "cta": "Get the checklist"
+    },
+    {
+      "templateKey": "v4.3.concept",
+      "headline": "Watch the year fill up",
+      "subtitle": "a pace bar that fills exactly on schedule",
+      "layout": "weekly-pace",
+      "data": {
+        "facts": {
+          "total": 1200,
+          "months": 12,
+          "targets": [
+            {
+              "amount": 100,
+              "source": "example-check",
+              "cadence": "MONTHLY",
+              "periods": 12
+            },
+            {
+              "amount": 50,
+              "source": "derived",
+              "cadence": "TWICE_MONTHLY",
+              "periods": 24
+            },
+            {
+              "amount": 46.15,
+              "source": "derived",
+              "cadence": "BIWEEKLY",
+              "periods": 26
+            },
+            {
+              "amount": 23.08,
+              "source": "derived",
+              "cadence": "WEEKLY",
+              "periods": 52
+            },
+            {
+              "amount": 3.29,
+              "source": "derived",
+              "cadence": "DAILY",
+              "periods": 365
+            }
+          ],
+          "currency": "USD",
+          "goalDollars": 1200
+        },
+        "concept": {
+          "angle": "MILESTONE_PLAN",
+          "ctaType": "FULL_BREAKDOWN",
+          "texture": "DOT_MATRIX",
+          "seedSalt": "347d10ddf9975e1ca92dbaee",
+          "topology": "PROGRESS",
+          "conceptId": "weekly-pace",
+          "territory": "DATA_INFOGRAPHIC",
+          "typography": "NUMERIC_DOMINANT",
+          "composition": "RIGHT_RAIL",
+          "ctaTemplate": "See the full timeline",
+          "ctaTreatment": "PILL_BOTTOM",
+          "densityClass": "MEDIUM",
+          "factBindings": [
+            {
+              "ref": "annual_goal",
+              "role": "DOMINANT"
+            },
+            {
+              "ref": "annual_goal",
+              "role": "SUPPORT"
+            }
+          ],
+          "avoidPatterns": [
+            "centered logo chip",
+            "identical pill CTA",
+            "same headline band as every other pin"
+          ],
+          "brandTreatment": "MASTHEAD_TOP",
+          "dominantObject": "pace bar",
+          "mediaTreatment": "CODE",
+          "visualMetaphor": "a pace bar that fills exactly on schedule",
+          "primaryHookKind": "NUMBER",
+          "supportTemplate": "One transfer at a time, right on schedule",
+          "headlineTemplate": "Watch the year fill up",
+          "communicationMode": "PARTIAL_REVEAL",
+          "scrollStopMechanism": "a progress bar mid-fill with the year at stake"
+        },
+        "density": "MEDIUM",
+        "recipeId": "v4.3.concept",
+        "topology": "PROGRESS",
+        "visualMode": "CODE",
+        "composition": "RIGHT_RAIL",
+        "conceptSalt": "347d10ddf9975e1ca92dbaee",
+        "grammarVersion": "concept-grammar@v4.3",
+        "visualStrategy": "CONCEPT_PROGRESS"
+      },
+      "hookType": "BENEFIT",
+      "family": "INFOGRAPHIC",
+      "palette": "terracotta",
+      "cta": "See the full timeline"
+    }
+  ],
+  "directions": {
+    "myth-vs-math": {
+      "id": "myth-vs-math",
+      "cta": "See the real math",
+      "density": "MEDIUM",
+      "promise": {
+        "kind": "REFERENCE",
+        "cadence": "ANNUAL",
+        "factIds": ["monthly_target", "biweekly_target", "annual_goal"]
+      },
+      "hookType": "CURIOSITY",
+      "backgroundMode": "CODE",
+      "creativeIntent": "one giant figure that debunks the windfall story",
+      "headlineTemplate": "The myth about {fact:annual_goal}",
+      "supportingFactIds": ["annual_goal"],
+      "informationPattern": "editorial"
+    },
+    "deposit-cards": {
+      "id": "deposit-cards",
+      "cta": "See every month",
+      "density": "HIGH",
+      "promise": {
+        "kind": "REFERENCE",
+        "cadence": "MONTHLY",
+        "factIds": ["monthly_target", "annual_goal"]
+      },
+      "hookType": "PROBLEM",
+      "backgroundMode": "CODE",
+      "creativeIntent": "twelve month cards stacking toward the total",
+      "headlineTemplate": "Month by month, funded",
+      "supportingFactIds": ["monthly_target", "annual_goal"],
+      "informationPattern": "editorial"
+    },
+    "two-paths-two-weeks": {
+      "id": "two-paths-two-weeks",
+      "cta": "Compare the rhythms",
+      "density": "MEDIUM",
+      "promise": {
+        "kind": "COMPARISON",
+        "cadence": "MIXED_ALTERNATIVES",
+        "factIds": ["monthly_target", "biweekly_target", "annual_goal"]
+      },
+      "hookType": "COMPARISON",
+      "backgroundMode": "CODE",
+      "creativeIntent": "two deposit rhythms face to face in one column",
+      "headlineTemplate": "Two rhythms, one goal",
+      "supportingFactIds": ["monthly_target", "annual_goal"],
+      "informationPattern": "editorial"
+    },
+    "collage-plan": {
+      "id": "collage-plan",
+      "cta": "Build your version",
+      "density": "MEDIUM",
+      "promise": {
+        "kind": "REFERENCE",
+        "cadence": "BIWEEKLY",
+        "factIds": ["biweekly_target", "annual_goal"]
+      },
+      "hookType": "HOW_TO",
+      "backgroundMode": "CODE",
+      "creativeIntent": "a scrapbook plan taped to a wall",
+      "headlineTemplate": "The plan, taped to the wall",
+      "supportingFactIds": ["monthly_target", "annual_goal"],
+      "informationPattern": "editorial"
+    },
+    "save-more-list": {
+      "id": "save-more-list",
+      "cta": "Get the checklist",
+      "density": "HIGH",
+      "promise": {
+        "kind": "CHECKLIST",
+        "cadence": "BIWEEKLY",
+        "factIds": ["biweekly_target"]
+      },
+      "hookType": "LIST",
+      "backgroundMode": "CODE",
+      "creativeIntent": "a sticky-note checklist of quick savings wins",
+      "headlineTemplate": "The five-minute savings check",
+      "supportingFactIds": ["monthly_target", "annual_goal"],
+      "informationPattern": "editorial"
+    },
+    "weekly-pace": {
+      "id": "weekly-pace",
+      "cta": "See the full timeline",
+      "density": "MEDIUM",
+      "promise": {
+        "kind": "PROGRESS",
+        "cadence": "MONTHLY",
+        "factIds": ["monthly_target", "annual_goal"],
+        "progress": "ILLUSTRATIVE"
+      },
+      "hookType": "BENEFIT",
+      "backgroundMode": "CODE",
+      "creativeIntent": "a pace bar that fills exactly on schedule",
+      "headlineTemplate": "Watch the year fill up",
+      "supportingFactIds": ["annual_goal"],
+      "informationPattern": "editorial"
+    }
+  }
+}

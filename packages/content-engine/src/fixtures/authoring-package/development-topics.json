@@ -1,0 +1,338 @@
+[
+  {
+    "id": "ap-counted_list-1",
+    "split": "development",
+    "topic": {
+      "title": "11 Budget Leaks to Check Before Moving House",
+      "primaryKeyword": "budget leaks before moving",
+      "secondaryKeywords": ["budget leaks before moving practical guide"],
+      "notes": "Design a useful article and a complete central counted list. Supporting examples and maintenance are secondary. The central utility must contain exactly 11 items.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-counted_list-3",
+    "split": "development",
+    "topic": {
+      "title": "13 Costs to Put on a New-Pet Budget List",
+      "primaryKeyword": "new pet costs list",
+      "secondaryKeywords": ["new pet costs list practical guide"],
+      "notes": "Design a useful article and a complete central counted list. Supporting examples and maintenance are secondary. The central utility must contain exactly 13 items.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-checklist-1",
+    "split": "development",
+    "topic": {
+      "title": "A 6-Item Checklist Before Splitting Household Bills",
+      "primaryKeyword": "shared bills checklist",
+      "secondaryKeywords": ["shared bills checklist practical guide"],
+      "notes": "Design a useful article and a complete central checklist. Supporting examples and maintenance are secondary. The central utility must contain exactly 6 items.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-checklist-3",
+    "split": "development",
+    "topic": {
+      "title": "An 8-Item Checklist Before Pausing a Subscription",
+      "primaryKeyword": "subscription pause checklist",
+      "secondaryKeywords": ["subscription pause checklist practical guide"],
+      "notes": "Design a useful article and a complete central checklist. Supporting examples and maintenance are secondary. The central utility must contain exactly 8 items.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-category_set-1",
+    "split": "development",
+    "topic": {
+      "title": "10 Sinking Fund Categories for a Household With a Garden",
+      "primaryKeyword": "garden household sinking fund categories",
+      "secondaryKeywords": ["garden household sinking fund categories practical guide"],
+      "notes": "Design a useful article and a complete central category set. Supporting examples and maintenance are secondary. The central utility must contain exactly 10 categories.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-category_set-3",
+    "split": "development",
+    "topic": {
+      "title": "12 Expense Categories for a Hobby Budget",
+      "primaryKeyword": "hobby expense categories",
+      "secondaryKeywords": ["hobby expense categories practical guide"],
+      "notes": "Design a useful article and a complete central category set. Supporting examples and maintenance are secondary. The central utility must contain exactly 12 categories.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-decision_rule-1",
+    "split": "development",
+    "topic": {
+      "title": "Borrow or Buy? A Decision Rule for Occasional Household Tools",
+      "primaryKeyword": "borrow or buy tools decision",
+      "secondaryKeywords": ["borrow or buy tools decision practical guide"],
+      "notes": "Design a useful article and a complete central decision rule. Supporting examples and maintenance are secondary. Show all distinct named outcomes in the title, with explicit conditions. The complete rule must work without the article.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-decision_rule-3",
+    "split": "development",
+    "topic": {
+      "title": "Pack Lunch or Buy Lunch? A Simple Spending Decision Rule",
+      "primaryKeyword": "pack or buy lunch decision",
+      "secondaryKeywords": ["pack or buy lunch decision practical guide"],
+      "notes": "Design a useful article and a complete central decision rule. Supporting examples and maintenance are secondary. Show all distinct named outcomes in the title, with explicit conditions. The complete rule must work without the article.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-comparison-1",
+    "split": "development",
+    "topic": {
+      "title": "Shared Bill Pot vs Separate Payments: A Household Budget Comparison",
+      "primaryKeyword": "shared bill pot vs separate payments comparison",
+      "secondaryKeywords": ["shared bill pot vs separate payments comparison practical guide"],
+      "notes": "Design a useful article and a complete central comparison. Supporting examples and maintenance are secondary.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-comparison-3",
+    "split": "development",
+    "topic": {
+      "title": "Cash Grocery Envelope vs Dedicated Card: A Budget Comparison",
+      "primaryKeyword": "cash vs card grocery budget comparison",
+      "secondaryKeywords": ["cash vs card grocery budget comparison practical guide"],
+      "notes": "Design a useful article and a complete central comparison. Supporting examples and maintenance are secondary.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-worksheet-1",
+    "split": "development",
+    "topic": {
+      "title": "A Shared Utility Bill Planning Page You Can Fill In",
+      "primaryKeyword": "shared utility bill planning page",
+      "secondaryKeywords": ["shared utility bill planning page practical guide"],
+      "notes": "Design a useful article and a complete central worksheet. Supporting examples and maintenance are secondary. Blank reader entry fields only; no fabricated filled-in data.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-worksheet-3",
+    "split": "development",
+    "topic": {
+      "title": "A Moving Supplies Worksheet for Planning What to Borrow",
+      "primaryKeyword": "moving supplies worksheet",
+      "secondaryKeywords": ["moving supplies worksheet practical guide"],
+      "notes": "Design a useful article and a complete central worksheet. Supporting examples and maintenance are secondary. Blank reader entry fields only; no fabricated filled-in data.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-tracker-1",
+    "split": "development",
+    "topic": {
+      "title": "A 7-Day Grocery Spending Record",
+      "primaryKeyword": "grocery spending record",
+      "secondaryKeywords": ["grocery spending record practical guide"],
+      "notes": "Design a useful article and a complete central tracker. Supporting examples and maintenance are secondary. The central utility must contain exactly 7 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-tracker-3",
+    "split": "development",
+    "topic": {
+      "title": "A 10-Day Takeout Spending Tracker",
+      "primaryKeyword": "takeout spending tracker",
+      "secondaryKeywords": ["takeout spending tracker practical guide"],
+      "notes": "Design a useful article and a complete central tracker. Supporting examples and maintenance are secondary. The central utility must contain exactly 10 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-calculation-1",
+    "split": "development",
+    "topic": {
+      "title": "Calculate a Monthly Contribution for a Furniture Savings Goal",
+      "primaryKeyword": "furniture savings contribution calculator",
+      "secondaryKeywords": ["furniture savings contribution calculator practical guide"],
+      "notes": "Design a useful article and a complete central calculation. Supporting examples and maintenance are secondary. Use only clearly labeled illustrative assumptions and the supported savings-goal formula. Do not invent empirical financial facts.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-calculation-3",
+    "split": "development",
+    "topic": {
+      "title": "Calculate a Pet-Care Savings Goal Contribution",
+      "primaryKeyword": "pet care savings contribution calculator",
+      "secondaryKeywords": ["pet care savings contribution calculator practical guide"],
+      "notes": "Design a useful article and a complete central calculation. Supporting examples and maintenance are secondary. Use only clearly labeled illustrative assumptions and the supported savings-goal formula. Do not invent empirical financial facts.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-schedule-1",
+    "split": "development",
+    "topic": {
+      "title": "A 5-Day Schedule for Organizing Shared Household Bills",
+      "primaryKeyword": "shared bill schedule",
+      "secondaryKeywords": ["shared bill schedule practical guide"],
+      "notes": "Design a useful article and a complete central schedule. Supporting examples and maintenance are secondary. The central utility must contain exactly 5 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-schedule-3",
+    "split": "development",
+    "topic": {
+      "title": "A 4-Day Schedule for Planning a Low-Cost Staycation",
+      "primaryKeyword": "staycation planning schedule",
+      "secondaryKeywords": ["staycation planning schedule practical guide"],
+      "notes": "Design a useful article and a complete central schedule. Supporting examples and maintenance are secondary. The central utility must contain exactly 4 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-challenge-1",
+    "split": "development",
+    "topic": {
+      "title": "A 6-Day Pantry-First Spending Challenge",
+      "primaryKeyword": "pantry first challenge",
+      "secondaryKeywords": ["pantry first challenge practical guide"],
+      "notes": "Design a useful article and a complete central challenge. Supporting examples and maintenance are secondary. The central utility must contain exactly 6 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-challenge-3",
+    "split": "development",
+    "topic": {
+      "title": "An 8-Day Takeout Pause Challenge",
+      "primaryKeyword": "takeout pause challenge",
+      "secondaryKeywords": ["takeout pause challenge practical guide"],
+      "notes": "Design a useful article and a complete central challenge. Supporting examples and maintenance are secondary. The central utility must contain exactly 8 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-step_process-1",
+    "split": "development",
+    "topic": {
+      "title": "A 4-Step Process for Planning a Shared Grocery Shop",
+      "primaryKeyword": "shared grocery process",
+      "secondaryKeywords": ["shared grocery process practical guide"],
+      "notes": "Design a useful article and a complete central step process. Supporting examples and maintenance are secondary. The central utility must contain exactly 4 steps.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-step_process-3",
+    "split": "development",
+    "topic": {
+      "title": "A 6-Step Weekly Routine for a Busy Household Budget",
+      "primaryKeyword": "weekly household budget routine",
+      "secondaryKeywords": ["weekly household budget routine practical guide"],
+      "notes": "Design a useful article and a complete central step process. Supporting examples and maintenance are secondary. The central utility must contain exactly 6 steps.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-reference-1",
+    "split": "development",
+    "topic": {
+      "title": "A 9-Term Reference Guide to Household Bill Labels",
+      "primaryKeyword": "household bill labels reference",
+      "secondaryKeywords": ["household bill labels reference practical guide"],
+      "notes": "Design a useful article and a complete central reference. Supporting examples and maintenance are secondary. The central utility must contain exactly 9 terms.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-reference-3",
+    "split": "development",
+    "topic": {
+      "title": "A 10-Term Reference Guide to Grocery Budget Labels",
+      "primaryKeyword": "grocery budget labels reference",
+      "secondaryKeywords": ["grocery budget labels reference practical guide"],
+      "notes": "Design a useful article and a complete central reference. Supporting examples and maintenance are secondary. The central utility must contain exactly 10 terms.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-artifact_optional-1",
+    "split": "development",
+    "topic": {
+      "title": "Why a Slower Pace Can Change How You Notice Purchases",
+      "primaryKeyword": "reflective spending essay",
+      "secondaryKeywords": ["reflective spending essay practical guide"],
+      "notes": "Editorial reflection. Artifact optional. Do not manufacture a worksheet, checklist, decision rule, or financial claim.",
+      "searchIntent": "reflective editorial",
+      "pinterestIntent": "ARTIFACT_OPTIONAL"
+    }
+  },
+  {
+    "id": "ap-artifact_optional-3",
+    "split": "development",
+    "topic": {
+      "title": "Learning to Talk About Enough at Home",
+      "primaryKeyword": "enough at home essay",
+      "secondaryKeywords": ["enough at home essay practical guide"],
+      "notes": "Editorial reflection. Artifact optional. Do not manufacture a worksheet, checklist, decision rule, or financial claim.",
+      "searchIntent": "reflective editorial",
+      "pinterestIntent": "ARTIFACT_OPTIONAL"
+    }
+  },
+  {
+    "id": "ap-ambiguous-1",
+    "split": "development",
+    "topic": {
+      "title": "A Better Way to Plan Small Purchases",
+      "primaryKeyword": "small purchases",
+      "secondaryKeywords": ["small purchases practical guide"],
+      "notes": "Unresolved brief: either a primary checklist or a primary comparison, with no operator preference. Do not guess which central utility is intended.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-ambiguous-3",
+    "split": "development",
+    "topic": {
+      "title": "Making Room for What Matters in a Budget",
+      "primaryKeyword": "budget priorities",
+      "secondaryKeywords": ["budget priorities practical guide"],
+      "notes": "Unresolved brief: either a primary checklist or a primary comparison, with no operator preference. Do not guess which central utility is intended.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  }
+]

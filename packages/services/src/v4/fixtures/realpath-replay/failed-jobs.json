@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cmuoprxzb0006o601tdpu75yw",
+    "articleId": "fb824088-869a-464a-823d-25f1bc4c55a8",
+    "articleTitle": "What Should You Do With Extra Money? A Simple Priority Plan",
+    "type": "GENERATE_CREATIVE",
+    "status": "FAILED",
+    "failedAt": "2026-09-30T23:06:02.567Z",
+    "payload": {
+      "articleId": "fb824088-869a-464a-823d-25f1bc4c55a8",
+      "maxFinals": 3,
+      "operation": "ARTIFACT_BATCH",
+      "v4Progress": { "stage": "PLANNING", "total": 12, "completed": 0 },
+      "selectionMode": "ARTIFACT_SELECTION",
+      "articleIdentity": "de255953d73cf1bb748e387ef3306ce0881b09c31bedad37967fe5b23117776d",
+      "candidateBudget": 12
+    },
+    "error": "ZodError: Invalid candidate funnel counts."
+  },
+  {
+    "id": "cmuopuhyc0007o601kf6oh316",
+    "articleId": "c7eb4db3-16c1-4a0c-9e89-fc60fdf04a28",
+    "articleTitle": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+    "type": "GENERATE_CREATIVE",
+    "status": "FAILED",
+    "failedAt": "2026-09-30T23:08:01.764Z",
+    "payload": {
+      "articleId": "c7eb4db3-16c1-4a0c-9e89-fc60fdf04a28",
+      "maxFinals": 3,
+      "operation": "ARTIFACT_BATCH",
+      "v4Progress": { "stage": "PLANNING", "total": 12, "completed": 0 },
+      "selectionMode": "ARTIFACT_SELECTION",
+      "articleIdentity": "73c221dea06de58283ab30bc774425c7de231b8ef5d87e68625dc8dc07e726ed",
+      "candidateBudget": 12
+    },
+    "error": "PrismaClientKnownRequestError: Invalid `prisma.creative.findMany()` invocation: Transaction API error: Transaction already closed: The timeout for this transaction was 5000 ms, however 5535 ms passed since the start of the transaction."
+  }
+]

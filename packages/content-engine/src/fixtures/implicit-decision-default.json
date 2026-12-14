@@ -1,0 +1,322 @@
+{
+  "id": "feq-holdout-decision_rule-4",
+  "topic": {
+    "title": "Use Cash or Use a Card? A Planned Market Shopping Decision Rule",
+    "primaryKeyword": "market shopping cash or card decision",
+    "secondaryKeywords": ["market shopping cash or card decision practical guide"],
+    "notes": "Outcomes: Use Cash; Use a Card. Use reader-controlled choices and checks of the reader's own records; no invented fees, legal deadlines, price thresholds or universal advice.",
+    "searchIntent": "informational practical guidance",
+    "pinterestIntent": "PINTEREST_ORIENTED"
+  },
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "feq-holdout-decision_rule-4",
+      "projectId": "isolated-live-canary",
+      "topicId": "feq-holdout-decision_rule-4",
+      "briefId": "canary-brief-feq-holdout-decision_rule-4",
+      "briefIdentity": "36b4313e12b34837e05790f9d35c3aff6acdd482db3c94686fe04607c2b4ac94"
+    },
+    "topicTitle": "Use Cash or Use a Card? A Planned Market Shopping Decision Rule",
+    "briefSnapshot": {
+      "angle": "A planned, record-checked decision rule for choosing cash or card at the market: prepare the two inputs you control, read the first matching row, and record which outcome you used so the rule stays honest over time.",
+      "outline": [
+        {
+          "heading": "Check the decision inputs",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use Use Cash or Use a Card? A Planned Market Shopping Decision Rule",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Record your choice and unresolved inputs",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": [
+        "market shopping cash or card decision",
+        "market shopping cash or card decision practical guide",
+        "cash or card at the market",
+        "market payment decision rule",
+        "planned market shopping payment"
+      ],
+      "wordTarget": 850,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "c528d6115b52c960ffe465d55644206a1fb09fd8e31aa4ad9ebccc636f186c11",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "promiseId": "c528d6115b52c960ffe465d55644206a1fb09fd8e31aa4ad9ebccc636f186c11",
+        "topicInputHash": "81a872b776306188b998713d9cb2d493e942ef6e07e1e03f3dace85d95d6dcb6",
+        "readerIntent": "A reader at the market wants a planned, record-checked way to decide between using cash and using a card for this trip, without relying on invented fees or universal advice.",
+        "centralUtilityName": "Market Cash-or-Card Decision Rule",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "table",
+            "columns": ["If", "Choose"],
+            "rows": [
+              [
+                "You have set aside enough cash for this market trip and your card is not available or not working",
+                "Use Cash"
+              ],
+              ["Otherwise", "Use a Card"]
+            ],
+            "caption": "Use the first matching row."
+          }
+        },
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Explain reading the ordered source rule once without assigning or redefining branches."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain recording the reader\u2019s own application result and checking a source-required detail that remains unknown. Add a distinct next action, not another walkthrough, recap or unsupported benefit."
+          }
+        ],
+        "creativeRepresentations": ["DECISION_BRANCHES"],
+        "authoringVersion": "article-skeleton@3"
+      }
+    },
+    "wordTarget": 850,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "ea4a3ef8cae7b2d8fdb848d2bab5ca7f0cedcfad6980cdfa58ec61d94db631bc",
+        "name": "Canonical DECISION_RULE: Use Use Cash or Use a Card? A Planned Market Shopping Decision Rule",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "table",
+          "caption": "Use the first matching row.",
+          "columns": ["If", "Choose"],
+          "rows": [
+            [
+              "You have set aside enough cash for this market trip and your card is not available or not working",
+              "Use Cash"
+            ],
+            ["Otherwise", "Use a Card"]
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@5",
+      "inputHash": "81a872b776306188b998713d9cb2d493e942ef6e07e1e03f3dace85d95d6dcb6",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "Use Cash or Use a Card? A Planned Market Shopping Decision Rule",
+        "primaryKeyword": "market shopping cash or card decision",
+        "secondaryKeywords": ["market shopping cash or card decision practical guide"],
+        "notes": "Outcomes: Use Cash; Use a Card. Use reader-controlled choices and checks of the reader's own records; no invented fees, legal deadlines, price thresholds or universal advice.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "DECISION_RULE",
+      "subject": "market shopping cash or card decision",
+      "cardinality": null,
+      "memberUnit": null,
+      "periodRequirement": null,
+      "minimumOutcomes": 2,
+      "requiredNamedMembers": ["Use Cash", "Use a Card"],
+      "requiredOutcomeSubjects": [
+        ["use", "cash"],
+        ["use", "card"]
+      ],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "Decision Rule",
+          "start": 50,
+          "end": 63,
+          "kind": "DECISION_RULE",
+          "weight": 12
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "decision",
+          "start": 29,
+          "end": 37,
+          "kind": "DECISION_RULE",
+          "weight": 8
+        },
+        {
+          "field": "secondaryKeywords.0",
+          "quote": "decision",
+          "start": 29,
+          "end": 37,
+          "kind": "DECISION_RULE",
+          "weight": 2
+        },
+        {
+          "field": "notes",
+          "quote": "checks",
+          "start": 66,
+          "end": 72,
+          "kind": "CHECKLIST",
+          "weight": 12
+        },
+        {
+          "field": "notes",
+          "quote": "choices",
+          "start": 54,
+          "end": 61,
+          "kind": "DECISION_RULE",
+          "weight": 12
+        }
+      ],
+      "reasons": [],
+      "id": "c528d6115b52c960ffe465d55644206a1fb09fd8e31aa4ad9ebccc636f186c11"
+    },
+    "selection": {
+      "objectIds": ["99d496932411448af788b24be86ed661b7330aad6fdeeebbb599df658b1dedeb"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "d9e2d0cc47cf756113fa0713137dd8af20acd790e5053224d7b3e1ec35022c64"
+  }
+}

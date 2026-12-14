@@ -1,0 +1,1029 @@
+{
+  "developmentOnly": true,
+  "revision": "7722b48",
+  "cases": [
+    {
+      "id": "ar2-holdout-01",
+      "topic": {
+        "title": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+        "primaryKeyword": "3 records to bring to a shared appliance purchase conversation",
+        "secondaryKeywords": [],
+        "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED"
+      },
+      "source": [
+        {
+          "id": "2c91b41908241bd6aae85247cc3ddd64a72634a8e5a257468252c80516d6f085",
+          "name": "Canonical COUNTED_LIST: Use 3 Records to Bring to a Shared Appliance Purchase Conversation",
+          "sourceSections": [1],
+          "verification": "SOURCE_AUTHORED",
+          "block": {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Written record of each person's planned contribution",
+              "Notes on the appliance price and any delivery or setup fees",
+              "Copy of the shared spending limit everyone agreed on"
+            ]
+          }
+        }
+      ],
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-01",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-01",
+          "briefId": "canary-brief-ar2-holdout-01",
+          "briefIdentity": "f553e19044cd45acbebd43748c554366451a8dc54ab5a30cfdbe1a8bb12582c9"
+        },
+        "topicTitle": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+        "briefSnapshot": {
+          "angle": "Use 3 Records for a Shared Appliance Purchase Talk for the reader task: 3 Records to Bring to a Shared Appliance Purchase Conversation.",
+          "outline": [
+            {
+              "heading": "Prepare your choices and records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use 3 Records to Bring to a Shared Appliance Purchase Conversation",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use the suggestions in your own task",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["3 records to bring to a shared appliance purchase conversation"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@11",
+            "promiseId": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb",
+            "topicInputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+            "readerIntent": "Use 3 Records for a Shared Appliance Purchase Talk to address 3 Records to Bring to a Shared Appliance Purchase Conversation.",
+            "centralUtilityName": "3 Records for a Shared Appliance Purchase Talk",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Written record of each person's planned contribution",
+                  "Notes on the appliance price and any delivery or setup fees",
+                  "Copy of the shared spending limit everyone agreed on"
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain consulting the displayed suggestions without enumerating them again or inventing their properties."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "2c91b41908241bd6aae85247cc3ddd64a72634a8e5a257468252c80516d6f085",
+            "name": "Canonical COUNTED_LIST: Use 3 Records to Bring to a Shared Appliance Purchase Conversation",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Written record of each person's planned contribution",
+                "Notes on the appliance price and any delivery or setup fees",
+                "Copy of the shared spending limit everyone agreed on"
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+            "primaryKeyword": "3 records to bring to a shared appliance purchase conversation",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COUNTED_LIST",
+          "subject": "3 records to bring to a shared appliance purchase conversation",
+          "cardinality": 3,
+          "memberUnit": "records",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "3 Records",
+              "start": 0,
+              "end": 9,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "3 records",
+              "start": 0,
+              "end": 9,
+              "kind": "COUNTED_LIST",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb"
+        },
+        "selection": {
+          "objectIds": ["133dcf2fce4bc8874bb26d5b5f826edd0dd74ee9a0cf687b20b08bdcd3d97ce7"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "5cbe61b40435cef21d2aa11729ac062dbf2e82b862ab2377138207af35eee567"
+      },
+      "outline": [
+        {
+          "heading": "Prepare your choices and records",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use 3 Records to Bring to a Shared Appliance Purchase Conversation",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use the suggestions in your own task",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "narrative": {
+        "opening": [
+          "You and another person are choosing a shared appliance, and you want the purchase conversation to rest on records rather than memory. Bring the records that matter to that discussion, so both of you can compare the same details before deciding."
+        ],
+        "section-2": [
+          "When you pass along the copy of the shared spending limit everyone agreed on, add a short note naming the appliance it covers and the moment in the talk when that figure should come up. You might also ask the recipient one direct question, such as whether this limit still matches what each person can put toward the purchase. Keep that note apart from the copy itself, so the agreed figure stays exactly as recorded."
+        ],
+        "section-0": [
+          "Before you talk about a shared appliance purchase, gather one written record of each person's planned contribution. Ask each person directly for that record, or check notes you already have from earlier conversations. If you have a written record, inspect whether it clearly states the planned contribution amount and who it comes from. That single record gives you one concrete input to bring to the conversation."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-13",
+      "topic": {
+        "title": "A 4-Step Costume Purchase Planning Routine",
+        "primaryKeyword": "a 4-step costume purchase planning routine",
+        "secondaryKeywords": [],
+        "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED"
+      },
+      "source": [
+        {
+          "id": "a89dbb1a6e6b4c55b4b117266e4ac96134a479c74920dc7ae4834412215e945a",
+          "name": "Canonical STEP_PROCESS: Use A 4-Step Costume Purchase Planning Routine",
+          "sourceSections": [1],
+          "verification": "SOURCE_AUTHORED",
+          "block": {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Set your costume spending limit for this purchase.",
+              "List each costume item and record its price.",
+              "Sum the item prices into one planned costume total.",
+              "Compare the planned total with your spending limit."
+            ]
+          }
+        }
+      ],
+      "plan": null,
+      "outline": [
+        {
+          "heading": "Prepare the inputs for the routine",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use A 4-Step Costume Purchase Planning Routine",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Record the result of your routine",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "narrative": {
+        "opening": [
+          "You are planning a costume purchase and need a repeatable way to move from a budget and a list of needed pieces to a final buying decision. Use this routine when you want each step to follow the one before it."
+        ],
+        "section-0": [
+          "Before you begin the routine, set your costume spending limit for this purchase using your own budget information. If you have a written budget, look at the line or category you use for costumes and inspect the amount you have available to spend. Ask yourself what maximum amount you are willing to commit to this specific costume purchase, then keep that figure ready as your input."
+        ],
+        "section-2": [
+          "After you compare the planned total with your spending limit, record that result alongside the figure you used as the limit and the date you made the comparison, so the outcome stays tied to the budget you had in mind. Add a brief note naming which costume pieces the planned total covers, since that detail tells you later whether the figure reflects the full list or only part of it. If someone else will handle the purchase, write the one question you want that person to answer, such as whether the planned total still fits the limit or whether the piece list needs trimming first. You can also note your own preference for how the limit should be treated if the total lands exactly on it, because that choice belongs to you rather than to the routine."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-20",
+      "topic": {
+        "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+        "primaryKeyword": "receipt folder vs expense spreadsheet: a purchase record comparison",
+        "secondaryKeywords": [],
+        "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context. Compare only reader-owned recording functions. No prices, fees or claims about third-party products.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED"
+      },
+      "source": [
+        {
+          "id": "f70da59789653fbe2c6d509108e8f1cb6875fb81e9dd752c6c4699d98a2ecebc",
+          "name": "Canonical COMPARISON: Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+          "sourceSections": [1],
+          "verification": "SOURCE_AUTHORED",
+          "block": {
+            "type": "table",
+            "caption": "Receipt Folder vs Expense Spreadsheet",
+            "columns": ["Dimension", "Receipt Folder", "Expense Spreadsheet"],
+            "rows": [
+              [
+                "What gets stored",
+                "Paper receipts kept in one place",
+                "Typed rows of purchase details"
+              ],
+              [
+                "Finding one purchase",
+                "Flip through receipts by date",
+                "Search or sort rows by column"
+              ],
+              [
+                "Adding up spending",
+                "Manual count of receipt amounts",
+                "Formula totals a chosen column"
+              ]
+            ]
+          }
+        }
+      ],
+      "plan": null,
+      "outline": [
+        {
+          "heading": "Prepare the choices you want to compare",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Record your own comparison preference",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "narrative": {
+        "opening": [
+          "When you need to compare a receipt folder against an expense spreadsheet for tracking purchases, start with the specific choices you want to weigh. This guide fits when you already have both options in mind and want a direct, side-by-side view of how each records a purchase."
+        ],
+        "section-2": [
+          "For the “Adding up spending” dimension, note in your own words whether your preference rests on the manual count of receipt amounts or on a formula that totals a chosen column, then add one sentence about why that distinction fits how you handle purchase records. If you plan to hand the comparison to someone else, ask which of those two approaches they would rely on for a recurring total and record their answer beside your own."
+        ],
+        "section-0": [
+          "Before comparing a receipt folder with an expense spreadsheet, gather the purchase records you actually hold, such as a paper receipt you have kept or a typed row of purchase details you have already entered. In the comparison table, find the “What gets stored” row, where one column names paper receipts kept in one place and the other names typed rows of purchase details. Inspect that row to see which form matches the records you have on hand, then note your own preference for the next step."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-34",
+      "topic": {
+        "title": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+        "primaryKeyword": "calculate a monthly sewing machine replacement savings goal",
+        "secondaryKeywords": [],
+        "notes": "Use one code-checked illustrative assumption: goalDollars=560, months=8. Do not invent additional inputs, typical figures, rates or recommendations.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED"
+      },
+      "source": [
+        {
+          "id": "9fcfa7d1e92fc24e056b9a786575d775e17c436930232035fed227fd0827b777",
+          "name": "Illustrative calculation 1",
+          "sourceSections": [1],
+          "verification": "MATH_VERIFIED",
+          "block": {
+            "type": "example",
+            "title": "Illustrative calculation",
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 560; months = 8.",
+            "result": "$560 ÷ 8 = $70.00 per month (rounded to cents).",
+            "check": {
+              "kind": "savings-goal",
+              "inputs": {
+                "goalDollars": 560,
+                "months": 8
+              },
+              "expect": {
+                "monthlyDollars": 70
+              },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 8,
+                "amountDollars": 70
+              }
+            }
+          }
+        }
+      ],
+      "plan": null,
+      "outline": [
+        {
+          "heading": "Check your calculation inputs",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Record your calculation context",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "narrative": {
+        "opening": [
+          "You need to work out how much to set aside each month for a replacement sewing machine. Use this when you have a target replacement cost and a timeframe in months. The displayed example shows one such calculation."
+        ],
+        "section-0": [
+          "Before you use the displayed example, gather the two figures your own calculation needs: the replacement cost you are targeting and the number of months you have to save. If you have a receipt, quote, or listing for the machine you have in mind, look there for the price, and check whether it reflects the model and condition you actually want. Then decide your timeframe in months and ask yourself whether that deadline is fixed or flexible, since the answer changes the monthly amount. With those two numbers ready, you can compare them against the example's inputs and see how the routine works before applying it to your own goal."
+        ],
+        "section-2": [
+          "Once you have your own monthly figure, add a short note beside it naming the purpose you chose for the replacement, such as a like-for-like machine or an upgrade, along with the date you set the goal. If someone else will share the saving, write down the question you want to ask them, for example whether the target amount or the deadline is the part they would adjust. You can also describe what your timeframe covers, such as saving toward a purchase you plan to make once those months elapse."
+        ]
+      }
+    },
+    {
+      "id": "ar2-holdout-40",
+      "topic": {
+        "title": "A 4-Term Reference Guide to Group Contribution Labels",
+        "primaryKeyword": "a 4-term reference guide to group contribution labels",
+        "secondaryKeywords": [],
+        "notes": "Required members: Expected contribution | Received contribution | Unconfirmed contribution | Returned contribution. Define these labels only within this reader-owned record. No accounting standards, legal rights or guarantees.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED"
+      },
+      "source": [
+        {
+          "id": "eb42492b09c9060a76c745749ef4589907dcca86342024f466b4469bbccb90d8",
+          "name": "Canonical REFERENCE: Use A 4-Term Reference Guide to Group Contribution Labels",
+          "sourceSections": [1],
+          "verification": "SOURCE_AUTHORED",
+          "block": {
+            "type": "table",
+            "caption": "Four reader-owned labels for tracking group contributions",
+            "columns": ["Term", "Meaning"],
+            "rows": [
+              ["Expected contribution", "Amount a member plans to give the group"],
+              ["Received contribution", "Amount the group has actually collected"],
+              ["Unconfirmed contribution", "Amount promised but not yet received"],
+              ["Returned contribution", "Amount given back to the contributor"]
+            ]
+          }
+        }
+      ],
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-40",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-40",
+          "briefId": "canary-brief-ar2-holdout-40",
+          "briefIdentity": "70ca886bdaf2683da04dac6f299850c4635956d0e468486bf7368763913f105a"
+        },
+        "topicTitle": "A 4-Term Reference Guide to Group Contribution Labels",
+        "briefSnapshot": {
+          "angle": "Use 4 Group Contribution Labels: A Reference Guide for the reader task: A 4-Term Reference Guide to Group Contribution Labels.",
+          "outline": [
+            {
+              "heading": "Prepare the question you want to check",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use A 4-Term Reference Guide to Group Contribution Labels",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Note how you used a reference term",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["a 4-term reference guide to group contribution labels"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "9aeb27712cd1287e7f09178714b29107766c126be70450c7ba2e8314d6da7914",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@11",
+            "promiseId": "9aeb27712cd1287e7f09178714b29107766c126be70450c7ba2e8314d6da7914",
+            "topicInputHash": "eb1fe22cee6d2de45b6eb5e8e2941750f594eb7e1873b8cbe1b3b3f8969cac48",
+            "readerIntent": "Use 4 Group Contribution Labels: A Reference Guide to address A 4-Term Reference Guide to Group Contribution Labels.",
+            "centralUtilityName": "4 Group Contribution Labels: A Reference Guide",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["Term", "Meaning"],
+                "rows": [
+                  ["Expected contribution", "Amount a member plans to give the group"],
+                  ["Received contribution", "Amount the group has actually collected"],
+                  ["Unconfirmed contribution", "Amount promised but not yet received"],
+                  ["Returned contribution", "Amount given back to the contributor"]
+                ],
+                "caption": "Four reader-owned labels for tracking group contributions"
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain looking up a term in the displayed reference without reconstructing its definitions."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn’t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "eb42492b09c9060a76c745749ef4589907dcca86342024f466b4469bbccb90d8",
+            "name": "Canonical REFERENCE: Use A 4-Term Reference Guide to Group Contribution Labels",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Four reader-owned labels for tracking group contributions",
+              "columns": ["Term", "Meaning"],
+              "rows": [
+                ["Expected contribution", "Amount a member plans to give the group"],
+                ["Received contribution", "Amount the group has actually collected"],
+                ["Unconfirmed contribution", "Amount promised but not yet received"],
+                ["Returned contribution", "Amount given back to the contributor"]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "eb1fe22cee6d2de45b6eb5e8e2941750f594eb7e1873b8cbe1b3b3f8969cac48",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "A 4-Term Reference Guide to Group Contribution Labels",
+            "primaryKeyword": "a 4-term reference guide to group contribution labels",
+            "secondaryKeywords": [],
+            "notes": "Required members: Expected contribution | Received contribution | Unconfirmed contribution | Returned contribution. Define these labels only within this reader-owned record. No accounting standards, legal rights or guarantees.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "REFERENCE",
+          "subject": "a 4-term reference guide to group contribution labels",
+          "cardinality": 4,
+          "memberUnit": "term",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [
+            "Expected contribution",
+            "Received contribution",
+            "Unconfirmed contribution",
+            "Returned contribution"
+          ],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Reference",
+              "start": 9,
+              "end": 18,
+              "kind": "REFERENCE",
+              "weight": 6
+            },
+            {
+              "field": "title",
+              "quote": "4-Term",
+              "start": 2,
+              "end": 8,
+              "kind": "REFERENCE",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "reference",
+              "start": 9,
+              "end": 18,
+              "kind": "REFERENCE",
+              "weight": 4
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "4-term",
+              "start": 2,
+              "end": 8,
+              "kind": "REFERENCE",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "9aeb27712cd1287e7f09178714b29107766c126be70450c7ba2e8314d6da7914"
+        },
+        "selection": {
+          "objectIds": ["96810f268cb69fcfbb2bcceb9841b5b21f063513a152763fb8ba81529346ac8b"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "d87310a0a26117734a38c0b537cc59ddb207ee1c513a995098a2e8e4cc8e657d"
+      },
+      "outline": [
+        {
+          "heading": "Prepare the question you want to check",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use A 4-Term Reference Guide to Group Contribution Labels",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Note how you used a reference term",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "narrative": {
+        "opening": [
+          "You have a group contribution label in front of you and need to confirm what one of its terms means. Reach for this reference guide when that label’s wording is unfamiliar or you want its meaning checked against the reference."
+        ],
+        "section-0": [
+          "Before you open the reference guide, write down the exact term from the group contribution label you want to check, along with the label or record it came from, so you can compare the wording later. If you have a saved copy of that label, keep it beside you and locate the specific term as it appears there, noting its capitalization and any punctuation. Ask yourself which single term is unclear, then look for that term in the guide's Term column and inspect the Meaning shown in the same row."
+        ],
+        "section-2": [
+          "On your personal entry, add a short note beside the term you looked up that records the situation you were in when you reached for it, such as the label you were reviewing and what you were trying to settle. Keep the guide's wording of the definition exactly as shown, and write your own sentence separately so the two never blur together. If you pass the entry to a colleague, include the question you were answering, for example which group contribution label prompted the check and what decision depended on it. That way the note shows how the term was used without restating the full reference or guessing at anyone else's reasoning."
+        ]
+      }
+    },
+    {
+      "id": "aq-holdout-editorial-1",
+      "topic": {
+        "title": "How a Budget Conversation Can Make Space for Listening",
+        "primaryKeyword": "how a budget conversation can make space for listening",
+        "notes": "A reflective editorial essay, ARTIFACT_OPTIONAL. Do not impose a checklist, worksheet or numerical claims.",
+        "pinterestIntent": "ARTIFACT_OPTIONAL"
+      },
+      "source": [],
+      "plan": null,
+      "outline": [
+        {
+          "heading": "Choose the Setting and the Moment for the Conversation",
+          "points": [
+            "The physical and emotional setting shapes how freely people speak about money.",
+            "Choosing a time when no one is rushed or defensive makes listening possible.",
+            "Deciding in advance who is in the conversation and what each person hopes to say.",
+            "Agreeing on a rough time boundary so the talk does not sprawl or feel endless."
+          ],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Describe What Each Person Needs to Say Before Responding",
+          "points": [
+            "Inviting each person to name what matters to them before anyone reacts.",
+            "Reflecting back what was heard rather than immediately solving or correcting.",
+            "Noticing when the urge to fix or defend interrupts listening.",
+            "Letting silence sit so a quieter person can finish a thought."
+          ],
+          "blockTypes": ["heading", "paragraph", "callout"]
+        },
+        {
+          "heading": "Ask Questions That Open Rather Than Close the Conversation",
+          "points": [
+            "Questions that invite explanation instead of yes-or-no answers.",
+            "Asking about the feeling behind a number or a priority, not just the number itself.",
+            "Checking whether a question is genuinely curious or quietly argumentative.",
+            "Leaving room for someone to say they do not know yet."
+          ],
+          "blockTypes": ["heading", "paragraph", "list"]
+        },
+        {
+          "heading": "Revisit the Conversation Without Reopening Old Ground",
+          "points": [
+            "Returning to what was said later, once the heat of the moment has passed.",
+            "Noting what each person heard differently and where understanding diverged.",
+            "Deciding together what, if anything, needs to be discussed again.",
+            "Treating the conversation as ongoing rather than a single event to be resolved."
+          ],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "narrative": {
+        "opening": [
+          "When you need to talk through a budget with someone and want both voices to count, the way you open and carry that conversation matters more than any worksheet. This guide is for that moment, before positions harden and the talk becomes a checklist."
+        ],
+        "section-0": [
+          "Before you sit down to talk about a budget, consider what you can control about the setting and the moment itself. Would a quiet table at home work better than a rushed exchange in the car, and does the other person know the conversation is coming? Think about who truly needs to be in the room, since a smaller group may let each voice carry further. You might also name a rough time limit or a single topic, so the talk has edges without becoming a checklist. Which of these choices would help you stay curious rather than braced for a fight?"
+        ],
+        "section-1": [
+          "When you invite the other person to say what they need to say before you respond, you might notice how often your own reply is already forming while they are still speaking. Could you try reflecting back what you heard in your own words and then asking whether you got it right, rather than moving straight to your counterpoint? Letting a few seconds of silence sit after they finish, without rushing to fill it, can give a thought room to surface that a quick answer would have buried. What would shift in the conversation if you waited one beat longer than feels comfortable before you spoke?"
+        ],
+        "section-2": [
+          "Before you respond to a point about the budget, you might notice the shape of the question you are about to ask. A question like “What would make this feel workable to you?” hands the other person room to think aloud, while “Don’t you think we should cut that?” carries its answer inside it. You can catch the quietly argumentative ones by listening for a preferred answer hiding in the wording, or a choice already narrowed to two options you picked. If you hear yourself doing that, could you pause and rephrase it as a genuine question, then wait to see what comes back?"
+        ],
+        "section-3": [
+          "Later, when the budget conversation has settled and neither of you is mid-argument, you might ask the other person what they remember hearing you say, then compare that with what you thought you had said. That gap, if one shows up, can tell you more than the original exchange did, because it points to where your words landed differently than you intended. You could also name one thing you understood better only after sitting with it, without relitigating the decision itself. What did you walk away needing that you did not say out loud at the time? Revisiting in this way keeps the earlier ground closed while opening a quieter layer underneath it."
+        ]
+      }
+    },
+    {
+      "id": "aq-holdout-editorial-2",
+      "topic": {
+        "title": "Why a Reused Gift Can Carry a Personal Story",
+        "primaryKeyword": "why a reused gift can carry a personal story",
+        "notes": "A reflective editorial essay, ARTIFACT_OPTIONAL. Do not impose a checklist, worksheet or numerical claims.",
+        "pinterestIntent": "ARTIFACT_OPTIONAL"
+      },
+      "source": [],
+      "plan": null,
+      "outline": [
+        {
+          "heading": "Consider What Makes a Gift Carry a Story",
+          "points": [
+            "A gift becomes a story-carrier when it has a history: it was owned, used, repaired, or kept by someone before it arrived in your hands.",
+            "The story lives in the object's wear, its provenance, and the relationship between giver and receiver, not in its price or newness.",
+            "Distinguish between an object that merely belonged to someone and one whose history is known, specific, and shareable.",
+            "Reflect on why the same object can feel ordinary in a store and meaningful when it arrives with a known past."
+          ],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Read the Story an Object Already Holds",
+          "points": [
+            "Look for the visible marks of use: a repaired seam, a faded cover, a handwritten note tucked inside, a worn edge.",
+            "Ask the giver what they remember about the object: where it came from, when it was used, who else touched it.",
+            "Notice what the object was used for and how that use connects to the person receiving it now.",
+            "Separate what you can verify about the object's history from what you are imagining or assuming."
+          ],
+          "blockTypes": ["heading", "paragraph", "list"]
+        },
+        {
+          "heading": "Choose How to Pass the Story On",
+          "points": [
+            "Decide what part of the story matters most: the original owner, the occasion it marked, or the moment it changed hands.",
+            "Consider whether to tell the story aloud, write it down, or let the object itself prompt the telling.",
+            "Think about what the receiver needs to know to understand why this object, and not another, was chosen.",
+            "Accept that the receiver may attach a different story to the object later, and that this does not erase the first one."
+          ],
+          "blockTypes": ["heading", "paragraph", "list"]
+        },
+        {
+          "heading": "Revisit the Gift After It Changes Hands",
+          "points": [
+            "Notice how the object's meaning shifts once it belongs to someone new and is used in a different life.",
+            "Consider whether the story you told still fits, or whether it has become part of a longer chain of ownership.",
+            "Reflect on what you would want a future recipient to know if the object were passed on again.",
+            "Recognize that a reused gift's story is not fixed; it accumulates with each hand it passes through."
+          ],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "narrative": {
+        "opening": [
+          "When you are choosing a gift that has already been used, or receiving one, you face a question of meaning rather than condition. This guide is relevant whenever an object’s past matters to the story you want it to carry."
+        ],
+        "section-0": [
+          "When you hold a used object, ask yourself whether you know anything about where it has been or who kept it before, because that knowledge is what separates a gift with a story from one that merely has a previous owner. A scratch, a repair, or a worn edge might point to a history, but you cannot assume what caused it. You could ask the giver what they remember about the object's past, or decide for yourself which details are worth carrying forward. The choice of what to notice and what to ask belongs to you, not to the object."
+        ],
+        "section-1": [
+          "Look closely at the object before you decide what it means: a worn corner, a repair, or a faded mark may suggest a history, but the visible detail alone does not tell you what happened. You can ask the giver what they remember about where it came from or who kept it before, then sort their answer from your own guesswork. Notice which parts of the story they state plainly and which parts you are filling in yourself. If something remains unclear, you might ask a follow-up question rather than settle on an explanation. The choice of what to ask and what to accept as known stays with you."
+        ],
+        "section-2": [
+          "When you pass the gift on, decide which part of its story you want to tell, then say it plainly to the next person. You might mention who kept it before, what you noticed about its wear, or why you chose to give it now. Ask the recipient what they would like to know, rather than assuming they want the whole account. You could write a short note to keep with the object, or simply speak the details aloud when you hand it over. If some part of the history is uncertain, say so instead of filling the gap. The choice of what to share, and how, stays with you."
+        ],
+        "section-3": [
+          "After you hand the gift on, you might ask the recipient later what they noticed first or which detail they repeated to someone else, and that answer may differ from what you intended. If the object comes back to you someday, you could compare what you remember with what its current holder says about it. You decide which thread to pick up when you tell the story again."
+        ]
+      }
+    }
+  ]
+}

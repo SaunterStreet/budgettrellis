@@ -1,0 +1,109 @@
+{
+  "source": "Real Playwright 1.63 Linux AMD64 renders from a619c54; unchanged QA thresholds. Canonical Golden reference content.",
+  "renders": {
+    "EDITORIAL_MAGAZINE": {
+      "passed": true,
+      "issues": [],
+      "perceptual": {
+        "dHash": "8d9d9fcb9f8d8ddd",
+        "layoutFingerprint": {
+          "grid": "71cf3ffc0f38600000000000000",
+          "textAreaRatio": 0.36,
+          "imageAreaRatio": 0,
+          "occupancyRatio": 0.57
+        }
+      }
+    },
+    "CHECKLIST_UTILITY": {
+      "passed": true,
+      "issues": [],
+      "perceptual": {
+        "dHash": "9181c1f9a1a1c981",
+        "layoutFingerprint": {
+          "grid": "7bffdf7df7ff780000000000000",
+          "textAreaRatio": 0.47,
+          "imageAreaRatio": 0,
+          "occupancyRatio": 0.85
+        }
+      }
+    },
+    "STEP_SEQUENCE": {
+      "passed": true,
+      "issues": [],
+      "perceptual": {
+        "dHash": "b1a1a1a9b1a19189",
+        "layoutFingerprint": {
+          "grid": "7bffffbfffce780000000000000",
+          "textAreaRatio": 0.47,
+          "imageAreaRatio": 0,
+          "occupancyRatio": 0.85
+        }
+      }
+    },
+    "DECISION_TREE": {
+      "passed": true,
+      "issues": [],
+      "perceptual": {
+        "dHash": "91c1c1e9e1999999",
+        "layoutFingerprint": {
+          "grid": "7bffde01efff780000000000000",
+          "textAreaRatio": 0.42,
+          "imageAreaRatio": 0,
+          "occupancyRatio": 0.74
+        }
+      }
+    },
+    "PAYCHECK_PLAN": {
+      "passed": true,
+      "issues": [],
+      "perceptual": {
+        "dHash": "8181c1c9c189b1b1",
+        "layoutFingerprint": {
+          "grid": "7bffd7fc07bf780000000000000",
+          "textAreaRatio": 0.43,
+          "imageAreaRatio": 0,
+          "occupancyRatio": 0.74
+        }
+      }
+    },
+    "PROGRESS_JOURNEY": {
+      "passed": true,
+      "issues": [],
+      "perceptual": {
+        "dHash": "1d1d356377172167",
+        "layoutFingerprint": {
+          "grid": "7bffdae9803efc0000000000000",
+          "textAreaRatio": 0.35,
+          "imageAreaRatio": 0,
+          "occupancyRatio": 0.67
+        }
+      }
+    },
+    "RECEIPT_BREAKDOWN": {
+      "passed": true,
+      "issues": [],
+      "perceptual": {
+        "dHash": "1707070f0f0f0f07",
+        "layoutFingerprint": {
+          "grid": "79e79659659e000000000000000",
+          "textAreaRatio": 0.34,
+          "imageAreaRatio": 0,
+          "occupancyRatio": 0.52
+        }
+      }
+    },
+    "EQUATION_EXPLAINER": {
+      "passed": true,
+      "issues": [],
+      "perceptual": {
+        "dHash": "919181e1a1c1c1e1",
+        "layoutFingerprint": {
+          "grid": "7bffffffcfff780000000000000",
+          "textAreaRatio": 0.55,
+          "imageAreaRatio": 0,
+          "occupancyRatio": 0.89
+        }
+      }
+    }
+  }
+}

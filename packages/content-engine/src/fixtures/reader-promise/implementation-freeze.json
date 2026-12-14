@@ -1,0 +1,11 @@
+{
+  "revision": "4a2ad53ca40eb23623ca0ae7c8e2491e84d33517",
+  "files": {
+    "packages/content-engine/src/reader-promise.ts": "771dc927ce9252c383669ce454b4024ef40a998a3f1f2492782664dd522b160e",
+    "packages/content-engine/src/plan-catalog.ts": "1cfdcd6963a6abdbeab7fa496f14b3467bbba6250aa6e3cc5fa2718303bace32",
+    "packages/services/src/v4/reader-promise-selection.ts": "21aabbdb24fbbadbf45be780eefd8b45fe83fc08710b373e57e8c45debcaa508",
+    "packages/services/src/v4/artifact-batch.ts": "160c85b7ed1bfb9f4d3786fbff72b20fc3a34ad5bcfb2fe2ddda43959e4ad192"
+  },
+  "holdoutInputsSha256": "dae032ed7051364b6383b62a3e0a56604cea6b4dbde1a6cbeac1bdb6b3018c99",
+  "holdoutOracleSha256": "3789b3b1011ca78f00ebb2763c34a07eabdbdd4fb54e9733113aba9f06393a8f"
+}

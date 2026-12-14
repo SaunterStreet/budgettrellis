@@ -1,0 +1,821 @@
+{
+  "id": "33ea9695-5d5d-4333-925f-2b8b2b18140b",
+  "articleId": "d051c097-a475-47f8-889a-75b5be7fd104",
+  "headline": "Needs vs Wants",
+  "subtitle": "",
+  "templateKey": "artifact@1",
+  "layout": "two-step-split-object",
+  "data": {
+    "artifact": {
+      "id": "a5af4c9a3856815814356217",
+      "kind": "ACTION_CHECKLIST",
+      "payload": {
+        "items": [
+          {
+            "label": "Mark the genuinely gray rows (groceries",
+            "detail": "phone plan, transportation, internet) and add a note column explaining which question resolves each one."
+          },
+          {
+            "label": "Add a rule at the bottom of the table",
+            "detail": "any row that lands in the Spending column gets funded only after the Bills column is covered."
+          }
+        ],
+        "planSource": {
+          "planId": "fc14d7303788b10eace305e034189f183572edc1f00917b9319a021680507eb6",
+          "articleId": "d051c097-a475-47f8-889a-75b5be7fd104",
+          "objectIds": ["59040176960dc9fe4ffc2958e6a23f86cc473d81f779d57cbca3f6fe1e682110"],
+          "revisionIdentity": "f6361651bc19569b708995ef70d3311ddec4c64c7fac3243a6271feae68da9aa"
+        }
+      },
+      "purpose": "Start the article’s routine with these steps",
+      "sources": [
+        {
+          "hash": "a190b8e1a0734373fba5b992cb673b15d0dbcfdb45f3591572ea7d9d371d8e04",
+          "blockIndex": 3
+        }
+      ],
+      "version": "article-artifact@1",
+      "continuation": {
+        "kind": "INSTRUCTIONS",
+        "label": "Read the full explanation of each step in the article",
+        "blockIndices": [3]
+      },
+      "articleIdentity": "f6361651bc19569b708995ef70d3311ddec4c64c7fac3243a6271feae68da9aa",
+      "distinctnessKey": "action-steps:c84d0c479672407c"
+    },
+    "presentation": "OBJECT",
+    "artifactArticle": {
+      "id": "d051c097-a475-47f8-889a-75b5be7fd104",
+      "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+      "content": {
+        "blocks": [
+          {
+            "text": "Most budgeting advice starts with a rule: only spend on needs, cut the wants. That sounds clean until you're standing in the grocery store wondering whether the good coffee is a need or a want, or whether replacing a worn-out pair of shoes counts as essential. The truth is that needs and wants aren't two neat boxes. They're two ends of a spectrum, and most of your everyday purchases land somewhere in the middle.",
+            "type": "paragraph"
+          },
+          {
+            "text": "This article gives you a simple filter you can run any purchase through, plus a way to handle the gray areas without turning every decision into a debate. The goal isn't to shame you out of spending. It's to help you spend on purpose so your money goes toward the life you actually want.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Why the Needs vs Wants Line Feels Blurry",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "type": "list",
+            "items": [
+              "Mark the genuinely gray rows (groceries, phone plan, transportation, internet) and add a note column explaining which question resolves each one.",
+              "Add a rule at the bottom of the table: any row that lands in the Spending column gets funded only after the Bills column is covered."
+            ],
+            "ordered": true,
+            "sourceObjectId": "59040176960dc9fe4ffc2958e6a23f86cc473d81f779d57cbca3f6fe1e682110"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Use a waiting rule for unplanned purchases: write the item and the price down, then decide at the next payday sort."
+            ],
+            "ordered": true,
+            "sourceObjectId": "f9e8ed5dd5632175eaf76b0f1e9ef18f84989b02cf00389741c3b6823bc535d0"
+          },
+          {
+            "text": "A need is something that keeps your life running: shelter, food, transportation to work, basic clothing, medicine, and the bills that keep the lights on. A want is something that makes life more enjoyable: streaming services, takeout, new sneakers when your old ones still work, the upgraded phone when yours is fine.",
+            "type": "paragraph"
+          },
+          {
+            "text": "The problem is that almost nothing is purely one or the other. You need to eat, but you don't need to eat out. You need a phone, but you don't need the newest model. You need clothes, but you don't need another hoodie in a color you already own. The category depends on context: your income, your obligations, your health, and what's already in your closet.",
+            "type": "paragraph"
+          },
+          {
+            "text": "That's why a rigid list of \"needs\" rarely survives contact with real life. A better approach is a filter you can apply in the moment, one that accounts for the fact that the same purchase can be a need for one person and a want for another.",
+            "type": "paragraph"
+          },
+          {
+            "text": "The Three-Question Spending Filter",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "Before you buy something that wasn't already in your plan, run it through three questions. You don't need to write anything down for most purchases, but the questions slow you down just enough to make a conscious choice.",
+            "type": "paragraph"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Would my life get meaningfully harder without this? If yes, it leans toward a need. If no, it leans toward a want.",
+              "Is there a cheaper option that solves the same problem? If yes, the cheaper option is the need and the upgrade is the want.",
+              "Does this fit the money I've already set aside for spending? If yes, you can buy it without guilt. If no, it's a signal to wait, adjust, or skip."
+            ],
+            "ordered": true
+          },
+          {
+            "text": "The third question is the one people skip, and it's the most important. A want isn't a problem if it fits your plan. A need becomes a problem when it wasn't planned for and it wrecks the rest of your budget. The filter isn't about labeling purchases as good or bad. It's about making sure your spending matches your priorities.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Keep a running note on your phone called \"Maybe.\" When a want pops up, add it with the price. At your next payday, look at the list. Some items will still feel worth it. Most won't. That's the filter doing its job.",
+            "type": "callout",
+            "title": "Try this",
+            "variant": "tip"
+          },
+          {
+            "text": "A Simple Table for Sorting Your Regular Expenses",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "The three questions work well for one-off purchases. For your recurring expenses, it helps to sort them once so you're not re-deciding every month. Use a simple table with three columns: Bills, Spending, and Gray Area. Bills are the non-negotiables that keep your life running. Spending is the flexible money you've chosen to enjoy. Gray Area is everything that could go either way depending on context.",
+            "type": "paragraph"
+          },
+          {
+            "rows": [
+              ["Rent or mortgage", "Streaming subscriptions", "Groceries"],
+              ["Utilities", "Hobbies", "Phone plan"],
+              ["Insurance", "Dining out", "Transportation"],
+              ["Minimum debt payments", "New clothes", "Internet"],
+              ["Basic groceries", "Upgraded tech", "Gym membership"]
+            ],
+            "type": "table",
+            "caption": "Sort your recurring expenses into three columns",
+            "columns": [
+              "Bills (non-negotiable)",
+              "Spending (flexible)",
+              "Gray Area (context decides)"
+            ]
+          },
+          {
+            "text": "Notice that groceries show up in two columns. That's on purpose. Basic groceries are a bill. The fancy cheese, the prepared meals, and the impulse snacks are spending. The same purchase can shift columns depending on how you buy it.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Once you've sorted your regular expenses, mark the genuinely gray rows and add a note explaining which question resolves each one. Then add a rule at the bottom of the table: any row that lands in the Spending column gets funded only after the Bills column is covered. That single rule prevents the most common budgeting mistake, which is letting wants quietly eat the money that was supposed to cover needs.",
+            "type": "paragraph"
+          },
+          {
+            "text": "How to Handle the Gray Areas Without Guilt",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "The gray area is where most budgets fall apart, because people try to force a binary answer. Instead, give yourself a rule for each gray item. A rule is a pre-made decision, so you don't have to relitigate it every time.",
+            "type": "paragraph"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Groceries: Set a weekly amount for basics, and treat anything above that as spending. If you go over, it comes out of your spending money, not your bills.",
+              "Phone: Keep the plan that covers your needs. Upgrades come from spending money, and only after the old phone is actually failing.",
+              "Transportation: The commute is a need. The upgrade, the extras, and the convenience options are wants.",
+              "Internet: The basic speed you need for work or school is a bill. The premium tier is a want unless your work genuinely requires it.",
+              "Gym or wellness: If it's doctor-recommended or central to your health, it's closer to a need. If it's aspirational, it's a want, and that's fine as long as it fits your spending."
+            ],
+            "ordered": false
+          },
+          {
+            "text": "The point of these rules isn't to be perfect. It's to remove the daily decision fatigue. When you've already decided how you'll handle groceries or your phone, you stop having the same argument with yourself every week.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Spending money on wants is not a failure. A budget that leaves no room for enjoyment is a budget you'll abandon. The goal is to make wants intentional, not to eliminate them.",
+            "type": "callout",
+            "title": "No judgment",
+            "variant": "info"
+          },
+          {
+            "text": "The Payday Sort: Where the Filter Meets Your Actual Money",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "The filter works best when it's tied to your payday. On the day you get paid, sort your money into three buckets: bills, spending, and savings. Bills get covered first. Savings gets moved next, even if it's a small amount. Whatever is left is your spending money, and you can spend it on wants without guilt because the needs are already handled.",
+            "type": "paragraph"
+          },
+          {
+            "text": "This is the same idea behind a simple payday plan. If you want a step-by-step version, see our guide to the 3-bucket payday plan: bills, spending, and savings. It pairs naturally with the needs vs wants filter because it forces the sort to happen before the spending, not after.",
+            "type": "paragraph"
+          },
+          {
+            "text": "If your income changes from paycheck to paycheck, the filter still works. You just sort based on what actually arrived. Our article on how to plan your bills when your paycheck changes every time walks through that version.",
+            "type": "paragraph"
+          },
+          {
+            "text": "When a Want Becomes a Need",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "Sometimes a want quietly becomes a need, and it's worth noticing when that happens. A car is a want until you need it to get to work. A laptop is a want until your job requires one. Winter boots are a want until the ones you have leak.",
+            "type": "paragraph"
+          },
+          {
+            "text": "The signal is usually that the item is now solving a problem you can't solve another way. When that happens, it's not a failure of discipline. It's a change in circumstances, and the right response is to plan for it, not to feel bad about it.",
+            "type": "paragraph"
+          },
+          {
+            "text": "This is where a sinking fund helps. A sinking fund is money you set aside a little at a time for an expense you know is coming. If you know your phone will eventually die or your tires will eventually wear out, a sinking fund turns a future need into a planned expense instead of an emergency. Our guide on how to start a sinking fund explains the system, and if you're not sure how much to set aside, how much should you put in a sinking fund walks through building a plan from cost and due date.",
+            "type": "paragraph"
+          },
+          {
+            "text": "The Waiting Rule for Unplanned Purchases",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "Not every purchase needs a deep analysis. But unplanned purchases are where budgets tend to leak. A simple waiting rule handles most of them: when something you didn't plan for catches your eye, write it down with the price and decide at your next payday sort.",
+            "type": "paragraph"
+          },
+          {
+            "text": "This does two things. It gives you time to notice whether you actually still want the item, and it moves the decision into a moment when you can see your real numbers. Most impulse wants lose their urgency within a few days. The ones that don't are usually worth planning for.",
+            "type": "paragraph"
+          },
+          {
+            "text": "If you want a structured version of this, our 7-day no-spend reset is a practical plan for cutting impulse spending without feeling deprived. And if you're looking for ways to spend less on the things you still want, 10 spending swaps that help you spend less without feeling deprived has ideas that don't require giving anything up.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Where the Filter Fits in Your Bigger Plan",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "The needs vs wants filter is a decision tool, not a whole budgeting system. It works best when it sits inside a simple structure. That structure usually looks like this: a payday routine that sorts your money, a small emergency fund for the surprises, sinking funds for the expenses you can see coming, and a spending plan that gives you permission to enjoy what's left.",
+            "type": "paragraph"
+          },
+          {
+            "text": "If you're building that structure from scratch, start with the payday reset, which covers what to do in the first few minutes after you get paid. From there, a one-page monthly money map can keep the whole thing visible without turning it into a project. And if you're working toward a specific goal, a 12-month savings challenge can give the filter something to point at.",
+            "type": "paragraph"
+          },
+          {
+            "text": "None of this requires you to be perfect. It requires you to make the sort once, then let the rules do the work. The filter isn't about restricting your life. It's about making sure the money you spend goes toward the things you actually care about, and the things you don't care about stop quietly draining your budget.",
+            "type": "paragraph"
+          },
+          {
+            "text": "A Quick Recap",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "type": "list",
+            "items": [
+              "Needs and wants are a spectrum, not two boxes. Context decides where most purchases land.",
+              "Run unplanned purchases through three questions: would life get harder without it, is there a cheaper option, and does it fit your spending money?",
+              "Sort your recurring expenses into bills, spending, and gray area, then write a rule for each gray item.",
+              "Fund bills first, then savings, then spending. Wants are fine when they fit the plan.",
+              "Use a waiting rule for unplanned purchases, and decide at your next payday sort.",
+              "When a want becomes a need, plan for it with a sinking fund instead of treating it as a failure."
+            ],
+            "ordered": false
+          },
+          {
+            "type": "faq",
+            "items": [
+              {
+                "a": "No. A budget with no room for wants is a budget you won't stick to. The goal is to make wants intentional by funding them after your bills and savings are covered, not to eliminate them.",
+                "q": "Is it bad to spend money on wants?"
+              },
+              {
+                "a": "Ask whether your life would get meaningfully harder without it, whether a cheaper option solves the same problem, and whether it fits the spending money you've already set aside. If it fails the third question, it's a want you can plan for later.",
+                "q": "How do I decide if something is a need or a want?"
+              },
+              {
+                "a": "Treat it as a gray area and write a rule for it. For example, set a weekly amount for the basics and treat anything above that as spending. A pre-made rule removes the daily decision.",
+                "q": "What if I genuinely can't tell?"
+              },
+              {
+                "a": "Yes. You sort based on what actually arrived rather than a fixed number. The order stays the same: bills first, then savings, then spending.",
+                "q": "Does this work if my income changes every month?"
+              },
+              {
+                "a": "Run a subscription audit. Keep the ones you use regularly, cancel the ones you don't, and downgrade the ones you use occasionally. That's the filter applied to recurring wants.",
+                "q": "What about subscriptions I barely use?"
+              }
+            ]
+          }
+        ],
+        "contentPlan": {
+          "id": "fc14d7303788b10eace305e034189f183572edc1f00917b9319a021680507eb6",
+          "owner": {
+            "briefId": "cmuot1u4e0004p6073fqc7fio",
+            "topicId": "cmuot1i0c0006pf01mo7acqag",
+            "articleId": "d051c097-a475-47f8-889a-75b5be7fd104",
+            "projectId": "cmu62inov0000nx0zx5iru2ke",
+            "briefIdentity": "3e9db0205165127e9e80987863c2aa034ddf126b037c67c3aac6ff876beef1b6"
+          },
+          "claims": [],
+          "objects": [
+            {
+              "id": "59040176960dc9fe4ffc2958e6a23f86cc473d81f779d57cbca3f6fe1e682110",
+              "name": "Suggested steps 3",
+              "block": {
+                "type": "list",
+                "items": [
+                  "Mark the genuinely gray rows (groceries, phone plan, transportation, internet) and add a note column explaining which question resolves each one.",
+                  "Add a rule at the bottom of the table: any row that lands in the Spending column gets funded only after the Bills column is covered."
+                ],
+                "ordered": true
+              },
+              "verification": "SOURCE_AUTHORED",
+              "sourceSections": [2]
+            },
+            {
+              "id": "f9e8ed5dd5632175eaf76b0f1e9ef18f84989b02cf00389741c3b6823bc535d0",
+              "name": "Suggested steps 6",
+              "block": {
+                "type": "list",
+                "items": [
+                  "Use a waiting rule for unplanned purchases: write the item and the price down, then decide at the next payday sort."
+                ],
+                "ordered": true
+              },
+              "verification": "SOURCE_AUTHORED",
+              "sourceSections": [5]
+            }
+          ],
+          "version": "content-plan@2",
+          "selection": {
+            "objectIds": [
+              "80c34173d8b126593549a833a38e964da5d81b56b424c3daeb5ab99e1c772b76",
+              "57d1e5261df02e64f2f72be21ef0f6a7c091ad0756ffa59d483e9acf1161e71e"
+            ],
+            "catalogVersion": 2
+          },
+          "topicTitle": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+          "wordTarget": 2000,
+          "briefSnapshot": {
+            "angle": "Treat \"needs vs wants\" as a repeatable 3-question spending filter you run in the moment — not a moral label. The article gives readers a decision rule, a sortable reference table, and a payday habit so the filter becomes automatic, and it explicitly handles the gray zone (a want that protects a need, a need with a cheaper version) instead of pretending every purchase is obvious.",
+            "claims": [
+              {
+                "claim": "Readers should run a three-question filter — coverage, 30-day consequence, cheaper substitute — before assigning a purchase to a bills or spending bucket.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "If a purchase fails the coverage and consequence questions, treat it as a want and fund it from the spending bucket; if it passes either, treat it as a need and pay it from the bills bucket.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "If a purchase passes the consequence question but a cheaper substitute passes the substitute question, choose the substitute now and revisit the upgrade at the next payday.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "If a purchase fails the consequence question but the reader still wants it, move the exact amount into the spending bucket and buy only when that bucket covers it.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "Treat a want that prevents a larger expense within 90 days as a need with a ceiling, and set that ceiling before shopping.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "On payday, confirm the bills bucket covers every bill due before the next paycheck, then split the remainder into spending and savings buckets.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "If the spending bucket cannot cover a want, choose one of three actions: wait until the next payday, reduce to the cheaper substitute, or move the purchase to a sinking fund with a target date.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "Keep some wants in the budget on purpose, because a plan with zero wants is the plan people abandon first.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "Use a waiting rule for unplanned purchases: write down the item and price, then decide at the next payday sort.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "Sort recurring purchases once using the filter, then re-run it only on new or unusual purchases.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "Treat gifts and holidays as planned wants funded through a sinking fund so they stop arriving as budget surprises.",
+                "claimType": "EDITORIAL_ADVICE"
+              },
+              {
+                "claim": "Worked example with ILLUSTRATIVE_ASSUMPTION inputs: rent, a phone bill, and a streaming subscription are each run through the three questions to show how they land in different buckets.",
+                "claimType": "EXAMPLE"
+              }
+            ],
+            "outline": [
+              {
+                "points": [
+                  "Open with the trap: most people answer the question emotionally and then reverse-engineer a justification, so the label arrives after the decision is already made.",
+                  "Reframe the goal: the point of needs vs wants budgeting is not to feel guilty about wants — it is to make sure needs are covered first and wants are funded on purpose.",
+                  "State the article's promise: one filter you can run in under 60 seconds, plus a table you can save and reuse.",
+                  "Callout: the filter is a tool for prioritizing, not a verdict on your character."
+                ],
+                "heading": "Why \"Is This a Need or a Want?\" Is the Wrong First Question",
+                "blockTypes": ["heading", "paragraph", "callout"]
+              },
+              {
+                "points": [
+                  "Question 1 — Coverage: Is this money already covered by a bill, a sinking fund, or an emergency fund? If yes, it is a need you planned for; if no, keep going.",
+                  "Question 2 — Consequence: If you skip this for 30 days, does something break, stop working, or get more expensive? A yes points to need; a no points to want.",
+                  "Question 3 — Substitution: Is there a cheaper version that does the same job for the next 30 days? If yes, you have found a need with a want upgrade attached.",
+                  "Decision rule to state explicitly: If it fails Question 1 and Question 2, treat it as a want and fund it from your spending bucket. If it passes Question 1 or Question 2, treat it as a need and pay it from your bills bucket.",
+                  "If a purchase passes Question 2 but a cheaper substitute passes Question 3, choose the substitute now and revisit the upgrade at your next payday.",
+                  "If a purchase fails Question 2 but you still want it, choose to move the exact amount into your spending bucket and buy it only when that bucket can cover it.",
+                  "Give one worked example using labeled ILLUSTRATIVE_ASSUMPTION numbers: rent, phone bill, and a streaming subscription, showing how each lands in a different bucket."
+                ],
+                "heading": "The 3-Question Spending Filter",
+                "blockTypes": ["heading", "list", "table", "example", "callout"]
+              },
+              {
+                "points": [
+                  "Provide a table template with columns for Item, Fails Coverage?, Fails 30-Day Consequence?, Has Cheaper Substitute?, Bucket (Bills/Spending), and Action.",
+                  "Rows to include as starting examples: rent or mortgage, utilities, groceries, prescription medication, minimum debt payments, transportation to work, phone plan, internet, insurance premiums, streaming subscriptions, takeout, new sneakers when you already own a wearable pair, a gym membership, a hobby purchase, a gift for a friend.",
+                  "Mark the genuinely gray rows (groceries, phone plan, transportation, internet) and add a note column explaining which question resolves each one.",
+                  "Add a rule at the bottom of the table: any row that lands in the Spending column gets funded only after the Bills column is covered.",
+                  "Encourage the reader to add five of their own recurring purchases to the table before closing the page."
+                ],
+                "heading": "Needs vs Wants Examples: A Sortable Reference Table",
+                "blockTypes": ["heading", "table", "list", "callout"]
+              },
+              {
+                "points": [
+                  "Name the pattern: a want can protect a need when it prevents a bigger cost later — a good pair of work shoes is a want on the receipt and a need in the budget.",
+                  "Give the test: ask whether skipping it raises the odds of a larger expense within the next 90 days. If yes, treat it as a need with a ceiling, and set that ceiling before you shop.",
+                  "Name the opposite pattern: a need with a want upgrade — the basic version is the need, the premium version is the want, and the gap between them is the want you are choosing to fund.",
+                  "Give the test: price the basic version first, then ask whether the upgrade is worth delaying another spending goal.",
+                  "Callout: the filter does not require you to buy the cheapest option — it requires you to know which part you are choosing to pay extra for."
+                ],
+                "heading": "The Gray Zone: Wants That Protect Needs and Needs With Upgrades",
+                "blockTypes": ["heading", "paragraph", "list", "callout"]
+              },
+              {
+                "points": [
+                  "On payday, list every bill due before your next paycheck and confirm the bills bucket covers them before anything else moves.",
+                  "Move the remaining amount into two visible buckets — spending and savings — so wants have a designated home instead of competing with rent.",
+                  "Run the 3-question filter on anything you plan to buy this pay period and write the bucket next to it.",
+                  "If the spending bucket cannot cover a want, choose one of three actions: wait until the next payday, reduce the want to its cheaper substitute, or move the purchase to a sinking fund with a target date.",
+                  "Set a recurring 10-minute calendar reminder on payday to redo the sort — the filter only works if it runs on a schedule."
+                ],
+                "heading": "Turning the Filter Into Budget Priorities: The Payday Sort",
+                "blockTypes": ["heading", "list", "callout"]
+              },
+              {
+                "points": [
+                  "Keep wants in the budget on purpose — a plan with zero wants is the plan people abandon first.",
+                  "Use a waiting rule for unplanned purchases: write the item and the price down, then decide at the next payday sort.",
+                  "Separate \"I want this\" from \"I want this today\" — the filter is designed to slow the second one down, not the first.",
+                  "When you do buy a want, mark it as planned in your notes so the next sort does not treat it as a slip.",
+                  "Callout: skipping a want is a budgeting decision, not a punishment; funding it on purpose is also a budgeting decision."
+                ],
+                "heading": "Mindful Spending Without Deprivation",
+                "blockTypes": ["heading", "list", "callout"]
+              },
+              {
+                "points": [
+                  "Labeling everything a need to avoid guilt — if every row passes Question 2, the filter is not being applied honestly.",
+                  "Labeling everything a want and underfunding real obligations — check the bills bucket first before cutting.",
+                  "Applying the filter only to big purchases — small recurring wants are the ones that quietly crowd out savings.",
+                  "Skipping the cheaper-substitute question — it is the fastest way to free up money without giving anything up.",
+                  "Rebuilding the table from scratch every month instead of updating the saved version."
+                ],
+                "heading": "Common Filter Mistakes to Avoid",
+                "blockTypes": ["heading", "list"]
+              },
+              {
+                "points": [
+                  "Is a subscription a need or a want? Run Question 2: if canceling it for 30 days breaks nothing, it is a want.",
+                  "What if my partner and I disagree on the label? Use the same three questions rather than arguing about the label — the questions produce a bucket, the label produces a fight.",
+                  "Do I need to re-sort every purchase? No — sort recurring items once, then re-run the filter on new or unusual purchases.",
+                  "What if a want turns out to be more important than I thought? Move it to a sinking fund with a target date and let it earn its place in the budget.",
+                  "Where do gifts and holidays go? Treat them as planned wants with a sinking fund so they stop arriving as surprises."
+                ],
+                "heading": "Frequently Asked Questions",
+                "blockTypes": ["heading", "faq", "paragraph"]
+              }
+            ],
+            "keywords": [
+              "needs vs wants budgeting",
+              "needs vs wants examples",
+              "spending decisions",
+              "budget priorities",
+              "mindful spending",
+              "needs vs wants spending filter",
+              "how to decide needs vs wants",
+              "budgeting for beginners needs vs wants",
+              "payday spending sort",
+              "wants in a budget"
+            ],
+            "wordTarget": 2000,
+            "calculationRequests": [
+              {
+                "kind": "percent",
+                "inputs": {
+                  "total": 200,
+                  "value": 60
+                },
+                "cadence": "MONTHLY",
+                "purpose": "ILLUSTRATIVE_ASSUMPTION",
+                "sourceSection": 2
+              }
+            ]
+          },
+          "internalLinks": [
+            {
+              "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+              "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+              "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months"
+            },
+            {
+              "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+              "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+              "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+            },
+            {
+              "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+              "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+              "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+            },
+            {
+              "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+              "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+              "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+            },
+            {
+              "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings",
+              "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+              "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings"
+            },
+            {
+              "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+              "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+              "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+            },
+            {
+              "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+              "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+              "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+            },
+            {
+              "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+              "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+              "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+            },
+            {
+              "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+              "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+              "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+            },
+            {
+              "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+              "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+              "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+            },
+            {
+              "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+              "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+              "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+            },
+            {
+              "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+              "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+              "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived"
+            },
+            {
+              "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade",
+              "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+              "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade"
+            },
+            {
+              "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+              "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+              "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish"
+            },
+            {
+              "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+              "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+              "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You"
+            },
+            {
+              "path": "/article/how-to-build-a-one-page-monthly-money-map",
+              "slug": "how-to-build-a-one-page-monthly-money-map",
+              "title": "How to Build a One-Page Monthly Money Map"
+            },
+            {
+              "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+              "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+              "title": "10 Things to Check Before You Buy Something You Didn’t Plan For"
+            },
+            {
+              "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide",
+              "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+              "title": "Repair It or Replace It? A Simple Money Decision Guide"
+            },
+            {
+              "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for",
+              "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+              "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For"
+            }
+          ],
+          "excludedSources": [
+            {
+              "path": "outline.0.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.0.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.0.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.0.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.5",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.1.points.6",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.2.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.2.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.2.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.3.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.3.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.3.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.3.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.3.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.4.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.4.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.4.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.4.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.4.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.5.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.5.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.5.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.5.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.6.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.6.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.6.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.6.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.6.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.7.points.0",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.7.points.1",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.7.points.2",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.7.points.3",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "outline.7.points.4",
+              "reason": "Not a certified instruction or structured calculation request"
+            },
+            {
+              "path": "calculationRequests.0",
+              "reason": "Calculation inputs could not be resolved to canonical formula keys"
+            },
+            {
+              "path": "claims.0",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.1",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.2",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.3",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.4",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.5",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.6",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.7",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.8",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.9",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.10",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            },
+            {
+              "path": "claims.11",
+              "reason": "Brief claim labels are not evidence; not admitted to the plan"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

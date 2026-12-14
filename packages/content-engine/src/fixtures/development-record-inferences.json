@@ -1,0 +1,672 @@
+{
+  "cases": [
+    {
+      "id": "ar2-holdout-06",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-06",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-06",
+          "briefId": "canary-brief-ar2-holdout-06",
+          "briefIdentity": "61716a44305db14ff8ba7b01160bae4edebfee965d943e98452cdb61fc0b82c3"
+        },
+        "topicTitle": "9 Community Garden Project Spending Categories",
+        "briefSnapshot": {
+          "angle": "Use 9 Community Garden Project Spending Categories for the reader task: 9 Community Garden Project Spending Categories.",
+          "outline": [
+            {
+              "heading": "Read the suggested scope and uses",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "9 Community Garden Project Spending Categories",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Apply it to your own records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["9 community garden project spending categories"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@30",
+            "promiseId": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5",
+            "topicInputHash": "00933976379f91e139fbecc2ebea69d36066982f241ea5219cf4e863f2da30c0",
+            "readerIntent": "Use 9 Community Garden Project Spending Categories to address 9 Community Garden Project Spending Categories.",
+            "centralUtilityName": "9 Community Garden Project Spending Categories",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Seeds and Seedlings",
+                  "Soil Amendments and Compost",
+                  "Mulch and Ground Cover",
+                  "Garden Tools and Equipment",
+                  "Water and Irrigation Supplies",
+                  "Raised Beds and Containers",
+                  "Fencing and Pest Barriers",
+                  "Signage and Learning Materials",
+                  "Permits and Admin Fees"
+                ]
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 0,
+                "block": {
+                  "type": "table",
+                  "columns": ["Member", "Example costs"],
+                  "rows": [
+                    [
+                      "Seeds and Seedlings",
+                      "Example costs for vegetable, herb, and flower seed packets, transplants, and starter seedlings."
+                    ],
+                    [
+                      "Soil Amendments and Compost",
+                      "Example costs for bagged compost, aged manure, peat moss, and mineral soil amendments."
+                    ],
+                    [
+                      "Mulch and Ground Cover",
+                      "Example costs for straw, wood chips, leaf mulch, and low-growing ground cover plants."
+                    ],
+                    [
+                      "Garden Tools and Equipment",
+                      "Example costs for hand trowels, pruners, hoes, watering cans, and wheelbarrows."
+                    ],
+                    [
+                      "Water and Irrigation Supplies",
+                      "Example costs for hoses, timers, drip lines, spray nozzles, and rain barrels."
+                    ],
+                    [
+                      "Raised Beds and Containers",
+                      "Example costs for lumber, corner brackets, fabric grow bags, and planter containers."
+                    ],
+                    [
+                      "Fencing and Pest Barriers",
+                      "Example costs for wire mesh, row covers, netting, and low garden fence panels."
+                    ],
+                    [
+                      "Signage and Learning Materials",
+                      "Example costs for plant labels, interpretive signs, printed guides, and workshop handouts."
+                    ],
+                    [
+                      "Permits and Admin Fees",
+                      "Example costs for application paperwork, plot registration, water access, and site use permissions."
+                    ]
+                  ],
+                  "caption": "Optional examples and uses for the complete named set."
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "SECONDARY",
+                "explanationGoal": "Prepare the reader-owned information needed by the exact displayed object."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Read the complete source object as displayed without repeating its members in prose."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Apply the displayed object using reader-owned records and keep unknown details open for checking."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "e91fb121a16aedc319b286af464e7052522ba0f1fc220936edfb340c092e8b2f",
+            "name": "Canonical CATEGORY_SET: 9 Community Garden Project Spending Categories",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Seeds and Seedlings",
+                "Soil Amendments and Compost",
+                "Mulch and Ground Cover",
+                "Garden Tools and Equipment",
+                "Water and Irrigation Supplies",
+                "Raised Beds and Containers",
+                "Fencing and Pest Barriers",
+                "Signage and Learning Materials",
+                "Permits and Admin Fees"
+              ]
+            }
+          },
+          {
+            "id": "869a56f27a8b88888d72c413c280ed4716056a122e4095ba397f217c367a1dc1",
+            "name": "Secondary reader utility: Read the suggested scope and uses",
+            "sourceSections": [0],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Optional examples and uses for the complete named set.",
+              "columns": ["Member", "Example costs"],
+              "rows": [
+                [
+                  "Seeds and Seedlings",
+                  "Example costs for vegetable, herb, and flower seed packets, transplants, and starter seedlings."
+                ],
+                [
+                  "Soil Amendments and Compost",
+                  "Example costs for bagged compost, aged manure, peat moss, and mineral soil amendments."
+                ],
+                [
+                  "Mulch and Ground Cover",
+                  "Example costs for straw, wood chips, leaf mulch, and low-growing ground cover plants."
+                ],
+                [
+                  "Garden Tools and Equipment",
+                  "Example costs for hand trowels, pruners, hoes, watering cans, and wheelbarrows."
+                ],
+                [
+                  "Water and Irrigation Supplies",
+                  "Example costs for hoses, timers, drip lines, spray nozzles, and rain barrels."
+                ],
+                [
+                  "Raised Beds and Containers",
+                  "Example costs for lumber, corner brackets, fabric grow bags, and planter containers."
+                ],
+                [
+                  "Fencing and Pest Barriers",
+                  "Example costs for wire mesh, row covers, netting, and low garden fence panels."
+                ],
+                [
+                  "Signage and Learning Materials",
+                  "Example costs for plant labels, interpretive signs, printed guides, and workshop handouts."
+                ],
+                [
+                  "Permits and Admin Fees",
+                  "Example costs for application paperwork, plot registration, water access, and site use permissions."
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "00933976379f91e139fbecc2ebea69d36066982f241ea5219cf4e863f2da30c0",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "9 Community Garden Project Spending Categories",
+            "primaryKeyword": "9 community garden project spending categories",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CATEGORY_SET",
+          "subject": "9 community garden project spending categories",
+          "cardinality": 9,
+          "memberUnit": "categories",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Categories",
+              "start": 36,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "9 Community Garden Project Spending Categories",
+              "start": 0,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "categories",
+              "start": 36,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "9 community garden project spending categories",
+              "start": 0,
+              "end": 46,
+              "kind": "CATEGORY_SET",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5"
+        },
+        "selection": {
+          "objectIds": [
+            "f5aa2aa55d7613530b1785b60ed077b0e7b43b58be6cf8fcd1b36840f5cc85f3",
+            "665acf162968488e60c674192ed59833c43b2555cb828e555bcaea41bc81a83e"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "a83c5a96c8debefae018f54263304b3b67c3ac928af4dfdaab7cf3b137e3343d"
+      },
+      "text": "If you garden on a shared plot, you might record only your portion of a rain barrel or drip line under Water and Irrigation Supplies, while a neighbor records theirs separately. When you paid for the whole group, you may instead keep the full amount there. Whose expense is a shared timer, and does your note say so?"
+    },
+    {
+      "id": "feq-holdout-artifact_optional-1",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "feq-holdout-artifact_optional-1",
+          "projectId": "isolated-live-canary",
+          "topicId": "feq-holdout-artifact_optional-1",
+          "briefId": "canary-brief-feq-holdout-artifact_optional-1",
+          "briefIdentity": "978eaf43402b9c57298bacdaa3b7c42ea5d382dab43d43c489e6ad2111cda602"
+        },
+        "topicTitle": "How a Family Budget Can Reflect Changing Priorities",
+        "briefSnapshot": {
+          "angle": "An editorial essay that helps readers see how their family budget can be a living reflection of changing priorities, with practical steps to review, adjust, and discuss those shifts.",
+          "outline": [
+            {
+              "heading": "List the Priorities Your Family Budget Currently Reflects",
+              "points": [
+                "Explain that every budget allocation implies a priority.",
+                "Ask the reader to write down what they think their current budget prioritizes.",
+                "Suggest looking at fixed expenses and discretionary spending to infer priorities."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "Review Recent Spending Against Those Priorities",
+              "points": [
+                "Encourage comparing actual spending from the last month or two to the priorities identified.",
+                "Point out that mismatches are normal and can reveal shifting priorities.",
+                "Suggest noting areas where spending aligns or diverges without judgment."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "Adjust One Budget Category for a Changing Priority",
+              "points": [
+                "Guide the reader to choose a single category to adjust.",
+                "Discuss how small shifts can reflect a new priority without overhauling the whole budget.",
+                "Suggest considering trade-offs: what will be reduced or increased."
+              ],
+              "blockTypes": ["heading", "paragraph", "example"]
+            },
+            {
+              "heading": "Discuss Priority Changes with Your Family",
+              "points": [
+                "Explain the value of a family conversation about changing priorities.",
+                "Offer prompts for discussion, such as what matters most right now.",
+                "Suggest agreeing on one adjustment to try together."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            }
+          ],
+          "keywords": [
+            "family budget changing priorities",
+            "family budget changing priorities practical guide"
+          ],
+          "wordTarget": 900,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "e80d5129ec9b2a89d22815667a5bf3962881a7457ea4059a499fc21afb843365",
+            "sourceSections": [],
+            "missingReasons": []
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@25",
+            "promiseId": "e80d5129ec9b2a89d22815667a5bf3962881a7457ea4059a499fc21afb843365",
+            "topicInputHash": "fb4a1d99303fe2d65cdf60e282a74b9787efc5be973b0bc40443895bbe4cc25f",
+            "readerIntent": "The reader wants practical guidance on how to adapt their family budget as their priorities change, including how to review, adjust, and discuss those changes without feeling overwhelmed.",
+            "centralUtilityName": "Reflecting Changing Priorities in a Family Budget",
+            "secondarySources": [],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Help the reader identify what priorities their current family budget reflects through allocation patterns."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "EXPLANATION",
+                "explanationGoal": "Guide the reader to compare recent spending with their stated priorities and notice any gaps or shifts."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Walk the reader through making a concrete adjustment to one budget category to reflect a changing priority."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "APPLICATION",
+                "explanationGoal": "Support the reader in having a family conversation about changing priorities and agreeing on one budget adjustment."
+              }
+            ],
+            "creativeRepresentations": [],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 900,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "fb4a1d99303fe2d65cdf60e282a74b9787efc5be973b0bc40443895bbe4cc25f",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "How a Family Budget Can Reflect Changing Priorities",
+            "primaryKeyword": "family budget changing priorities",
+            "secondaryKeywords": ["family budget changing priorities practical guide"],
+            "notes": "An editorial essay about reader experience; no artifact promise or manufactured structured utility. No population claims.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "ARTIFACT_OPTIONAL",
+            "briefIntent": ""
+          },
+          "kind": "ARTIFACT_OPTIONAL",
+          "subject": "family budget changing priorities",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": false,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [],
+          "reasons": [],
+          "id": "e80d5129ec9b2a89d22815667a5bf3962881a7457ea4059a499fc21afb843365"
+        },
+        "selection": {
+          "objectIds": [],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "815e48bd9bdc978ff6d7890865e6561a93436fee324bcfc8bd21458b3a67ed91"
+      },
+      "text": "To see what your current family budget reflects, look at how money is actually divided across categories rather than at what you intend. The shares you give to housing, food, savings, or activities show which priorities are currently funded. If one area consistently receives more, that pattern itself is the priority your budget reflects. You might note which categories feel aligned with your family\u2019s present life and which do not."
+    }
+  ]
+}

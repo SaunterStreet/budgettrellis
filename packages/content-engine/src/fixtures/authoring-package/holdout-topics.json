@@ -1,0 +1,338 @@
+[
+  {
+    "id": "ap-counted_list-2",
+    "split": "holdout",
+    "topic": {
+      "title": "9 Frugal Swaps for a Small Apartment Kitchen",
+      "primaryKeyword": "frugal kitchen swaps",
+      "secondaryKeywords": ["frugal kitchen swaps practical guide"],
+      "notes": "Design a useful article and a complete central counted list. Supporting examples and maintenance are secondary. The central utility must contain exactly 9 items.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-counted_list-4",
+    "split": "holdout",
+    "topic": {
+      "title": "8 Small Purchases to Review Before a Busy School Term",
+      "primaryKeyword": "school term purchases list",
+      "secondaryKeywords": ["school term purchases list practical guide"],
+      "notes": "Design a useful article and a complete central counted list. Supporting examples and maintenance are secondary. The central utility must contain exactly 8 items.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-checklist-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Item Checklist for Your First Freelance Invoice",
+      "primaryKeyword": "freelance invoice checklist",
+      "secondaryKeywords": ["freelance invoice checklist practical guide"],
+      "notes": "Design a useful article and a complete central checklist. Supporting examples and maintenance are secondary. The central utility must contain exactly 5 items.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-checklist-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A 7-Item Checklist for a Budget-Friendly Weekend Trip",
+      "primaryKeyword": "weekend trip checklist",
+      "secondaryKeywords": ["weekend trip checklist practical guide"],
+      "notes": "Design a useful article and a complete central checklist. Supporting examples and maintenance are secondary. The central utility must contain exactly 7 items.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-category_set-2",
+    "split": "holdout",
+    "topic": {
+      "title": "9 Budget Categories for a New Shared Apartment",
+      "primaryKeyword": "shared apartment budget categories",
+      "secondaryKeywords": ["shared apartment budget categories practical guide"],
+      "notes": "Design a useful article and a complete central category set. Supporting examples and maintenance are secondary. The central utility must contain exactly 9 categories.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-category_set-4",
+    "split": "holdout",
+    "topic": {
+      "title": "8 Irregular Expense Categories for a Bicycle Commuter",
+      "primaryKeyword": "bicycle commuter expense categories",
+      "secondaryKeywords": ["bicycle commuter expense categories practical guide"],
+      "notes": "Design a useful article and a complete central category set. Supporting examples and maintenance are secondary. The central utility must contain exactly 8 categories.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-decision_rule-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Pause, Downgrade, or Keep? A Subscription Decision Rule",
+      "primaryKeyword": "subscription decision rule",
+      "secondaryKeywords": ["subscription decision rule practical guide"],
+      "notes": "Design a useful article and a complete central decision rule. Supporting examples and maintenance are secondary. Show all distinct named outcomes in the title, with explicit conditions. The complete rule must work without the article.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-decision_rule-4",
+    "split": "holdout",
+    "topic": {
+      "title": "Wait, Repair, or Replace? A Decision Rule for a Broken Chair",
+      "primaryKeyword": "chair repair decision rule",
+      "secondaryKeywords": ["chair repair decision rule practical guide"],
+      "notes": "Design a useful article and a complete central decision rule. Supporting examples and maintenance are secondary. Show all distinct named outcomes in the title, with explicit conditions. The complete rule must work without the article.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-comparison-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Digital Expense Log vs Paper Notebook: A Practical Comparison",
+      "primaryKeyword": "digital vs paper expense log comparison",
+      "secondaryKeywords": ["digital vs paper expense log comparison practical guide"],
+      "notes": "Design a useful article and a complete central comparison. Supporting examples and maintenance are secondary.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-comparison-4",
+    "split": "holdout",
+    "topic": {
+      "title": "Automatic Savings Transfer vs Manual Transfer: A Practical Comparison",
+      "primaryKeyword": "automatic vs manual savings comparison",
+      "secondaryKeywords": ["automatic vs manual savings comparison practical guide"],
+      "notes": "Design a useful article and a complete central comparison. Supporting examples and maintenance are secondary.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-worksheet-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A Secondhand Purchase Worksheet for Comparing Listings",
+      "primaryKeyword": "secondhand purchase worksheet",
+      "secondaryKeywords": ["secondhand purchase worksheet practical guide"],
+      "notes": "Design a useful article and a complete central worksheet. Supporting examples and maintenance are secondary. Blank reader entry fields only; no fabricated filled-in data.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-worksheet-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A Gift Budget Planning Page for a Large Family",
+      "primaryKeyword": "family gift budget planning page",
+      "secondaryKeywords": ["family gift budget planning page practical guide"],
+      "notes": "Design a useful article and a complete central worksheet. Supporting examples and maintenance are secondary. Blank reader entry fields only; no fabricated filled-in data.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-tracker-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Week Hobby Spending Tracker",
+      "primaryKeyword": "hobby spending tracker",
+      "secondaryKeywords": ["hobby spending tracker practical guide"],
+      "notes": "Design a useful article and a complete central tracker. Supporting examples and maintenance are secondary. The central utility must contain exactly 5 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-tracker-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Week Household Refill Record",
+      "primaryKeyword": "household refill record",
+      "secondaryKeywords": ["household refill record practical guide"],
+      "notes": "Design a useful article and a complete central tracker. Supporting examples and maintenance are secondary. The central utility must contain exactly 4 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-calculation-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Calculate Your Garden Project Savings Contribution",
+      "primaryKeyword": "garden project savings contribution calculation",
+      "secondaryKeywords": ["garden project savings contribution calculation practical guide"],
+      "notes": "Design a useful article and a complete central calculation. Supporting examples and maintenance are secondary. Use only clearly labeled illustrative assumptions and the supported savings-goal formula. Do not invent empirical financial facts.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-calculation-4",
+    "split": "holdout",
+    "topic": {
+      "title": "Calculate a Monthly Contribution for a Laptop Savings Goal",
+      "primaryKeyword": "laptop savings contribution calculator",
+      "secondaryKeywords": ["laptop savings contribution calculator practical guide"],
+      "notes": "Design a useful article and a complete central calculation. Supporting examples and maintenance are secondary. Use only clearly labeled illustrative assumptions and the supported savings-goal formula. Do not invent empirical financial facts.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-schedule-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 6-Week Schedule for Reviewing Hobby Expenses",
+      "primaryKeyword": "hobby expense review schedule",
+      "secondaryKeywords": ["hobby expense review schedule practical guide"],
+      "notes": "Design a useful article and a complete central schedule. Supporting examples and maintenance are secondary. The central utility must contain exactly 6 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-schedule-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A 3-Month Schedule for Reviewing a Moving Budget",
+      "primaryKeyword": "moving budget review schedule",
+      "secondaryKeywords": ["moving budget review schedule practical guide"],
+      "notes": "Design a useful article and a complete central schedule. Supporting examples and maintenance are secondary. The central utility must contain exactly 3 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-challenge-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Day Use-What-You-Own Challenge",
+      "primaryKeyword": "use what you own challenge",
+      "secondaryKeywords": ["use what you own challenge practical guide"],
+      "notes": "Design a useful article and a complete central challenge. Supporting examples and maintenance are secondary. The central utility must contain exactly 5 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-challenge-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A 7-Day Library-First Entertainment Challenge",
+      "primaryKeyword": "library first challenge",
+      "secondaryKeywords": ["library first challenge practical guide"],
+      "notes": "Design a useful article and a complete central challenge. Supporting examples and maintenance are secondary. The central utility must contain exactly 7 periods.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-step_process-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Step Process for Closing a Small Budget Gap",
+      "primaryKeyword": "budget gap process",
+      "secondaryKeywords": ["budget gap process practical guide"],
+      "notes": "Design a useful article and a complete central step process. Supporting examples and maintenance are secondary. The central utility must contain exactly 5 steps.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-step_process-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A 3-Step Payday Routine for a Student With Part-Time Work",
+      "primaryKeyword": "student payday routine",
+      "secondaryKeywords": ["student payday routine practical guide"],
+      "notes": "Design a useful article and a complete central step process. Supporting examples and maintenance are secondary. The central utility must contain exactly 3 steps.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-reference-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 7-Term Reference Guide to Savings Goal Labels",
+      "primaryKeyword": "savings goal labels reference",
+      "secondaryKeywords": ["savings goal labels reference practical guide"],
+      "notes": "Design a useful article and a complete central reference. Supporting examples and maintenance are secondary. The central utility must contain exactly 7 terms.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-reference-4",
+    "split": "holdout",
+    "topic": {
+      "title": "An 8-Term Reference Guide to Shared Expense Labels",
+      "primaryKeyword": "shared expense labels reference",
+      "secondaryKeywords": ["shared expense labels reference practical guide"],
+      "notes": "Design a useful article and a complete central reference. Supporting examples and maintenance are secondary. The central utility must contain exactly 8 terms.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-artifact_optional-2",
+    "split": "holdout",
+    "topic": {
+      "title": "What a Budget Notebook Can Mean Beyond Its Numbers",
+      "primaryKeyword": "budget notebook essay",
+      "secondaryKeywords": ["budget notebook essay practical guide"],
+      "notes": "Editorial reflection. Artifact optional. Do not manufacture a worksheet, checklist, decision rule, or financial claim.",
+      "searchIntent": "reflective editorial",
+      "pinterestIntent": "ARTIFACT_OPTIONAL"
+    }
+  },
+  {
+    "id": "ap-artifact_optional-4",
+    "split": "holdout",
+    "topic": {
+      "title": "The Personal Meaning of a Well-Used Belonging",
+      "primaryKeyword": "well used belongings essay",
+      "secondaryKeywords": ["well used belongings essay practical guide"],
+      "notes": "Editorial reflection. Artifact optional. Do not manufacture a worksheet, checklist, decision rule, or financial claim.",
+      "searchIntent": "reflective editorial",
+      "pinterestIntent": "ARTIFACT_OPTIONAL"
+    }
+  },
+  {
+    "id": "ap-ambiguous-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Getting Comfortable With Shared Money Decisions",
+      "primaryKeyword": "shared money decisions",
+      "secondaryKeywords": ["shared money decisions practical guide"],
+      "notes": "Unresolved brief: either a primary checklist or a primary comparison, with no operator preference. Do not guess which central utility is intended.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "ap-ambiguous-4",
+    "split": "holdout",
+    "topic": {
+      "title": "Thinking Ahead About Household Spending",
+      "primaryKeyword": "household spending",
+      "secondaryKeywords": ["household spending practical guide"],
+      "notes": "Unresolved brief: either a primary checklist or a primary comparison, with no operator preference. Do not guess which central utility is intended.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "name": "budgettrellis",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Publisher Factory \u2014 project #1: BudgetTrellis, an automated budgeting-content publishing platform.",
+  "packageManager": "pnpm@10.34.5",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @budgettrellis/web dev",
+    "dev:worker": "pnpm --filter @budgettrellis/worker dev",
+    "build": "pnpm -r build",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc -p tsconfig.json --noEmit && pnpm -r --if-present typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:up": "bash scripts/dev-db.sh up",
+    "db:down": "bash scripts/dev-db.sh down",
+    "db:generate": "pnpm --filter @budgettrellis/database generate",
+    "db:migrate": "pnpm --filter @budgettrellis/database migrate",
+    "db:deploy": "pnpm --filter @budgettrellis/database run deploy",
+    "db:seed": "pnpm --filter @budgettrellis/database seed",
+    "db:reset": "pnpm --filter @budgettrellis/database reset",
+    "test:e2e:admin": "pnpm --filter @budgettrellis/worker exec tsx scripts/e2e-admin-flow.ts",
+    "test:e2e:worker": "pnpm --filter @budgettrellis/worker exec tsx --env-file=\"$PWD/.env\" scripts/e2e-worker.ts",
+    "render:samples": "pnpm --filter @budgettrellis/worker exec tsx --env-file=\"$PWD/.env\" ../../scripts/render-all-templates.ts"
+  },
+  "devDependencies": {
+    "@budgettrellis/creative-engine": "workspace:*",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.10.0",
+    "eslint": "^9.17.0",
+    "prettier": "^3.4.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.70.0",
+    "vitest": "^3.0.5"
+  },
+  "type": "module"
+}

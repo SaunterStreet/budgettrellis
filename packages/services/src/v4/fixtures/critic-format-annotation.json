@@ -1,0 +1,45 @@
+{
+  "type": "json_object",
+  "scrollStop": "ADEQUATE",
+  "saveWorthiness": "MEDIUM",
+  "clickWorthiness": "MEDIUM",
+  "oneSecondMessage": "Three steps to a repeatable monthly transfer",
+  "focalPoint": "CLEAR",
+  "feedReadability": "PASS",
+  "hierarchy": "PASS",
+  "coldViewerContext": "PASS",
+  "informationDensity": "GOOD",
+  "visualPolish": "GOOD",
+  "trustworthiness": "PASS",
+  "problems": [],
+  "oneSecondClarity": "CLEAR",
+  "informationValue": "MEDIUM",
+  "genericness": "LOW",
+  "familySemanticFidelity": "PASS",
+  "evidence": [
+    {
+      "dimension": "SCROLL_STOP",
+      "observation": "Large serif headline and numbered step sequence create a clear focal entry point at feed size."
+    },
+    {
+      "dimension": "ONE_SECOND_CLARITY",
+      "observation": "Headline and 01-02-03 sequence communicate a monthly transfer process immediately."
+    },
+    {
+      "dimension": "FOCAL_POINT",
+      "observation": "The dark green numbered column anchors the eye and leads through the three steps."
+    },
+    {
+      "dimension": "INFORMATION_VALUE",
+      "observation": "Concrete $416.67 monthly amount and $5,000 annual goal give useful reference detail."
+    },
+    {
+      "dimension": "FAMILY_SEMANTIC_FIDELITY",
+      "observation": "Visible composition shows a three-step sequence with contribution and goal context, matching the specified family."
+    },
+    {
+      "dimension": "GENERICNESS",
+      "observation": "Specific savings amount and procedural steps make the layout more than an interchangeable quote."
+    }
+  ]
+}

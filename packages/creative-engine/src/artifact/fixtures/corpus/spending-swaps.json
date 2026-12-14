@@ -1,0 +1,129 @@
+{
+  "id": "repository-fixture:spending-swaps",
+  "title": "15 Things to Stop Buying to Save Money",
+  "content": {
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The easiest money to save is money you're already spending without noticing. Each item below comes with a concrete swap — pick two this week, not all 15 at once, and move what you save somewhere it can grow."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "The list"
+      },
+      {
+        "type": "table",
+        "caption": "15 stops, ranked by ease",
+        "columns": ["#", "Stop buying", "Do instead"],
+        "rows": [
+          ["1", "Premium gas", "Unless your manual says premium is required, it buys nothing."],
+          [
+            "2",
+            "ATM fees",
+            "Get cash at your bank's app-mapped locations, or get cashback at checkout."
+          ],
+          ["3", "Bottled water", "A filtered bottle pays for itself within a couple of weeks."],
+          ["4", "New books", "Library apps deliver ebooks and audiobooks free, often instantly."],
+          [
+            "5",
+            "Bank account fees",
+            "Plenty of banks charge nothing for basic checking. Yours shouldn't either."
+          ],
+          [
+            "6",
+            "Impulse checkout add-ons",
+            "The stuff by the register is placed there to be grabbed — shop with a list."
+          ],
+          [
+            "7",
+            "Brand-name over-the-counter medicine",
+            "Compare the active ingredients label with the store generic — same dose, often a third of the price."
+          ],
+          ["8", "Cable TV", "One or two streaming rotations cover most viewing for less."],
+          [
+            "9",
+            "Phone upgrade plans",
+            "Keep a paid-off phone two extra years and bank the difference."
+          ],
+          [
+            "10",
+            "Lottery tickets",
+            "A $5 weekly habit is $260 a year — put it in a savings challenge instead."
+          ],
+          [
+            "11",
+            "Default insurance rates",
+            "Re-shop car or renters insurance once a year; loyalty is rarely rewarded."
+          ],
+          [
+            "12",
+            "Cheap shoes that die",
+            "One well-made pair outlasts three bargain pairs — cost-per-wear math wins."
+          ],
+          [
+            "13",
+            "Food delivery fees",
+            "Pick up instead — fees and markups quietly double the cost of a $12 meal."
+          ],
+          [
+            "14",
+            "Unused subscriptions",
+            "Open your app-store subscriptions page and cancel anything you haven't opened in 30 days."
+          ],
+          [
+            "15",
+            "Wedding-industry everything",
+            "Off-season dates and non-traditional venues cut costs dramatically."
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Keep the savings"
+      },
+      {
+        "type": "paragraph",
+        "text": "Money you stop spending vanishes unless you give it a destination. On your next payday, transfer the rough amount these swaps free up into a separate account — even $20 a week becomes over $1,000 in a year."
+      },
+      {
+        "type": "calculator",
+        "calculatorId": "savings-goal",
+        "title": "Set the destination"
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "One in, one done",
+        "text": "Adopt swaps one at a time. Habits adopted in batches tend to drop off in batches."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Make the cut stick"
+      },
+      {
+        "type": "paragraph",
+        "text": "A swap only becomes savings when the money moves somewhere deliberate. The pattern that works: the same week you cancel an expense, schedule a transfer for roughly what it cost. If the membership was $40 a month, send $40 to savings on the day it used to be charged. Your checking account never absorbs the difference, so there is nothing to miss and nothing to renegotiate with yourself."
+      },
+      {
+        "type": "paragraph",
+        "text": "Give the freed-up cash one clear job at a time — a starter emergency fund first, then a specific goal like a car-repair fund or a trip fund. Money with a name gets saved; money without a name gets spent. Re-skim this list once a quarter: subscriptions creep back, insurance drifts upward, and yesterday's good deal quietly reprices."
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Do I have to cut all of these?",
+            "a": "No — pick the two or three with the biggest dollar impact for you and ignore the rest. A short list you keep beats a long list you resent."
+          },
+          {
+            "q": "How do I stop subscriptions from creeping back?",
+            "a": "Set a recurring three-month calendar reminder to skim every charge on your statement. Anything you cannot remember using gets cancelled on the spot, not \"next month\"."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2176 @@
+{
+  "sourceRun": "content-factory20-flash-02",
+  "runtimeRevision": "743e35b852fc883f227dad83c9cd780af1ee8f28",
+  "sourceReportSha256": "13cfbeac98e91d3477f6557ac9569c506535a199b88078d3f61955ccbec9393b",
+  "articles": [
+    {
+      "id": "package-dev-01",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Signing up for music lessons is exciting — whether it is for you or your child. But the price of lessons is only one piece of the picture. Between instruments, books, and getting to and from lessons, the true cost of learning an instrument is made up of several parts, and not all of them show up on a teacher's price list. This article walks through seven costs worth checking before you commit, so your budget reflects reality instead of wishful thinking."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Starting Music Lessons: Why Costs Vary"
+        },
+        {
+          "type": "paragraph",
+          "text": "Two learners taking the same instrument can end up with very different bills. One rents an instrument month to month, takes group lessons at a community centre and walks there; another buys an instrument outright, books private weekly lessons and drives across town. Neither approach is wrong — they simply carry different cost profiles."
+        },
+        {
+          "type": "paragraph",
+          "text": "That is why this article is framed as a checklist of possibilities rather than a fixed bill. You may not pay every item on the list, and that is the point: each one is a question to ask — of the teacher, the school, the rental shop or yourself — before money changes hands. Which costs apply depends on your choices around lesson format, instrument type and how seriously you plan to pursue the hobby."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Seven Possible Music Lesson Costs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the full list. Treat it as a set of prompts, not a mandatory shopping list — for each item, ask whether it applies to your situation and get a real quote or estimate for your area."
+        },
+        {
+          "sourceObjectId": "f9baf581048c9ddc653cac1bb8e414e873a80db4da37176cf1cbd91799d63498",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Lesson tuition or instructor fees",
+            "Instrument purchase or rental",
+            "Instrument accessories and consumables",
+            "Sheet music, method books and learning materials",
+            "Travel or commuting costs to lessons",
+            "Instrument maintenance, repairs and tuning",
+            "Exam, recital or performance fees"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Let's look at each one and what questions to ask."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "1. Lesson tuition or instructor fees"
+        },
+        {
+          "type": "paragraph",
+          "text": "This is the cost most people expect. Fees vary widely depending on the teacher's qualifications, whether lessons are private or in a group, lesson length, and whether you pay per session or per term. Ask how payment works — some teachers bill monthly, others by school term — and whether there is a cancellation policy that could still charge you for a missed lesson."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "2. Instrument purchase or rental"
+        },
+        {
+          "type": "paragraph",
+          "text": "You need access to an instrument, but buying is not your only option. Renting, rent-to-own schemes, school loaner programs and borrowing from family are all common, especially for beginners. If a purchase is on the table, remember that used instruments can be a sensible route for a first year — our guide to deciding whether to repair it or replace it applies to second-hand instruments too."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "3. Instrument accessories and consumables"
+        },
+        {
+          "type": "paragraph",
+          "text": "Depending on the instrument, this might include reeds, strings, valve oil, drumsticks, picks, straps or a decent case. These are small, recurring purchases that add up quietly, so it is worth asking the teacher which consumables are genuinely needed in the first few months and which can wait."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "4. Sheet music, method books and learning materials"
+        },
+        {
+          "type": "paragraph",
+          "text": "Most teachers will ask you to buy one or more method books, and later, exam repertoire. Ask upfront which books are required and whether a starter bundle exists. Some teachers supply their own materials; others expect you to source everything yourself."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "5. Travel or commuting costs to lessons"
+        },
+        {
+          "type": "paragraph",
+          "text": "If lessons are in person, getting there costs money — fuel, parking or public transport fares. The alternative is online lessons, which remove the commute entirely, though they may not suit every learner or instrument. Compare formats with the travel cost included, not just the headline fee."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "6. Instrument maintenance, repairs and tuning"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pianos need periodic tuning; woodwinds need servicing; strings and guitar setups are routine. Ask your teacher or a local technician how often your instrument typically needs attention. Even if the first year is usually trouble-free, knowing what a routine service involves helps you plan rather than panic when a string snaps the week before a lesson."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "7. Exam, recital or performance fees"
+        },
+        {
+          "type": "paragraph",
+          "text": "If your learner is working toward a graded exam or a recital, there may be entry fees, accompanist fees or costume and venue costs. None of these are guaranteed — plenty of learners play purely for fun — but if exams are part of the plan, add them to the calendar ahead of time. Our annual bills calendar approach is a good fit for these one-off, predictable costs."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How to Use the Budget Planning Card"
+        },
+        {
+          "type": "paragraph",
+          "text": "A checklist only helps if it connects to your actual budget. The planning card below turns the seven-item list into a worksheet: mark which costs apply to you, then note where each figure came from — a teacher's quote, a rental shop's rate sheet, or your own research. Keeping the source with the number makes it easy to update later if you switch instruments, move to a different teacher, or change lesson format."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "Before your first paid lesson, call or email the teacher with three questions: what materials are required, what happens when a lesson is missed, and whether they recommend renting or buying for a beginner. The answers usually fill in several rows of the card at once."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Limitations: What This List Does Not Claim"
+        },
+        {
+          "type": "paragraph",
+          "text": "This list names seven costs that may apply when starting music lessons. It does not claim that every learner pays all of them, and it deliberately avoids quoting typical amounts — local prices, teacher rates and instrument availability vary too much for a single national figure to be useful. The dollar amounts on your planning card should come from quotes and research specific to your area and situation."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is also worth remembering that some learners avoid certain costs entirely: borrowed instruments, group lessons, walking to a nearby teacher, or practising purely for enjoyment with no exams in sight. An item left blank on your card is not an error — it is simply a cost that does not apply to you."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Blank Music Lesson Budget Planning Card"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are the kind of person who plans on paper, print or copy the card above and work through it with a pen before your first lesson. For a first year of learning, a simple weekly or monthly savings target for the total you land on can make the whole commitment feel manageable — our weekly savings planner is a gentle way to build that amount alongside your regular budget."
+        },
+        {
+          "sourceObjectId": "a88d623170de1323bf98eaae545d2260e75e501744610d90146464e3202a2e4c",
+          "type": "table",
+          "caption": "Fill in only the costs that apply to your situation; leave the rest blank.",
+          "columns": ["Cost to check", "May apply?", "Notes"],
+          "rows": [
+            ["Lesson tuition or instructor fees", "", ""],
+            ["Instrument purchase or rental", "", ""],
+            ["Accessories and consumables", "", ""],
+            ["Books and learning materials", "", ""],
+            ["Travel to lessons", "", ""],
+            ["Maintenance and tuning", "", ""],
+            ["Exam or performance fees", "", ""]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do I need to buy an instrument before my first lesson?",
+              "a": "Not always. Many teachers recommend renting or borrowing for the first few months, and some can advise on what to get. Ask before you buy."
+            },
+            {
+              "q": "Are all seven costs on the list guaranteed?",
+              "a": "No. Each one is a possibility to check. Some learners pay only tuition and access to an instrument; others encounter most or all of the list over time."
+            },
+            {
+              "q": "How often should I update the planning card?",
+              "a": "Whenever circumstances change — a new teacher, a different instrument, a switch between online and in-person lessons, or an exam on the horizon."
+            }
+          ]
+        }
+      ],
+      "expectedFinancialFailure": true
+    },
+    {
+      "id": "package-dev-02",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Brewing coffee at home sounds simple, but the spending behind it comes in different shapes. Some purchases happen once and last for years. Others repeat every few weeks without fail. A few sneak in later as maintenance, and some are just tempting extras. A home coffee budget gets much clearer when every purchase carries a cost label — a short, plain word that tells you what kind of spending it is and how it should behave in your plan."
+        },
+        {
+          "type": "paragraph",
+          "text": "This guide is a compact reference for those labels. It does not assume any particular setup, any prices, or any universal cost per cup. Instead, it gives you a shared vocabulary for your own purchases, so that when you look at your budget you know instantly whether a line item is finished, ongoing, optional, or somewhere in between."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why Cost Labels Help Your Home Coffee Budget"
+        },
+        {
+          "type": "paragraph",
+          "text": "Home coffee spending naturally mixes one-time and ongoing costs, and that mixing is exactly what makes a coffee budget feel fuzzy. If you lump a grinder, a bag of beans, and a descaling solution into one \"coffee\" category, you cannot tell which costs are done and which will return. Labels fix that by giving each purchase a shared language for planning: a label tells you whether the money is spent once, spent again and again, spent to maintain, or spent by choice."
+        },
+        {
+          "type": "paragraph",
+          "text": "Labels also make future decisions easier. When you are deciding whether to buy something new for your coffee routine, knowing its label tells you where the money will land — a one-time hit to your setup cost, or a new line in your running cost that repeats indefinitely. That distinction alone prevents a lot of budget surprises."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Cost Label Reference and How to Use It"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the core reference: six plain-language labels that cover almost everything in a home coffee budget. Read the table, then match each of your purchases to exactly one label — the closest fit wins. And because setups and habits change, revisit your labels whenever you replace gear, change how often you brew, or add something new to the routine."
+        },
+        {
+          "sourceObjectId": "7b7233ee272e7c1dc9ec4d616c851d9516edf5eff699ce1d0535ffb7c7b2dd3f",
+          "type": "table",
+          "caption": "Plain-language labels for sorting your home coffee purchases.",
+          "columns": ["Term", "Meaning"],
+          "rows": [
+            ["Equipment", "One-time durable purchase, like a brewer or grinder"],
+            ["Consumables", "Repeated purchases, like beans, filters and milk"],
+            ["Upkeep", "Recurring care costs, like descaling or gaskets"],
+            ["Optional Upgrades", "Nonessential additions that change cost over time"],
+            ["Setup Cost", "What you spend to start brewing at home"],
+            ["Running Cost", "Ongoing spending to keep brewing regularly"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice that the six labels work on two levels. The first four describe the purchase itself; the last two describe how it behaves in your budget. Equipment usually makes up your setup cost, while consumables and upkeep usually make up your running cost. Optional upgrades can land on either side depending on whether they are a one-time addition or something that adds a recurring supply line."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "If a purchase seems to fit two labels, ask what will happen next month. If you will buy something like it again, it belongs with the recurring labels. If it is genuinely a one-off, it belongs with the one-time labels."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Labeling Equipment and Consumables Differently"
+        },
+        {
+          "type": "paragraph",
+          "text": "Equipment purchases happen once but shape everything after. A brewer or grinder is a durable purchase: you buy it, it sits on the counter, and it quietly determines what consumables you will need — the kind of filters, the grind size, the volume of beans. That is why equipment deserves its own label rather than being averaged into a general coffee line: it is a decision about your future spending pattern, not just a past expense."
+        },
+        {
+          "type": "paragraph",
+          "text": "Consumables are the opposite: they repeat, so they drive the recurring side of the budget. Beans, filters, and milk come back on a rhythm, and that rhythm — not any single price — is what your budget actually needs to capture. A useful test when labeling any purchase: ask whether it ends with this one or starts a pattern. A kettle that ends with this purchase is equipment. A filter pack that starts a pattern is a consumable. The same item can even change labels over time — a bag of a special bean you try once is a one-off, but if you start buying it every payday, it has become a consumable in your running cost."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Where Upkeep and Optional Upgrades Fit"
+        },
+        {
+          "type": "paragraph",
+          "text": "Upkeep keeps existing equipment working, and it is the easiest label to overlook. Descaling solution, replacement gaskets, new burrs — these are recurring care costs for gear you already own. They are easy to miss because they arrive irregularly, but they belong in the ongoing side of your budget, not next to one-time equipment purchases. If you have ever been surprised by a maintenance purchase, the missing label was probably upkeep."
+        },
+        {
+          "type": "paragraph",
+          "text": "Optional upgrades are different in kind: they are nonessential additions that change your cost structure, not your basic ability to brew. A milk frother, a specialty accessory, a fancier brewing method — the coffee still gets made without them. Labeling them separately is what keeps wants distinguishable from needs in your coffee budget. An upgrade that brings its own repeat purchases changes your running cost; an upgrade that is a single item changes your setup cost. Either way, the \"optional\" label is what lets you weigh the purchase on its own merits instead of treating it as part of the necessary baseline."
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "text": "Optional does not mean wrong. It means the purchase is a choice you can evaluate, pause, or reverse — which is exactly why it deserves its own label."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Applying Labels to Your Own Purchases"
+        },
+        {
+          "type": "paragraph",
+          "text": "Labels only earn their keep when you apply them to real purchases. The two tools below — a blank labeling card and a short application checklist — turn the reference above into a routine you can run whenever you buy or plan something coffee-related. Your labels and your numbers are yours: nothing here assumes a figure, a setup, or a cost per cup, so fill everything in from your own records."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Blank Purchase Labeling Card"
+        },
+        {
+          "type": "paragraph",
+          "text": "This card is a simple record for the same task the reference supports: capture each purchase, pick its label, and note anything that affects how it should be treated — whether it is one-time or recurring, whether it came with the equipment or stands alone. Keep one card per purchase, or use the rows as a running list; either way, the Notes column is where the useful details live, like when a repeating item actually repeats."
+        },
+        {
+          "sourceObjectId": "1ef66ddf376af6bebf7b15e7d3dd16dc5c0e4f93cb7e763b7de30e034f241fcc",
+          "type": "table",
+          "caption": "Fill in each purchase, pick a label, note anything affecting it.",
+          "columns": ["Purchase", "Label", "Notes"],
+          "rows": [
+            ["", "", ""],
+            ["", "", ""],
+            ["", "", ""],
+            ["", "", ""],
+            ["", "", ""]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Labeling Application Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "When you have a full list of coffee purchases — past, planned, or imagined — this checklist sorts the whole thing in one pass. It works the same way for a brand-new setup and for a routine you have had for years: list, sort, mark what repeats, then confirm the labels still match reality."
+        },
+        {
+          "sourceObjectId": "b2ba69cacae018edc4cb013a57d646632ccd52e7e8ac4e471c1fa30b0347180a",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "List every coffee-related purchase you make or plan",
+            "Sort each into equipment, consumables, upkeep or upgrades",
+            "Mark one-time versus recurring purchases",
+            "Check labels still match your actual brewing habits"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Once your purchases carry labels, the budgeting side gets simpler. One-time labeled purchases belong in planning tools like a sinking fund, where you set money aside ahead of a known expense. Recurring labeled purchases belong in your regular spending plan, where they behave like any other repeating line. If you are mapping that recurring side, the one-page monthly money map is a good place to put your running-cost labels to work."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "Re-run the checklist whenever your habits shift — a new brewer, a new schedule, a new household member who drinks coffee. Labels that matched last year may not match today."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do I need to know prices to use these labels?",
+              "a": "No. The labels describe the type and behavior of a purchase, not its amount. You can label everything first and attach your own figures later."
+            },
+            {
+              "q": "What if a purchase fits two labels?",
+              "a": "Pick the label that matches what happens next. If you will buy it again on a rhythm, treat it as recurring; if it truly ends with this purchase, treat it as one-time."
+            },
+            {
+              "q": "Where do filter replacements and descaling belong?",
+              "a": "Those are upkeep — recurring care costs for equipment you already own — and they belong on the ongoing side of your coffee budget."
+            }
+          ]
+        }
+      ],
+      "expectedFinancialFailure": false
+    },
+    {
+      "id": "package-dev-03",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Swimming lessons look simple from the outside: one price, one class, one weekly commitment. In practice, the amount you actually spend depends on a handful of details that are easy to overlook until money has already changed hands. This swimming lesson budget checklist gives you eight concrete checks to run through before you book, so the price you agree to is the price you end up paying."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why Costs Add Up Before the First Lesson"
+        },
+        {
+          "type": "paragraph",
+          "text": "The headline price is only part of what a swim course can cost. A quoted term fee might not cover equipment, travel, or conditions attached to missed lessons. Some providers include gear in the price; others expect you to bring your own. Travel to a pool across town can quietly become a recurring weekly cost in both money and time. None of these are hidden charges in a sneaky sense — they are simply items the headline number does not describe."
+        },
+        {
+          "type": "paragraph",
+          "text": "That is where a checklist helps. Instead of relying on memory or a phone call impression, you write down what each provider actually said, compare it against your real week and your real budget, and only then commit. It also keeps you honest about verification: a fee or purchase counts as required only once the provider confirms it, not because you assume it must be so."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Your Swimming Lesson Budget Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "Work through the eight checks in whatever order is most convenient, but do not book until every line has an answer you have verified yourself. Email is your friend here — written replies give you something to point back to if terms are later disputed."
+        },
+        {
+          "sourceObjectId": "78db2e4f7449bdc240f755a01613cd063c3099dd1e594514aef9a9c6e3b6cfba",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Confirm the full quoted price per lesson term",
+            "Ask what the quote excludes before booking",
+            "Check lesson times against your weekly schedule",
+            "Verify makeup lesson options and any conditions",
+            "List gear you already own versus still needed",
+            "Plan travel time and cost to the pool",
+            "Compare total cost across shortlisted providers",
+            "Note cancellation and refund terms in writing"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Confirming the Quote: What to Ask and What to Write Down"
+        },
+        {
+          "type": "paragraph",
+          "text": "When a provider quotes a price, ask two things: what exactly the quote covers, and what it excludes. Write the answer down in the provider's own words. For example, if a term fee covers the weekly group lessons but excludes goggles, swimwear and any enrollment step, you want that stated plainly. If the reply is vague — \"just the lessons\" — ask specifically whether there are registration steps, assessment requirements or items you must supply yourself. Keep the whole quoted figure as one number; if the provider sends separate amounts for different categories, record each category amount separately rather than merging them into a single guessed total."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Matching the Schedule and Travel Plan to Your Real Week"
+        },
+        {
+          "type": "paragraph",
+          "text": "A lesson time that works on paper can fail in practice. Check the class day and time against an actual week of your calendar — school runs, work shifts, the other children's activities. Then plan the trip: how long it takes to reach the pool, where you will park or which bus you will take, and what that trip costs you each visit. Recurring travel is a real cost even when it feels small, and a cheaper class across town can work out less convenient once you count the journey every week."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Sorting Gear You Own From Gear You Would Need to Buy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before you price anything new, inventory what you already have: swimwear that fits, goggles that do not leak, a towel, a bag. Whatever survives that check is free to you. Whatever is missing becomes a genuine additional cost outside the lesson fee — one you should price separately rather than folding into the course cost in your head. Some providers supply equipment for lessons; others do not. Treat any gear requirement as confirmed only when the provider states it."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Comparing Quotes Without Missing the Fine Print"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once two or three providers have answered your questions, put their answers side by side using the worksheet below. The point of the side-by-side layout is that it forces an apples-to-apples comparison: the same questions, the same recorded details, for every provider. A provider who is easy to reach with clear written answers during booking is often easier to deal with later, too."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pay particular attention to the terms row. Makeup lesson policies vary: some providers offer a replacement class, some offer credit, some offer nothing. Ask what conditions apply — notice periods, caps on how many missed lessons can be made up, expiry rules. Cancellation and refund terms deserve the same treatment: get them in writing before you pay, not after a schedule change forces the question. And again, if a provider charges a fee you were not expecting, treat it as an additional cost only once they confirm it — do not assume every provider charges the same extras."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Limits of a Checklist and When to Recheck"
+        },
+        {
+          "type": "paragraph",
+          "text": "A checklist organizes your verification; it cannot replace it. Prices and terms can change between the time you research and the time you book, so run your checks close to the booking date, not weeks ahead. A checklist also cannot tell you about teaching quality — whether an instructor connects with your child or how well a class is run. Reviews and a trial or observation session, where offered, are the better tools for that question."
+        },
+        {
+          "type": "paragraph",
+          "text": "The decision point is simple: when the verified numbers — quote, gear, travel and terms — fit comfortably into your budget alongside your other commitments, you can book with confidence. If they do not, you have lost nothing but an evening of questions, and you know exactly what would need to change for the course to work."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "If the full term fee is a stretch, check whether the provider offers payment in installments — but confirm the arrangement in writing before paying the first installment, so the total and the schedule are both documented."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Quote Comparison Worksheet"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the worksheet above as your working document. Print it or copy it into a note, one column per provider, and fill every row from the provider's own written answers rather than from memory. When every row is filled, the comparison makes the decision almost mechanical: you are choosing between documented offers instead of impressions, and the costs you counted are the costs you will actually face."
+        },
+        {
+          "sourceObjectId": "6eeca85ab863c58e1b1a0b8f1689fef9287a2caf34e85cda6d7106e3859f77ef",
+          "type": "table",
+          "caption": "Fill one column per provider before you decide",
+          "columns": ["Detail to record", "Provider A", "Provider B"],
+          "rows": [
+            ["Quoted price and what it covers", "", ""],
+            ["Lesson day, time and length", "", ""],
+            ["Gear needed and who supplies it", "", ""],
+            ["Travel route, time and cost", "", ""],
+            ["Makeup, cancellation and refund terms", "", ""]
+          ]
+        }
+      ],
+      "expectedFinancialFailure": true
+    },
+    {
+      "id": "package-dev-06",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why Track Language Learning Spending for Six Weeks"
+        },
+        {
+          "type": "paragraph",
+          "text": "Language learning costs tend to arrive in odd shapes: an app subscription here, a tutor session there, a grammar book you grab on impulse. One week tells you almost nothing. Six weeks is long enough for a real pattern to appear — which costs repeat, which were one-offs, and how much of your learning actually runs on free resources. That is why this guide centers on a six-week spending tracker."
+        },
+        {
+          "type": "paragraph",
+          "text": "Important framing: the tracker records what you spend, not what any course or method promises you will learn. There are no assumed prices, exchange rates, or guaranteed results built in. The goal is a clear, personal record of your own costs, in your own words."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How to Use the Six-Week Language Learning Spending Tracker"
+        },
+        {
+          "type": "paragraph",
+          "text": "The tracker is a simple table with one row per week. Each week, you record the actual amount you spent on language learning and a short note about what it went toward. Two rules keep the record honest: enter 0 when you genuinely spent nothing, and leave the cell blank when the amount is unknown — a blank is not zero, it is a gap you have not confirmed yet."
+        },
+        {
+          "sourceObjectId": "60aefbcb51695cdb42fc5d99adb9d8b8c3f86e37cadc35f05fe792968030149d",
+          "type": "table",
+          "caption": "Blank six-week record: enter actual spending each week; write 0 for zero spend, leave blank if unknown.",
+          "columns": ["Week", "Amount Spent", "Notes"],
+          "rows": [
+            ["Week 1", "", ""],
+            ["Week 2", "", ""],
+            ["Week 3", "", ""],
+            ["Week 4", "", ""],
+            ["Week 5", "", ""],
+            ["Week 6", "", ""]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fill it in weekly from receipts, app billing pages, or bank statements rather than from memory. Weekly updates keep unknowns rare and make the final picture much more useful."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Setting Up Before Week 1"
+        },
+        {
+          "type": "paragraph",
+          "text": "A little setup makes the six weeks comparable. First, choose one currency to record in for the entire period — if you spend across currencies, convert to your chosen one at the time of each entry and note it. Second, list the categories you expect to spend on, such as apps, tutors, books, or classes. Third, decide where you will verify amounts: receipts, app billing pages, or bank statements. Knowing your source of truth prevents guessed numbers."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Reading Your Six-Week Record"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once all six rows are filled, the record becomes genuinely informative. Side-by-side weekly entries show which weeks were heavy and which were free. The Notes column reveals whether spending is one-off (a textbook you will not buy again for months) or recurring (a subscription that renews every week or month). That distinction is exactly what you need if you later want to trim the budget without hurting your learning."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Blanks are data too",
+          "text": "A blank entry marks a gap in your records. Before drawing conclusions at the end of Week 6, check your statements for any weeks you left blank. A confirmed 0 and an unresolved blank tell you very different things."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Limits of a Spending Tracker"
+        },
+        {
+          "type": "paragraph",
+          "text": "Be clear about what this tool does and does not do. It shows cost only — it does not measure progress or predict results, and nothing in it should be read as a promise about how much you will learn. Its entries are only as complete as your receipts, which is why unknown amounts stay blank instead of being guessed. And if you change currency or categories partway through the six weeks, note it, so later weeks remain interpretable alongside the earlier ones."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Blank Six-Week Budget Planning Card"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before Week 1 starts, use this planning card to lock in your recording setup. It captures the decisions — currency, categories, verification source, and a weekly reminder day — that make your six weekly entries consistent and comparable."
+        },
+        {
+          "sourceObjectId": "d3b85bcdae7ec39e6961734087f14cbed221d192ffb3bece149e9049380dafaa",
+          "type": "table",
+          "caption": "Plan your recording setup before Week 1 begins.",
+          "columns": ["Field", "Your Entry"],
+          "rows": [
+            ["Weeks covered (start–end dates)", ""],
+            ["Currency I will record in", ""],
+            ["Spending categories I expect (e.g., apps, tutors, books)", ""],
+            ["Where I will check receipts or statements", ""],
+            ["Reminder day each week to fill in the tracker", ""]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Weekly Recording Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "Each week, run through this short checklist. It takes a few minutes and keeps your tracker accurate from Week 1 through Week 6."
+        },
+        {
+          "sourceObjectId": "1d7f5eeacd387c44bcbfc18a45255f4c0ea4ee355fd210308f9e7500f8a8ef98",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Pick one fixed day each week to update the tracker.",
+            "Check receipts, app statements or bank entries for that week.",
+            "Enter the total actually spent, or 0 if you spent nothing.",
+            "Leave the amount blank if you cannot confirm it yet.",
+            "Add one short note on what the spending was for.",
+            "After Week 6, compare your six weekly entries side by side."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Six weeks from now you will have something most learners never build: a concrete, self-documented picture of what your language learning really costs. From there, adjusting the budget becomes a decision based on your own record — not a guess."
+        }
+      ],
+      "expectedFinancialFailure": false
+    },
+    {
+      "id": "package-dev-07",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A tutoring side job can look straightforward from the outside: someone offers a rate, you show up, you get paid. But the number that is quoted to you is not the same as the number you keep. Between getting there, bringing what you need, and anything else the job requires, your own costs sit between the offer and your pocket. This article gives you a blank cost planning worksheet to fill in before you agree a price, so the decision is based on your estimated net rather than the headline offer."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why Plan Tutoring Costs Before You Agree a Price"
+        },
+        {
+          "type": "paragraph",
+          "text": "The most common mistake with side jobs of any kind is treating the quoted payment as the take-home amount. A session that pays well on paper can look very different once you subtract the bus fare, the printed materials, or the subscription you signed up for to find the gig in the first place. Planning the costs first does two things: it tells you whether the job is genuinely worth accepting, and it gives you a basis for negotiating if the estimated net looks thin."
+        },
+        {
+          "type": "paragraph",
+          "text": "One note on scope: this worksheet is purely about cost planning. It does not cover tax, deductions, or your employment status, and it is not advice on those topics. If those questions matter for your situation, speak to a qualified professional. What this worksheet does is help you answer a simpler question with clear numbers: after your own costs, is this job still worth your time?"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Using the Tutoring Side Job Cost Worksheet"
+        },
+        {
+          "type": "paragraph",
+          "text": "The worksheet below is deliberately blank. Fill in the quoted payment exactly as offered, before any deductions, then work down the rows with your own estimates. Each cost gets its own line so nothing hides inside a vague total. When you reach the bottom, the estimated net is simply the quoted payment minus your total estimated costs per session."
+        },
+        {
+          "sourceObjectId": "65442a4e9c76c2f1d233dfead36d40571b5177225d81438280b7119bcb86ba0c",
+          "type": "table",
+          "caption": "Blank planning worksheet: fill in your own estimates before agreeing a price. Estimates are not paid amounts or guaranteed income.",
+          "columns": ["Field", "Your entry"],
+          "rows": [
+            ["Quoted payment for the job (as offered)", ""],
+            ["Estimated travel cost per session", ""],
+            ["Estimated materials or platform costs per session", ""],
+            ["Any other expected costs (list each)", ""],
+            ["Total estimated costs per session", ""],
+            ["Estimated net per session (quoted payment minus total costs)", ""]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "title": "Estimates, not earnings",
+          "text": "Every figure you enter is an estimate you have written down to check, not a paid amount and not guaranteed income. Treat only the costs you can verify against a real source as firm."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Separating Quoted Payment from Your Own Costs"
+        },
+        {
+          "type": "paragraph",
+          "text": "The value of the worksheet comes from keeping each cost category separate. When everything is bundled into one guess, it is easy to underestimate. Split into three groups instead."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Travel costs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start by confirming how you will actually get to each session. Will you take the bus, drive, cycle, or walk? Look up the real fare or estimate your fuel cost for the route, and note it per session rather than per week so it lines up with the worksheet. If the location changes between students, estimate for each and use the one you will face most often, or list both."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Materials and platform costs"
+        },
+        {
+          "type": "paragraph",
+          "text": "List only what you pay yourself. That might be printing worksheets, buying workbooks, or a fee charged by the platform you found the job through. If the student's family supplies the materials, that line is a known zero for you — writing 'none, provided' is more useful than leaving it blank, because it records that you checked."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Other job-specific costs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anything else the particular job requires goes here, listed individually: a specific background check you must pay for, specialist equipment for an online session, or extra travel for a one-off induction. Listing each item on its own line means you can verify or drop them one at a time rather than debating a lump sum."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Confirming Estimates Before You Commit"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once the worksheet is filled in, go back through each row and check it against a real source: the transit operator's fare page, a supplier listing for the workbook, the platform's published fee schedule. An estimate backed by a source you can point to is in a different category from a guess. Anything you cannot verify should stay flagged as unconfirmed rather than quietly treated as settled."
+        },
+        {
+          "type": "paragraph",
+          "text": "The worksheet is also a living document. If the schedule changes, the location moves, or the person offering the job revises the quoted payment, re-do it. A revised offer is a new offer, and the estimated net can shift in either direction. Keeping the same worksheet format makes the before-and-after comparison quick."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Limits of This Worksheet"
+        },
+        {
+          "type": "paragraph",
+          "text": "Be clear about what the finished worksheet does and does not tell you. It produces an estimated net per session for planning purposes. It does not predict your earnings, and it says nothing about how many sessions you will actually get. A blank field on the worksheet does not mean the cost is zero — it means you have not checked yet. And it deliberately excludes tax, deductions and employment status, which need qualified advice rather than a cost worksheet."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Pre-Agreement Cost Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "If the worksheet is the tool, this checklist is the order of operations. It walks the same task step by step, so you can confirm you have covered everything before you say yes to a price."
+        },
+        {
+          "sourceObjectId": "05318e6948e98e9687fa2ac8fbdd760108910b6e2b0ad8945026d34f23f79086",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Confirm what the quoted payment covers before planning your costs.",
+            "Check how you will travel and note the cost to verify per session.",
+            "List materials or platform fees you would pay yourself.",
+            "Total your estimated costs and compare with the quoted payment.",
+            "Decide whether the estimated net is acceptable before agreeing a price."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ten minutes with a worksheet is a small investment next to the hours a side job asks of you. Fill it in honestly, verify what you can, and let the estimated net — not the quoted rate — make the decision for you."
+        }
+      ],
+      "expectedFinancialFailure": true
+    },
+    {
+      "id": "package-dev-08",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Between sports registrations, lessons, memberships, and one-off event charges, family activity fees pile up quietly. Each one seems reasonable on its own, but together they can drift away from what your household actually planned to spend. The fix isn't a dramatic audit — it's a short, repeatable monthly routine that keeps every fee visible, checked against your plan, and followed up where something looks off."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Prepare your information"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before you sit down for the review, gather what you'll need: your most recent bank and card statements, any receipts or confirmation emails for paid activities, and your household spending plan. Using your own records matters here. Memory is unreliable for recurring charges, and a routine built on statements will catch things you forgot you signed up for. If you already keep a one-page monthly money map or a bills checklist, keep it next to you — this routine plugs directly into that."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pick a fixed day each month and give yourself fifteen to twenty minutes. The routine works because it's small and consistent, not because it's thorough once a year."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "A Monthly Routine for Reviewing Family Activity Fees"
+        },
+        {
+          "type": "paragraph",
+          "text": "The routine itself is six steps. Run them in order each month; the order matters because comparing totals only makes sense once every fee is listed and traced."
+        },
+        {
+          "sourceObjectId": "cf7ca42db329be9b804c3a0523136d74b0df5706a0da272c0b8c7fb937ad5259",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Collect statements and receipts for paid activities",
+            "List each activity fee and its next charge date",
+            "Compare fee totals with your household plan",
+            "Mark any charge you can't trace or expected",
+            "Confirm which activities still fit the plan",
+            "Record follow-up questions for each flagged fee"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A note on step four: if a charge doesn't match anything on your list, treat it as unknown until you've checked it. Don't guess at the amount, the cancellation terms, or what it covers — write down the question and find the answer from your records or the provider. Similarly, step six is about recording questions to ask, not assuming outcomes. Whether a fee can be paused, prorated, or refunded is something your own documentation will tell you, not something to presume."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Apply it to your own records"
+        },
+        {
+          "type": "paragraph",
+          "text": "Say you run the routine and list five activities: a swim class, a music lesson, a gym membership, a scouting program, and a seasonal sports registration. Some charge monthly, one charged once in the fall, and one bills every other month. Listing them together with their next charge dates turns a scattered set of debits into one picture you can actually compare against your plan."
+        },
+        {
+          "type": "paragraph",
+          "text": "When you compare, keep the whole picture in view. The total you spend on activities is one number; each individual fee is a component inside it — the parts don't need to be added again to confirm the total. If the total fits your plan, the routine may end with nothing to change, and that's a fine outcome. If it doesn't, you now know exactly which line items to look at, and you can pair this review with a subscription audit or a sinking fund plan for the big seasonal fees so next year's registration doesn't surprise you."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Family Activity Fee Follow-Up Card"
+        },
+        {
+          "type": "paragraph",
+          "text": "When a fee gets flagged, it needs a home until you've resolved it. The follow-up card below is a simple worksheet: one row per fee you want to chase down, with the question you need answered and who can answer it. Fill it from your own statements — not from memory or from what a website told you about cancellation policies — and bring it with you when you contact the provider."
+        },
+        {
+          "sourceObjectId": "92565fc0fe092dc0d76356df560f86bc0a8486698cf6ed7d8c00cf4aec4582eb",
+          "type": "table",
+          "caption": "Use your own statements and records; fill one row per fee you want to follow up on.",
+          "columns": ["Activity", "What to check", "Who to contact", "Question to ask"],
+          "rows": [
+            [" ", " ", " ", " "],
+            [" ", " ", " ", " "],
+            [" ", " ", " ", " "],
+            [" ", " ", " ", " "]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "Keep completed cards with the statement they came from. Next month, checking whether each question got resolved is as fast as glancing at last month's card."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Monthly Fees Review Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "Finally, a short checklist keeps the routine honest over time. These are the habits that make the difference between a review that sticks and one you abandon after two months. They pair well with the weekly money reset if you prefer smaller, more frequent check-ins."
+        },
+        {
+          "sourceObjectId": "488f75e48d8ece2cb12ee4705239986da8d89611e035785002ead3c52df3b908",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Set a fixed review day each month",
+            "Use reader-owned records, not memory",
+            "Leave unknown charge terms unknown",
+            "Note decisions, not assumed savings"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That last point is worth repeating: the routine's job is to give you clear decisions — keep, question, or follow up — based on what your records show. It doesn't promise a specific dollar amount back, and it shouldn't. What it gives you is control over a category of spending that's genuinely easy to lose track of, one fifteen-minute session at a time."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Common Questions"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How long should the monthly review take?",
+              "a": "Fifteen to twenty minutes is enough once you've done it a couple of times. The first month may take longer while you build your initial fee list."
+            },
+            {
+              "q": "What if I find a charge I don't recognize?",
+              "a": "Mark it as untraceable in that month's review, then check your own receipts and emails before contacting the provider. Treat the amount as unknown until it's confirmed — don't fold it into your activity total on a guess."
+            },
+            {
+              "q": "Does this replace a full budget review?",
+              "a": "No. This routine covers family activity fees specifically. It works alongside a broader monthly bills review or payday plan, and the fee totals you collect here feed directly into those."
+            }
+          ]
+        }
+      ],
+      "expectedFinancialFailure": false
+    },
+    {
+      "id": "package-dev-09",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A graduation party is one of those events where costs can quietly balloon unless you decide on a scope first and price things second. This article gives you a four-week budget schedule that walks you from choosing what kind of party you actually want, through gathering real prices, to checking what things actually cost before you finalize everything. Each week has one clear job, so no single day feels overwhelming."
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "A planning example, not a deadline",
+          "text": "The four-week frame here is a personal planning example to keep decisions manageable. It is not a deadline imposed by a venue, and you can compress or stretch it to fit your own party date."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why a Four-Week Budget Plan Helps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Spreading preparation over four weeks keeps each decision small and deliberate. In week one you are only deciding scope and limits — no spending. In week two you only gather prices. By the time money is actually committed in week three, you have already compared options against a limit you chose calmly. And week four gives you space to reconcile expectations with reality, which is where most budgets either hold together or fall apart."
+        },
+        {
+          "type": "paragraph",
+          "text": "Just as important: you choose the scope. A backyard gathering for close family and a catered open house are both valid graduation parties. No purchase list here is mandatory — skip anything that does not fit your situation or your limit."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Four-Week Budget Schedule"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the full schedule at a glance. Each week builds on the one before it, so the ordering matters: define before pricing, price before booking, book before reconciling."
+        },
+        {
+          "sourceObjectId": "486cb20bc3bc6f4c0b744a5a351a1174cbcc4b151c3ab058dc8fcfffee74bee7",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Week 1: Choose party scope, guest count and spending limit",
+            "Week 2: Price venue, food and activities; pick what fits",
+            "Week 3: Book confirmed choices and record expected costs",
+            "Week 4: Check actual costs against plans and finalize arrangements"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Week 1: Define the Scope"
+        },
+        {
+          "type": "paragraph",
+          "text": "Decide what kind of party this is before asking anyone for a price. Write down whether it is a small family dinner, an open house, or something larger. Then set an estimated guest count and a total amount you are willing to spend. That spending limit is yours to choose — it should come from what your budget can absorb, not from what a party 'should' look like."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Week 2: Gather Real Prices"
+        },
+        {
+          "type": "paragraph",
+          "text": "With scope in hand, request prices only for the categories your party actually includes — for example, venue, food, and activities if those apply. This is a gathering week, not a committing week. Compare each option against the limit you set in week one and keep only what fits."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Week 3: Book and Record"
+        },
+        {
+          "type": "paragraph",
+          "text": "Book the confirmed choices and write down the expected cost of each one as you go. Recording expected costs at booking time is what makes week four meaningful — you will have a written baseline to compare against, rather than a fuzzy memory."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Week 4: Check Actuals and Finalize"
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare what things actually cost with what you recorded in week three. Where they differ, adjust the remaining arrangements so the total still respects your limit. Finalize the details that are left and you are done."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Applying the Schedule to Your Party"
+        },
+        {
+          "type": "paragraph",
+          "text": "The schedule works best when you capture your scope and guest count in writing before anything else. Fill out a simple planning card like the one below — it keeps the four weeks anchored to your own decisions rather than a generic template. Price only the categories relevant to the scope you chose, and skip any suggested purchase that does not fit your limit."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Blank Four-Week Party Budget Planning Card"
+        },
+        {
+          "type": "paragraph",
+          "text": "This planning card supports the same task as the schedule: it gives you one place to record the decisions and numbers the four weeks produce. Copy it into a notebook or document and fill it in as you complete each week."
+        },
+        {
+          "sourceObjectId": "df0a432f58ce533ad92f1ec777e9ff5e0e5efb490cce84bda9e5260c83a84911",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Party scope and date: ______________________",
+            "Estimated guest count: ______________________",
+            "Total amount you choose to spend: ______________________",
+            "Week 2 price checks (venue, food, activities): ______________________",
+            "Week 4 actual cost notes: ______________________"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Checking Actual Costs and Limitations"
+        },
+        {
+          "type": "paragraph",
+          "text": "Week 4 is where honest accounting happens. Receipts and confirmations support only the amounts and items they actually document — a catering receipt tells you about catering, not about decorations or venue fees. If a bill mixes categories and no breakdown is available, keep the whole-bill total separate rather than assigning all of it to one category. And if something simply has no documented cost yet, treat it as unknown rather than assuming it was free. Blank fields on your planning card mean 'not yet known,' not zero."
+        },
+        {
+          "type": "paragraph",
+          "text": "Every amount in this plan comes from your own choices and the prices you gathered — there are no default prices to fall back on, and no rule that your party must include every category mentioned here."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Weekly Budget Prep Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "As you move through the four weeks, this short checklist keeps each week's work on track. Run through it at the end of every week to confirm you are ready for the next one."
+        },
+        {
+          "sourceObjectId": "aa1a216ed23df2d1b35e09250af639d1c91097e18e200fe0ef5ca3b975698d23",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Decide scope before requesting any prices",
+            "Compare options against your chosen spending limit",
+            "Book only choices that fit the limit",
+            "Keep receipts or records of what you actually paid",
+            "Adjust remaining arrangements if costs differ from expectations"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What if my party is less than four weeks away?",
+              "a": "Compress the schedule. The order matters more than the pacing: define scope and limit first, gather prices second, book third, reconcile fourth. You can run all four steps in a single week if needed."
+            },
+            {
+              "q": "Do I have to include a venue, food, and activities?",
+              "a": "No. These are examples of categories you might price in week two. Price only the categories your chosen scope actually includes, and skip anything that does not fit your situation or your limit."
+            },
+            {
+              "q": "What if actual costs come in higher than expected?",
+              "a": "Use week four to adjust what is still flexible. Compare the documented actual amounts with your recorded expected costs, then trim or simplify the remaining arrangements so the total respects the limit you set in week one."
+            },
+            {
+              "q": "How do I handle a bill that covers more than one category?",
+              "a": "If the bill includes a documented breakdown by category, use those documented amounts. If no breakdown is available, keep the whole-bill total separate rather than assigning the full amount to a single category it happens to contain."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Keep the planning card with your records",
+          "text": "Store your completed planning card alongside your receipts and confirmations. When week four arrives, you will have expected costs, actual costs, and supporting documents in one place — which makes reconciling the budget a fifteen-minute job instead of a scramble."
+        }
+      ],
+      "expectedFinancialFailure": false
+    },
+    {
+      "id": "package-dev-11",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most people know they should keep receipts, but the habit collapses the moment it feels like paperwork. That is exactly why this challenge is short. The three day receipt capture challenge asks you to do one simple thing for three days in a row: keep a useful record of your personal purchase receipts. No purchases are required, no spending changes are required, and nothing needs to be perfect. You simply capture the receipts for what you were already going to buy."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why Keep Receipts for Three Days?"
+        },
+        {
+          "type": "paragraph",
+          "text": "A three day challenge works because it is small enough to actually finish. Year-long tracking projects often fail in week one, but three days is short enough that you can commit to it today and be done by the weekend. In that short window, you build the two habits that matter most: noticing that a receipt exists, and giving it a place to go."
+        },
+        {
+          "type": "paragraph",
+          "text": "Three days also creates a small, real record of your personal purchases. It is not a complete financial picture, and it is not meant to be. It is a snapshot you can review at the end to see what you actually captured, which capture method felt easiest, and where the gaps are. Missing receipts or unknown amounts simply stay unknown. The record only shows what you capture, and that honesty is part of what makes it useful."
+        },
+        {
+          "type": "paragraph",
+          "text": "There is no promise of savings built into this challenge, and you do not need to buy anything special to participate. If a day goes by with no personal purchases, that is a fine outcome too. The goal is a clean record, not a spending quota."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The 3-Day Receipt Capture Challenge, Day by Day"
+        },
+        {
+          "type": "paragraph",
+          "text": "The challenge is one distinct practical step per day, building from setup to capture to review. Here is the whole challenge at a glance:"
+        },
+        {
+          "sourceObjectId": "a889223545ef9c9b3cb81e81a78be2063cee99e65b35b42bbfca36092671b56e",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Day 1: Pick one capture spot and save every personal purchase receipt.",
+            "Day 2: Keep capturing, and photograph any paper receipts you receive.",
+            "Day 3: Capture final receipts, then review what your record shows."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Day 1 is about setup. Your capture spot is the one place every receipt goes: a specific envelope, a jar on the counter, a folder in your email, or a phone album. Pick one and stick with it for all three days. Day 2 is about reinforcement. You keep capturing as usual, and you add a photo of any paper receipt, since thermal paper fades and small slips get lost easily. Day 3 closes the loop: capture your final receipts, then sit down for ten minutes and review what your record actually shows."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How to Capture Receipts Without Friction"
+        },
+        {
+          "type": "paragraph",
+          "text": "Friction is the only reason receipt keeping usually fails, so make capture nearly automatic. For paper receipts, the rule is simple: it goes straight into your capture spot, or you photograph it and drop it in. Do not sort, label, or organize during the three days. Sorting is a review task, not a capture task."
+        },
+        {
+          "type": "paragraph",
+          "text": "Digital receipts deserve the same treatment. When a receipt lands in your email, forward it or screenshot it to the same place all your other receipts go. If you use a phone album, screenshot and move on. The key is one destination, because two capture spots means one always gets forgotten."
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "title": "Missing receipts stay unknown",
+          "text": "If a receipt never arrives, or an amount is unreadable, leave that purchase unknown rather than guessing a number. An honest gap in the record is more useful than an invented total, and a blank does not establish zero spending."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Reviewing Your Three Day Record"
+        },
+        {
+          "type": "paragraph",
+          "text": "On Day 3, open your capture spot and go through everything with a short checklist. The review is where the record becomes useful, because it shows you which capture method actually worked for your real life, and which ones let receipts slip through."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep the review factual. Count what you captured, group it, and note the gaps. The challenge documents purchases; it does not promise savings. If you want to take action on what you see, resources like the subscription audit or the 5-minute weekly money reset are natural next steps once the record exists."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Limits: What a Three Day Record Can and Cannot Show"
+        },
+        {
+          "type": "paragraph",
+          "text": "Three days is a snapshot, not a full picture of your spending. A weekend of receipts will not capture your monthly bills, quarterly expenses, or seasonal purchases, so resist the temptation to draw big conclusions from a small sample. What it can show is how your capture system behaves under normal, everyday conditions, which is exactly what you need to know before extending the habit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Amounts on missing or unreadable receipts remain unknown. If a printed total has faded or a digital receipt never arrived, that entry stays unknown in your record. Keep the record factual: write down only the details the receipts actually show. If a single receipt covers mixed categories, note what the receipt documents rather than guessing an allocation you cannot support."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Receipt Capture Blank Card"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before Day 1 begins, plan your capture spot on paper so the decision is already made when the first receipt arrives. This blank card helps you commit to one destination per day, plus a backup method if the primary one fails, which removes the most common point of failure in the challenge."
+        },
+        {
+          "sourceObjectId": "4452212b06ba23934963df9fb96c880194333b8055aec2d1bd28cfc9ed88654a",
+          "type": "table",
+          "caption": "Plan your capture spot before the challenge begins.",
+          "columns": ["Day", "Where I'll capture", "Backup method"],
+          "rows": [
+            ["Day 1", "", ""],
+            ["Day 2", "", ""],
+            ["Day 3", "", ""]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Three Day Review Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use this checklist during your Day 3 review to turn a pile of receipts into a usable record. It walks you through counting, noting gaps, grouping, and identifying the capture method that worked best for you."
+        },
+        {
+          "sourceObjectId": "c0975a7ec2225147b0da9a4387b1e8c005f301d6992cb0f367ddee70a5c055cc",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Count how many receipts you captured each day.",
+            "Note any purchases where the receipt is missing.",
+            "Group receipts by store or purchase type.",
+            "Mark which capture method worked best for you."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Once the three days are done, you can decide whether to extend the habit into something larger, like a monthly money map or a no-spend reset built on real data. The record you captured is the foundation; everything after that is your choice."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do I have to make purchases to complete the challenge?",
+              "a": "No. You capture receipts only for what you already buy. If a day has no personal purchases, there is simply nothing to capture that day."
+            },
+            {
+              "q": "What if I lose a receipt?",
+              "a": "Mark that purchase as missing in your record. A lost receipt stays unknown rather than being estimated at zero or guessed."
+            },
+            {
+              "q": "Does this challenge save me money?",
+              "a": "The challenge itself documents purchases; it does not promise savings. Any decisions about spending or saving are yours to make from the record you build."
+            }
+          ]
+        }
+      ],
+      "expectedFinancialFailure": false
+    },
+    {
+      "id": "package-dev-12",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Youth sports spending has a way of arriving in pieces: a registration here, a pair of cleats there, a long drive to an away game, a team dinner you didn't plan for. Individually each cost feels small. Together, they can quietly become one of the bigger line items in your family budget. The fix isn't a complicated spreadsheet — it's a simple set of categories you can sort every sports expense into, so nothing surprises you twice."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Youth Sports Budget: Organize Your Costs by Category"
+        },
+        {
+          "type": "paragraph",
+          "text": "The central tool of this article is a category set: a compact list of buckets that covers the common places youth sports money goes. These are planning categories, not rules. Not every family uses every category, and nothing here assumes your league charges a particular fee or that any specific piece of equipment is required. The point is to give every expense a home so you can see your season as a whole instead of a pile of receipts."
+        },
+        {
+          "sourceObjectId": "caf46b8209506e9da10ac5c280194085e01ce235eaeebbd4e8ed9a905d2a2615",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Registration and Activity Fees",
+            "Equipment",
+            "Clothing and Footwear",
+            "Travel and Transport",
+            "Lessons and Camps",
+            "Team Social Costs",
+            "Snacks and Meals",
+            "Insurance and Medical",
+            "Miscellaneous"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "What each category covers"
+        },
+        {
+          "type": "paragraph",
+          "text": "Registration and Activity Fees is for what you pay to participate: league sign-ups, season fees, referee or facility charges baked into participation, and similar costs that come with joining. Equipment covers the gear itself — bats, gloves, pads, goggles, bags — whether bought new, secondhand, or borrowed and later replaced. Clothing and Footwear is for jerseys beyond what the team provides, cleats, athletic shoes, and season-appropriate layers. Keeping footwear separate from Equipment is deliberate: shoes wear out and get replaced more often than most gear, and it's useful to see that pattern."
+        },
+        {
+          "type": "paragraph",
+          "text": "Travel and Transport captures the cost of getting there: fuel for practices and games, parking, and anything connected to trips. Lessons and Camps is the bucket for private coaching, skills clinics, and off-season camps — costs that are optional additions rather than the core of participation. Team Social Costs covers end-of-season gifts, team parties, and coach appreciation. Snacks and Meals is for concession stands, post-game treats, and dinners on long tournament days. Insurance and Medical is for physicals, braces and supports, and any coverage tied to participation. Miscellaneous is the honest catch-all for the things that don't fit anywhere else — and if it keeps growing, that's a signal one of the other categories needs a wider definition."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Categories are for your use, not a test",
+          "text": "If a category never applies to your family, leave it out. If two categories feel redundant for how you spend, merge them. The set works when it matches your reality, not when it looks complete."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Prepare your information"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before you assign anything to a category, gather what you have. Pull last season's receipts, bank and card statements, and any registration confirmation emails. Look for recurring patterns: fees that appear at the same time each year, gear replaced season after season, and the small repeat purchases like snacks that add up across a full schedule. If your child is trying a sport for the first time, ask the league or coach what costs typically come up beyond the sign-up fee — you're collecting questions, not commitments."
+        },
+        {
+          "type": "paragraph",
+          "text": "One thing to decide early: how you'll handle a bill that mixes categories. A team payment might bundle registration with a uniform, for example. If the bill documents the amounts separately, use those documented amounts in each category. If it doesn't, keep the whole-bill total visible as a whole and leave the split unknown rather than guessing. Guessing turns one unclear receipt into two wrong category totals."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Apply it to your own records"
+        },
+        {
+          "type": "paragraph",
+          "text": "With your information in hand, go expense by expense and give each one a category. The test of the system is simple: every cost has exactly one home, and when you total a category you can explain what's in it. A receipt supports only the amounts and items it actually documents, so log what the paper shows, not what you remember paying."
+        },
+        {
+          "type": "paragraph",
+          "text": "As you review, look for categories where the spending pattern surprises you. Those are your planning priorities for next season. For costs you know are coming — a fall registration, a spring gear replacement — a sinking fund lets you set aside money gradually instead of absorbing the hit all at once; our guide to sinking fund categories worth planning for shows how the same idea applies across a household."
+        },
+        {
+          "type": "paragraph",
+          "text": "Categories also make trade-offs visible. If Lessons and Camps is growing while Registration and Activity Fees stay steady, you can make a deliberate choice about whether the extra coaching is worth it this season — instead of feeling the cost only after it's spent. And when a piece of gear breaks mid-season, a clear Equipment total tells you whether repair, replacement, or borrowing makes the most sense for your budget."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Blank Youth Sports Cost Planning Card"
+        },
+        {
+          "type": "paragraph",
+          "text": "To put the category set to work, this planning card gives you one place to record what you expect to spend and what you actually spent, category by category. Fill in only the rows your family needs, add your own rows where useful, and use the Notes column for details a total can't show — like whether a gear purchase was shared with a sibling or a travel cost covered two tournaments. Leave a cell blank until you know the amount; a blank means you haven't recorded it yet, not that the spending was zero."
+        },
+        {
+          "sourceObjectId": "ede6b07d1ff641740adb4751815503f4a5c5750f9c04eb2aa60bf0bb596122d9",
+          "type": "table",
+          "caption": "Fill in your own amounts; use only the categories your family needs.",
+          "columns": ["Category", "Planned Amount", "Actual Amount", "Notes"],
+          "rows": [
+            ["Registration and Activity Fees", "", "", ""],
+            ["Equipment", "", "", ""],
+            ["Clothing and Footwear", "", "", ""],
+            ["Travel and Transport", "", "", ""],
+            ["Lessons and Camps", "", "", ""],
+            ["Other (add your own)", "", "", ""]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Reading the card",
+          "text": "Compare Planned to Actual at the end of a season, not to judge yourself but to improve next season's plan. Categories that consistently run over are the ones worth budgeting more carefully — or discussing as a family before sign-up time."
+        },
+        {
+          "type": "paragraph",
+          "text": "A season of youth sports is easier to enjoy when the money side is organized. With a category set, a planning card, and a habit of sorting costs as they come, you'll know where the money went — and have a much better idea of where it's going next."
+        }
+      ],
+      "expectedFinancialFailure": false
+    },
+    {
+      "id": "package-dev-14",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why Festival Weekends Cost More Than the Ticket"
+        },
+        {
+          "type": "paragraph",
+          "text": "A festival weekend rarely costs what the ticket page says it does. Admission is usually the largest single line, but the real weekend bill spreads across travel, lodging, food and a string of small extras that only appear once you are on site. That is why a cost reference list is useful: it turns a vague feeling of \"festival weekends are pricey\" into a concrete set of items you can check off one by one."
+        },
+        {
+          "type": "paragraph",
+          "text": "One important caveat before you start: not every festival charges every cost on this list. Some events include shuttle rides in the ticket, some let you bring your own food, and some have no camping at all. What applies depends entirely on your plans and the specific event. Use the list as a checklist against your actual situation, not as a bill you must pay in full."
+        },
+        {
+          "type": "paragraph",
+          "text": "The way to use it is simple. Read the twelve items, then for each one ask: does my festival charge this, does my travel plan trigger it, and do I actually want it? Ten minutes with the official ticket and travel pages will tell you which items are real costs for your weekend and which you can cross off."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Twelve Costs to Check Before a Music Festival Weekend"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the complete reference list. Below it, each cost is explained in terms of when it typically applies and when you can reasonably skip it."
+        },
+        {
+          "sourceObjectId": "2e7f85f196cb5e612774dde6821d43d8369408245ef705f56afd2bb160ba42b7",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Festival admission ticket",
+            "Tiered or VIP ticket upgrade",
+            "Booking and delivery fees",
+            "Travel to the festival area",
+            "Local shuttles or rideshares",
+            "Parking pass",
+            "Camping or accommodation booking",
+            "Gear rental for campers",
+            "Food and drink inside the grounds",
+            "Reusable cup or deposit schemes",
+            "Merchandise and band souvenirs",
+            "Lockers, charging and phone services"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Admission, Upgrades and Fees"
+        },
+        {
+          "type": "paragraph",
+          "text": "The festival admission ticket is the one cost almost every attendee pays. Tiered or VIP ticket upgrades apply only if you choose a higher tier; they are optional and often sell out early, so decide before the price ladder climbs. Booking and delivery fees are added at checkout and vary by seller and delivery method, so it is worth comparing official sellers before you commit. None of these are avoidable once you want in, but the upgrade and the fee side of them can usually be reduced with a bit of timing."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Getting There and Around"
+        },
+        {
+          "type": "paragraph",
+          "text": "Travel to the festival area depends on distance and mode: fuel, train fares or flights all count, and carpooling splits the cost between people. Local shuttles or rideshares cover the last stretch from your accommodation or station to the gates; some festivals bundle a shuttle pass into the ticket, others sell it separately. A parking pass applies only if you drive and the site charges for parking — some day-trip layouts make driving worthwhile, while city festivals make it pointless. Check the travel pages rather than assuming any of these exist."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Staying Over"
+        },
+        {
+          "type": "paragraph",
+          "text": "A camping or accommodation booking only applies to overnight plans. Camping passes are often sold separately from admission, and hotels or rentals near popular festivals raise rates around event dates, so booking early matters. Gear rental for campers applies if you want to camp but do not own a tent or sleeping kit; if you already own gear, this cost drops to zero for you."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "On-Site Extras"
+        },
+        {
+          "type": "paragraph",
+          "text": "Food and drink inside the grounds is usually the biggest variable of the weekend. Some festivals allow outside food in certain areas; many do not, so check the rules before you plan around it. Reusable cup or deposit schemes charge a small refundable deposit per cup or container — this is money that comes back if you follow the on-site return rules, so keep your cups and tokens. Merchandise and band souvenirs are pure choices, as are lockers, charging and phone services; all three are convenient but none are required."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Festival Weekend Cost Categories at a Glance"
+        },
+        {
+          "type": "paragraph",
+          "text": "If the twelve items feel like a lot to hold in your head, this grouped view shows where the same costs cluster, which makes it faster to see which categories even apply to your weekend. No group applies to every festival."
+        },
+        {
+          "sourceObjectId": "4d399ea2930b8eb052d83a27be8c9356f02391579e8ec96e29689efc74d9247b",
+          "type": "table",
+          "caption": "The same twelve costs grouped by category; no group applies to every festival.",
+          "columns": ["Category", "Costs from the reference list"],
+          "rows": [
+            ["Entry", "Admission ticket; tiered or VIP upgrade; booking and delivery fees"],
+            [
+              "Getting there and around",
+              "Travel to the festival area; local shuttles or rideshares; parking pass"
+            ],
+            ["Staying over", "Camping or accommodation booking; gear rental for campers"],
+            [
+              "On-site extras",
+              "Food and drink inside the grounds; reusable cup or deposit schemes; merchandise and band souvenirs; lockers, charging and phone services"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Matching Costs to Your Own Travel and Lodging Choices"
+        },
+        {
+          "type": "paragraph",
+          "text": "Your itinerary decides which transport and accommodation items are real. A day trip on public transport can eliminate parking, camping and gear rental entirely, while an overnight camping trip activates the whole \"staying over\" group and likely some shuttle or rideshare costs too. Neither plan is automatically cheaper — a day trip still carries travel costs, and a camping weekend may replace two nights of hotel spend — so compare your own combinations rather than a general rule."
+        },
+        {
+          "type": "paragraph",
+          "text": "Camping festivals add gear questions that hotel weekends simply do not have. If your kit is incomplete, either rent before arriving or borrow, because on-site rental is typically the most expensive version of the same gear. And whatever your plan, confirm each cost on the festival's official ticket and travel listings before budgeting for it: prices, inclusions and rules change between events and between years."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Optional Extras and Where Spending Creeps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Upgrades, merchandise, lockers and charging services are all choices, not requirements, and they are precisely where weekend budgets quietly expand. None of them are wrong — a locker can genuinely make a long day easier — but they are the costs to decide in advance rather than in the moment, when the queue and the sun are doing the deciding for you."
+        },
+        {
+          "type": "paragraph",
+          "text": "Deposit and cup schemes work in the opposite direction: they are small amounts that can come back to you. Follow the on-site return rules, hold onto your cups and tokens until you claim the refund, and treat the deposit as refundable rather than spent. If a scheme's rules are unclear, ask staff early in the weekend, not as you leave."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Pre-decide your optional list",
+          "text": "Write down which optional extras you are choosing before you arrive. On site, you are then executing a decision instead of making one, which is much easier on both your budget and your willpower."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you want to fold festival costs into a broader system, a sinking fund is a natural fit — setting money aside ahead of a known expense. Our guide to sinking fund categories covers how to plan for events like this alongside other predictable costs, and the annual bills calendar helps you see the whole year at once."
+        }
+      ],
+      "expectedFinancialFailure": true
+    },
+    {
+      "id": "package-dev-15",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Baking for a Group Starts Before the Store"
+        },
+        {
+          "type": "paragraph",
+          "text": "Baking for a group sounds joyful right up until you are standing in the baking aisle with a cart full of things you half-remember needing. Group bakes are bigger than everyday cooking, so the ingredient list multiplies quickly, and impulse additions — a nicer pan, decorative toppings, an extra flavor — stack on top. Without a plan, the trip ends with a receipt that surprises you and a pantry overflowing with leftovers you did not mean to buy."
+        },
+        {
+          "type": "paragraph",
+          "text": "A checklist changes that dynamic. Instead of deciding what you need while shopping, you decide before you leave the house: how much you are making, what you already own, what you actually have to buy, and how much you are willing to spend. The store trip becomes execution rather than discovery. This guide gives you that checklist plus two simple cards — a pantry and supply inventory and a budget tracker — that slot directly into the process."
+        },
+        {
+          "type": "paragraph",
+          "text": "What this guide does not do is decide quantities for you or hand you a fixed budget number. Your bake, your kitchen, and your wallet are specific to you. The checklist structures your decisions; you supply the answers."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Your Group Baking Shopping Cost Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here is the full checklist. Work through the first five steps at home and the last three in the store. Each step exists for a reason: the early ones make sure your buy list reflects a real plan, and the final ones keep the trip inside the limit you set for yourself."
+        },
+        {
+          "sourceObjectId": "e948579d1bd2139899589ed1d041bc34970a6d4c7abb7e9b392760430940f32e",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Confirm how many items you want to make.",
+            "List every ingredient and supply the plan needs.",
+            "Check what you already have on hand.",
+            "Mark what must be purchased for the trip.",
+            "Group needed purchases by store section.",
+            "Write your own spending limit before shopping.",
+            "Compare the running total to your limit.",
+            "Remove or swap items that break the limit."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Steps one through four are the planning core. Confirming the quantity first means every later decision scales from something concrete rather than a vague idea of \"a lot of cookies.\" Listing ingredients and supplies, then honestly checking them against your pantry and cabinets, prevents the classic double-buy — the second bag of flour you forgot you had. Steps five through eight handle the money side: a sectioned list keeps the trip efficient, and a pre-written limit plus a running total keeps spending a deliberate choice instead of a checkout-lane surprise."
+        },
+        {
+          "type": "paragraph",
+          "text": "The two cards in the sections below are the working tools for this checklist. The inventory card supports steps two through four, and the budget tracker supports steps six through eight."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Checking Quantity, On-Hand Items and Needed Purchases"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start with the quantity. \"Baking for a group\" can mean two dozen cupcakes for an office party or trays of brownies for a family reunion, and those are very different shopping trips. Decide the number of items you want to make first, and write it down. Everything on your ingredient list should trace back to that number, which makes it easy to spot the extras that crept in for no reason."
+        },
+        {
+          "type": "paragraph",
+          "text": "Next, build your inventory honestly. It is tempting to assume you have enough vanilla or that the powdered sugar bag is half full — check instead. Open the containers, note partial amounts, and be honest about whether what remains covers the batch you just sized. Overestimating your pantry is one of the quietest ways a shopping trip grows."
+        },
+        {
+          "type": "paragraph",
+          "text": "Finally, turn the gaps into a sectioned buy list. Anything marked \"not on hand\" or \"not enough for the batch\" becomes a needed purchase. Grouping those items by store section — baking goods, dairy, produce, supplies — saves backtracking in the store and makes it easier to see where your money is concentrated. If most of the list sits in one section, that is also where a swap or substitution has the most impact on your total."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Keeping to Your Own Spending Limit"
+        },
+        {
+          "type": "paragraph",
+          "text": "The limit works only if it exists before you shop. Decide, at home, how much this bake is worth to you, and write that number down. A limit chosen at the register is not a limit — it is a post-hoc description of whatever is already in the cart. Your limit does not need to match anyone else's; it just needs to be a number you actually want to keep."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the store, track a running total. Estimate from shelf prices or enter the actual price as items go into the cart, and keep the additions visible. The budget tracker card below is built for exactly this: one line per needed purchase, one column for the price, one for the running total against your limit."
+        },
+        {
+          "type": "paragraph",
+          "text": "When the running total passes your limit, you have three honest options. Remove an item that is genuinely optional, such as a decorative topping. Swap an item for a lower-cost version of the same thing. Or pause and reconsider — sometimes that means trimming the quantity you planned, which is a legitimate outcome of the checklist, not a failure. What the checklist rules out is quietly exceeding the limit and calling it a rounding error."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Pantry and Supply Inventory Card"
+        },
+        {
+          "type": "paragraph",
+          "text": "This card is where steps two through four of the checklist live. Before the trip, list every ingredient and supply your bake needs, then walk your kitchen and fill in the two questions for each: do you have it, and do you have enough for the batch? Anything marked \"no\" in either column moves straight onto your buy list. Filling this in honestly takes a few minutes and routinely saves both money and a second trip to the store."
+        },
+        {
+          "sourceObjectId": "ac71f33737315273f7589ea65d13b6118be4465a544e85fdd831dbccb0050c4c",
+          "type": "table",
+          "caption": "Fill in each item before making your buy list.",
+          "columns": ["Item", "On hand?", "Enough for the batch?"],
+          "rows": [
+            ["", "", ""],
+            ["", "", ""],
+            ["", "", ""],
+            ["", "", ""],
+            ["", "", ""]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Shopping Trip Budget Tracker"
+        },
+        {
+          "type": "paragraph",
+          "text": "This card carries steps six through eight of the checklist. Write your spending limit at the top before you leave, then log each needed purchase with its shelf price or your estimate, and keep the running total visible as you shop. The moment the total approaches your limit, use the remove-swap-pause decision from the previous section. A blank line does not mean free — only record prices for items actually going into the cart."
+        },
+        {
+          "sourceObjectId": "bdb6c0d1e7922e0485acbb6fedfa03546fd9172783a2128bc8118ee9ea1188ac",
+          "type": "table",
+          "caption": "Compare each running total against your own limit.",
+          "columns": ["Needed purchase", "Estimate or shelf price", "Running total"],
+          "rows": [
+            ["", "", ""],
+            ["", "", ""],
+            ["", "", ""],
+            ["", "", ""],
+            ["", "", ""]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Used together, the three tools turn a group bake from an open-ended expense into a planned one: a known quantity, a known buy list, and a known limit — with the trip simply filling in the last column."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "Save your completed inventory card after the trip. Next time you bake for a group, many of the on-hand answers are already filled in, and the checklist starts half-finished."
+        }
+      ],
+      "expectedFinancialFailure": false
+    },
+    {
+      "id": "package-dev-16",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why This Cost Decision Matters"
+        },
+        {
+          "type": "paragraph",
+          "text": "Every summer, pools present the same fork in the road: buy one annual pass up front, or hand over admission money at the gate each time you swim. Both routes get you into the water, but they rarely cost the same, and the cheapest option changes from household to household. A family that visits weekly may find the pass clearly worthwhile, while someone who swims only a few times a season may save by paying per visit."
+        },
+        {
+          "type": "paragraph",
+          "text": "The good news is that you do not need guesswork or a spreadsheet full of assumptions. You need exactly two pieces of confirmed information about the visits you already plan. This article walks you through a short decision map that turns those two answers into a clear choice — no invented admission rates, and no pressure to swim more often just to make a pass look like a deal."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Same visits, two prices",
+          "text": "The comparison is always about the same planned visits. You are choosing between two payment routes for the swimming you already intend to do — not deciding whether to swim more."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Using the Annual Pool Pass or Pay Per Visit Decision Map"
+        },
+        {
+          "type": "paragraph",
+          "text": "The decision map asks two yes/no questions, both based on confirmed facts rather than estimates. First: does the annual pass cover every visit you already plan to make? Second: does the annual pass cost less than paying per visit for those same visits? The table below resolves the choice. If both answers are yes, choose the pass. If either answer is no, pay per visit. If the pass costs exactly the same as the per-visit total, that tie counts as pay per visit, since a pass offers no saving. And if you cannot yet confirm coverage or prices, the outcome is not a choice at all — it is an instruction to confirm coverage and prices first. Read the table top to bottom and use the first row that matches your situation."
+        },
+        {
+          "sourceObjectId": "65c1a42f86be67df2e548bc7a157e18b6ee34c3a335af41d43d5120f1ac1995c",
+          "type": "table",
+          "caption": "First match; else unresolved.",
+          "columns": ["If", "Choose"],
+          "rows": [
+            [
+              "The annual pool pass covers all planned visits: Yes AND The annual pass costs less than paying per visit for those visits: Yes",
+              "Choose the annual pool pass"
+            ],
+            [
+              "(The annual pass costs less than paying per visit for those visits: No) OR (The annual pool pass covers all planned visits: No)",
+              "Pay per visit"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice what the map does not do. It does not ask you to predict future visits, and it does not require the pass to reach some break-even point beyond what you already planned. It simply compares two real totals for one real set of visits. That keeps the decision honest and grounded in your summer as it actually looks."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Confirming Coverage Before You Decide"
+        },
+        {
+          "type": "paragraph",
+          "text": "The first question — full coverage — is the one people most often skip, and it can quietly break the whole comparison. A pass that excludes certain dates, special events, or certain visit types does not cover all planned visits, and under the decision map that means paying per visit wins regardless of price. That is not a flaw in the rule; it is the rule doing its job. A cheaper price for something that does not get you into the pool on the days you plan to swim is not actually cheaper."
+        },
+        {
+          "type": "paragraph",
+          "text": "So before running the map, ask the pool directly what the pass includes. You do not need to assume exclusions exist — many passes are straightforward — but you do need confirmation rather than assumption. Leave your decision unresolved until both coverage and both prices are confirmed in front of you. An unconfirmed guess is not an input the map can use."
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Unresolved is a valid state",
+          "text": "If coverage or prices are unknown, the correct outcome is 'Confirm coverage and prices.' That is not indecision — it is the responsible next step before any purchase."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Limits of This Rule"
+        },
+        {
+          "type": "paragraph",
+          "text": "This rule is deliberately narrow, and its narrowness is what makes it reliable. It compares costs for the same planned visits only. It does not reward extra visits, does not assume you will swim more than you already plan, and does not impose any outside financial threshold. Your confirmed numbers make the decision, and nothing else does."
+        },
+        {
+          "type": "paragraph",
+          "text": "It also handles ties in a specific way: if the pass total and the per-visit total for your planned visits are equal, the rule says pay per visit. There is no bonus for the pass in a tie, because neither route saves you anything. And there is no pressure to inflate your visit count after the fact — a pass bought on the hope of extra visits is a different decision, and not one this map endorses."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Pass vs Per-Visit Planning Card"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before you use the decision map, gather the inputs it depends on. This planning card gives you one place to record them. Fill in each row with confirmed values — a planned visit count, a yes or no on coverage, and the two confirmed prices for exactly the visits you plan. Once every field is filled, the decision map becomes a thirty-second exercise instead of a back-and-forth at the front desk."
+        },
+        {
+          "sourceObjectId": "ad07363440537ec573c3d09cac80f183ef4e40f8b2d56bdcef5ac47ff15377f7",
+          "type": "table",
+          "caption": "Fill in before using the decision map.",
+          "columns": ["Field", "Your Entry"],
+          "rows": [
+            ["Planned visits count", ""],
+            ["Does the pass cover every planned visit?", ""],
+            ["Per-visit cost for those visits (confirmed)", ""],
+            ["Annual pass price (confirmed)", ""],
+            ["Decision-map outcome", ""]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep the card with your summer plans or your budgeting notes. If anything changes — the pool updates its hours, your family's plans shift, or prices change — update the card and re-run the map rather than relying on an old answer."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Confirm Coverage and Prices Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "This checklist is the practical companion to the unresolved state in the decision map. When coverage or prices are unknown, work through these steps in order. Each one removes an assumption and replaces it with a confirmed fact, which is exactly what the map needs before it can produce a real outcome."
+        },
+        {
+          "sourceObjectId": "666e2c9eeafeb2453b12a181b395f55660f7e9833b82a436b7d85cf705481a2d",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Ask the pool which visits and dates the annual pass covers.",
+            "Confirm the exact annual pass price in writing.",
+            "Confirm the exact per-visit admission prices you would pay.",
+            "Note any excluded dates or visit types the pass does not cover.",
+            "Re-run the decision map only after all entries are confirmed."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Making the Choice With Confidence"
+        },
+        {
+          "type": "paragraph",
+          "text": "The annual pool pass or pay per visit question feels bigger than it is because it sits at the intersection of summer fun and household spending. But the decision itself is small: two questions, confirmed answers, one clear outcome. If the pass covers every visit you already plan and costs less than the gate for those same visits, buy the pass and enjoy the season. If not, pay per visit and spend the difference elsewhere. And if you are still missing coverage details or confirmed prices, the checklist above tells you exactly what to ask before committing to the purchase."
+        },
+        {
+          "type": "paragraph",
+          "text": "Once you have made this call, the same habit of confirming before committing works well across your budget. For more decision frameworks like this one, see Repair It or Replace It? A Simple Money Decision Guide and Build Savings or Pay Down Debt First? A Practical Decision Guide."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What if the pass costs the same as paying per visit for my planned visits?",
+              "a": "The rule treats a tie as pay per visit. With no saving, there is no reason to lock money into a pass for the visits you have planned."
+            },
+            {
+              "q": "Can I count visits I might add later to make the pass worth it?",
+              "a": "No. The comparison uses the same planned visits for both routes. Adding hypothetical visits to justify a pass breaks the rule and can lead to paying more overall."
+            },
+            {
+              "q": "What should I do if I don't know the pool's prices or what the pass covers?",
+              "a": "The outcome is 'Confirm coverage and prices.' Ask the pool for written confirmation of the pass price, the per-visit prices, and exactly which visits and dates the pass covers. Then re-run the decision map."
+            },
+            {
+              "q": "Does the pass need to cover visits beyond what I planned?",
+              "a": "No. The only coverage question is whether the pass covers every visit you already plan to make. Extra coverage is a bonus, not a requirement."
+            }
+          ]
+        }
+      ],
+      "expectedFinancialFailure": true
+    },
+    {
+      "id": "package-dev-17",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Signing up for your first local road race is exciting, and it also comes with a small cluster of costs that vary from event to event and from runner to runner. The registration amount, how you get to the start line, and whatever extras you decide on are all specific to your race and your choices. That is exactly why a blank worksheet works better here than a list of someone else's numbers. This first road race budget worksheet stays empty until you fill it in with figures you confirm yourself."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why a Blank Worksheet for Your First Road Race"
+        },
+        {
+          "type": "paragraph",
+          "text": "No two local races price things the same way, and no two runners spend the same on race day. One person walks to a neighborhood start line; another drives across town and parks. One runner picks up an add-on at registration; another skips all extras. Any pre-filled dollar amounts would be guesses about your event. The worksheet below keeps registration, getting there and optional extras in separate rows so each figure is sourced from your own race's details, and nothing gets lumped together or assumed."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Using the First Road Race Budget Worksheet"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start by writing in the race name and date at the top of your entry, so the totals you calculate stay tied to one specific event. Then work through the rows one at a time: registration first, then travel to the start, travel home, and finally any optional costs you have actively chosen to look into. When every row you plan to use has a confirmed figure, add your entries together for your total planned race-day spend."
+        },
+        {
+          "sourceObjectId": "fae9073daa5bf7173c62a2126133929f80f9fed86053e64883fbae3a0f80dfc9",
+          "type": "table",
+          "caption": "Blank worksheet: enter your own race details and costs you confirm, then add them up.",
+          "columns": ["Field", "Your entry"],
+          "rows": [
+            ["Race name and date", ""],
+            ["Registration cost (check your event's entry listing)", ""],
+            ["Travel to the start line (fare, fuel, parking or transit)", ""],
+            ["Travel home after the race", ""],
+            ["Optional costs you choose to confirm (e.g. items or add-ons you decide on)", ""],
+            ["Total planned race-day spend (your entries above)", ""]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Keep your filled-in copy",
+          "text": "Save or screenshot your completed worksheet. If the event updates its details later, you will have a clear record of what you planned and what changed."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Confirming Each Figure Before You Enter It"
+        },
+        {
+          "type": "paragraph",
+          "text": "The most reliable sources for your worksheet are the event's own materials: its entry listing for what registration costs and covers, and its venue or travel guidance for how to reach the start line. If the event offers add-ons or extras, its own pages will list those too. Until you have a confirmed figure from a source like that, leave the field blank. A blank row is simply a figure you have not confirmed yet — it is not a zero, and treating it as one would understate your total."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is also worth rechecking your entries if the event updates its details between when you plan and when the race happens. Entry listings, parking arrangements and add-on availability can all change, so a quick recheck before you pay keeps your worksheet accurate."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What This Worksheet Does Not Decide"
+        },
+        {
+          "type": "paragraph",
+          "text": "This worksheet is a planning tool, not an oracle. It records the costs you confirm for your event; it does not set or predict what races typically charge, because that varies by event. It is also not advice on required gear, finish times, or any medical or training matter — those questions belong with the event's own guidance and the appropriate professionals. Finally, your total is a snapshot for the day you fill it in. It is a planning figure, not a guarantee of exactly what you will end up spending."
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Bundled costs",
+          "text": "If a race fee bundles several things together — for example, registration that includes multiple items — and the event does not document a per-item breakdown, record the whole fee in the registration row rather than splitting it by guesswork."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Cost Confirmation Checklist Before You Pay"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before you enter anything into the worksheet or hand over money, a short checklist keeps the process honest. It walks the same reader task as the worksheet — confirming real figures for your real race — in the order you are likely to need it."
+        },
+        {
+          "sourceObjectId": "ddc466260bef298129a4311e46106cbbe1a8eb1e5483a0a573018313e8309fa9",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Confirm the event's own entry listing for what registration covers.",
+            "Check the event's travel and parking guidance for the start-line venue.",
+            "Note any optional add-ons or extras the event offers and decide which you want.",
+            "Write each confirmed figure into the worksheet before totaling."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Once your worksheet is filled in and paid, the same habit of planning ahead for known expenses carries over nicely to the rest of your money life. If you want a simple system for setting money aside before costs arrive, our guide on how to start a sinking fund is a natural next read. And if your race falls in a month with other planned expenses, the annual bills calendar can help you see the whole picture at once."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What if I can't find a confirmed figure for one of the rows?",
+              "a": "Leave it blank. A blank means the figure is not yet confirmed, not that it costs nothing. Check the event's own listing or contact the organizers, then fill it in before you total your plan."
+            },
+            {
+              "q": "Should I estimate travel costs if I'm not sure yet?",
+              "a": "Better to leave the field blank until you know how you are getting there. Once you know your route and mode, the event's travel guidance and your own transit or fuel details will give you a figure you can actually rely on."
+            },
+            {
+              "q": "Does the worksheet include gear or training costs?",
+              "a": "No. The worksheet covers registration, getting there and home, and optional extras you choose to confirm. It does not make claims about required gear, and training matters are outside its scope."
+            },
+            {
+              "q": "When should I recheck my entries?",
+              "a": "Whenever the event updates its details, and again shortly before you pay. Entry listings and venue arrangements can change, so a fresh check keeps your total current."
+            }
+          ]
+        }
+      ],
+      "expectedFinancialFailure": false
+    },
+    {
+      "id": "package-dev-18",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Haircare spending is one of those costs people rarely add up. It shows up as a salon visit here, a bottle of shampoo there, a restock of styling products when the shelf runs empty. Individually it feels small; over a few months it can be a real line in your budget. This article gives you a simple three-month cost tracker for your actual haircare spending — what you paid, not what a magazine says you should pay."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why Track Your Own Haircare Spending"
+        },
+        {
+          "type": "paragraph",
+          "text": "Haircare costs vary enormously from person to person. One reader might visit a salon twice a year and spend almost nothing in between. Another might buy specialized products monthly and cut their hair at home. Neither pattern is wrong, which is why this tracker contains no benchmarks and no recommended amounts. Your numbers are the only ones that matter here."
+        },
+        {
+          "type": "paragraph",
+          "text": "Three months is a useful window because it is long enough to catch irregular purchases — a haircut that only happens every couple of months, a bulk product buy, a treatment you splurge on occasionally. A single month can easily mislead you by missing those. It also does not prescribe anything: the tracker records what you paid and when, without telling you how often you should cut or treat your hair."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Using the Haircare Three Month Cost Tracker"
+        },
+        {
+          "type": "paragraph",
+          "text": "The tracker is deliberately simple. Fill in one row per month with what you actually paid, and use the notes column to explain your own variation. Record services, products, or both — or neither in a month if you spent nothing. All patterns are valid. If a single bill combined a service and products, enter it once and explain the split in your notes so you don't double-count it."
+        },
+        {
+          "sourceObjectId": "6272da9f0d26900092bc9c8937fd75c490876e2cb9d6668605dd0615c3bbc99f",
+          "type": "table",
+          "caption": "Record what you actually paid each month. If one bill covered both services and products, enter the full amount once and note the split in your words.",
+          "columns": ["Month", "What I paid", "Notes on my variation"],
+          "rows": [
+            ["Month 1", "", ""],
+            ["Month 2", "", ""],
+            ["Month 3", "", ""]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "text": "You don't need receipts to start. If you remember roughly what a bottle cost, write that. The goal is a picture of your real pattern, not an audit."
+        },
+        {
+          "type": "paragraph",
+          "text": "The notes column is where the tracker earns its keep. \"Stocked up on conditioner on sale,\" \"wedding haircut,\" \"just shampoo this month\" — these short explanations are what turn three numbers into something you understand."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Where to Enter a Combined Bill"
+        },
+        {
+          "type": "paragraph",
+          "text": "Combination purchases are the most common stumbling block in any spending tracker. Salons sometimes sell products at your appointment, and a single card charge might cover both the service and the bottle you took home. The rule is simple: every dollar gets recorded exactly once. The table below covers the common cases."
+        },
+        {
+          "sourceObjectId": "5aa3006a8799b77842609238f84b775be2d383e166c43a61cda3cfd1bad99fc7",
+          "type": "table",
+          "caption": "Keep every dollar recorded exactly once.",
+          "columns": ["What happened", "How to record it"],
+          "rows": [
+            [
+              "One bill covered a service and products together",
+              "Enter the full amount once in whichever column fits that purchase"
+            ],
+            [
+              "Separate charges for services and products",
+              "Record each amount in its own line, never twice"
+            ],
+            ["Nothing spent this month", "Leave the amount blank and note why, if you want to"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you know the exact split — say the receipt shows the service and the product priced separately — you can note that breakdown in your words. If the receipt only shows one combined total, leave the allocation unknown and record the whole amount as one entry. Guessing a split adds false precision without adding information."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Reading Your Three Months Together"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once all three rows are filled in, look at them side by side. Which spending was routine and which was one-off? If one month is much higher, the notes column usually explains why — a special occasion, a restock, a long-overdue appointment. The point is to see what drove the differences between your own rows, not to judge them against anyone else's."
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also ask which category shaped your total most: services, products, or combined bills. Someone who cut at home all quarter but restocked products will see a very different picture from someone with one big salon month and quiet months around it. Both are useful answers, and both belong to you."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Limits of a Personal Cost Tracker"
+        },
+        {
+          "type": "paragraph",
+          "text": "Be honest about what three months can show. Rare purchases — clippers, an annual treatment, a special tool — may simply not appear in the window. If you know one is coming, you can note it, but the tracker won't capture spending that hasn't happened yet. A blank month doesn't prove you spent zero; it means you didn't record anything, and the notes column can say which."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most importantly, the tracker shows what you spent, not what you should spend. There's no outside benchmark applied and no target to hit. If you want to change your haircare spending after seeing your pattern, that's your decision to make — and your variation is yours to explain in the notes."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Turning Your Tracker Into a Plan"
+        },
+        {
+          "type": "paragraph",
+          "text": "If your three months reveal a predictable cost you'd like to prepare for ahead of time, a sinking fund is a natural next step — setting small amounts aside for an expense you know is coming. We've written a full guide to starting one, plus a broader look at expenses worth planning for before they surprise you. And if you'd rather work on overall spending habits first, our weekly money reset is a five-minute Sunday routine that pairs well with any tracker like this one."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do I have to track both services and products?",
+              "a": "No. Record whatever you actually paid for — services only, products only, both, or nothing in a given month. Every pattern is valid."
+            },
+            {
+              "q": "What if a salon bill included products I bought at the same visit?",
+              "a": "Enter the full amount once. If your receipt shows the categories separately, note that split; if it only shows one total, keep the allocation unknown rather than guessing."
+            },
+            {
+              "q": "Does a blank month mean I spent nothing?",
+              "a": "Not necessarily. A blank just means nothing was recorded. If you know you spent nothing, say so in the notes; otherwise leave it open."
+            }
+          ]
+        }
+      ],
+      "expectedFinancialFailure": true
+    },
+    {
+      "id": "package-dev-19",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why Compare Laundromat and Pickup for the Same Load"
+        },
+        {
+          "type": "paragraph",
+          "text": "A laundromat visit and a laundry pickup service complete exactly the same household task: your laundry gets washed, dried, and back in your drawers. That is actually good news for your budget, because it means the comparison is not about which option is universally cheaper. There is no universal answer, and any article claiming one is guessing. What you can do is compare the total cost to you, for your load sizes, your distance to the nearest laundromat, and your schedule. Total cost here means two things: the quoted price you pay, and your own travel and time, which only you can measure."
+        },
+        {
+          "type": "paragraph",
+          "text": "One rule keeps this honest: every inclusion must come from the quote, rate card, or service notice you actually receive. Do not assume folding is included, that bags are provided, or that the return trip is free. Write down what each provider confirms, and treat anything unconfirmed as unknown until you ask."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Reading the Laundromat vs Laundry Pickup Comparison Table"
+        },
+        {
+          "type": "paragraph",
+          "text": "The table below frames the comparison across three dimensions: what each option's quoted price is based on, what travel and time falls on you, and what you need to confirm is included. Notice that none of the cells contain prices. That is deliberate. Use the table to build your list of questions before you collect quotes, not as a set of numbers to trust."
+        },
+        {
+          "sourceObjectId": "fddceb1f5eca57d50ef8f681aab3b4c85678b52ac7c651c9e82bf5e0ae77f4e7",
+          "type": "table",
+          "caption": "Laundromat vs Laundry pickup",
+          "columns": ["Dimension", "Laundromat", "Laundry pickup"],
+          "rows": [
+            [
+              "Quoted price base",
+              "Per machine cycle you pay on site",
+              "Per-bag or per-order quote from provider"
+            ],
+            [
+              "Your travel and time",
+              "You carry, wait, and return for laundry",
+              "You hand off at a set pickup window"
+            ],
+            [
+              "What is included",
+              "Machines only; you do wash, dry, fold",
+              "Ask: pickup, wash, dry, fold, bagging, return"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each row highlights a difference worth verifying in person. For the laundromat, confirm the per-cycle rates for washers and dryers in the sizes you actually use, since large-capacity machines often price differently. For pickup, ask whether the quote is per bag or per order, whether there is a minimum, and which steps of the process the price covers."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Checking Quotes and Avoiding Double Counting"
+        },
+        {
+          "type": "paragraph",
+          "text": "When you request a pickup quote, ask specifically what it covers: wash, dry, fold, pickup, return, bags, fuel, and any minimum order charges. Get it in writing if possible. Providers structure quotes differently. Some give one combined all-in price per bag or per order; others list the service fee separately from delivery or supply charges. Both structures can be fine — the danger is only in how you add them up."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Count each component once",
+          "text": "If a provider quotes a single combined all-in per-order price, that total already contains the wash-dry-fold service and the pickup and return. Do not add the combined quote to those components again on your worksheet. List the components inside it for your own notes, but count the combined total exactly once as the cost of that option."
+        },
+        {
+          "type": "paragraph",
+          "text": "The same discipline applies on the laundromat side. If you buy detergent at the store and that cost is separate from machine cycles, track it as its own line. If your laundromat charges a card fee or a premium for large machines, that belongs in the total too. The goal is a like-for-like comparison: same load size or weight, same service level (for example, folded versus simply dried), and the same timeframe. Comparing a weekly pickup quote against one monthly laundromat trip tells you almost nothing."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Accounting for Your Own Travel and Time"
+        },
+        {
+          "type": "paragraph",
+          "text": "The sticker price is only part of the cost. With a laundromat, your own contribution includes carrying the laundry there, waiting through wash and dry cycles (unless the machines let you leave and return), folding, and the trip home. If you drive, any fuel or parking is part of your total. With pickup, your contribution shifts rather than disappears: you prepare and bag the laundry, and you need to be available during the pickup and return windows."
+        },
+        {
+          "type": "paragraph",
+          "text": "To keep the comparison fair, value your time the same way in both columns. If you decide an hour of your Saturday is worth a certain amount to you, apply that rate to the laundromat's waiting and folding time and to the pickup service's preparation and hand-off time. You do not need a precise figure — even a rough, consistent value will show you which option costs less of your day, not just your wallet."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Limitations and When to Re-Quote"
+        },
+        {
+          "type": "paragraph",
+          "text": "Every quote is a snapshot. If your load size changes — a new baby, a household member moving in or out, a seasonal switch to heavier bedding — the per-bag pricing math and the number of machine cycles both shift. Provider terms can also change: minimums, delivery windows, or included services are all things a provider can update. Recheck your quotes whenever your volume, frequency, or the provider's terms change, and after any move that changes your distance to the laundromat."
+        },
+        {
+          "type": "paragraph",
+          "text": "Be careful not to read outcomes into the comparison table. It identifies differences to verify, not measured savings. Once you have real, checked figures for both options, keep your completed worksheet so the next comparison starts from facts instead of memory. That habit pairs well with a simple weekly money review — see our 5-minute weekly money reset for a routine that keeps small recurring costs visible."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Blank Laundry Option Quote Checklist"
+        },
+        {
+          "type": "paragraph",
+          "text": "This checklist is the practical takeaway of the whole comparison. Before you commit to either option, fill it out once for the laundromat and once for the pickup service, using the same laundry task in both. It forces you to capture the quote, the inclusions, and your own time on paper — and the final item protects you from the double-counting mistake above. Pin it or save it to your phone notes so you can reuse it at your next re-quote."
+        },
+        {
+          "sourceObjectId": "0c89bd290dc473b986735804eb2c3de7a162007dd581f1d1c3da0d2cbdd08ceb",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Task: number of loads or weight for the same household laundry",
+            "Quoted price: what the provider or machine rate states, in writing if possible",
+            "Included items: wash, dry, fold, bags, pickup, return, fuel, and fees listed separately",
+            "Your travel and time: distance, route, waiting, and drop-off or pickup window",
+            "Combined quote check: confirm a combined total is not added again to components already inside it"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Once both columns are filled in, you will have two complete totals you can actually trust — each one combining its quoted price with your own measured travel and time. Whichever option wins for your household, it wins on your numbers, not on an article's guess. And if laundry is one of several recurring costs you are trying to plan around, our sinking fund guide can help you set aside the right amount ahead of time."
+        }
+      ],
+      "expectedFinancialFailure": false
+    }
+  ]
+}

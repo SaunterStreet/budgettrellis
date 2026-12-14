@@ -1,0 +1,867 @@
+{
+  "id": "90dcbbad-e481-4a14-87f3-4ec35c859525",
+  "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+  "content": {
+    "blocks": [
+      {
+        "text": "Getting paid every other week sounds simple until you actually try to budget. Some months you get two paychecks. Some months you get three. Bills don't care which month it is \u2014 rent is due when it's due, and your car insurance doesn't check your pay calendar before it drafts. If you've ever felt a small jolt of panic trying to figure out which check covers what, you're not alone. Biweekly pay is one of the most common schedules out there, and it's also one of the most confusing to plan around.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The good news: two-paycheck months are actually the easier ones to plan. They're predictable. You know roughly when each check lands, and you know which bills need to come out of which one. The trick is having a simple system you can reuse every time, so you're not rebuilding your budget from scratch each month. That's what this guide is for.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Why Biweekly Pay Feels Messy (and Why It Isn't)",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "list",
+        "items": ["List every bill due in a month, then mark the due date next to each one."],
+        "ordered": true,
+        "sourceObjectId": "ce371ff48e589476ed975fd26b120bfa9e1687938cef7c44da08db329e94440c"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add a final row labeled 'Buffer' and assign it whatever remains after every bill is covered.",
+          "Save this worksheet as your reusable template for every two-paycheck month."
+        ],
+        "ordered": true,
+        "sourceObjectId": "162c1c228a6dc4440ddbf750e77dd2cd8c139d88a2abc6dabc99363030c4c16b"
+      },
+      {
+        "type": "list",
+        "items": [
+          "List the three most common timing gaps: rent due before the first paycheck, a utility due mid-cycle, and an annual bill that lands in a two-paycheck month."
+        ],
+        "ordered": true,
+        "sourceObjectId": "1c44c603055dfedf377e6d28f8f0123fd758e4a13498920a89615e0a1573e542"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Open your paycheck planner and confirm which paycheck this is: first or second of the month.",
+          "Pay or schedule each assigned bill in the order listed.",
+          "Move the buffer amount to its separate account the same day."
+        ],
+        "ordered": true,
+        "sourceObjectId": "8cae701096e82634478ed5f48073ae3e4b8d9d39c9c4a33804769e306c05246c"
+      },
+      {
+        "text": "Most bills are monthly. Most paychecks are biweekly. Those two rhythms don't line up neatly, which is why budgeting can feel like you're always slightly off-balance. In a two-paycheck month, you have two deposits to work with. In a three-paycheck month, you have a bonus check that can feel like found money \u2014 or disappear before you notice it.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The fix isn't to force your paychecks into a monthly mold. It's to stop thinking in months and start thinking in paychecks. Each check has a job. When you assign bills to specific checks instead of to \"the month,\" the whole thing gets calmer. You're no longer trying to hold an entire month's worth of obligations in your head at once.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Instead of asking \"what do I owe this month?\" ask \"what does this paycheck need to cover before the next one arrives?\" That single shift makes biweekly budgeting feel manageable.",
+        "type": "callout",
+        "title": "Start with the check, not the month",
+        "variant": "tip"
+      },
+      {
+        "text": "Step 1: List Every Bill and Its Due Date",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Before you can assign anything, you need to see everything. Grab a piece of paper, a notes app, or a simple spreadsheet and write down every recurring bill you have. Rent or mortgage. Utilities. Phone. Internet. Insurance. Subscriptions. Loan payments. Minimum debt payments. Anything that comes out on a schedule.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Next to each one, write the due date. Not the day you usually pay it \u2014 the day it's actually due. This matters because the whole point of a paycheck-based budget is matching money to obligations at the right time.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": ["List every bill due in a month, then mark the due date next to each one."],
+        "ordered": true
+      },
+      {
+        "text": "Once you've done this, you'll probably notice something: your bills cluster around certain parts of the month. Rent hits early. Utilities hit mid-month. A few stragglers land late. That clustering is actually helpful \u2014 it tells you which paycheck should carry which weight.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 2: Map Bills to Paychecks",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Now look at your two paychecks for the month. Figure out roughly when each one lands \u2014 say, the first and the third Friday, or the fifteenth and the thirtieth. Then draw a line down the middle of your bill list and assign each bill to the paycheck that arrives before its due date.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This is where the plan starts to feel real. Rent goes with the first check because it's due before the second one arrives. The mid-month utility goes with the second check. Anything due after the second check but before the next month's first check also goes with the second check. You're building a rhythm, not a rigid rulebook.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If a bill is due before either paycheck lands, that's a timing gap \u2014 we'll handle those in a minute. For now, just get the easy assignments done.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If one paycheck is carrying way more than the other, that's fine \u2014 it just means you need to be more careful with the lighter check. The goal isn't balance between checks. It's coverage of every bill.",
+        "type": "callout",
+        "title": "A quick sanity check",
+        "variant": "info"
+      },
+      {
+        "text": "Step 3: Add a Buffer to Each Check",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Bills are the skeleton of your budget, but they're not the whole body. You also need money for groceries, gas, household stuff, and the small everyday things that don't arrive on a schedule. That's your buffer.",
+        "type": "paragraph"
+      },
+      {
+        "text": "After you've assigned every bill to a paycheck, look at what's left in each check. That leftover is your buffer. It's not a reward and it's not extra \u2014 it's the money that keeps your life running between paydays. Assign it a purpose, even if that purpose is just \"groceries and gas until the next check.\"",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add a final row labeled 'Buffer' and assign it whatever remains after every bill is covered.",
+          "Save this worksheet as your reusable template for every two-paycheck month."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "The beauty of saving this as a template is that next month, you don't start from zero. You open the same worksheet, update any due dates that shifted, and you're basically done. Budgeting becomes a five-minute check-in instead of a monthly project.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Handling the Awkward Timing Gaps",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Every biweekly budget has at least one bill that refuses to cooperate. Rent is due on the first, but your first paycheck doesn't land until the fifth. A utility is due mid-cycle, right between your two checks. An annual insurance premium lands in a two-paycheck month and throws off the whole rhythm.",
+        "type": "paragraph"
+      },
+      {
+        "text": "These gaps aren't failures \u2014 they're just logistics. The fix is to either shift the due date or hold a small cushion from the previous month.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "List the three most common timing gaps: rent due before the first paycheck, a utility due mid-cycle, and an annual bill that lands in a two-paycheck month."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "For recurring bills, many companies will happily move your due date to something that lines up better with your pay schedule. It's a two-minute phone call or a quick settings change online. For annual bills, the better move is a sinking fund \u2014 a small amount set aside from each paycheck so the bill never feels like a surprise.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you want a deeper walkthrough on that, our guide on how to start a sinking fund walks through the whole system. And if you're dealing with a bill that keeps landing at the wrong time, our article on planning bills when your paycheck changes every time has more tactics.",
+        "type": "paragraph"
+      },
+      {
+        "text": "What to Do With the Extra Check in Three-Paycheck Months",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Two-paycheck months are the baseline. Three-paycheck months are where things get interesting. That extra deposit isn't really extra \u2014 it's the same paycheck you always get, just landing in a month that happens to have more paydays. But because your regular bills are already covered by the first two checks, the third one is essentially free.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This is the moment to make progress on something that matters. You could top up your emergency fund. You could knock out a chunk of debt. You could fund a sinking fund for a big upcoming expense. You could finally start that savings goal you've been meaning to start.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The important thing is to decide before the check lands. If you wait until it's in your account, it'll get absorbed by everyday life. If you decide in advance, it goes where you want it to go.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Write down exactly what the third paycheck is for \u2014 emergency fund, debt payoff, a specific goal \u2014 before it hits your account. A named check is a directed check.",
+        "type": "callout",
+        "title": "Name the extra check before it arrives",
+        "variant": "tip"
+      },
+      {
+        "text": "If you're building your emergency fund, our guide on building an emergency fund without feeling broke is a good companion. If you have a specific savings target in mind, the plan for saving over twelve months breaks it into monthly, biweekly, and weekly versions.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A Simple Payday Routine",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The system only works if you actually use it. That means having a short, repeatable routine for every payday. It doesn't need to take long \u2014 a few minutes is enough once you've built the template.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Open your paycheck planner and confirm which paycheck this is: first or second of the month.",
+          "Pay or schedule each assigned bill in the order listed.",
+          "Move the buffer amount to its separate account the same day."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "That last step matters more than it sounds. If your buffer stays in your checking account, it tends to evaporate. Moving it to a separate account \u2014 even a second checking account \u2014 creates a small speed bump between you and spending it. It's not about restriction. It's about giving your money a clear job.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you want a more detailed version of this routine, our payday reset guide walks through what to do in the first few minutes after you get paid.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Common Mistakes to Avoid",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Most biweekly budgeting problems come from a handful of predictable mistakes. Here are the ones that trip people up most often.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Budgeting by month instead of by paycheck. It feels natural, but it fights your pay schedule.",
+          "Forgetting annual or irregular bills. They don't show up every month, but they still need a home.",
+          "Leaving the buffer in checking. It disappears. Move it.",
+          "Treating the third paycheck as spending money. It's your best chance to make progress.",
+          "Rebuilding the plan every month. Save the template and reuse it."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "None of these are moral failures. They're just design flaws. Fix the design and the behavior follows.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Making It Stick",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "A biweekly budget isn't about being perfect. It's about having a plan that matches the way you actually get paid. Two-paycheck months are your baseline \u2014 the months where the system runs quietly in the background. Three-paycheck months are your opportunity \u2014 the months where you get to make real progress on something that matters.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Once you've built the template and run it a couple of times, it stops feeling like budgeting and starts feeling like a routine. You check the plan, you pay the bills, you move the buffer. That's it. The rest of the month, you just live your life.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you want to go deeper on any piece of this, our paycheck budgeting guide covers how to split a single check without percentages, and our one-page monthly money map is a good next step if you want a single view of everything. But honestly? Start with the template. Run it for two months. You'll be surprised how much calmer it feels.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Frequently Asked Questions",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "A two-paycheck month is the standard for biweekly pay \u2014 you get two deposits, and your regular bills are designed to fit within them. A three-paycheck month happens when the calendar gives you an extra payday. That extra check is essentially free because your regular bills are already covered by the first two.",
+            "q": "What's the difference between a two-paycheck month and a three-paycheck month?"
+          },
+          {
+            "a": "If you're paid biweekly, budgeting by paycheck is usually easier. It matches your actual cash flow, so you're never trying to stretch a monthly plan across two uneven deposits. You can still track monthly totals, but the day-to-day decisions happen at the paycheck level.",
+            "q": "Should I budget by paycheck or by month?"
+          },
+          {
+            "a": "Two options: move the due date if the company allows it, or hold a small cushion from the previous month to cover the gap. Many recurring bills can be rescheduled with a quick call or a settings change.",
+            "q": "How do I handle a bill that's due before my paycheck arrives?"
+          },
+          {
+            "a": "Decide before it arrives. Common choices are topping up your emergency fund, paying down debt, or funding a sinking fund for an upcoming expense. The key is naming the purpose in advance so the money doesn't get absorbed by everyday spending.",
+            "q": "What should I do with the extra paycheck in a three-paycheck month?"
+          },
+          {
+            "a": "No. A piece of paper or a notes app works fine. The system matters more than the tool. If you do use a spreadsheet, save it as a template so you're not rebuilding it every month.",
+            "q": "Do I need a spreadsheet for this?"
+          }
+        ]
+      }
+    ],
+    "contentPlan": {
+      "id": "64ac3da94ed2c827313c4da6d46b95bf43d10f4962580c343e99f73ded6c5ce1",
+      "owner": {
+        "briefId": "cmuomakzz0026qc071qqs8y3x",
+        "topicId": "cmuom9eee00n0pr018uipnrs3",
+        "articleId": "90dcbbad-e481-4a14-87f3-4ec35c859525",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "6ce2a07dd99e1e812ccf923e18731a1664a207a85fcb3cb8a683a7f568d51dee"
+      },
+      "claims": [],
+      "objects": [
+        {
+          "id": "ce371ff48e589476ed975fd26b120bfa9e1687938cef7c44da08db329e94440c",
+          "name": "Suggested steps 2",
+          "block": {
+            "type": "list",
+            "items": ["List every bill due in a month, then mark the due date next to each one."],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "162c1c228a6dc4440ddbf750e77dd2cd8c139d88a2abc6dabc99363030c4c16b",
+          "name": "Suggested steps 3",
+          "block": {
+            "type": "list",
+            "items": [
+              "Add a final row labeled 'Buffer' and assign it whatever remains after every bill is covered.",
+              "Save this worksheet as your reusable template for every two-paycheck month."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [2]
+        },
+        {
+          "id": "1c44c603055dfedf377e6d28f8f0123fd758e4a13498920a89615e0a1573e542",
+          "name": "Suggested steps 4",
+          "block": {
+            "type": "list",
+            "items": [
+              "List the three most common timing gaps: rent due before the first paycheck, a utility due mid-cycle, and an annual bill that lands in a two-paycheck month."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "8cae701096e82634478ed5f48073ae3e4b8d9d39c9c4a33804769e306c05246c",
+          "name": "Suggested steps 7",
+          "block": {
+            "type": "list",
+            "items": [
+              "Open your paycheck planner and confirm which paycheck this is: first or second of the month.",
+              "Pay or schedule each assigned bill in the order listed.",
+              "Move the buffer amount to its separate account the same day."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [6]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "91bdae11e567306c3bcce57a504f94ab2ec744dc9873861c886d21be8b2788ba",
+          "f18bed2a935ac1c60d1565a0d39f11c084385c68de593f1f01adaa3358c399cf",
+          "94a3dbdeae9574c0ffe001bca6236f6f159433a001ea30057b3f085c42b8c382",
+          "e8ba8b37d1ee68088aceaca0e7b9fbd5c57fcb7add652e313e1afdc3fec96389"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+      "wordTarget": 1900,
+      "briefSnapshot": {
+        "angle": "A paycheck-by-paycheck plan for biweekly earners that treats two-paycheck months as the baseline and three-paycheck months as the bonus round \u2014 showing readers exactly which bills land in which paycheck, how to build a buffer that absorbs the timing mismatch between due dates and pay dates, and a copyable two-paycheck calendar they can fill in and save.",
+        "claims": [
+          {
+            "claim": "Plan your budget around the paycheck, not the calendar month, so each bill is assigned to the paycheck that lands before its due date.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Treat a two-paycheck month as your baseline plan and a three-paycheck month as a bonus round with a pre-assigned job for the extra check.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Keep a small buffer separate from your emergency fund so timing gaps between due dates and pay dates do not derail the plan.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Assign the third paycheck to a job before it arrives: buffer refill first, then sinking fund, then savings goal.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Reuse one saved paycheck planner template every month instead of rebuilding it from scratch.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If a bill is due before your next paycheck, move it to the prior paycheck rather than paying it late.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Illustrative worked example: a reader with a $1,600 biweekly paycheck, two paychecks in the month, and four bills totaling $2,400 assigned across the two paychecks, leaving a $800 buffer after all bills are covered.",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "Illustrative planner row: Paycheck Date 1st, Paycheck Amount $1,600, Bill Rent, Amount Due $1,200, Due Date 3rd, Pay From This Paycheck Yes, Running Balance $400.",
+            "claimType": "EXAMPLE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Open with the core mismatch: 12 months of bills divided into 26 paychecks rarely lands evenly, so some months carry two paychecks and some carry three.",
+              "Frame the goal of the article: stop budgeting by month and start budgeting by paycheck.",
+              "Define the three terms the reader will see throughout: biweekly paycheck, two-paycheck month, three-paycheck month.",
+              "Callout: a two-paycheck month is the planning baseline; a three-paycheck month is the exception you plan for in advance."
+            ],
+            "heading": "Why Biweekly Pay Feels Like It Never Lines Up",
+            "blockTypes": ["heading", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "Two-paycheck month vs. three-paycheck month: the difference is which recurring bills each paycheck has to cover, not how much you earn overall.",
+              "List every bill due in a month, then mark the due date next to each one.",
+              "Match each due date to the paycheck that arrives before it.",
+              "If a bill is due before your next paycheck, choose: move the bill to the second paycheck of the prior month.",
+              "If a bill is due after your next paycheck but before the following one, choose: leave it on the current paycheck.",
+              "If a bill is due in the gap between two paychecks, choose: fund it from a buffer category instead of the paycheck itself.",
+              "Provide a decision rule in plain language: pay the bill from the paycheck that lands closest before the due date, and only use the buffer when no paycheck lands before it."
+            ],
+            "heading": "Two-Paycheck Month vs. Three-Paycheck Month: The One Difference That Changes Your Plan",
+            "blockTypes": ["heading", "paragraph", "list", "table"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for: Paycheck Date, Paycheck Amount, Bill or Category, Amount Due, Due Date, Pay From This Paycheck?, Running Balance.",
+              "Fill in one row per bill or spending category for the first paycheck of the month.",
+              "Fill in one row per bill or spending category for the second paycheck of the month.",
+              "Add a final row labeled 'Buffer' and assign it whatever remains after every bill is covered.",
+              "Total the 'Amount Due' column for each paycheck and compare it to the 'Paycheck Amount' column.",
+              "If the total exceeds the paycheck amount, move the smallest flexible bill to the other paycheck and re-total.",
+              "Save this worksheet as your reusable template for every two-paycheck month."
+            ],
+            "heading": "Build Your Paycheck Planner: The Two-Column Worksheet",
+            "blockTypes": ["heading", "table", "list"]
+          },
+          {
+            "points": [
+              "Explain the buffer as a small, separate pot of money that covers timing gaps, not surprises.",
+              "Name the difference: an emergency fund absorbs unexpected events; a buffer absorbs expected bills that land at awkward times.",
+              "Suggest building the buffer one paycheck at a time rather than all at once.",
+              "List the three most common timing gaps: rent due before the first paycheck, a utility due mid-cycle, and an annual bill that lands in a two-paycheck month.",
+              "If your buffer is empty and a bill lands before your paycheck, choose: pay the minimum on the flexible bill and cover the fixed bill first.",
+              "If your buffer is funded, choose: pay every bill from its assigned paycheck and refill the buffer from the next paycheck.",
+              "Link to the sinking fund article for readers who want a named home for annual bills."
+            ],
+            "heading": "Where the Buffer Comes From (and Why It Isn't Emergency Savings)",
+            "blockTypes": ["heading", "paragraph", "list", "callout"]
+          },
+          {
+            "points": [
+              "Identify which months in the reader's own calendar carry three paychecks by counting pay dates, not by assuming a fixed pattern.",
+              "Provide a table template with columns for: Three-Paycheck Month, Extra Paycheck Amount, Assigned Job, Amount Moved, Date Moved.",
+              "Assign the extra paycheck to one job before it arrives: buffer refill, sinking fund, debt payment, or savings goal.",
+              "If the buffer is below one bill's worth, choose: send the extra paycheck to the buffer first.",
+              "If the buffer is full and a sinking fund is short, choose: send the extra paycheck to the sinking fund.",
+              "If the buffer is full and no sinking fund is short, choose: send the extra paycheck to the savings goal.",
+              "Warn against treating the third paycheck as spending money by default; the plan assigns it before it lands."
+            ],
+            "heading": "The Three-Paycheck Month: Where the Extra Check Goes",
+            "blockTypes": ["heading", "table", "list"]
+          },
+          {
+            "points": [
+              "State the illustrative assumptions up front: paycheck amount, number of paychecks in the month, and the list of bills with due dates.",
+              "Walk through assigning each bill to the paycheck that lands before its due date.",
+              "Show the running balance after each assignment.",
+              "Show what happens when one bill does not fit and must move to the other paycheck.",
+              "Show the final buffer amount left after every bill is covered.",
+              "Label every number as an illustrative assumption, not a recommendation."
+            ],
+            "heading": "A Worked Example: Two Paychecks, One Month",
+            "blockTypes": ["heading", "example", "calculator", "paragraph"]
+          },
+          {
+            "points": [
+              "Open your paycheck planner and confirm which paycheck this is: first or second of the month.",
+              "Read the bills assigned to this paycheck only.",
+              "Pay or schedule each assigned bill in the order listed.",
+              "Move the buffer amount to its separate account the same day.",
+              "Update the running balance column.",
+              "If a bill is missing from the planner, add it to the next paycheck's list before you spend anything else.",
+              "Close the planner and do not revisit it until the next payday."
+            ],
+            "heading": "Paycheck Planner Checklist: What to Do on Payday",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Budgeting by month instead of by paycheck, which hides the timing mismatch.",
+              "Assuming every month has two paychecks when some have three.",
+              "Spending the third paycheck before assigning it a job.",
+              "Using the buffer for wants instead of timing gaps.",
+              "Forgetting annual or irregular bills that land in a two-paycheck month.",
+              "Rebuilding the planner from scratch every month instead of reusing the saved template."
+            ],
+            "heading": "Common Biweekly Budget Mistakes to Skip",
+            "blockTypes": ["heading", "list"]
+          },
+          {
+            "points": [
+              "How many paychecks do I get in a year if I am paid biweekly?",
+              "How do I know which months have three paychecks?",
+              "Should I budget the same amount from each paycheck?",
+              "What if my paycheck amount changes from one pay period to the next?",
+              "Where does the buffer live \u2014 checking or savings?",
+              "Can I use this plan if I get paid weekly or semimonthly?"
+            ],
+            "heading": "Frequently Asked Questions",
+            "blockTypes": ["heading", "faq", "paragraph"]
+          }
+        ],
+        "keywords": [
+          "biweekly paycheck budget",
+          "budget by paycheck",
+          "biweekly budget",
+          "two paycheck budget",
+          "paycheck planner",
+          "three paycheck month",
+          "biweekly pay budget template",
+          "paycheck budgeting worksheet"
+        ],
+        "wordTarget": 1900,
+        "calculationRequests": [
+          {
+            "kind": "percent",
+            "inputs": {
+              "total": 3200,
+              "value": 2400
+            },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 5
+          },
+          {
+            "kind": "emergency-fund",
+            "inputs": {
+              "months": 3,
+              "monthlyEssentials": 2400,
+              "monthlyContribution": 200
+            },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 3
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        },
+        {
+          "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived"
+        },
+        {
+          "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade"
+        },
+        {
+          "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish"
+        },
+        {
+          "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You"
+        },
+        {
+          "path": "/article/how-to-build-a-one-page-monthly-money-map",
+          "slug": "how-to-build-a-one-page-monthly-money-map",
+          "title": "How to Build a One-Page Monthly Money Map"
+        },
+        {
+          "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide",
+          "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+          "title": "Repair It or Replace It? A Simple Money Decision Guide"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "calculationRequests.0",
+          "reason": "Calculation inputs could not be resolved to canonical formula keys"
+        },
+        {
+          "path": "calculationRequests.1",
+          "reason": "Calculation inputs could not be resolved to canonical formula keys"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

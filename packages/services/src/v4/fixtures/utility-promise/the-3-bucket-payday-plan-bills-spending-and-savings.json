@@ -1,0 +1,967 @@
+{
+  "id": "3acd4803-bacd-42b3-9fff-c49901e0e113",
+  "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+  "content": {
+    "blocks": [
+      {
+        "text": "Payday can feel like a mix of relief and pressure. Money lands in your account, and suddenly there are a dozen decisions to make. Rent, groceries, that subscription you forgot about, the friend who wants to split dinner, and somewhere in the back of your mind, a quiet wish that you could save something too. The 3-Bucket Payday Plan is a way to make those decisions once, on payday, so the rest of your week runs on autopilot.",
+        "type": "paragraph"
+      },
+      {
+        "text": "It works by sorting your paycheck into three simple categories: Bills, Spending, and Savings. That's it. No complicated spreadsheet, no guilt, no wondering whether you're allowed to buy coffee. You decide the split when you get paid, move the money, and then live your life. This guide walks you through setting it up, choosing your numbers, and keeping it running even when your income or expenses change.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Why Three Buckets Works",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "rows": [
+          ["Bucket", ""],
+          ["What Belongs Here", ""],
+          ["What Does NOT Belong Here", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Bucket", "What Belongs Here", "What Does NOT Belong Here"],
+        "sourceObjectId": "d428899b89c52e97919191dede3c4aa5090877e3d2ba2a8889380cd198f9bb16"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add this tie-breaker: if you cannot decide between Spending and Savings, choose the smaller Spending number for one payday and see how it feels."
+        ],
+        "ordered": true,
+        "sourceObjectId": "f1fa40bc9b2c2117663e895b2fe90c6d9ddd2223db571548675a2c996918cb80"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add a second table template for Bucket Balances with columns for Bucket, Starting Balance, Money In, Money Out, and Ending Balance."
+        ],
+        "ordered": true,
+        "sourceObjectId": "11d4132cb6829f1c1fb663c0c6978e620fade3e1bc5bd7eddcf86e4fc3558eab"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Keep the three buckets physically separate where possible: a bills account, a spending account or card, and a savings account.",
+          "Review your bucket numbers after three paydays and adjust the split based on what you learned."
+        ],
+        "ordered": true,
+        "sourceObjectId": "852875cf4bba4bb79a6ac65618858b2ae6997aaf435ef7c0e188cc3be9f293dc"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: total = 2000; value = 1200.",
+        "type": "example",
+        "check": {
+          "kind": "percent",
+          "expect": {
+            "percent": 60
+          },
+          "inputs": {
+            "total": 2000,
+            "value": 1200
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "percentage: 60%",
+        "sourceObjectId": "2f783c1d6cb37f41a323787c4be6b65a97ade062283b4e315c78affb6aabe9e5"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: total = 2000; value = 500.",
+        "type": "example",
+        "check": {
+          "kind": "percent",
+          "expect": {
+            "percent": 25
+          },
+          "inputs": {
+            "total": 2000,
+            "value": 500
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "percentage: 25%",
+        "sourceObjectId": "8532d1c61ab294744fe704044c69eeeb3163ed8a4759e085ed2de7387dd0bf4b"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: total = 2000; value = 300.",
+        "type": "example",
+        "check": {
+          "kind": "percent",
+          "expect": {
+            "percent": 15
+          },
+          "inputs": {
+            "total": 2000,
+            "value": 300
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "percentage: 15%",
+        "sourceObjectId": "197f4b7b20e1f7faa5280b45f304bd34f2ec962c3a01a8137118adb572d64b0c"
+      },
+      {
+        "text": "Most budgeting stress comes from mixing everything together. When bills, fun money, and savings all sit in one account, every purchase becomes a tiny negotiation with yourself. You swipe your card for groceries and wonder if that means you can't afford the concert next week. You transfer money to savings and then pull it back when an annual bill shows up. It's exhausting, and it makes budgeting feel like punishment.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Three buckets fix that by giving each dollar a job before you spend it. Bills money is for the things that keep your life running. Spending money is for the things that make life enjoyable. Savings money is for future you. When those three jobs are separated, you stop second-guessing every purchase. You check the bucket, not your entire bank balance.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This system also works because it's flexible. You don't need to hit a perfect split. You just need a starting point you can adjust. Whether you get paid weekly, biweekly, or on an irregular schedule, the three-bucket structure gives you a repeatable routine. If your paycheck changes often, you can adapt the amounts each time without rebuilding your whole budget.",
+        "type": "paragraph"
+      },
+      {
+        "text": "What Goes in Each Bucket",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Before you split anything, you need to know what belongs where. The lines are clearer than you might think, but a few items can be tricky. Use this as a guide, then adjust for your own life.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          [
+            "Bills",
+            "Rent or mortgage, utilities, phone, internet, insurance, minimum debt payments, groceries if you treat them as a fixed need",
+            "Dining out, impulse buys, subscriptions you're unsure about, savings transfers"
+          ],
+          [
+            "Spending",
+            "Groceries if you prefer flexibility, gas or transit, personal care, hobbies, eating out, gifts, subscriptions you actively use",
+            "Rent, utilities, debt minimums, emergency savings"
+          ],
+          [
+            "Savings",
+            "Emergency fund, sinking funds for known future expenses, goal savings, extra debt payments beyond the minimum",
+            "Everyday spending, bills, anything you'll need to spend within the month"
+          ]
+        ],
+        "type": "table",
+        "caption": "Bucket guide: what belongs and what doesn't",
+        "columns": ["Bucket", "What Belongs Here", "What Does NOT Belong Here"]
+      },
+      {
+        "text": "A few gray areas are worth calling out. Groceries can live in Bills if you buy roughly the same things each week, or in Spending if you want more flexibility. Subscriptions can go in Bills if they're essential and predictable, or in Spending if they're more of a nice-to-have. The goal isn't perfection. It's consistency. Pick a home for each expense and move on.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're unsure where something belongs, ask: is this a must-pay, a want-to-pay, or a future-me-pay? That's your bucket.",
+        "type": "callout",
+        "title": "Keep it simple",
+        "variant": "tip"
+      },
+      {
+        "text": "Choosing Your Split",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Once you know what goes where, you need to decide how much of each paycheck goes into each bucket. There's no universal right answer. Your split depends on your income, your fixed costs, and what you're working toward. But you can start with a rough shape and refine it over time.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A common starting point is to cover bills first, set aside something for savings, and let the rest be spending. If your bills take up most of your paycheck, your spending bucket will be smaller. That's okay. The point is to make the split intentional rather than accidental.",
+        "type": "paragraph"
+      },
+      {
+        "text": "In this illustrative calculation, 1200 divided by 2000 is approximately 60%, rounded to two decimal places.",
+        "type": "paragraph",
+        "quantitativeFactId": "8e40be17718f802e2e175ab017b37da13ab0b61746b78996226dbb6cc3b5792e"
+      },
+      {
+        "text": "Now imagine the spending bucket is 500. In this illustrative calculation, 500 divided by 2000 is approximately 25%, rounded to two decimal places. And if the savings bucket is 300, in this illustrative calculation, 300 divided by 2000 is approximately 15%, rounded to two decimal places. These are just examples, not recommendations. Your numbers will look different, and that's fine.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The important thing is that the three buckets add up to your paycheck. If they don't, adjust one of them until they do. You can also think in terms of order: bills first, savings second, spending last. That order protects the things that matter most and keeps you from accidentally spending money you'll need later.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If You Can't Decide Between Spending and Savings",
+        "type": "heading",
+        "level": 3
+      },
+      {
+        "text": "Sometimes the hardest part is choosing between putting a little more in Spending or a little more in Savings. If you're stuck, try this tie-breaker: choose the smaller Spending number for one payday and see how it feels. You might find that you don't miss the extra spending money, or you might realize you need more breathing room. Either way, you learn something useful.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Add this tie-breaker: if you cannot decide between Spending and Savings, choose the smaller Spending number for one payday and see how it feels."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "Setting Up Your Buckets in Real Life",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The three-bucket plan works best when the buckets are physically separate. That means different accounts, or at least different places within your banking app. When everything sits in one account, it's too easy to spend savings money on a Tuesday and then scramble for rent on Friday.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Here's a simple setup. Open a checking account for bills, another checking account or a prepaid card for spending, and a savings account for your savings bucket. If opening multiple accounts feels like too much, you can use a single checking account with separate sub-accounts, or even track your buckets on paper. The key is that you can see each bucket's balance at a glance.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Keep the three buckets physically separate where possible: a bills account, a spending account or card, and a savings account.",
+          "Review your bucket numbers after three paydays and adjust the split based on what you learned."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "On payday, your job is to move money into each bucket. Bills money goes to the bills account. Spending money goes to the spending account or card. Savings money goes to savings. Once the money is moved, you're done. You don't need to track every purchase or categorize every receipt. You just need to stay within each bucket's balance.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If your bank lets you set up automatic transfers on payday, use them. Automation removes the decision from your plate and makes the system run even when you're busy or distracted.",
+        "type": "callout",
+        "title": "Automate where you can",
+        "variant": "info"
+      },
+      {
+        "text": "How to Handle Bills That Don't Line Up With Payday",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "One of the most common frustrations with payday budgeting is timing. Your rent might be due at the beginning of the month, but your paycheck might arrive in the middle. Or you might get paid every two weeks while your bills come monthly. The three-bucket plan handles this by focusing on the bucket, not the due date.",
+        "type": "paragraph"
+      },
+      {
+        "text": "When you get paid, you put money into the bills bucket. That money stays there until the bill is due. If you get paid twice before rent is due, you add to the bills bucket twice. By the time rent comes around, the money is already waiting. This is why separating bills from spending matters so much. If bills money is mixed with spending money, it's too easy to spend it before the bill arrives.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For bills that only come once or twice a year, like insurance premiums or annual subscriptions, you can create a sinking fund inside your savings bucket. A sinking fund is just a savings bucket for a specific known expense. You set aside a little each payday, and when the bill arrives, the money is there. If you want a deeper dive into sinking funds, our article on how to start a sinking fund walks through the process step by step.",
+        "type": "paragraph"
+      },
+      {
+        "text": "What to Do When Your Paycheck Changes",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "If you're paid hourly, work in tips, or have variable income, the three-bucket plan still works. You just adjust the amounts each payday instead of using fixed numbers. The structure stays the same: bills first, savings second, spending last.",
+        "type": "paragraph"
+      },
+      {
+        "text": "On a smaller paycheck, you might put everything into bills and savings and very little into spending. On a larger paycheck, you can top up all three buckets. The important thing is that you make the decision on payday, not in the moment when you're standing at a checkout counter. For more strategies on handling irregular income, see our guide on how to plan your bills when your paycheck changes every time.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Keeping Your Buckets Balanced",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Over time, your buckets will drift. You might overspend in Spending one payday and need to pull from Savings. Or a bill might come in higher than expected, eating into your Bills bucket. That's normal. The three-bucket plan isn't about being perfect. It's about having a system that makes it easy to notice when something is off and correct it.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A simple way to stay on track is to check your bucket balances after each payday. You can use a small table to track this. Here's a template you can copy into a notebook or spreadsheet.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["Bills", "", "", "", ""],
+          ["Spending", "", "", "", ""],
+          ["Savings", "", "", "", ""]
+        ],
+        "type": "table",
+        "caption": "Bucket balance tracker",
+        "columns": ["Bucket", "Starting Balance", "Money In", "Money Out", "Ending Balance"]
+      },
+      {
+        "text": "Filling this out takes a few minutes. It gives you a clear picture of where your money is and whether your split is working. If you notice that Spending is always empty before the next payday, you might shift a little more into that bucket. If Savings keeps getting raided, you might need to make it harder to access, like moving it to a separate bank.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Common Questions About the 3-Bucket Plan",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "No. Separate accounts make it easier to avoid mixing money, but you can also use sub-accounts, a prepaid card for spending, or even a paper tracker. The goal is to keep the buckets visible and separate in your mind.",
+            "q": "Do I need three separate bank accounts?"
+          },
+          {
+            "a": "Start with whatever you can. Even a small amount in Savings builds the habit. Over time, you can look for ways to reduce bills or increase income so the other buckets have more room.",
+            "q": "What if my bills take up almost my whole paycheck?"
+          },
+          {
+            "a": "Yes. You can each have your own buckets, or you can share buckets for shared expenses. The key is agreeing on what goes in each bucket and reviewing the split together regularly.",
+            "q": "Can I use the three-bucket plan with a partner?"
+          },
+          {
+            "a": "A good rhythm is to review after three paydays, then again whenever your income or expenses change significantly. You don't need to tweak it every week.",
+            "q": "How often should I review my bucket amounts?"
+          },
+          {
+            "a": "Move money from another bucket to cover it, then adjust your next payday split so it doesn't happen again. Overspending isn't a failure. It's information.",
+            "q": "What if I overspend in one bucket?"
+          }
+        ]
+      },
+      {
+        "text": "Making the Plan Stick",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The three-bucket payday plan works because it's simple enough to repeat and flexible enough to survive real life. You don't need to be perfect. You just need to keep sorting your paycheck into bills, spending, and savings, and adjust as you go.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you want to go deeper, there are plenty of ways to build on this foundation. You can learn how to split your paycheck without using percentages, build a one-page monthly money map, or create an annual bills calendar so you're never caught off guard. You can also explore savings challenges, spending swaps, or a subscription audit to free up more room in your buckets.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Start with your next payday. Decide your three numbers, move the money, and see how it feels. You might be surprised by how much lighter budgeting feels when every dollar has a clear home.",
+        "type": "paragraph"
+      }
+    ],
+    "contentPlan": {
+      "id": "bede4bca45bd4f17f44f0f4db990fdd9610cb4b9666445804fd2422545fe8ac7",
+      "owner": {
+        "briefId": "cmuom2zvt0006qc07w33h4zt6",
+        "topicId": "cmuom2odq00mppr01eepw1fu8",
+        "articleId": "3acd4803-bacd-42b3-9fff-c49901e0e113",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "831b33cd94d26a6c1881500f57fe9d92bd8e44a081bdb687d7b476da842040d4"
+      },
+      "claims": [
+        {
+          "claim": "Percentage calculation: percentage 60%.",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        },
+        {
+          "claim": "Percentage calculation: percentage 25%.",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        },
+        {
+          "claim": "Percentage calculation: percentage 15%.",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        }
+      ],
+      "objects": [
+        {
+          "id": "d428899b89c52e97919191dede3c4aa5090877e3d2ba2a8889380cd198f9bb16",
+          "name": "Tracking table 2",
+          "block": {
+            "rows": [
+              ["Bucket", ""],
+              ["What Belongs Here", ""],
+              ["What Does NOT Belong Here", ""]
+            ],
+            "type": "table",
+            "columns": ["Field", "Bucket", "What Belongs Here", "What Does NOT Belong Here"]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "f1fa40bc9b2c2117663e895b2fe90c6d9ddd2223db571548675a2c996918cb80",
+          "name": "Suggested steps 4",
+          "block": {
+            "type": "list",
+            "items": [
+              "Add this tie-breaker: if you cannot decide between Spending and Savings, choose the smaller Spending number for one payday and see how it feels."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "11d4132cb6829f1c1fb663c0c6978e620fade3e1bc5bd7eddcf86e4fc3558eab",
+          "name": "Suggested steps 6",
+          "block": {
+            "type": "list",
+            "items": [
+              "Add a second table template for Bucket Balances with columns for Bucket, Starting Balance, Money In, Money Out, and Ending Balance."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [5]
+        },
+        {
+          "id": "852875cf4bba4bb79a6ac65618858b2ae6997aaf435ef7c0e188cc3be9f293dc",
+          "name": "Suggested steps 8",
+          "block": {
+            "type": "list",
+            "items": [
+              "Keep the three buckets physically separate where possible: a bills account, a spending account or card, and a savings account.",
+              "Review your bucket numbers after three paydays and adjust the split based on what you learned."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [7]
+        },
+        {
+          "id": "2f783c1d6cb37f41a323787c4be6b65a97ade062283b4e315c78affb6aabe9e5",
+          "name": "Illustrative calculation 1",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: total = 2000; value = 1200.",
+            "type": "example",
+            "check": {
+              "kind": "percent",
+              "expect": {
+                "percent": 60
+              },
+              "inputs": {
+                "total": 2000,
+                "value": 1200
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "percentage: 60%"
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [4]
+        },
+        {
+          "id": "8532d1c61ab294744fe704044c69eeeb3163ed8a4759e085ed2de7387dd0bf4b",
+          "name": "Illustrative calculation 2",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: total = 2000; value = 500.",
+            "type": "example",
+            "check": {
+              "kind": "percent",
+              "expect": {
+                "percent": 25
+              },
+              "inputs": {
+                "total": 2000,
+                "value": 500
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "percentage: 25%"
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [4]
+        },
+        {
+          "id": "197f4b7b20e1f7faa5280b45f304bd34f2ec962c3a01a8137118adb572d64b0c",
+          "name": "Illustrative calculation 3",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: total = 2000; value = 300.",
+            "type": "example",
+            "check": {
+              "kind": "percent",
+              "expect": {
+                "percent": 15
+              },
+              "inputs": {
+                "total": 2000,
+                "value": 300
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "percentage: 15%"
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [4]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "6ee81d87b28e7e43f0bfdaa173578c555bc0521521f27eb22acd4f2c93a1270e",
+          "69b80fcb83563b406fe1007cccaf02769959e60bb09c67cb1a45229025a52f34",
+          "7f02daa207c2eb1a35c535b13ff50ca363595294aadb38af8638deacdcd35f4b",
+          "4a5c154fc50f231e055057aea65bb824d614249b0d779a90151f878dc428c1b8",
+          "d8cfa22a54e667622c0cf8293470a625c80326749426f716707aaf199e5c71d2",
+          "73e3408e027cfb8e4d14fe1cec6e5cb1e8b3d40f913cee8034647a3a72836df2",
+          "e9920449168b730ac6a168cbaa99f35e5b98a95f8c434c4799e969b704aee895"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+      "wordTarget": 2000,
+      "briefSnapshot": {
+        "angle": "A practical, judgment-free walkthrough of a three-bucket payday system \u2014 Bills, Spending, and Savings \u2014 that turns any paycheck into a repeatable 20-minute routine. The article gives readers a copyable bucket template, a payday checklist, and simple decision rules for splitting each check, so budgeting feels like a system they can run instead of a math test they can fail.",
+        "claims": [
+          {
+            "claim": "Route every dollar of each paycheck into one of three buckets: Bills, Spending, or Savings.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Run the payday routine in about 20 minutes: check the paycheck, list bills due before next payday, subtract, split the remainder, and move the money.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If your paycheck is the same every time, choose a fixed dollar split for Bills, Spending, and Savings.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If your paycheck changes every time, choose a priority order instead of fixed amounts: Bills first, then a minimum Spending floor, then Savings with the remainder.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If you are behind on bills this payday, choose to fund Bills fully and pause Savings for this one check, then resume next payday.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If bills are covered and the Spending floor is met, choose to send the remainder to Savings rather than letting it sit in Spending.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If you get paid biweekly and receive a third paycheck in a month, choose to treat that extra check as a bonus check and route it to Savings or a specific goal.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If you get paid weekly, choose to run the same three-bucket routine every week rather than only on the first payday of the month.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If bills and Spending together exceed your paycheck, choose to reduce the Spending floor first, then renegotiate or reschedule bills where possible.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If you overspend the Spending bucket, choose to move money from Savings to cover it once, then lower the Spending floor for the next payday.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Worked-example assumptions: a $2,000 paycheck, $1,200 in bills due before the next payday, a $500 Spending floor, and $300 to Savings, so Bills $1,200 + Spending $500 + Savings $300 = $2,000.",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "Worked-example assumptions: the same $2,000 paycheck with $1,000 in bills due before the next payday, a $500 Spending floor, and $500 to Savings, so Bills $1,000 + Spending $500 + Savings $500 = $2,000.",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "Keep the three buckets physically separate where possible: a bills account, a spending account or card, and a savings account.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Review your bucket numbers after three paydays and adjust the split based on what you learned.",
+            "claimType": "EDITORIAL_ADVICE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Open with the core idea: instead of tracking 20 categories, route every dollar of each paycheck into one of three buckets \u2014 Bills, Spending, Savings.",
+              "Explain the difference between a paycheck budgeting system (money moves on payday) and a monthly category budget (money is assigned once a month).",
+              "State the friendliness promise: the system is designed to be run in about 20 minutes per payday, not perfected.",
+              "Set expectations: the first two paydays are calibration; the system gets easier as you learn your real numbers."
+            ],
+            "heading": "Why Three Buckets Beat a Giant Category Budget",
+            "blockTypes": ["heading", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "Bills bucket: rent or mortgage, utilities, insurance, phone, minimum debt payments, subscriptions you keep, and any bill with a due date before your next payday.",
+              "Spending bucket: groceries, gas or transit, dining out, personal care, household items, and fun money \u2014 the flexible, everyday money.",
+              "Savings bucket: emergency fund, sinking funds for known future expenses, and any goal you are actively funding.",
+              "Provide a table template with columns for Bucket, What Belongs Here, What Does NOT Belong Here, and Where the Money Lives (account or card).",
+              "Give the one rule that keeps the buckets honest: each dollar belongs to exactly one bucket at a time."
+            ],
+            "heading": "What Goes in Each Bucket",
+            "blockTypes": ["heading", "paragraph", "list", "table"]
+          },
+          {
+            "points": [
+              "Step 1 (2 min): Check your paycheck amount and confirm what landed.",
+              "Step 2 (5 min): List every bill due before your next payday and total them.",
+              "Step 3 (3 min): Subtract that bill total from your paycheck to see what is left.",
+              "Step 4 (5 min): Split the remainder between Spending and Savings using the decision rules in the next section.",
+              "Step 5 (5 min): Move the money \u2014 pay or schedule bills, transfer savings, and leave Spending in the account you spend from.",
+              "Provide a checklist template with columns for Step, Done?, Amount, and Notes."
+            ],
+            "heading": "The Payday Reset: A 20-Minute Routine",
+            "blockTypes": ["heading", "list", "table", "callout"]
+          },
+          {
+            "points": [
+              "If your paycheck is the same every time, choose a fixed dollar split (for example, a set Bills amount, a set Spending amount, and a set Savings amount) and repeat it each payday.",
+              "If your paycheck changes every time, choose a priority order instead of fixed amounts: Bills first, then a minimum Spending floor, then Savings with whatever remains.",
+              "If you are behind on bills this payday, choose to fund Bills fully and pause Savings for this one check, then resume next payday.",
+              "If your bills are already covered and your Spending floor is met, choose to send the remainder to Savings rather than letting it sit in Spending.",
+              "Add this tie-breaker: if you cannot decide between Spending and Savings, choose the smaller Spending number for one payday and see how it feels."
+            ],
+            "heading": "How to Split Each Check: Four Decision Rules",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Label every number as an illustrative assumption, not a real-world average.",
+              "Worked-example assumptions: paycheck of $2,000; bills due before next payday total $1,200; Spending floor of $500; remainder to Savings.",
+              "Walk through the arithmetic in plain language: Bills $1,200 + Spending $500 + Savings $300 = $2,000.",
+              "Show how the same paycheck would split if bills were only $1,000: Bills $1,000 + Spending $500 + Savings $500.",
+              "Note that readers should replace every assumption with their own real numbers before using the split."
+            ],
+            "heading": "Worked Example: A Three-Bucket Split on a Sample Paycheck",
+            "blockTypes": ["heading", "paragraph", "example", "calculator"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for Paycheck Date, Paycheck Amount, Bills Due Before Next Payday, Bills Amount, Spending Amount, Savings Amount, and Running Notes.",
+              "Instruct readers to fill one row per paycheck and keep the template in a notes app, spreadsheet, or paper planner.",
+              "Add a second table template for Bucket Balances with columns for Bucket, Starting Balance, Money In, Money Out, and Ending Balance.",
+              "Suggest a monthly review: at the end of each month, compare what you planned to put in each bucket with what actually happened, and adjust next month's numbers."
+            ],
+            "heading": "Building Your Bucket Template",
+            "blockTypes": ["heading", "table", "list"]
+          },
+          {
+            "points": [
+              "If bills and Spending together exceed your paycheck, choose to reduce the Spending floor first, then renegotiate or reschedule bills where possible.",
+              "If you get paid biweekly and have two paydays in one month, choose to treat the extra check as a bonus check and route it to Savings or a specific goal.",
+              "If you get paid weekly, choose to run the same routine every week rather than only on the first payday of the month.",
+              "If you have irregular income, choose the priority-order method from the decision rules and re-run the split each time money arrives.",
+              "If you overspend the Spending bucket, choose to move money from Savings to cover it once, then lower the Spending floor for the next payday."
+            ],
+            "heading": "Common Snags and How to Handle Them",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Set a recurring payday reminder on your phone or calendar so the routine happens automatically.",
+              "Keep the three buckets physically separate where possible: a bills account, a spending account or card, and a savings account.",
+              "Review your bucket numbers after three paydays and adjust the split based on what you learned.",
+              "Pair the system with a no-spend reset or a subscription audit when you want to free up more room in the Spending bucket.",
+              "Remember the goal: a paycheck budgeting system you will actually run beats a perfect budget you abandon."
+            ],
+            "heading": "Making the System Stick",
+            "blockTypes": ["heading", "list", "paragraph"]
+          }
+        ],
+        "keywords": [
+          "paycheck budgeting system",
+          "paycheck budget",
+          "payday routine",
+          "budgeting by paycheck",
+          "money buckets",
+          "three bucket budget",
+          "payday plan",
+          "how to budget a paycheck"
+        ],
+        "wordTarget": 2000,
+        "calculationRequests": [
+          {
+            "kind": "percent",
+            "inputs": {
+              "total": 2000,
+              "value": 1200
+            },
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 4
+          },
+          {
+            "kind": "percent",
+            "inputs": {
+              "total": 2000,
+              "value": 500
+            },
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 4
+          },
+          {
+            "kind": "percent",
+            "inputs": {
+              "total": 2000,
+              "value": 300
+            },
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 4
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        },
+        {
+          "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived"
+        },
+        {
+          "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade"
+        },
+        {
+          "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish"
+        },
+        {
+          "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You"
+        },
+        {
+          "path": "/article/how-to-build-a-one-page-monthly-money-map",
+          "slug": "how-to-build-a-one-page-monthly-money-map",
+          "title": "How to Build a One-Page Monthly Money Map"
+        },
+        {
+          "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide",
+          "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+          "title": "Repair It or Replace It? A Simple Money Decision Guide"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.8",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.9",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.10",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.11",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.12",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.13",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

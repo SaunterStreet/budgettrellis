@@ -1,0 +1,379 @@
+{
+  "id": "ar2-holdout-20",
+  "revision": "7d2ec11",
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-20",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-20",
+      "briefId": "canary-brief-ar2-holdout-20",
+      "briefIdentity": "7b5732ed692f570227966db958a88d92c25993945dc1703f6be5ed39c288dfe6"
+    },
+    "topicTitle": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+    "briefSnapshot": {
+      "angle": "Use Receipt Folder vs Expense Spreadsheet for the reader task: Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison.",
+      "outline": [
+        {
+          "heading": "Prepare the choices you want to compare",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Record your own comparison preference",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": ["receipt folder vs expense spreadsheet: a purchase record comparison"],
+      "wordTarget": 800,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "narrativeOutput": "plain-slot@4",
+        "promiseId": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6",
+        "topicInputHash": "4ef7e2dd4f919404d5279a0e9b70530298627815246dea2386a327f6b1c2afbf",
+        "readerIntent": "Use Receipt Folder vs Expense Spreadsheet to address Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison.",
+        "centralUtilityName": "Receipt Folder vs Expense Spreadsheet",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "table",
+            "columns": ["Dimension", "Receipt folder", "Expense spreadsheet"],
+            "rows": [
+              ["Form of record", "Physical paper receipts", "Typed rows of entries"],
+              ["Ordering", "Chronological by date filed", "Sortable by any column"],
+              ["Search method", "Manual flipping and scanning", "Keyword or column lookup"],
+              ["Totals", "Added by hand when needed", "Formula sums update on edit"]
+            ],
+            "caption": "Receipt folder vs expense spreadsheet"
+          }
+        },
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Explain reading the exact displayed comparison dimensions without adding option properties."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+          }
+        ],
+        "creativeRepresentations": ["SIDE_BY_SIDE"],
+        "authoringVersion": "article-skeleton@3"
+      }
+    },
+    "wordTarget": 800,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "0f8db540d63267742234aa0a06b2d9b47465cb39c34c355580a42cf1d5c9b8d1",
+        "name": "Canonical COMPARISON: Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "table",
+          "caption": "Receipt folder vs expense spreadsheet",
+          "columns": ["Dimension", "Receipt folder", "Expense spreadsheet"],
+          "rows": [
+            ["Form of record", "Physical paper receipts", "Typed rows of entries"],
+            ["Ordering", "Chronological by date filed", "Sortable by any column"],
+            ["Search method", "Manual flipping and scanning", "Keyword or column lookup"],
+            ["Totals", "Added by hand when needed", "Formula sums update on edit"]
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "4ef7e2dd4f919404d5279a0e9b70530298627815246dea2386a327f6b1c2afbf",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+        "primaryKeyword": "receipt folder vs expense spreadsheet: a purchase record comparison",
+        "secondaryKeywords": [],
+        "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context. Compare only reader-owned recording functions. No prices, fees or claims about third-party products.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "COMPARISON",
+      "subject": "receipt folder vs expense spreadsheet: a purchase record comparison",
+      "cardinality": null,
+      "memberUnit": null,
+      "periodRequirement": null,
+      "minimumOutcomes": 2,
+      "requiredNamedMembers": [],
+      "requiredOutcomeSubjects": [
+        ["receipt", "folder"],
+        ["expense", "spreadsheet"]
+      ],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "vs",
+          "start": 15,
+          "end": 17,
+          "kind": "COMPARISON",
+          "weight": 12
+        },
+        {
+          "field": "title",
+          "quote": "Comparison",
+          "start": 57,
+          "end": 67,
+          "kind": "COMPARISON",
+          "weight": 12
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "vs",
+          "start": 15,
+          "end": 17,
+          "kind": "COMPARISON",
+          "weight": 8
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "comparison",
+          "start": 57,
+          "end": 67,
+          "kind": "COMPARISON",
+          "weight": 8
+        },
+        {
+          "field": "notes",
+          "quote": "Compare",
+          "start": 169,
+          "end": 176,
+          "kind": "COMPARISON",
+          "weight": 12
+        }
+      ],
+      "reasons": [],
+      "id": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6"
+    },
+    "selection": {
+      "objectIds": ["2e3ced682b395561d920e197021e7ecb91eb61826d7199e4d7cfb375a48e2ab9"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "e8de5ace1d0d224390e0c8f413518cbac97b336c86965cc18ef1d06a2d70b4d1"
+  },
+  "article": {
+    "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+    "slug": "receipt-folder-vs-expense-spreadsheet-a-purchase-record-comparison",
+    "excerpt": "When you need to choose how to keep purchase records, compare a receipt folder with an expense spreadsheet using the displayed comparison.",
+    "seoTitle": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+    "seoDescription": "When you need to choose how to keep purchase records, compare a receipt folder with an expense spreadsheet using the displayed comparison.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "When you need to choose how to keep purchase records, compare a receipt folder with an expense spreadsheet using the displayed comparison. Use it when deciding which method fits how you already store receipts and track spending. If you have receipts or a spreadsheet, note your own preference afterward."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Prepare the choices you want to compare"
+      },
+      {
+        "type": "paragraph",
+        "text": "To prepare your own input for this comparison, gather the purchase records you actually hold rather than relying on the displayed table. If you have a folder of paper receipts, pull one recent receipt and note its physical form; if you keep a spreadsheet, open the file and inspect one typed row. Check whether each record exists as a paper slip or as a typed entry, since that distinction is the input the comparison addresses. If you have neither document, treat the input as unknown instead of assuming one. Record your own preference separately after checking, and leave any decision inputs you cannot verify as unknown."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison"
+      },
+      {
+        "type": "paragraph",
+        "text": "Read across the same named dimension to compare the alternatives. Keep each option heading beside its values."
+      },
+      {
+        "sourceObjectId": "0f8db540d63267742234aa0a06b2d9b47465cb39c34c355580a42cf1d5c9b8d1",
+        "type": "table",
+        "caption": "Receipt folder vs expense spreadsheet",
+        "columns": ["Dimension", "Receipt folder", "Expense spreadsheet"],
+        "rows": [
+          ["Form of record", "Physical paper receipts", "Typed rows of entries"],
+          ["Ordering", "Chronological by date filed", "Sortable by any column"],
+          ["Search method", "Manual flipping and scanning", "Keyword or column lookup"],
+          ["Totals", "Added by hand when needed", "Formula sums update on edit"]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Record your own comparison preference"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you have a receipt folder or an expense spreadsheet, you can annotate your completed comparison with a short note naming which displayed dimension drives your own preference and why, without altering any cell. For instance, if ordering matters most to you, you might write that you favor chronological filing by date or sortable columns, depending on how you actually retrieve records; if totals matter most, you might note whether you prefer adding by hand when needed or formula sums that update on edit. This annotation is optional and reader-owned, so it need not exist for the comparison to stand. Keep it beside your result as a personal preference record, not a change to the source table."
+      }
+    ],
+    "claims": []
+  },
+  "actualFailure": [
+    {
+      "kind": "clipped-text",
+      "detail": "REGION_OVERFLOW: dimension0 at minimum font size"
+    },
+    {
+      "kind": "clipped-text",
+      "detail": "REGION_OVERFLOW: dimension1 at minimum font size"
+    },
+    {
+      "kind": "clipped-text",
+      "detail": "REGION_OVERFLOW: dimension2 at minimum font size"
+    },
+    {
+      "kind": "clipped-text",
+      "detail": "REGION_OVERFLOW: dimension3 at minimum font size"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-41",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-41",
+      "briefId": "canary-brief-ar2-holdout-41",
+      "briefIdentity": "f0ddc7c9e50066ef36393d5de22ffed63d49e3e7443ae38e55258792991d5e15"
+    },
+    "topicTitle": "A 5-Term Reference Guide to a Craft Project Cost Record",
+    "briefSnapshot": {
+      "angle": "Use Craft Project Cost Record: 5-Term Reference for the reader task: A 5-Term Reference Guide to a Craft Project Cost Record.",
+      "outline": [
+        {
+          "heading": "Prepare the question you want to check",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use A 5-Term Reference Guide to a Craft Project Cost Record",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Note how you used a reference term",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": ["a 5-term reference guide to a craft project cost record"],
+      "wordTarget": 800,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "fa57dc02a961b2612725542a3ac58e4dc4a5b437ad912454ff3a5e6a3899b350",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "narrativeOutput": "plain-slot@35",
+        "promiseId": "fa57dc02a961b2612725542a3ac58e4dc4a5b437ad912454ff3a5e6a3899b350",
+        "topicInputHash": "7cbd71ce02a93fe5706d1d5b6499aa3581c35568afaf6fcd7a052e23a598e49a",
+        "readerIntent": "Use Craft Project Cost Record: 5-Term Reference to address A 5-Term Reference Guide to a Craft Project Cost Record.",
+        "centralUtilityName": "Craft Project Cost Record: 5-Term Reference",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "table",
+            "columns": ["Term", "Meaning"],
+            "rows": [
+              ["Materials", "Supplies consumed while making the craft project"],
+              ["Equipment rental", "Borrowed tool costs paid for temporary project use"],
+              ["Workspace", "Spending tied to the place used for crafting"],
+              ["Delivery", "Costs of shipping items to or from the project"],
+              ["Unassigned cost", "A recorded amount not yet given a category above"]
+            ],
+            "caption": "Five labels defined only within this reader-owned record; no accounting standards, legal rights or guarantees."
+          }
+        },
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Explain looking up a term in the displayed reference without reconstructing its definitions."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+          }
+        ],
+        "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+        "authoringVersion": "article-skeleton@3",
+        "narrativeComposition": "coherent-draft@1"
+      }
+    },
+    "wordTarget": 800,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "1ac2082e17bc4a51ef7b5f760e6ada0be536696fdaadba267e4799df42af6dea",
+        "name": "Canonical REFERENCE: Use A 5-Term Reference Guide to a Craft Project Cost Record",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "table",
+          "caption": "Five labels defined only within this reader-owned record; no accounting standards, legal rights or guarantees.",
+          "columns": ["Term", "Meaning"],
+          "rows": [
+            ["Materials", "Supplies consumed while making the craft project"],
+            ["Equipment rental", "Borrowed tool costs paid for temporary project use"],
+            ["Workspace", "Spending tied to the place used for crafting"],
+            ["Delivery", "Costs of shipping items to or from the project"],
+            ["Unassigned cost", "A recorded amount not yet given a category above"]
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "7cbd71ce02a93fe5706d1d5b6499aa3581c35568afaf6fcd7a052e23a598e49a",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "A 5-Term Reference Guide to a Craft Project Cost Record",
+        "primaryKeyword": "a 5-term reference guide to a craft project cost record",
+        "secondaryKeywords": [],
+        "notes": "Required members: Materials | Equipment rental | Workspace | Delivery | Unassigned cost. Define these labels only within this reader-owned record. No accounting standards, legal rights or guarantees.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "REFERENCE",
+      "subject": "a 5-term reference guide to a craft project cost record",
+      "cardinality": 5,
+      "memberUnit": "term",
+      "periodRequirement": null,
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": [
+        "Materials",
+        "Equipment rental",
+        "Workspace",
+        "Delivery",
+        "Unassigned cost"
+      ],
+      "requiredOutcomeSubjects": [],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "Reference",
+          "start": 9,
+          "end": 18,
+          "kind": "REFERENCE",
+          "weight": 6
+        },
+        {
+          "field": "title",
+          "quote": "5-Term",
+          "start": 2,
+          "end": 8,
+          "kind": "REFERENCE",
+          "weight": 15
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "reference",
+          "start": 9,
+          "end": 18,
+          "kind": "REFERENCE",
+          "weight": 4
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "5-term",
+          "start": 2,
+          "end": 8,
+          "kind": "REFERENCE",
+          "weight": 10
+        }
+      ],
+      "reasons": [],
+      "id": "fa57dc02a961b2612725542a3ac58e4dc4a5b437ad912454ff3a5e6a3899b350"
+    },
+    "selection": {
+      "objectIds": ["5de1d493c7f2b9b294549f42588872b8feac3d9759ca61c9f50326b243958955"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "ef09725123c3fd600ffe35b602af9f82a6d21e2add399c143b78510384164beb"
+  },
+  "paragraph": "After looking up a term, note how you actually used it in your own record. If your craft spending record shows an amount with no category, the guide's \"Unassigned cost\" row applies literally: it is a recorded amount not yet given a category above. So a fifteen-dollar line with no label fits that term as written, while the same amount already marked \"Workspace\" does not. You could jot beside it that you checked it against that row, or ask yourself what category it should receive next."
+}

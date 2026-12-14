@@ -1,0 +1,21 @@
+{
+  "provenance": "Production job and validation errors recovered read-only. Provider response bodies were not retained; this is NOT a recovered article payload.",
+  "jobId": "cmuk5v5bn000hs0010rpmypue",
+  "error": "Error: Generated article failed validation: blocks.3.variant: Invalid enum value. Expected 'tip' | 'warning' | 'info' | 'disclaimer', received 'note'; blocks.22.variant: Invalid enum value. Expected 'tip' | 'warning' | 'info' | 'disclaimer', received 'note'; blocks.27.variant: Invalid enum value. Expected 'tip' | 'warning' | 'info' | 'disclaimer', received 'note'",
+  "attempts": [
+    {
+      "attempt": 1,
+      "noteBlocks": [27]
+    },
+    {
+      "attempt": 2,
+      "invalidVariant": "encouragement",
+      "variantBlock": 28,
+      "missingTextBlocks": [3, 12, 23, 28, 36]
+    },
+    {
+      "attempt": 3,
+      "noteBlocks": [3, 22, 27]
+    }
+  ]
+}

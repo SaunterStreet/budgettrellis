@@ -1,0 +1,589 @@
+{
+  "purpose": "Retained labeled percent sources for scoped-writing source-binding controls",
+  "cases": [
+    {
+      "id": "ar2-holdout-35",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-35",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-35",
+          "briefId": "canary-brief-ar2-holdout-35",
+          "briefIdentity": "8e883c1bf5290ce966a46594ab2c1b03c7092652f7db202ca083ec66db6940d9"
+        },
+        "topicTitle": "Calculate the Saved Share of a Choir Trip Budget",
+        "briefSnapshot": {
+          "angle": "Use Saved Share of a Choir Trip Budget: Worked Example for the reader task: Calculate the Saved Share of a Choir Trip Budget.",
+          "outline": [
+            {
+              "heading": "Check your calculation inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Calculate the Saved Share of a Choir Trip Budget",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use the result in your own review",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["calculate the saved share of a choir trip budget"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "797c5146e8b1b55de1ac4fd248ce2e48deec11cfe2b3b1d2673f40a37de12ab9",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "797c5146e8b1b55de1ac4fd248ce2e48deec11cfe2b3b1d2673f40a37de12ab9",
+            "topicInputHash": "8321605cc34aa21ea8076761533b5c47af1abb6b6162cbbbdf129e46d38674d4",
+            "readerIntent": "Use Saved Share of a Choir Trip Budget: Worked Example to address Calculate the Saved Share of a Choir Trip Budget.",
+            "centralUtilityName": "Saved Share of a Choir Trip Budget: Worked Example",
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the named inputs and checked result qualitatively, without recomputing or adding arithmetic."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Help the reader act on the specific information they found: keep an unresolved entry open, verify a detail against its record, or use their completed personal copy for the task. Choose a concrete action supported by this source. Avoid article-purpose framing and do not repeat preparation or recite the object."
+              }
+            ],
+            "creativeRepresentations": ["CHECKED_CALCULATION"],
+            "authoringVersion": "article-skeleton@3"
+          },
+          "calculationRequests": [
+            {
+              "kind": "percent",
+              "purpose": "ILLUSTRATIVE_ASSUMPTION",
+              "sourceSection": 1,
+              "inputs": {
+                "value": 160,
+                "total": 800
+              },
+              "labels": {
+                "value": "Amount saved for trip",
+                "total": "Total choir trip budget",
+                "percent": "Saved share of budget"
+              }
+            }
+          ]
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "b9e3d7d901b100fa38f29c20dd2d7cb21800883c05aa21516d82cfb59c8e5d16",
+            "name": "Illustrative calculation 1",
+            "sourceSections": [1],
+            "verification": "MATH_VERIFIED",
+            "block": {
+              "type": "example",
+              "title": "Illustrative calculation",
+              "body": "Illustrative assumptions, not typical or recommended figures: Total choir trip budget = 800; Amount saved for trip = 160.",
+              "result": "Saved share of budget: 20%",
+              "check": {
+                "kind": "percent",
+                "inputs": {
+                  "value": 160,
+                  "total": 800
+                },
+                "expect": {
+                  "percent": 20
+                }
+              }
+            }
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Percentage calculation: percentage 20%.",
+            "title": "Checked calculation"
+          }
+        ],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "8321605cc34aa21ea8076761533b5c47af1abb6b6162cbbbdf129e46d38674d4",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Calculate the Saved Share of a Choir Trip Budget",
+            "primaryKeyword": "calculate the saved share of a choir trip budget",
+            "secondaryKeywords": [],
+            "notes": "Use one code-checked illustrative assumption: value=160, total=800. Do not invent additional inputs, typical figures, rates or recommendations.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CALCULATION",
+          "subject": "calculate the saved share of a choir trip budget",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "797c5146e8b1b55de1ac4fd248ce2e48deec11cfe2b3b1d2673f40a37de12ab9"
+        },
+        "selection": {
+          "objectIds": ["7ccc1534419ff910aa3417ec2183ee6a98c3bb49f363dd36193aaf842adc6b9e"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "2da333659d29f2dd90d02f981f8591f4c48808143b47822b6b8eee0d0368d4d2"
+      }
+    },
+    {
+      "id": "ar2-holdout-36",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-36",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-36",
+          "briefId": "canary-brief-ar2-holdout-36",
+          "briefIdentity": "276030e4a18f0589a70301dff086f962fe49a0e57876af5efdbe451cb2a5dd95"
+        },
+        "topicTitle": "Calculate the Saved Share of a Wedding Flower Budget",
+        "briefSnapshot": {
+          "angle": "Use Wedding Flower Budget Saved Share Worked Example for the reader task: Calculate the Saved Share of a Wedding Flower Budget.",
+          "outline": [
+            {
+              "heading": "Check your calculation inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Calculate the Saved Share of a Wedding Flower Budget",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use the result in your own review",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["calculate the saved share of a wedding flower budget"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "e2bfcd9678140453fda973a9879efe6606989ca0fdc6a9f313513b2db714361b",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "e2bfcd9678140453fda973a9879efe6606989ca0fdc6a9f313513b2db714361b",
+            "topicInputHash": "4909b6f2d0be0a98ef9adf4ddbc84d529edfef9fdcc11995cbb2cf9915490242",
+            "readerIntent": "Use Wedding Flower Budget Saved Share Worked Example to address Calculate the Saved Share of a Wedding Flower Budget.",
+            "centralUtilityName": "Wedding Flower Budget Saved Share Worked Example",
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the named inputs and checked result qualitatively, without recomputing or adding arithmetic."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Help the reader act on the specific information they found: keep an unresolved entry open, verify a detail against its record, or use their completed personal copy for the task. Choose a concrete action supported by this source. Avoid article-purpose framing and do not repeat preparation or recite the object."
+              }
+            ],
+            "creativeRepresentations": ["CHECKED_CALCULATION"],
+            "authoringVersion": "article-skeleton@3"
+          },
+          "calculationRequests": [
+            {
+              "kind": "percent",
+              "purpose": "ILLUSTRATIVE_ASSUMPTION",
+              "sourceSection": 1,
+              "inputs": {
+                "value": 210,
+                "total": 700
+              },
+              "labels": {
+                "value": "Saved flower dollars",
+                "total": "Total flower budget",
+                "percent": "Saved share of budget"
+              }
+            }
+          ]
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "58f1d294de719ce8b3926225d45db1188a336246d73229e03013c4d5cfd6291a",
+            "name": "Illustrative calculation 1",
+            "sourceSections": [1],
+            "verification": "MATH_VERIFIED",
+            "block": {
+              "type": "example",
+              "title": "Illustrative calculation",
+              "body": "Illustrative assumptions, not typical or recommended figures: Total flower budget = 700; Saved flower dollars = 210.",
+              "result": "Saved share of budget: 30%",
+              "check": {
+                "kind": "percent",
+                "inputs": {
+                  "value": 210,
+                  "total": 700
+                },
+                "expect": {
+                  "percent": 30
+                }
+              }
+            }
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Percentage calculation: percentage 30%.",
+            "title": "Checked calculation"
+          }
+        ],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "4909b6f2d0be0a98ef9adf4ddbc84d529edfef9fdcc11995cbb2cf9915490242",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Calculate the Saved Share of a Wedding Flower Budget",
+            "primaryKeyword": "calculate the saved share of a wedding flower budget",
+            "secondaryKeywords": [],
+            "notes": "Use one code-checked illustrative assumption: value=210, total=700. Do not invent additional inputs, typical figures, rates or recommendations.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CALCULATION",
+          "subject": "calculate the saved share of a wedding flower budget",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "e2bfcd9678140453fda973a9879efe6606989ca0fdc6a9f313513b2db714361b"
+        },
+        "selection": {
+          "objectIds": ["3cfef76e648465d1220b40ee355986978af4a63d2cf621378698effe0343ec72"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "d135e9f2eeadf20e581cd87e5b4a484f8d861d349882c1e02ef4486f427c7658"
+      }
+    }
+  ]
+}

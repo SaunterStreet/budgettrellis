@@ -1,0 +1,1366 @@
+{
+  "article": {
+    "id": "cmuk6sdc20004o607o7clsdj1",
+    "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+    "content": {
+      "blocks": [
+        {
+          "text": "Why $5,000 in 12 Months Is a Realistic Goal (Not a Fantasy)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "A $5,000 savings goal sounds big until you break it into pieces: about $417 a month, $192 per biweekly paycheck, or $96 a week. Suddenly it's not a mountain \u2014 it's a series of small, repeatable transfers. That's the whole trick with a 5000 savings challenge: the goal never changes, but the size of each step does.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Here's the other thing nobody says out loud: you will miss a deposit. A car repair, a birthday you forgot, a week where groceries cost more than planned. Missing a transfer isn't failure \u2014 it's data. A good savings plan absorbs misses instead of collapsing because of them. That's why this guide comes with a built-in catch-up plan.",
+          "type": "paragraph"
+        },
+        {
+          "text": "You'll see three schedules side by side \u2014 monthly savings plan, biweekly, and weekly \u2014 so you can pick the one that matches how money actually arrives in your life. If you're paid every other Friday, a monthly plan fights your pay cycle. Match the cadence to the paycheck and saving gets dramatically easier.",
+          "type": "paragraph"
+        },
+        {
+          "text": "No income shaming here. If $417 a month isn't possible right now, the same math works at $100 a month \u2014 it just takes a different timeline. The structure matters more than the speed. Pick the deposit size you can repeat, not the one that sounds impressive.",
+          "type": "callout",
+          "title": "This Works at Different Income Levels",
+          "variant": "info"
+        },
+        {
+          "text": "The Math: What $5,000 in 12 Months Looks Like Per Paycheck",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "The monthly number is $5,000 \u00f7 12, which comes to about $416.67 \u2014 call it $417 for a clean transfer amount. Biweekly savers divide by 26 paychecks, landing near $192 per deposit. Weekly savers divide by 52, which is about $96 per week. Notice the biweekly number is lower than the monthly number even though the total is identical: 26 deposits spread the same money across more, smaller payments.",
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            ["Monthly", "12", "~$417", "Salaried pay, monthly bills"],
+            ["Biweekly", "26", "~$192", "Every-two-weeks paychecks"],
+            ["Weekly", "52", "~$96", "Weekly pay, gig income, small wins"]
+          ],
+          "type": "table",
+          "caption": "Three ways to save $5,000 in 12 months",
+          "columns": ["Cadence", "Deposits per year", "Amount per deposit", "Best for"]
+        },
+        {
+          "text": "Using this plan\u2019s 52-week year, one paycheck every two weeks gives 52 \u00f7 2 = 26 paychecks, which is 2 more than 24 (two per month). Those \"extra\" paychecks are a built-in accelerant \u2014 more on that in Plan 2. And if math isn't your thing, the calculator below does it for you with any goal amount.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Plan 1: The Monthly Savings Plan (Best for Monthly Bills)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "The monthly plan fits people whose financial life runs on a monthly rhythm: salaried workers, renters with a due date on the 1st, anyone who sits down and budgets once a month. One decision, one transfer, twelve times a year. It's the lowest-maintenance of the three.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Automation is what makes it stick. Set a recurring transfer for the day after your payday \u2014 not payday itself, so a processing delay can't bounce it, and not the end of the month, when the money has usually already been spent. Most banks let you schedule this in under two minutes.",
+          "type": "paragraph"
+        },
+        {
+          "body": "Set an automatic transfer of $417 into a separate savings account the day after payday, every month, for 12 months. Slight rounding means you'll finish a few cents under or over $5,000 \u2014 close enough.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 416.67
+            },
+            "inputs": {
+              "months": 12,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Monthly transfer example",
+          "result": "12 deposits \u00d7 $416.67 \u2248 $5,000 in one year."
+        },
+        {
+          "text": "If you're paid biweekly but budget monthly, you still have 26 paychecks covering 12 months. For the two paychecks beyond a 24-paycheck budget, either bank those checks as bonus deposits (which puts you ahead) or use it to absorb months where money was tight. Don't build your base plan on three-paycheck months \u2014 treat them as a cushion.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Hold this money in a separate savings account, not your checking account. Money you can see is money you can spend by accident. Out of sight, out of the spending loop.",
+          "type": "callout",
+          "title": "Keep It Out of Sight",
+          "variant": "tip"
+        },
+        {
+          "text": "Plan 2: The Biweekly Savings Plan (Best for Biweekly Paychecks)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "If you are paid every two weeks, you can align savings with your paycheck. Each payday, $192 moves to savings before you can allocate it anywhere else. Pay yourself first, then budget what remains.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Using this plan\u2019s 52-week year, one paycheck every two weeks gives 52 \u00f7 2 = 26 paychecks, which is 2 more than 24 (two per month). You have two good options: fold those extra checks into the plan as bonus deposits and finish early, or hold them back as your catch-up fund for the months life gets messy. Option two pairs perfectly with the catch-up plan below.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Variable income? Use a baseline-plus-top-up system. Commit to the $192 baseline no matter what, and add a percentage of anything above your normal check \u2014 overtime, tips, commissions. Good months pull ahead; slow months stay on schedule.",
+          "type": "paragraph"
+        },
+        {
+          "body": "Transfer $192 from every paycheck into savings. On any paycheck that includes overtime, add 10% of the overtime amount as a top-up. Over 26 pay periods, the base deposits alone get you to roughly $5,000.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 416.67
+            },
+            "inputs": {
+              "months": 12,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Biweekly deposit example",
+          "result": "26 deposits \u00d7 $192.31 \u2248 $5,000 in one year."
+        },
+        {
+          "rows": [
+            ["1\u20134", "$192 each", "$769"],
+            ["5\u20138", "$192 each", "$1,538"],
+            ["9\u201312", "$192 each", "$2,308"],
+            ["13\u201316", "$192 each", "$3,077"],
+            ["17\u201320", "$192 each", "$4,846 minus 3 extra deposits noted below"],
+            ["21\u201324", "$192 each", "~$4,615"],
+            ["25\u201326", "$192 each", "~$5,000"]
+          ],
+          "type": "table",
+          "caption": "Biweekly deposits across 26 pay periods",
+          "columns": ["Pay period", "Deposit", "Running total"]
+        },
+        {
+          "text": "Treat the table as a pacing guide, not a scorecard. If your running total dips below the line, the catch-up plan brings it back \u2014 no restart required.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Plan 3: The Weekly Savings Plan (Best for Weekly Pay or Side Income)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Weekly earners, gig workers, and tip-based workers often do best with the smallest possible deposit made most often. At about $96 a week, each transfer is small enough to feel painless, and the frequent rhythm builds momentum \u2014 52 small wins instead of 12 bigger ones.",
+          "type": "paragraph"
+        },
+        {
+          "text": "A simple tracker keeps the streak visible: a paper grid with 52 squares on the fridge, or a note on your phone where you mark each Friday's deposit. Checking off a box sounds trivial, but visible progress is one of the most reliable motivators in any 5000 savings challenge.",
+          "type": "paragraph"
+        },
+        {
+          "body": "Transfer $96 every Friday into savings. Any windfall during the week \u2014 a refund, cashback, $20 from selling something online \u2014 goes in on top as a bonus deposit, which quietly puts you ahead of schedule.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 416.67
+            },
+            "inputs": {
+              "months": 12,
+              "goalDollars": 5000
+            }
+          },
+          "title": "Weekly deposit example",
+          "result": "52 deposits \u00d7 $96.15 \u2248 $5,000 in one year."
+        },
+        {
+          "text": "Miss a week on the weekly plan and you're $96 behind. Miss a month on the monthly plan and you're $417 behind. Smaller, more frequent deposits mean every single mistake is cheaper to fix.",
+          "type": "callout",
+          "title": "Weekly Is the Most Forgiving Cadence",
+          "variant": "tip"
+        },
+        {
+          "text": "The Catch-Up Plan: What to Do When You Miss a Deposit",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Here's the rule: when you miss, don't restart and don't recalculate from scratch. Divide the missed amount by the number of pay periods left before your deadline, and add that to your normal deposit until you're caught up. Restarting is the actual failure mode \u2014 the missed deposit almost never is.",
+          "type": "paragraph"
+        },
+        {
+          "body": "You missed one $417 monthly deposit. Instead of paying it all back at once, spread it over the next three months: $417 \u00f7 3 = $139 extra per month. Your deposit for the next three months becomes about $556, then drops back to $417.",
+          "type": "example",
+          "check": {
+            "kind": "savings-goal",
+            "expect": {
+              "monthlyDollars": 139
+            },
+            "inputs": {
+              "months": 3,
+              "goalDollars": 417
+            }
+          },
+          "title": "Catch-up example: missed one monthly deposit",
+          "result": "Three deposits of ~$556 recover the missed month without breaking the plan."
+        },
+        {
+          "text": "You can also build slack into the plan ahead of time. A \"buffer week\" once a quarter \u2014 a pay period where you deliberately don't deposit and hold that money as a cushion \u2014 absorbs one or two misses per year without touching your schedule at all.",
+          "type": "paragraph"
+        },
+        {
+          "text": "The goal is a growing balance, not a flawless transfer history. If you saved $4,200 instead of $5,000, you're still $4,200 ahead of where you'd be without a plan.",
+          "type": "callout",
+          "title": "Progress, Not Perfection",
+          "variant": "info"
+        },
+        {
+          "text": "Where to Keep the $5,000 (So You Don't Spend It)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "type": "list",
+          "items": [
+            "Use a separate savings account \u2014 not the checking account your debit card draws from.",
+            "Look into a high-yield savings account. Rates change over time, so compare current rates at banks you trust before opening one.",
+            "Name the account after the goal \u2014 \"Emergency Fund\" or \"Move-Out Fund\" \u2014 so a transfer out of it feels like stealing from yourself.",
+            "Avoid locking the money in a CD or investment account unless you're certain you won't need it before the term ends. Savings you might touch should stay easy to reach."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "The point isn't to optimize every basis point. It's to add just enough friction that impulse spending can't reach the money, while keeping it liquid enough that a real emergency can.",
+          "type": "paragraph"
+        },
+        {
+          "text": "How to Find the $417, $192, or $96 in Your Budget",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "text": "Before cutting anything, do a no-judgment spending review. Look at the last 30 days only \u2014 a year of history invites guilt and rarely changes behavior. You're just looking for money that left without buying you much.",
+          "type": "paragraph"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Subscriptions you forgot about or barely use \u2014 streaming, apps, boxes.",
+            "Food delivery fees, which often add 30% or more to the cost of a meal.",
+            "Impulse online orders, especially ones made late at night.",
+            "Unused gym or club memberships.",
+            "Bank fees and overdraft charges that a small buffer could eliminate."
+          ],
+          "ordered": false
+        },
+        {
+          "text": "Rather than cutting forever, try a 90-day savings sprint: aggressive for one season, then reassess. Temporary intensity is far easier to sustain than permanent deprivation. On the income side, selling unused items, a short-term side gig, or redirecting a raise or bonus straight into savings can close the gap faster than trimming ever will.",
+          "type": "paragraph"
+        },
+        {
+          "text": "You need one repeatable plan. A plan that funds $96 a week for a year beats a perfect plan you abandon in week three.",
+          "type": "callout",
+          "title": "You Don't Need to Cut Everything",
+          "variant": "tip"
+        },
+        {
+          "text": "A Simple Monthly Check-In (5 Minutes)",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "type": "list",
+          "items": [
+            "Check: did the transfer happen? If not, do it now \u2014 late is better than never.",
+            "Check your balance against your plan: ahead, on track, or behind?",
+            "Behind? Apply the catch-up rule: missed amount \u00f7 remaining deposits, added to your next few transfers.",
+            "Ahead? Decide deliberately whether to bank the extra or skip a deposit to free up cash this month.",
+            "Update a one-page tracker \u2014 or rerun the calculator below \u2014 so next month's number is already decided."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "calculator",
+          "title": "Savings Goal Calculator",
+          "defaults": {
+            "months": 12,
+            "goalDollars": 5000
+          },
+          "calculatorId": "savings-goal"
+        },
+        {
+          "text": "FAQ: Saving $5,000 in a Year",
+          "type": "heading",
+          "level": 2
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "a": "The math works at any income \u2014 only the timeline changes. If $417 a month isn't feasible, a smaller deposit like $100 or $150 a month gets you to $5,000 on a longer schedule, and the habit you build is identical.",
+              "q": "Is $5,000 in 12 months realistic on a low income?"
+            },
+            {
+              "a": "Match your pay cycle. Monthly pay \u2192 monthly plan. Biweekly pay \u2192 biweekly plan. Weekly or gig income \u2192 weekly plan. The amounts all land at $5,000; the cadence just decides how easy it is to stick with.",
+              "q": "Should I save monthly, biweekly, or weekly?"
+            },
+            {
+              "a": "Use a percentage approach: commit to moving a fixed share of every payment that arrives \u2014 say 15\u201320% \u2014 rather than a fixed dollar amount. Some months will be bigger than others, but the plan never depends on a paycheck that might not come.",
+              "q": "What if I get paid irregularly?"
+            },
+            {
+              "a": "No \u2014 a separate regular savings account works fine and keeps the plan moving today. A high-yield account simply helps your balance grow a bit faster while it sits. Rates change, so verify current rates before opening one.",
+              "q": "Do I need a high-yield savings account?"
+            },
+            {
+              "a": "Don't restart. Divide the missed amount by your next several deposits and add that piece to each one \u2014 for example, a missed $417 spread over three months adds about $139 per deposit. One miss becomes a small adjustment, not a collapsed plan.",
+              "q": "What if I miss a month?"
+            },
+            {
+              "a": "Yes. In a 50/30/20 budget, savings comes out of the 20% category. If your essentials currently exceed 50% of your income, start with whatever savings percentage is real for you and grow it over time.",
+              "q": "Can I do this with a 50/30/20 budget?"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "revisions": [
+    {
+      "id": "cmuk6sdcf0006o607u51r66e5",
+      "articleId": "cmuk6sdc20004o607o7clsdj1",
+      "version": 1,
+      "content": {
+        "blocks": [
+          {
+            "text": "Why $5,000 in 12 Months Is a Realistic Goal (Not a Fantasy)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "A $5,000 savings goal sounds big until you break it into pieces: about $417 a month, $192 per biweekly paycheck, or $96 a week. Suddenly it's not a mountain \u2014 it's a series of small, repeatable transfers. That's the whole trick with a 5000 savings challenge: the goal never changes, but the size of each step does.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Here's the other thing nobody says out loud: you will miss a deposit. A car repair, a birthday you forgot, a week where groceries cost more than planned. Missing a transfer isn't failure \u2014 it's data. A good savings plan absorbs misses instead of collapsing because of them. That's why this guide comes with a built-in catch-up plan.",
+            "type": "paragraph"
+          },
+          {
+            "text": "You'll see three schedules side by side \u2014 [monthly savings plan](/article/monthly-savings-plan), biweekly, and weekly \u2014 so you can pick the one that matches how money actually arrives in your life. If you're paid every other Friday, a monthly plan fights your pay cycle. Match the cadence to the paycheck and saving gets dramatically easier.",
+            "type": "paragraph"
+          },
+          {
+            "text": "No income shaming here. If $417 a month isn't possible right now, the same math works at $100 a month \u2014 it just takes a different timeline. The structure matters more than the speed. Pick the deposit size you can repeat, not the one that sounds impressive.",
+            "type": "callout",
+            "title": "This Works at Different Income Levels",
+            "variant": "info"
+          },
+          {
+            "text": "The Math: What $5,000 in 12 Months Looks Like Per Paycheck",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "The monthly number is $5,000 \u00f7 12, which comes to about $416.67 \u2014 call it $417 for a clean transfer amount. Biweekly savers divide by 26 paychecks, landing near $192 per deposit. Weekly savers divide by 52, which is about $96 per week. Notice the biweekly number is lower than the monthly number even though the total is identical: 26 deposits spread the same money across more, smaller payments.",
+            "type": "paragraph"
+          },
+          {
+            "rows": [
+              ["Monthly", "12", "~$417", "Salaried pay, monthly bills"],
+              ["Biweekly", "26", "~$192", "Every-two-weeks paychecks"],
+              ["Weekly", "52", "~$96", "Weekly pay, gig income, small wins"]
+            ],
+            "type": "table",
+            "caption": "Three ways to save $5,000 in 12 months",
+            "columns": ["Cadence", "Deposits per year", "Amount per deposit", "Best for"]
+          },
+          {
+            "text": "If you're paid biweekly, you'll get two months each year with three paychecks. Those \"extra\" paychecks are a built-in accelerant \u2014 more on that in Plan 2. And if math isn't your thing, the calculator below does it for you with any goal amount.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Plan 1: The Monthly Savings Plan (Best for Monthly Bills)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "The monthly plan fits people whose financial life runs on a monthly rhythm: salaried workers, renters with a due date on the 1st, anyone who sits down and budgets once a month. One decision, one transfer, twelve times a year. It's the lowest-maintenance of the three.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Automation is what makes it stick. Set a recurring transfer for the day after your payday \u2014 not payday itself, so a processing delay can't bounce it, and not the end of the month, when the money has usually already been spent. Most banks let you schedule this in under two minutes.",
+            "type": "paragraph"
+          },
+          {
+            "body": "Set an automatic transfer of $417 into a separate savings account the day after payday, every month, for 12 months. Slight rounding means you'll finish a few cents under or over $5,000 \u2014 close enough.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 416.67
+              },
+              "inputs": {
+                "months": 12,
+                "goalDollars": 5000
+              }
+            },
+            "title": "Monthly transfer example",
+            "result": "12 deposits \u00d7 $416.67 \u2248 $5,000 in one year."
+          },
+          {
+            "text": "If you're paid biweekly but budget monthly, you still have 26 paychecks covering 12 months. On the two months with three paychecks, either bank the third check as a bonus deposit (which puts you ahead) or use it to absorb months where money was tight. Don't build your base plan on three-paycheck months \u2014 treat them as a cushion.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Hold this money in a separate savings account, not your checking account. Money you can see is money you can spend by accident. Out of sight, out of the spending loop.",
+            "type": "callout",
+            "title": "Keep It Out of Sight",
+            "variant": "tip"
+          },
+          {
+            "text": "Plan 2: The Biweekly Savings Plan (Best for Biweekly Paychecks)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "Getting paid every two weeks is one of the most common pay cycles, and if that's you, aligning savings with your paycheck removes friction entirely. Each payday, $192 moves to savings before you can allocate it anywhere else. Pay yourself first, then budget what remains.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Because there are 26 biweekly paydays in a year, two months each year contain a third paycheck. You have two good options: fold those extra checks into the plan as bonus deposits and finish early, or hold them back as your catch-up fund for the months life gets messy. Option two pairs perfectly with the catch-up plan below.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Variable income? Use a baseline-plus-top-up system. Commit to the $192 baseline no matter what, and add a percentage of anything above your normal check \u2014 overtime, tips, commissions. Good months pull ahead; slow months stay on schedule.",
+            "type": "paragraph"
+          },
+          {
+            "body": "Transfer $192 from every paycheck into savings. On any paycheck that includes overtime, add 10% of the overtime amount as a top-up. Over 26 pay periods, the base deposits alone get you to roughly $5,000.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 416.67
+              },
+              "inputs": {
+                "months": 12,
+                "goalDollars": 5000
+              }
+            },
+            "title": "Biweekly deposit example",
+            "result": "26 deposits \u00d7 $192.31 \u2248 $5,000 in one year."
+          },
+          {
+            "rows": [
+              ["1\u20134", "$192 each", "$769"],
+              ["5\u20138", "$192 each", "$1,538"],
+              ["9\u201312", "$192 each", "$2,308"],
+              ["13\u201316", "$192 each", "$3,077"],
+              ["17\u201320", "$192 each", "$4,846 minus 3 extra deposits noted below"],
+              ["21\u201324", "$192 each", "~$4,615"],
+              ["25\u201326", "$192 each", "~$5,000"]
+            ],
+            "type": "table",
+            "caption": "Biweekly deposits across 26 pay periods",
+            "columns": ["Pay period", "Deposit", "Running total"]
+          },
+          {
+            "text": "Treat the table as a pacing guide, not a scorecard. If your running total dips below the line, the catch-up plan brings it back \u2014 no restart required.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Plan 3: The Weekly Savings Plan (Best for Weekly Pay or Side Income)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "Weekly earners, gig workers, and tip-based workers often do best with the smallest possible deposit made most often. At about $96 a week, each transfer is small enough to feel painless, and the frequent rhythm builds momentum \u2014 52 small wins instead of 12 bigger ones.",
+            "type": "paragraph"
+          },
+          {
+            "text": "A simple tracker keeps the streak visible: a paper grid with 52 squares on the fridge, or a note on your phone where you mark each Friday's deposit. Checking off a box sounds trivial, but visible progress is one of the most reliable motivators in any 5000 savings challenge.",
+            "type": "paragraph"
+          },
+          {
+            "body": "Transfer $96 every Friday into savings. Any windfall during the week \u2014 a refund, cashback, $20 from selling something online \u2014 goes in on top as a bonus deposit, which quietly puts you ahead of schedule.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 416.67
+              },
+              "inputs": {
+                "months": 12,
+                "goalDollars": 5000
+              }
+            },
+            "title": "Weekly deposit example",
+            "result": "52 deposits \u00d7 $96.15 \u2248 $5,000 in one year."
+          },
+          {
+            "text": "Miss a week on the weekly plan and you're $96 behind. Miss a month on the monthly plan and you're $417 behind. Smaller, more frequent deposits mean every single mistake is cheaper to fix.",
+            "type": "callout",
+            "title": "Weekly Is the Most Forgiving Cadence",
+            "variant": "tip"
+          },
+          {
+            "text": "The Catch-Up Plan: What to Do When You Miss a Deposit",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "Here's the rule: when you miss, don't restart and don't recalculate from scratch. Divide the missed amount by the number of pay periods left before your deadline, and add that to your normal deposit until you're caught up. Restarting is the actual failure mode \u2014 the missed deposit almost never is.",
+            "type": "paragraph"
+          },
+          {
+            "body": "You missed one $417 monthly deposit. Instead of paying it all back at once, spread it over the next three months: $417 \u00f7 3 = $139 extra per month. Your deposit for the next three months becomes about $556, then drops back to $417.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 139
+              },
+              "inputs": {
+                "months": 3,
+                "goalDollars": 417
+              }
+            },
+            "title": "Catch-up example: missed one monthly deposit",
+            "result": "Three deposits of ~$556 recover the missed month without breaking the plan."
+          },
+          {
+            "text": "You can also build slack into the plan ahead of time. A \"buffer week\" once a quarter \u2014 a pay period where you deliberately don't deposit and hold that money as a cushion \u2014 absorbs one or two misses per year without touching your schedule at all.",
+            "type": "paragraph"
+          },
+          {
+            "text": "The goal is a growing balance, not a flawless transfer history. If you saved $4,200 instead of $5,000, you're still $4,200 ahead of where you'd be without a plan.",
+            "type": "callout",
+            "title": "Progress, Not Perfection",
+            "variant": "info"
+          },
+          {
+            "text": "Where to Keep the $5,000 (So You Don't Spend It)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "type": "list",
+            "items": [
+              "Use a separate savings account \u2014 not the checking account your debit card draws from.",
+              "Look into a high-yield savings account. Rates change over time, so compare current rates at banks you trust before opening one.",
+              "Name the account after the goal \u2014 \"Emergency Fund\" or \"Move-Out Fund\" \u2014 so a transfer out of it feels like stealing from yourself.",
+              "Avoid locking the money in a CD or investment account unless you're certain you won't need it before the term ends. Savings you might touch should stay easy to reach."
+            ],
+            "ordered": false
+          },
+          {
+            "text": "The point isn't to optimize every basis point. It's to add just enough friction that impulse spending can't reach the money, while keeping it liquid enough that a real emergency can.",
+            "type": "paragraph"
+          },
+          {
+            "text": "How to Find the $417, $192, or $96 in Your Budget",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "Before cutting anything, do a no-judgment spending review. Look at the last 30 days only \u2014 a year of history invites guilt and rarely changes behavior. You're just looking for money that left without buying you much.",
+            "type": "paragraph"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Subscriptions you forgot about or barely use \u2014 streaming, apps, boxes.",
+              "Food delivery fees, which often add 30% or more to the cost of a meal.",
+              "Impulse online orders, especially ones made late at night.",
+              "Unused gym or club memberships.",
+              "Bank fees and overdraft charges that a small buffer could eliminate."
+            ],
+            "ordered": false
+          },
+          {
+            "text": "Rather than cutting forever, try a 90-day savings sprint: aggressive for one season, then reassess. Temporary intensity is far easier to sustain than permanent deprivation. On the income side, selling unused items, a short-term side gig, or redirecting a raise or bonus straight into savings can close the gap faster than trimming ever will.",
+            "type": "paragraph"
+          },
+          {
+            "text": "You need one repeatable plan. A plan that funds $96 a week for a year beats a perfect plan you abandon in week three.",
+            "type": "callout",
+            "title": "You Don't Need to Cut Everything",
+            "variant": "tip"
+          },
+          {
+            "text": "A Simple Monthly Check-In (5 Minutes)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "type": "list",
+            "items": [
+              "Check: did the transfer happen? If not, do it now \u2014 late is better than never.",
+              "Check your balance against your plan: ahead, on track, or behind?",
+              "Behind? Apply the catch-up rule: missed amount \u00f7 remaining deposits, added to your next few transfers.",
+              "Ahead? Decide deliberately whether to bank the extra or skip a deposit to free up cash this month.",
+              "Update a one-page tracker \u2014 or rerun the calculator below \u2014 so next month's number is already decided."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "calculator",
+            "title": "Savings Goal Calculator",
+            "defaults": {
+              "months": 12,
+              "goalDollars": 5000
+            },
+            "calculatorId": "savings-goal"
+          },
+          {
+            "text": "FAQ: Saving $5,000 in a Year",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "type": "faq",
+            "items": [
+              {
+                "a": "The math works at any income \u2014 only the timeline changes. If $417 a month isn't feasible, a smaller deposit like $100 or $150 a month gets you to $5,000 on a longer schedule, and the habit you build is identical.",
+                "q": "Is $5,000 in 12 months realistic on a low income?"
+              },
+              {
+                "a": "Match your pay cycle. Monthly pay \u2192 monthly plan. Biweekly pay \u2192 biweekly plan. Weekly or gig income \u2192 weekly plan. The amounts all land at $5,000; the cadence just decides how easy it is to stick with.",
+                "q": "Should I save monthly, biweekly, or weekly?"
+              },
+              {
+                "a": "Use a percentage approach: commit to moving a fixed share of every payment that arrives \u2014 say 15\u201320% \u2014 rather than a fixed dollar amount. Some months will be bigger than others, but the plan never depends on a paycheck that might not come.",
+                "q": "What if I get paid irregularly?"
+              },
+              {
+                "a": "No \u2014 a separate regular savings account works fine and keeps the plan moving today. A high-yield account simply helps your balance grow a bit faster while it sits. Rates change, so verify current rates before opening one.",
+                "q": "Do I need a high-yield savings account?"
+              },
+              {
+                "a": "Don't restart. Divide the missed amount by your next several deposits and add that piece to each one \u2014 for example, a missed $417 spread over three months adds about $139 per deposit. One miss becomes a small adjustment, not a collapsed plan.",
+                "q": "What if I miss a month?"
+              },
+              {
+                "a": "Yes. In a [50/30/20 budget](/article/fifty-thirty-twenty-budget), savings comes out of the 20% category. If your essentials currently exceed 50% of your income, start with whatever savings percentage is real for you and grow it over time.",
+                "q": "Can I do this with a 50/30/20 budget?"
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Generated via zai/glm-5.3-flash",
+      "source": "GENERATION",
+      "meta": null,
+      "createdAt": "2026-09-27T19:03:25.070Z"
+    },
+    {
+      "id": "cmuk7vuxm0001rq015ulpra32",
+      "articleId": "cmuk6sdc20004o607o7clsdj1",
+      "version": 2,
+      "content": {
+        "blocks": [
+          {
+            "text": "Why $5,000 in 12 Months Is a Realistic Goal (Not a Fantasy)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "A $5,000 savings goal sounds big until you break it into pieces: about $417 a month, $192 per biweekly paycheck, or $96 a week. Suddenly it's not a mountain \u2014 it's a series of small, repeatable transfers. That's the whole trick with a 5000 savings challenge: the goal never changes, but the size of each step does.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Here's the other thing nobody says out loud: you will miss a deposit. A car repair, a birthday you forgot, a week where groceries cost more than planned. Missing a transfer isn't failure \u2014 it's data. A good savings plan absorbs misses instead of collapsing because of them. That's why this guide comes with a built-in catch-up plan.",
+            "type": "paragraph"
+          },
+          {
+            "text": "You'll see three schedules side by side \u2014 monthly savings plan, biweekly, and weekly \u2014 so you can pick the one that matches how money actually arrives in your life. If you're paid every other Friday, a monthly plan fights your pay cycle. Match the cadence to the paycheck and saving gets dramatically easier.",
+            "type": "paragraph"
+          },
+          {
+            "text": "No income shaming here. If $417 a month isn't possible right now, the same math works at $100 a month \u2014 it just takes a different timeline. The structure matters more than the speed. Pick the deposit size you can repeat, not the one that sounds impressive.",
+            "type": "callout",
+            "title": "This Works at Different Income Levels",
+            "variant": "info"
+          },
+          {
+            "text": "The Math: What $5,000 in 12 Months Looks Like Per Paycheck",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "The monthly number is $5,000 \u00f7 12, which comes to about $416.67 \u2014 call it $417 for a clean transfer amount. Biweekly savers divide by 26 paychecks, landing near $192 per deposit. Weekly savers divide by 52, which is about $96 per week. Notice the biweekly number is lower than the monthly number even though the total is identical: 26 deposits spread the same money across more, smaller payments.",
+            "type": "paragraph"
+          },
+          {
+            "rows": [
+              ["Monthly", "12", "~$417", "Salaried pay, monthly bills"],
+              ["Biweekly", "26", "~$192", "Every-two-weeks paychecks"],
+              ["Weekly", "52", "~$96", "Weekly pay, gig income, small wins"]
+            ],
+            "type": "table",
+            "caption": "Three ways to save $5,000 in 12 months",
+            "columns": ["Cadence", "Deposits per year", "Amount per deposit", "Best for"]
+          },
+          {
+            "text": "Using this plan\u2019s 52-week year, one paycheck every two weeks gives 52 \u00f7 2 = 26 paychecks, which is 2 more than 24 (two per month). Those \"extra\" paychecks are a built-in accelerant \u2014 more on that in Plan 2. And if math isn't your thing, the calculator below does it for you with any goal amount.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Plan 1: The Monthly Savings Plan (Best for Monthly Bills)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "The monthly plan fits people whose financial life runs on a monthly rhythm: salaried workers, renters with a due date on the 1st, anyone who sits down and budgets once a month. One decision, one transfer, twelve times a year. It's the lowest-maintenance of the three.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Automation is what makes it stick. Set a recurring transfer for the day after your payday \u2014 not payday itself, so a processing delay can't bounce it, and not the end of the month, when the money has usually already been spent. Most banks let you schedule this in under two minutes.",
+            "type": "paragraph"
+          },
+          {
+            "body": "Set an automatic transfer of $417 into a separate savings account the day after payday, every month, for 12 months. Slight rounding means you'll finish a few cents under or over $5,000 \u2014 close enough.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 416.67
+              },
+              "inputs": {
+                "months": 12,
+                "goalDollars": 5000
+              }
+            },
+            "title": "Monthly transfer example",
+            "result": "12 deposits \u00d7 $416.67 \u2248 $5,000 in one year."
+          },
+          {
+            "text": "If you're paid biweekly but budget monthly, you still have 26 paychecks covering 12 months. For the two paychecks beyond a 24-paycheck budget, either bank those checks as bonus deposits (which puts you ahead) or use it to absorb months where money was tight. Don't build your base plan on three-paycheck months \u2014 treat them as a cushion.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Hold this money in a separate savings account, not your checking account. Money you can see is money you can spend by accident. Out of sight, out of the spending loop.",
+            "type": "callout",
+            "title": "Keep It Out of Sight",
+            "variant": "tip"
+          },
+          {
+            "text": "Plan 2: The Biweekly Savings Plan (Best for Biweekly Paychecks)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "If you are paid every two weeks, you can align savings with your paycheck. Each payday, $192 moves to savings before you can allocate it anywhere else. Pay yourself first, then budget what remains.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Using this plan\u2019s 52-week year, one paycheck every two weeks gives 52 \u00f7 2 = 26 paychecks, which is 2 more than 24 (two per month). You have two good options: fold those extra checks into the plan as bonus deposits and finish early, or hold them back as your catch-up fund for the months life gets messy. Option two pairs perfectly with the catch-up plan below.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Variable income? Use a baseline-plus-top-up system. Commit to the $192 baseline no matter what, and add a percentage of anything above your normal check \u2014 overtime, tips, commissions. Good months pull ahead; slow months stay on schedule.",
+            "type": "paragraph"
+          },
+          {
+            "body": "Transfer $192 from every paycheck into savings. On any paycheck that includes overtime, add 10% of the overtime amount as a top-up. Over 26 pay periods, the base deposits alone get you to roughly $5,000.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 416.67
+              },
+              "inputs": {
+                "months": 12,
+                "goalDollars": 5000
+              }
+            },
+            "title": "Biweekly deposit example",
+            "result": "26 deposits \u00d7 $192.31 \u2248 $5,000 in one year."
+          },
+          {
+            "rows": [
+              ["1\u20134", "$192 each", "$769"],
+              ["5\u20138", "$192 each", "$1,538"],
+              ["9\u201312", "$192 each", "$2,308"],
+              ["13\u201316", "$192 each", "$3,077"],
+              ["17\u201320", "$192 each", "$4,846 minus 3 extra deposits noted below"],
+              ["21\u201324", "$192 each", "~$4,615"],
+              ["25\u201326", "$192 each", "~$5,000"]
+            ],
+            "type": "table",
+            "caption": "Biweekly deposits across 26 pay periods",
+            "columns": ["Pay period", "Deposit", "Running total"]
+          },
+          {
+            "text": "Treat the table as a pacing guide, not a scorecard. If your running total dips below the line, the catch-up plan brings it back \u2014 no restart required.",
+            "type": "paragraph"
+          },
+          {
+            "text": "Plan 3: The Weekly Savings Plan (Best for Weekly Pay or Side Income)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "Weekly earners, gig workers, and tip-based workers often do best with the smallest possible deposit made most often. At about $96 a week, each transfer is small enough to feel painless, and the frequent rhythm builds momentum \u2014 52 small wins instead of 12 bigger ones.",
+            "type": "paragraph"
+          },
+          {
+            "text": "A simple tracker keeps the streak visible: a paper grid with 52 squares on the fridge, or a note on your phone where you mark each Friday's deposit. Checking off a box sounds trivial, but visible progress is one of the most reliable motivators in any 5000 savings challenge.",
+            "type": "paragraph"
+          },
+          {
+            "body": "Transfer $96 every Friday into savings. Any windfall during the week \u2014 a refund, cashback, $20 from selling something online \u2014 goes in on top as a bonus deposit, which quietly puts you ahead of schedule.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 416.67
+              },
+              "inputs": {
+                "months": 12,
+                "goalDollars": 5000
+              }
+            },
+            "title": "Weekly deposit example",
+            "result": "52 deposits \u00d7 $96.15 \u2248 $5,000 in one year."
+          },
+          {
+            "text": "Miss a week on the weekly plan and you're $96 behind. Miss a month on the monthly plan and you're $417 behind. Smaller, more frequent deposits mean every single mistake is cheaper to fix.",
+            "type": "callout",
+            "title": "Weekly Is the Most Forgiving Cadence",
+            "variant": "tip"
+          },
+          {
+            "text": "The Catch-Up Plan: What to Do When You Miss a Deposit",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "Here's the rule: when you miss, don't restart and don't recalculate from scratch. Divide the missed amount by the number of pay periods left before your deadline, and add that to your normal deposit until you're caught up. Restarting is the actual failure mode \u2014 the missed deposit almost never is.",
+            "type": "paragraph"
+          },
+          {
+            "body": "You missed one $417 monthly deposit. Instead of paying it all back at once, spread it over the next three months: $417 \u00f7 3 = $139 extra per month. Your deposit for the next three months becomes about $556, then drops back to $417.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": {
+                "monthlyDollars": 139
+              },
+              "inputs": {
+                "months": 3,
+                "goalDollars": 417
+              }
+            },
+            "title": "Catch-up example: missed one monthly deposit",
+            "result": "Three deposits of ~$556 recover the missed month without breaking the plan."
+          },
+          {
+            "text": "You can also build slack into the plan ahead of time. A \"buffer week\" once a quarter \u2014 a pay period where you deliberately don't deposit and hold that money as a cushion \u2014 absorbs one or two misses per year without touching your schedule at all.",
+            "type": "paragraph"
+          },
+          {
+            "text": "The goal is a growing balance, not a flawless transfer history. If you saved $4,200 instead of $5,000, you're still $4,200 ahead of where you'd be without a plan.",
+            "type": "callout",
+            "title": "Progress, Not Perfection",
+            "variant": "info"
+          },
+          {
+            "text": "Where to Keep the $5,000 (So You Don't Spend It)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "type": "list",
+            "items": [
+              "Use a separate savings account \u2014 not the checking account your debit card draws from.",
+              "Look into a high-yield savings account. Rates change over time, so compare current rates at banks you trust before opening one.",
+              "Name the account after the goal \u2014 \"Emergency Fund\" or \"Move-Out Fund\" \u2014 so a transfer out of it feels like stealing from yourself.",
+              "Avoid locking the money in a CD or investment account unless you're certain you won't need it before the term ends. Savings you might touch should stay easy to reach."
+            ],
+            "ordered": false
+          },
+          {
+            "text": "The point isn't to optimize every basis point. It's to add just enough friction that impulse spending can't reach the money, while keeping it liquid enough that a real emergency can.",
+            "type": "paragraph"
+          },
+          {
+            "text": "How to Find the $417, $192, or $96 in Your Budget",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "text": "Before cutting anything, do a no-judgment spending review. Look at the last 30 days only \u2014 a year of history invites guilt and rarely changes behavior. You're just looking for money that left without buying you much.",
+            "type": "paragraph"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Subscriptions you forgot about or barely use \u2014 streaming, apps, boxes.",
+              "Food delivery fees, which often add 30% or more to the cost of a meal.",
+              "Impulse online orders, especially ones made late at night.",
+              "Unused gym or club memberships.",
+              "Bank fees and overdraft charges that a small buffer could eliminate."
+            ],
+            "ordered": false
+          },
+          {
+            "text": "Rather than cutting forever, try a 90-day savings sprint: aggressive for one season, then reassess. Temporary intensity is far easier to sustain than permanent deprivation. On the income side, selling unused items, a short-term side gig, or redirecting a raise or bonus straight into savings can close the gap faster than trimming ever will.",
+            "type": "paragraph"
+          },
+          {
+            "text": "You need one repeatable plan. A plan that funds $96 a week for a year beats a perfect plan you abandon in week three.",
+            "type": "callout",
+            "title": "You Don't Need to Cut Everything",
+            "variant": "tip"
+          },
+          {
+            "text": "A Simple Monthly Check-In (5 Minutes)",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "type": "list",
+            "items": [
+              "Check: did the transfer happen? If not, do it now \u2014 late is better than never.",
+              "Check your balance against your plan: ahead, on track, or behind?",
+              "Behind? Apply the catch-up rule: missed amount \u00f7 remaining deposits, added to your next few transfers.",
+              "Ahead? Decide deliberately whether to bank the extra or skip a deposit to free up cash this month.",
+              "Update a one-page tracker \u2014 or rerun the calculator below \u2014 so next month's number is already decided."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "calculator",
+            "title": "Savings Goal Calculator",
+            "defaults": {
+              "months": 12,
+              "goalDollars": 5000
+            },
+            "calculatorId": "savings-goal"
+          },
+          {
+            "text": "FAQ: Saving $5,000 in a Year",
+            "type": "heading",
+            "level": 2
+          },
+          {
+            "type": "faq",
+            "items": [
+              {
+                "a": "The math works at any income \u2014 only the timeline changes. If $417 a month isn't feasible, a smaller deposit like $100 or $150 a month gets you to $5,000 on a longer schedule, and the habit you build is identical.",
+                "q": "Is $5,000 in 12 months realistic on a low income?"
+              },
+              {
+                "a": "Match your pay cycle. Monthly pay \u2192 monthly plan. Biweekly pay \u2192 biweekly plan. Weekly or gig income \u2192 weekly plan. The amounts all land at $5,000; the cadence just decides how easy it is to stick with.",
+                "q": "Should I save monthly, biweekly, or weekly?"
+              },
+              {
+                "a": "Use a percentage approach: commit to moving a fixed share of every payment that arrives \u2014 say 15\u201320% \u2014 rather than a fixed dollar amount. Some months will be bigger than others, but the plan never depends on a paycheck that might not come.",
+                "q": "What if I get paid irregularly?"
+              },
+              {
+                "a": "No \u2014 a separate regular savings account works fine and keeps the plan moving today. A high-yield account simply helps your balance grow a bit faster while it sits. Rates change, so verify current rates before opening one.",
+                "q": "Do I need a high-yield savings account?"
+              },
+              {
+                "a": "Don't restart. Divide the missed amount by your next several deposits and add that piece to each one \u2014 for example, a missed $417 spread over three months adds about $139 per deposit. One miss becomes a small adjustment, not a collapsed plan.",
+                "q": "What if I miss a month?"
+              },
+              {
+                "a": "Yes. In a 50/30/20 budget, savings comes out of the 20% category. If your essentials currently exceed 50% of your income, start with whatever savings percentage is real for you and grow it over time.",
+                "q": "Can I do this with a 50/30/20 budget?"
+              }
+            ]
+          }
+        ]
+      },
+      "note": "AI QA repair pass 1 (deterministic/safe-repair)",
+      "source": "AI_QA_REPAIR",
+      "meta": {
+        "model": "safe-repair",
+        "actorId": "cmu62inqp0003nx0z0wnirbp8",
+        "changes": [
+          {
+            "kind": "block",
+            "after": "{\"text\":\"Using this plan\u2019s 52-week year, one paycheck every two weeks gives 52 \u00f7 2 = 26 paychecks, which is 2 more than 24 (two per month). Those \\\"extra\\\" paychecks are a built-in accelerant \u2014 more on that in Plan 2. And if math isn't your thing, the calculator below does it for you with any goal amount.\",\"type\":\"paragraph\"}",
+            "before": "{\"text\":\"If you're paid biweekly, you'll get two months each year with three paychecks. Those \\\"extra\\\" paychecks are a built-in accelerant \u2014 more on that in Plan 2. And if math isn't your thing, the calculator below does it for you with any goal amount.\",\"type\":\"paragraph\"}",
+            "reason": "Unsupported qualifier removed; arithmetic independently checked against the 52-week plan.",
+            "issueId": "claims-sourced",
+            "blockIndex": 8
+          },
+          {
+            "kind": "block",
+            "after": "{\"text\":\"If you're paid biweekly but budget monthly, you still have 26 paychecks covering 12 months. For the two paychecks beyond a 24-paycheck budget, either bank those checks as bonus deposits (which puts you ahead) or use it to absorb months where money was tight. Don't build your base plan on three-paycheck months \u2014 treat them as a cushion.\",\"type\":\"paragraph\"}",
+            "before": "{\"text\":\"If you're paid biweekly but budget monthly, you still have 26 paychecks covering 12 months. On the two months with three paychecks, either bank the third check as a bonus deposit (which puts you ahead) or use it to absorb months where money was tight. Don't build your base plan on three-paycheck months \u2014 treat them as a cushion.\",\"type\":\"paragraph\"}",
+            "reason": "Unsupported qualifier removed; arithmetic independently checked against the 52-week plan.",
+            "issueId": "claims-sourced",
+            "blockIndex": 13
+          },
+          {
+            "kind": "block",
+            "after": "{\"text\":\"If you are paid every two weeks, you can align savings with your paycheck. Each payday, $192 moves to savings before you can allocate it anywhere else. Pay yourself first, then budget what remains.\",\"type\":\"paragraph\"}",
+            "before": "{\"text\":\"Getting paid every two weeks is one of the most common pay cycles, and if that's you, aligning savings with your paycheck removes friction entirely. Each payday, $192 moves to savings before you can allocate it anywhere else. Pay yourself first, then budget what remains.\",\"type\":\"paragraph\"}",
+            "reason": "Unsupported qualifier removed; arithmetic independently checked against the 52-week plan.",
+            "issueId": "claims-sourced",
+            "blockIndex": 16
+          },
+          {
+            "kind": "block",
+            "after": "{\"text\":\"Using this plan\u2019s 52-week year, one paycheck every two weeks gives 52 \u00f7 2 = 26 paychecks, which is 2 more than 24 (two per month). You have two good options: fold those extra checks into the plan as bonus deposits and finish early, or hold them back as your catch-up fund for the months life gets messy. Option two pairs perfectly with the catch-up plan below.\",\"type\":\"paragraph\"}",
+            "before": "{\"text\":\"Because there are 26 biweekly paydays in a year, two months each year contain a third paycheck. You have two good options: fold those extra checks into the plan as bonus deposits and finish early, or hold them back as your catch-up fund for the months life gets messy. Option two pairs perfectly with the catch-up plan below.\",\"type\":\"paragraph\"}",
+            "reason": "Unsupported qualifier removed; arithmetic independently checked against the 52-week plan.",
+            "issueId": "claims-sourced",
+            "blockIndex": 17
+          },
+          {
+            "kind": "block",
+            "after": "(invalid link markup removed, anchor text preserved)",
+            "before": "(blocks with invalid internal links)",
+            "reason": "deterministic: removed links to non-existent articles",
+            "issueId": "internal-links",
+            "blockIndex": null
+          }
+        ],
+        "skipped": [],
+        "issueIds": ["claims-sourced", "internal-links"],
+        "provider": "deterministic",
+        "repairPass": 1,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "priorSources": [
+          {
+            "id": "cmuk6sdcl0008o607mzhgz5yc",
+            "url": null,
+            "claim": "$5,000 over 12 months equals about $416.67 per month, $192.31 per biweekly deposit (26 per year), or $96.15 per week (52 per year).",
+            "status": "VERIFIED",
+            "claimType": "CALCULATED_FACT"
+          },
+          {
+            "id": "cmuk6sdcn000ao60707s6jpsz",
+            "url": null,
+            "claim": "A missed $417 monthly deposit spread over three months adds $139 per month, bringing the deposit to about $556.",
+            "status": "VERIFIED",
+            "claimType": "CALCULATED_FACT"
+          },
+          {
+            "id": "cmuk6sdcp000co607x22m4ypt",
+            "url": null,
+            "claim": "Biweekly pay (every two weeks) is a common pay cycle, and biweekly earners receive two months per year with three paychecks.",
+            "status": "UNVERIFIED",
+            "claimType": "SOURCE_REQUIRED_FACT"
+          },
+          {
+            "id": "cmuk6sdcq000eo607f5rmpuvi",
+            "url": null,
+            "claim": "Keep goal savings in a separate savings account, and consider a high-yield savings account after verifying current rates.",
+            "status": "UNVERIFIED",
+            "claimType": "EDITORIAL_ADVICE"
+          }
+        ],
+        "promptVersion": "safe-repair@1",
+        "certifiedProof": {
+          "rule": "biweekly-52-week-plan@1",
+          "weeks": 52,
+          "paychecks": 26,
+          "tableIndex": 7,
+          "checkIndexes": [12, 19, 25],
+          "intervalWeeks": 2,
+          "additionalPaychecks": 2,
+          "comparisonPaychecks": 24
+        },
+        "estimatedCostUsd": 0
+      },
+      "createdAt": "2026-09-27T19:34:07.450Z"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cmuk6sdcl0008o607mzhgz5yc",
+      "articleId": "cmuk6sdc20004o607o7clsdj1",
+      "claimType": "CALCULATED_FACT",
+      "claim": "$5,000 over 12 months equals about $416.67 per month, $192.31 per biweekly deposit (26 per year), or $96.15 per week (52 per year).",
+      "url": null,
+      "title": null,
+      "status": "VERIFIED",
+      "verifiedAt": "2026-09-27T19:03:25.076Z",
+      "createdAt": "2026-09-27T19:03:25.077Z"
+    },
+    {
+      "id": "cmuk6sdcn000ao60707s6jpsz",
+      "articleId": "cmuk6sdc20004o607o7clsdj1",
+      "claimType": "CALCULATED_FACT",
+      "claim": "A missed $417 monthly deposit spread over three months adds $139 per month, bringing the deposit to about $556.",
+      "url": null,
+      "title": null,
+      "status": "VERIFIED",
+      "verifiedAt": "2026-09-27T19:03:25.079Z",
+      "createdAt": "2026-09-27T19:03:25.080Z"
+    },
+    {
+      "id": "cmuk6sdcq000eo607f5rmpuvi",
+      "articleId": "cmuk6sdc20004o607o7clsdj1",
+      "claimType": "EDITORIAL_ADVICE",
+      "claim": "Keep goal savings in a separate savings account, and consider a high-yield savings account after verifying current rates.",
+      "url": null,
+      "title": null,
+      "status": "UNVERIFIED",
+      "verifiedAt": null,
+      "createdAt": "2026-09-27T19:03:25.082Z"
+    },
+    {
+      "id": "cmuk7vuyd0003rq01kux36gk7",
+      "articleId": "cmuk6sdc20004o607o7clsdj1",
+      "claimType": "CALCULATED_FACT",
+      "claim": "Using this plan\u2019s 52-week year, one paycheck every two weeks gives 52 \u00f7 2 = 26 paychecks, which is 2 more than 24 (two per month).",
+      "url": null,
+      "title": "Verified 52-week planning arithmetic",
+      "status": "VERIFIED",
+      "verifiedAt": "2026-09-27T19:34:07.477Z",
+      "createdAt": "2026-09-27T19:34:07.478Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "cmuk7y0ku000crq01b57pcsif",
+      "type": "GENERATE_CREATIVE",
+      "status": "COMPLETED",
+      "payload": {
+        "articleId": "cmuk6sdc20004o607o7clsdj1",
+        "maxFinals": 3,
+        "operation": "ARTIFACT_BATCH",
+        "v4Progress": {
+          "stage": "PLANNING",
+          "total": 12,
+          "completed": 0
+        },
+        "selectionMode": "ARTIFACT_SELECTION",
+        "articleIdentity": "31fc63f72f63250c43579e1c27f3c06ee3f97d5c213dd8ea693b3913f807f902",
+        "candidateBudget": 12,
+        "artifactSelection": {
+          "outcome": "NO_QUALIFIED_OUTPUT",
+          "version": "artifact-selection@1",
+          "rejected": [
+            {
+              "reason": "UNNAMED_SOURCE_OPERATION",
+              "candidateId": "a853e3d7b60722a2e94dfb33"
+            },
+            {
+              "reason": "UNNAMED_SOURCE_OPERATION",
+              "candidateId": "5232558187f3b3ac96506731"
+            },
+            {
+              "reason": "UNNAMED_SOURCE_OPERATION",
+              "candidateId": "df2b5ff7b8ccaefc3eea9ca7"
+            }
+          ],
+          "rendered": 0,
+          "selected": 0,
+          "maxFinals": 3,
+          "considered": 3
+        }
+      },
+      "topicId": null,
+      "attempts": 1,
+      "maxAttempts": 1,
+      "error": null,
+      "runAt": "2026-09-27T19:35:48.078Z",
+      "lockedAt": null,
+      "lockedBy": null,
+      "createdAt": "2026-09-27T19:35:48.078Z",
+      "startedAt": "2026-09-27T19:35:49.702Z",
+      "completedAt": "2026-09-27T19:35:49.853Z"
+    }
+  ],
+  "candidates": [
+    {
+      "version": "article-artifact@1",
+      "kind": "CALCULATION",
+      "purpose": "Monthly transfer example",
+      "articleIdentity": "3da0d9ad61244ee6784c1c1913661ee90185063b85d4ebabab95ef7bf08fd7e5",
+      "sources": [
+        {
+          "blockIndex": 12,
+          "hash": "0848e3ec4dc0df9eadab84596d7d8ffbdeab62da9a003076e441bea49d5d1fe0"
+        },
+        {
+          "blockIndex": 42,
+          "hash": "26ff76563abf1c93ec8e819d4cd7c053d80a6104d9cc392b74ec4af6bcda944f"
+        }
+      ],
+      "payload": {
+        "facts": {
+          "goalDollars": 5000,
+          "months": 12,
+          "targets": [
+            {
+              "cadence": "MONTHLY",
+              "periods": 12,
+              "amount": 416.67,
+              "source": "example-check"
+            },
+            {
+              "cadence": "TWICE_MONTHLY",
+              "periods": 24,
+              "amount": 208.33,
+              "source": "derived"
+            },
+            {
+              "cadence": "BIWEEKLY",
+              "periods": 26,
+              "amount": 192.31,
+              "source": "derived"
+            },
+            {
+              "cadence": "WEEKLY",
+              "periods": 52,
+              "amount": 96.15,
+              "source": "derived"
+            },
+            {
+              "cadence": "DAILY",
+              "periods": 365,
+              "amount": 13.7,
+              "source": "derived"
+            }
+          ],
+          "total": 5000,
+          "currency": "USD"
+        }
+      },
+      "distinctnessKey": "cost-divided-by-months",
+      "continuation": {
+        "kind": "CALCULATOR",
+        "blockIndices": [42],
+        "label": "Use the calculator for your own cost and deadline"
+      },
+      "id": "a853e3d7b60722a2e94dfb33"
+    },
+    {
+      "version": "article-artifact@1",
+      "kind": "CALCULATION",
+      "purpose": "Biweekly deposit example",
+      "articleIdentity": "3da0d9ad61244ee6784c1c1913661ee90185063b85d4ebabab95ef7bf08fd7e5",
+      "sources": [
+        {
+          "blockIndex": 19,
+          "hash": "395d8e35832b1def16425120eafb6c1727915e0043a3d6134736b6c10ca73b10"
+        },
+        {
+          "blockIndex": 42,
+          "hash": "26ff76563abf1c93ec8e819d4cd7c053d80a6104d9cc392b74ec4af6bcda944f"
+        }
+      ],
+      "payload": {
+        "facts": {
+          "goalDollars": 5000,
+          "months": 12,
+          "targets": [
+            {
+              "cadence": "MONTHLY",
+              "periods": 12,
+              "amount": 416.67,
+              "source": "example-check"
+            },
+            {
+              "cadence": "TWICE_MONTHLY",
+              "periods": 24,
+              "amount": 208.33,
+              "source": "derived"
+            },
+            {
+              "cadence": "BIWEEKLY",
+              "periods": 26,
+              "amount": 192.31,
+              "source": "derived"
+            },
+            {
+              "cadence": "WEEKLY",
+              "periods": 52,
+              "amount": 96.15,
+              "source": "derived"
+            },
+            {
+              "cadence": "DAILY",
+              "periods": 365,
+              "amount": 13.7,
+              "source": "derived"
+            }
+          ],
+          "total": 5000,
+          "currency": "USD"
+        }
+      },
+      "distinctnessKey": "cost-divided-by-months",
+      "continuation": {
+        "kind": "CALCULATOR",
+        "blockIndices": [42],
+        "label": "Use the calculator for your own cost and deadline"
+      },
+      "id": "5232558187f3b3ac96506731"
+    },
+    {
+      "version": "article-artifact@1",
+      "kind": "CALCULATION",
+      "purpose": "Weekly deposit example",
+      "articleIdentity": "3da0d9ad61244ee6784c1c1913661ee90185063b85d4ebabab95ef7bf08fd7e5",
+      "sources": [
+        {
+          "blockIndex": 25,
+          "hash": "e58a312d00fd0cde17a1ad126d7193101093d9898f2e176869b295251f254d0d"
+        },
+        {
+          "blockIndex": 42,
+          "hash": "26ff76563abf1c93ec8e819d4cd7c053d80a6104d9cc392b74ec4af6bcda944f"
+        }
+      ],
+      "payload": {
+        "facts": {
+          "goalDollars": 5000,
+          "months": 12,
+          "targets": [
+            {
+              "cadence": "MONTHLY",
+              "periods": 12,
+              "amount": 416.67,
+              "source": "example-check"
+            },
+            {
+              "cadence": "TWICE_MONTHLY",
+              "periods": 24,
+              "amount": 208.33,
+              "source": "derived"
+            },
+            {
+              "cadence": "BIWEEKLY",
+              "periods": 26,
+              "amount": 192.31,
+              "source": "derived"
+            },
+            {
+              "cadence": "WEEKLY",
+              "periods": 52,
+              "amount": 96.15,
+              "source": "derived"
+            },
+            {
+              "cadence": "DAILY",
+              "periods": 365,
+              "amount": 13.7,
+              "source": "derived"
+            }
+          ],
+          "total": 5000,
+          "currency": "USD"
+        }
+      },
+      "distinctnessKey": "cost-divided-by-months",
+      "continuation": {
+        "kind": "CALCULATOR",
+        "blockIndices": [42],
+        "label": "Use the calculator for your own cost and deadline"
+      },
+      "id": "df2b5ff7b8ccaefc3eea9ca7"
+    }
+  ],
+  "revision": {
+    "id": "cmuk7vuxm0001rq015ulpra32",
+    "version": 2
+  }
+}

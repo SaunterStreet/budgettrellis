@@ -1,0 +1,748 @@
+{
+  "developmentOnly": true,
+  "revision": "b864d16",
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-17",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-17",
+      "briefId": "canary-brief-ar2-holdout-17",
+      "briefIdentity": "8e69b95b8f6e007ba4593ab72c1100b094148838b999de530933e817a855fd36"
+    },
+    "topicTitle": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+    "briefSnapshot": {
+      "angle": "Use Weekend Workshop Book, Reconsider, or Skip Rule for the reader task: Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule.",
+      "outline": [
+        {
+          "heading": "Check the decision inputs",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Keep your confirmed input context",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": ["book, reconsider, or skip? a weekend workshop spending decision rule"],
+      "wordTarget": 800,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "narrativeOutput": "plain-slot@14",
+        "promiseId": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532",
+        "topicInputHash": "edd7d3915100e2e8284620ebdc285de53f8ef227439d8512080ee149a27a1b30",
+        "readerIntent": "Use Weekend Workshop Book, Reconsider, or Skip Rule to address Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule.",
+        "centralUtilityName": "Weekend Workshop Book, Reconsider, or Skip Rule",
+        "decisionMap": {
+          "version": "decision-map@2",
+          "inputs": [
+            "Workshop cost fits your spending money",
+            "Workshop date fits your available time",
+            "Workshop registration is open to you"
+          ],
+          "cases": [
+            {
+              "answers": [true, true, true],
+              "choice": "Book"
+            },
+            {
+              "answers": [true, true, false],
+              "choice": "Reconsider"
+            },
+            {
+              "answers": [true, false, true],
+              "choice": "Reconsider"
+            },
+            {
+              "answers": [true, false, false],
+              "choice": "Skip"
+            },
+            {
+              "answers": [false, true, true],
+              "choice": "Reconsider"
+            },
+            {
+              "answers": [false, true, false],
+              "choice": "Skip"
+            },
+            {
+              "answers": [false, false, true],
+              "choice": "Skip"
+            },
+            {
+              "answers": [false, false, false],
+              "choice": "Skip"
+            }
+          ]
+        },
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Explain reading the ordered source rule once without assigning or redefining branches."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+          }
+        ],
+        "creativeRepresentations": ["DECISION_BRANCHES"],
+        "authoringVersion": "article-skeleton@3",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "table",
+            "columns": ["If", "Choose"],
+            "rows": [
+              [
+                "Workshop cost fits your spending money: Yes AND Workshop date fits your available time: Yes AND Workshop registration is open to you: Yes",
+                "Book"
+              ],
+              [
+                "(Workshop cost fits your spending money: No AND Workshop date fits your available time: Yes AND Workshop registration is open to you: Yes) OR (Workshop cost fits your spending money: Yes AND Workshop date fits your available time: No AND Workshop registration is open to you: Yes) OR (Workshop cost fits your spending money: Yes AND Workshop date fits your available time: Yes AND Workshop registration is open to you: No)",
+                "Reconsider"
+              ],
+              [
+                "(Workshop date fits your available time: No AND Workshop registration is open to you: No) OR (Workshop cost fits your spending money: No AND Workshop registration is open to you: No) OR (Workshop cost fits your spending money: No AND Workshop date fits your available time: No)",
+                "Skip"
+              ]
+            ],
+            "caption": "First match; else unresolved."
+          }
+        }
+      }
+    },
+    "wordTarget": 800,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "960e770919af2c992865d89f51a1444c7c26761176f3253d6f99d5dadb22ebc6",
+        "name": "Canonical DECISION_RULE: Use Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "table",
+          "caption": "First match; else unresolved.",
+          "columns": ["If", "Choose"],
+          "rows": [
+            [
+              "Workshop cost fits your spending money: Yes AND Workshop date fits your available time: Yes AND Workshop registration is open to you: Yes",
+              "Book"
+            ],
+            [
+              "(Workshop cost fits your spending money: No AND Workshop date fits your available time: Yes AND Workshop registration is open to you: Yes) OR (Workshop cost fits your spending money: Yes AND Workshop date fits your available time: No AND Workshop registration is open to you: Yes) OR (Workshop cost fits your spending money: Yes AND Workshop date fits your available time: Yes AND Workshop registration is open to you: No)",
+              "Reconsider"
+            ],
+            [
+              "(Workshop date fits your available time: No AND Workshop registration is open to you: No) OR (Workshop cost fits your spending money: No AND Workshop registration is open to you: No) OR (Workshop cost fits your spending money: No AND Workshop date fits your available time: No)",
+              "Skip"
+            ]
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "edd7d3915100e2e8284620ebdc285de53f8ef227439d8512080ee149a27a1b30",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+        "primaryKeyword": "book, reconsider, or skip? a weekend workshop spending decision rule",
+        "secondaryKeywords": [],
+        "notes": "Outcomes: Book; Reconsider; Skip. Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "DECISION_RULE",
+      "subject": "book, reconsider, or skip? a weekend workshop spending decision rule",
+      "cardinality": null,
+      "memberUnit": null,
+      "periodRequirement": null,
+      "minimumOutcomes": 3,
+      "requiredNamedMembers": ["Book", "Reconsider", "Skip"],
+      "requiredOutcomeSubjects": [["book"], ["reconsider"], ["skip"]],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "Decision Rule",
+          "start": 55,
+          "end": 68,
+          "kind": "DECISION_RULE",
+          "weight": 12
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "decision rule",
+          "start": 55,
+          "end": 68,
+          "kind": "DECISION_RULE",
+          "weight": 8
+        }
+      ],
+      "reasons": [],
+      "id": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532"
+    },
+    "selection": {
+      "objectIds": ["d8a5e94fbdc6b3fa87844ba2fcbe119c27deb4a7e4878e122b8ab9b8de88019b"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "ab387a0312072d60be6fb6ad46b9f544a74bd4ac43d88bb8f0ba8688a8023eca"
+  },
+  "article": {
+    "id": "ar2-holdout-17",
+    "title": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+    "content": {
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a weekend workshop catches your eye, use this guide to decide whether to book, reconsider, or skip it. It fits a quiet moment before you pay, when the date, fee, and your own schedule are in front of you."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Check the decision inputs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before you open the guide, gather the three personal inputs it needs. Find the workshop's listed fee and compare it with the spending money you have set aside. Check the workshop date against your own calendar for that weekend. Confirm whether registration is currently open to you. If any detail is unclear, ask the organizer directly: \"Is registration still open, and what is the full fee?\" Bring your confirmed answers to the guide. Before you open the guide, find the workshop's registration page and note the fee listed there. Compare that fee with the spending money you have set aside for it. Then check the workshop date against your own calendar for that weekend. If the fee or registration status is unclear, ask the organizer: \"Is registration still open, and what is the full fee?\""
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Use Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use confirmed inputs to read the rule from top to bottom. Choose the first condition you confirm as true only after earlier conditions are known not to match. If a needed input is unknown, leave the decision unresolved and check that input; an unknown answer is not a false answer. If none of the visible conditions match, the rule does not select a choice. Keep that case unresolved instead of inventing a fallback."
+        },
+        {
+          "sourceObjectId": "960e770919af2c992865d89f51a1444c7c26761176f3253d6f99d5dadb22ebc6",
+          "type": "table",
+          "caption": "First match; else unresolved.",
+          "columns": ["If", "Choose"],
+          "rows": [
+            [
+              "Workshop cost fits your spending money: Yes AND Workshop date fits your available time: Yes AND Workshop registration is open to you: Yes",
+              "Book"
+            ],
+            [
+              "(Workshop cost fits your spending money: No AND Workshop date fits your available time: Yes AND Workshop registration is open to you: Yes) OR (Workshop cost fits your spending money: Yes AND Workshop date fits your available time: No AND Workshop registration is open to you: Yes) OR (Workshop cost fits your spending money: Yes AND Workshop date fits your available time: Yes AND Workshop registration is open to you: No)",
+              "Reconsider"
+            ],
+            [
+              "(Workshop date fits your available time: No AND Workshop registration is open to you: No) OR (Workshop cost fits your spending money: No AND Workshop registration is open to you: No) OR (Workshop cost fits your spending money: No AND Workshop date fits your available time: No)",
+              "Skip"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Keep your confirmed input context"
+        },
+        {
+          "type": "paragraph",
+          "text": "Write down the three answers you confirmed for the workshop: whether the fee fits your spending money, whether the date fits your available time, and whether registration is open to you. Then note which choice you reached from those answers. This short record keeps your own reasoning visible, so you can revisit the decision without rechecking every detail. Would a note like that help you later? If you already wrote down your three confirmed answers and the choice they produced, add a short note about which detail felt least certain, such as the fee or the date. That annotation keeps your own reasoning visible. Would a note like that help you revisit this decision later?"
+        }
+      ],
+      "contentPlan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-17",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-17",
+          "briefId": "canary-brief-ar2-holdout-17",
+          "briefIdentity": "8e69b95b8f6e007ba4593ab72c1100b094148838b999de530933e817a855fd36"
+        },
+        "topicTitle": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+        "briefSnapshot": {
+          "angle": "Use Weekend Workshop Book, Reconsider, or Skip Rule for the reader task: Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule.",
+          "outline": [
+            {
+              "heading": "Check the decision inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Keep your confirmed input context",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["book, reconsider, or skip? a weekend workshop spending decision rule"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@14",
+            "promiseId": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532",
+            "topicInputHash": "edd7d3915100e2e8284620ebdc285de53f8ef227439d8512080ee149a27a1b30",
+            "readerIntent": "Use Weekend Workshop Book, Reconsider, or Skip Rule to address Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule.",
+            "centralUtilityName": "Weekend Workshop Book, Reconsider, or Skip Rule",
+            "decisionMap": {
+              "version": "decision-map@2",
+              "inputs": [
+                "Workshop cost fits your spending money",
+                "Workshop date fits your available time",
+                "Workshop registration is open to you"
+              ],
+              "cases": [
+                {
+                  "answers": [true, true, true],
+                  "choice": "Book"
+                },
+                {
+                  "answers": [true, true, false],
+                  "choice": "Reconsider"
+                },
+                {
+                  "answers": [true, false, true],
+                  "choice": "Reconsider"
+                },
+                {
+                  "answers": [true, false, false],
+                  "choice": "Skip"
+                },
+                {
+                  "answers": [false, true, true],
+                  "choice": "Reconsider"
+                },
+                {
+                  "answers": [false, true, false],
+                  "choice": "Skip"
+                },
+                {
+                  "answers": [false, false, true],
+                  "choice": "Skip"
+                },
+                {
+                  "answers": [false, false, false],
+                  "choice": "Skip"
+                }
+              ]
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the ordered source rule once without assigning or redefining branches."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["DECISION_BRANCHES"],
+            "authoringVersion": "article-skeleton@3",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["If", "Choose"],
+                "rows": [
+                  [
+                    "Workshop cost fits your spending money: Yes AND Workshop date fits your available time: Yes AND Workshop registration is open to you: Yes",
+                    "Book"
+                  ],
+                  [
+                    "(Workshop cost fits your spending money: No AND Workshop date fits your available time: Yes AND Workshop registration is open to you: Yes) OR (Workshop cost fits your spending money: Yes AND Workshop date fits your available time: No AND Workshop registration is open to you: Yes) OR (Workshop cost fits your spending money: Yes AND Workshop date fits your available time: Yes AND Workshop registration is open to you: No)",
+                    "Reconsider"
+                  ],
+                  [
+                    "(Workshop date fits your available time: No AND Workshop registration is open to you: No) OR (Workshop cost fits your spending money: No AND Workshop registration is open to you: No) OR (Workshop cost fits your spending money: No AND Workshop date fits your available time: No)",
+                    "Skip"
+                  ]
+                ],
+                "caption": "First match; else unresolved."
+              }
+            }
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "960e770919af2c992865d89f51a1444c7c26761176f3253d6f99d5dadb22ebc6",
+            "name": "Canonical DECISION_RULE: Use Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "First match; else unresolved.",
+              "columns": ["If", "Choose"],
+              "rows": [
+                [
+                  "Workshop cost fits your spending money: Yes AND Workshop date fits your available time: Yes AND Workshop registration is open to you: Yes",
+                  "Book"
+                ],
+                [
+                  "(Workshop cost fits your spending money: No AND Workshop date fits your available time: Yes AND Workshop registration is open to you: Yes) OR (Workshop cost fits your spending money: Yes AND Workshop date fits your available time: No AND Workshop registration is open to you: Yes) OR (Workshop cost fits your spending money: Yes AND Workshop date fits your available time: Yes AND Workshop registration is open to you: No)",
+                  "Reconsider"
+                ],
+                [
+                  "(Workshop date fits your available time: No AND Workshop registration is open to you: No) OR (Workshop cost fits your spending money: No AND Workshop registration is open to you: No) OR (Workshop cost fits your spending money: No AND Workshop date fits your available time: No)",
+                  "Skip"
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "edd7d3915100e2e8284620ebdc285de53f8ef227439d8512080ee149a27a1b30",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Book, Reconsider, or Skip? A Weekend Workshop Spending Decision Rule",
+            "primaryKeyword": "book, reconsider, or skip? a weekend workshop spending decision rule",
+            "secondaryKeywords": [],
+            "notes": "Outcomes: Book; Reconsider; Skip. Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "DECISION_RULE",
+          "subject": "book, reconsider, or skip? a weekend workshop spending decision rule",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 3,
+          "requiredNamedMembers": ["Book", "Reconsider", "Skip"],
+          "requiredOutcomeSubjects": [["book"], ["reconsider"], ["skip"]],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Decision Rule",
+              "start": 55,
+              "end": 68,
+              "kind": "DECISION_RULE",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "decision rule",
+              "start": 55,
+              "end": 68,
+              "kind": "DECISION_RULE",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "6cc3819865eb47908ad0457194c53401107fac365dfaacb4d22f26398b2b0532"
+        },
+        "selection": {
+          "objectIds": ["d8a5e94fbdc6b3fa87844ba2fcbe119c27deb4a7e4878e122b8ab9b8de88019b"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "ab387a0312072d60be6fb6ad46b9f544a74bd4ac43d88bb8f0ba8688a8023eca"
+      }
+    }
+  },
+  "before": {
+    "funnel": {
+      "canonicalUtilities": 1,
+      "interpretations": 1,
+      "presentationAttempts": 1,
+      "presentationRetries": 0,
+      "rendered": 1,
+      "qaPassed": 0,
+      "historyRejected": 0,
+      "truthRejected": 0,
+      "visualRejected": 1,
+      "recommended": 0
+    },
+    "conditionLengths": [137, 422, 277]
+  }
+}

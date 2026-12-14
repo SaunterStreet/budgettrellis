@@ -1,0 +1,692 @@
+{
+  "id": "28d0636a-66c3-43e1-b5ad-3825bdb5538d",
+  "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+  "content": {
+    "blocks": [
+      {
+        "text": "Payday has a strange way of feeling like both relief and pressure. The money lands, you feel briefly okay, and then a small voice starts listing everything that needs it: rent, groceries, that card you keep meaning to pay down, the friend who wants to split a concert ticket. If you don't decide where the money goes, the money decides for you \u2014 and it usually decides on whatever is loudest in the moment.",
+        "type": "paragraph"
+      },
+      {
+        "text": "That's why the first few minutes after your paycheck hits are so valuable. You're not budgeting from memory or guessing at your balance. You're working with real numbers, in real time, before the week has a chance to spend them for you. This is the payday reset: a short, repeatable routine that turns \"I got paid\" into \"I know exactly what this money is doing.\"",
+        "type": "paragraph"
+      },
+      {
+        "text": "It doesn't require a finance degree, a perfect spreadsheet, or a personality transplant. It takes about twenty minutes, a quiet moment, and a willingness to make a few small decisions now so you don't have to make a hundred anxious ones later.",
+        "type": "paragraph"
+      },
+      { "text": "Why the First 20 Minutes Matter So Much", "type": "heading", "level": 2 },
+      {
+        "type": "list",
+        "items": [
+          "Prioritize the four walls first: housing, utilities, food, and transportation.",
+          "Use a small, specific savings target instead of a big round number to keep momentum."
+        ],
+        "ordered": true,
+        "sourceObjectId": "e7c33125c69069da23f0ee0c7f0c8c00081a31d9886badb213b18c44c0d6a220"
+      },
+      {
+        "rows": [
+          ["Bill", ""],
+          ["Amount", ""],
+          ["Due Date", ""],
+          ["Fixed or Flexible", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Bill", "Amount", "Due Date", "Fixed or Flexible"],
+        "sourceObjectId": "8e79869381c2ae83c62aea2abd548d86057a4b4223ff28b5d4f1abd0ce33f5d4"
+      },
+      {
+        "text": "Most budgeting advice fails because it asks you to be disciplined at the worst possible time. Trying to resist spending when you're tired, hungry, or scrolling is hard. Trying to plan when your account is full and your head is clear is comparatively easy.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The payday reset works with your brain instead of against it. You're making decisions while the money is visible and the stakes feel manageable, rather than in the middle of a checkout screen at midnight. You're also front-loading the boring stuff \u2014 bills, savings, the essentials \u2014 so the rest of the pay period can be lived, not micromanaged.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Think of it as setting the table before the meal. You don't cook and plate at the same time. You prep, then you eat. Payday is your prep window.",
+        "type": "paragraph"
+      },
+      { "text": "Step 1: Look at the Real Number", "type": "heading", "level": 2 },
+      {
+        "text": "Open your banking app and look at what actually landed. Not what you hoped would land, not what your calendar says should land \u2014 the real, posted amount. If your pay varies from period to period, this step matters even more, because you can't budget a guess.",
+        "type": "paragraph"
+      },
+      {
+        "text": "While you're there, glance at what's already scheduled to leave. Automatic bills, subscriptions, transfers you set up months ago and forgot about. You want to know what's already spoken for before you start assigning the rest.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Don't let this turn into a full financial audit. You're just confirming the number and spotting anything that will auto-draft soon. Detail comes later.",
+        "type": "callout",
+        "title": "Two minutes, not twenty",
+        "variant": "tip"
+      },
+      {
+        "text": "If your income changes a lot from paycheck to paycheck, this step is where you build in a cushion instead of a fixed plan. You can read more about that approach in our guide to planning bills when your paycheck changes every time.",
+        "type": "paragraph"
+      },
+      { "text": "Step 2: Protect the Four Walls First", "type": "heading", "level": 2 },
+      {
+        "text": "Before savings, before debt, before anything fun, cover the basics that keep your life stable. These are sometimes called the four walls, and they come first for a reason: if they wobble, everything else gets harder.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Housing \u2014 rent or mortgage, and anything bundled with it.",
+          "Utilities \u2014 power, water, internet, phone.",
+          "Food \u2014 groceries first, then the eating-out budget if there's room.",
+          "Transportation \u2014 gas, transit, rideshare, or your car payment."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "You're not trying to make these perfect. You're making sure they're funded before the money gets diluted by a hundred small purchases. If a bill is due before your next paycheck, it gets priority. If it's due after, you can still set the money aside now so it's waiting when the bill arrives.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This is also where you decide what's fixed and what's flexible. Rent is fixed. Groceries are flexible, but only within a range. Knowing which is which keeps you from panicking when you need to trim.",
+        "type": "paragraph"
+      },
+      { "text": "Step 3: Give Every Dollar a Job", "type": "heading", "level": 2 },
+      {
+        "text": "Once the essentials are covered, the remaining money needs a destination. Not a vague intention \u2014 an actual job. Money with a job tends to stay where you put it. Money without one tends to wander.",
+        "type": "paragraph"
+      },
+      {
+        "text": "A simple way to do this is to sort what's left into a few buckets: bills coming up before your next payday, savings goals, debt payments, and spending money for the next stretch. You don't need exact categories or fancy labels. You need each chunk to have a purpose you can name out loud.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you've ever felt like your paycheck disappears without a trace, this is the step that fixes it. You're not restricting yourself \u2014 you're pre-deciding. The decision is made once, calmly, instead of repeatedly, in the moment.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For a deeper walkthrough of splitting a paycheck without turning it into math homework, see our guide to paycheck budgeting without percentages.",
+        "type": "paragraph"
+      },
+      { "text": "Step 4: Move Money Before You Spend It", "type": "heading", "level": 2 },
+      {
+        "text": "This is the step most people skip, and it's the one that makes the biggest difference. Deciding where money should go is good. Actually moving it is what makes the decision real.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If your bank lets you create separate savings buckets or sub-accounts, use them. If it doesn't, a second free savings account works fine. The point is physical separation \u2014 money you can't casually spend because it's not sitting in the same place as your spending money.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Move savings first, then bill money, then whatever's left stays in checking for daily life. Doing this in one sitting, right after payday, means you're not relying on willpower for the rest of the month. The money is already where it needs to be.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Willpower is a limited resource. A separate account is not. Every dollar you move out of easy reach is one less decision you have to win later.",
+        "type": "callout",
+        "title": "Why separation beats discipline",
+        "variant": "info"
+      },
+      { "text": "Step 5: Plan for What's Coming", "type": "heading", "level": 2 },
+      {
+        "text": "Payday isn't just about this moment. It's also your best chance to prepare for the expenses you already know are on the horizon. Car registration, a birthday, a holiday, a vet visit, an annual subscription \u2014 these aren't emergencies. They're just bills with a longer runway.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This is where sinking funds earn their keep. A sinking fund is simply money you set aside a little at a time for a known future expense, so it doesn't wreck your budget when it arrives. You can start small. The habit matters more than the amount.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're new to the idea, our guide to starting a sinking fund walks through the basics. And if you want help figuring out how much to set aside for a specific expense, this breakdown of building a sinking fund from cost and due date is a good next read.",
+        "type": "paragraph"
+      },
+      {
+        "text": "You can also use payday to spot expenses that tend to surprise you. Most of them aren't actually surprises \u2014 they're just things we forget to plan for. Our list of expenses to plan for before they become emergencies is a useful checklist to run through once a quarter.",
+        "type": "paragraph"
+      },
+      { "text": "Step 6: Set One Small Savings Target", "type": "heading", "level": 2 },
+      {
+        "text": "Big round savings goals are motivating for about a week and then they become background noise. A small, specific target you can actually hit tends to work better, because momentum is what keeps a savings habit alive.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Pick a number that feels almost too easy to hit this pay period.",
+          "Move it the same day you get paid, not at the end of the month.",
+          "Repeat it next payday, even if the amount changes.",
+          "Increase it only when the current amount feels boring."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "If you're building an emergency fund from scratch, starting small is not a compromise \u2014 it's the strategy. Our guide to building an emergency fund without feeling broke covers how to make the first stretch feel doable instead of depressing.",
+        "type": "paragraph"
+      },
+      {
+        "text": "And if you like the idea of a defined goal with a timeline, our plan for saving a set amount over a year breaks it into monthly, biweekly, and weekly versions so you can pick the rhythm that matches how you get paid.",
+        "type": "paragraph"
+      },
+      { "text": "A Simple Payday Tracking Table", "type": "heading", "level": 2 },
+      {
+        "text": "You don't need a complicated system. A short table you fill in during your reset is enough to keep you oriented. Here's a basic structure you can copy into a notes app or a notebook.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["Bill", ""],
+          ["Amount", ""],
+          ["Due Date", ""],
+          ["Fixed or Flexible", ""]
+        ],
+        "type": "table",
+        "caption": "Payday reset tracker",
+        "columns": ["Field", "Bill", "Amount", "Due Date", "Fixed or Flexible"]
+      },
+      {
+        "text": "Fill it in once per payday. Over a few cycles, you'll start to see patterns \u2014 which bills always land in the same window, which categories drift, and where you consistently have a little more room than you thought.",
+        "type": "paragraph"
+      },
+      { "text": "What to Do When Money Is Tight", "type": "heading", "level": 2 },
+      {
+        "text": "Some paydays, the math doesn't stretch. That's not a personal failure; it's a season. When that happens, the reset still works \u2014 you just run a shorter version.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Cover the four walls first, even if you can only partially cover them. Move whatever small amount you can to savings, even if it's symbolic. Then decide what gets paused. Subscriptions, takeout, and non-essential auto-drafts are usually the easiest things to hit pause on for a cycle or two.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If impulse spending is the thing throwing off your paydays, a short structured break can help reset the habit. Our 7-day no-spend reset is designed to be practical rather than punishing.",
+        "type": "paragraph"
+      },
+      {
+        "text": "It's tempting to avoid looking at your money when it's stressful. But the reset is exactly when it helps most \u2014 it turns a vague sense of dread into a specific, manageable list.",
+        "type": "callout",
+        "title": "Don't skip the reset when things are tight",
+        "variant": "warning"
+      },
+      { "text": "Making the Reset Stick", "type": "heading", "level": 2 },
+      {
+        "text": "The payday reset works because it's short, repeatable, and tied to an event you already have \u2014 getting paid. You don't need to remember to do it on the first of the month or every Sunday. Your paycheck is the trigger.",
+        "type": "paragraph"
+      },
+      {
+        "text": "After a few cycles, the whole thing takes less time and feels less like a chore. You'll start to notice that the middle of the pay period feels calmer, because the decisions were already made. You'll also start to notice that savings grow quietly, without dramatic sacrifice, just because you moved the money before it had a chance to disappear.",
+        "type": "paragraph"
+      },
+      {
+        "text": "That's the real payoff. Not a perfect budget, not a spreadsheet you're proud of \u2014 just a reliable rhythm that keeps your money pointed where you actually want it to go.",
+        "type": "paragraph"
+      },
+      { "text": "Frequently Asked Questions", "type": "heading", "level": 2 },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "For most people, the first few times take around twenty minutes. Once you have your bills and categories mapped out, it usually shrinks to ten minutes or less, because you're confirming decisions rather than making them from scratch.",
+            "q": "How long does the payday reset actually take?"
+          },
+          {
+            "a": "The routine still works \u2014 you just build in more cushion. Cover the four walls first, then treat whatever remains as flexible. Our guide to planning bills when your paycheck changes every time goes deeper on this.",
+            "q": "What if I get paid irregularly?"
+          },
+          {
+            "a": "It helps, but it's not required. Many banks let you create savings buckets inside one account. If yours doesn't, a second free savings account gives you the same separation effect.",
+            "q": "Do I need a separate bank account?"
+          },
+          {
+            "a": "A common approach is to build a small starter cushion first, then focus on debt, then return to building savings. The exact order depends on your interest rates and how stable your income feels.",
+            "q": "Should I save or pay off debt first?"
+          },
+          {
+            "a": "You just run the reset again next time. This isn't a streak you can break \u2014 it's a routine you return to. Missing one cycle doesn't undo the habit.",
+            "q": "What if I mess up a payday?"
+          },
+          {
+            "a": "Yes, and it often helps most in that situation. The reset makes the gap between income and expenses visible, which is the first step toward widening it.",
+            "q": "Can I do this if I live paycheck to paycheck?"
+          }
+        ]
+      },
+      { "text": "The Bottom Line", "type": "heading", "level": 2 },
+      {
+        "text": "Payday is not just a moment of relief. It's the single best window you have to steer your money before the rest of the month starts pulling at it. Twenty minutes of calm decisions now can save you weeks of low-grade money stress later.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Look at the real number. Protect the four walls. Give every dollar a job. Move the money. Plan for what's coming. Set one small savings target. Then close the app and go live your life \u2014 the money already knows what it's doing.",
+        "type": "paragraph"
+      }
+    ],
+    "contentPlan": {
+      "id": "dbf202b3ce1e9ce810a00ff8a724010c39a00a2a85251faef7fdcc8b06170bd4",
+      "owner": {
+        "briefId": "cmuo7azfz0002lg07gc0lzdbn",
+        "topicId": "cmuo7amip0001t301an00yjcl",
+        "articleId": "28d0636a-66c3-43e1-b5ad-3825bdb5538d",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "e04801a19c0585a4d4a8c50f44d26eff81b9659ac97704a35a016a907b607ea8"
+      },
+      "claims": [],
+      "objects": [
+        {
+          "id": "e7c33125c69069da23f0ee0c7f0c8c00081a31d9886badb213b18c44c0d6a220",
+          "name": "Suggested steps 6",
+          "block": {
+            "type": "list",
+            "items": [
+              "Prioritize the four walls first: housing, utilities, food, and transportation.",
+              "Use a small, specific savings target instead of a big round number to keep momentum."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [5]
+        },
+        {
+          "id": "8e79869381c2ae83c62aea2abd548d86057a4b4223ff28b5d4f1abd0ce33f5d4",
+          "name": "Tracking table 2",
+          "block": {
+            "rows": [
+              ["Bill", ""],
+              ["Amount", ""],
+              ["Due Date", ""],
+              ["Fixed or Flexible", ""]
+            ],
+            "type": "table",
+            "columns": ["Field", "Bill", "Amount", "Due Date", "Fixed or Flexible"]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "8764b3cb267144cb9fafa2e80f0db6b400907a7c72010e1373c1f4fd3804cff6",
+          "10d4138928dece56506436872d8a2aaea3d8638f10154b7e1ab696c7970256df"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+      "wordTarget": 1900,
+      "briefSnapshot": {
+        "angle": "A friendly, step-by-step playbook for the first 20 minutes after your paycheck lands \u2014 built around a repeatable payday routine that turns a chaotic deposit into a calm, concrete set of actions. The article opens with the emotional reset (no guilt, no spreadsheets required), then walks through a 20-minute payday checklist, a simple paycheck split decision, and a fill-in payday tracker. It closes with a small, repeatable follow-up habit so the routine sticks. Every example uses clearly labeled illustrative numbers, and no real rates, laws, or statistics are asserted.",
+        "claims": [
+          {
+            "claim": "Doing a short, repeatable payday routine in the first 20 minutes after your deposit can make it easier to cover bills before flexible spending.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Listing bills with due dates before your next payday helps you see which money is already spoken for.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If your income changes every payday, a percentage-based split can be easier to repeat than a fixed dollar split.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If your income is the same every payday, a fixed dollar split can be simpler to remember and track.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "A fill-in payday tracker with columns for deposit, bills, savings, and flexible spending creates a single place to compare one payday to the next.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If there is nothing left to save on a given payday, marking savings as $0 and writing down the next target keeps the routine from breaking.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Keeping the checklist and tracker in one place reduces the chance you rebuild the routine from scratch each payday.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Worked example labeled ILLUSTRATIVE_ASSUMPTION: a $2,400 monthly take-home income split using the 50/30/20 frame \u2014 $1,200 for needs, $720 for wants, and $480 for savings and debt payments. These are example inputs, not a rule or a recommendation.",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "Worked tracker example labeled ILLUSTRATIVE_ASSUMPTION: Payday Date = the 1st, Deposit Amount = $1,200, Bills Paid = rent and phone, Amount to Savings = $100, Flexible Spending Left = $250.",
+            "claimType": "EXAMPLE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Frame payday as a decision window, not a chore: the money is still fully available, so a short routine prevents quiet drift.",
+              "Introduce the 20-minute promise: this is a routine you can finish before your coffee gets cold.",
+              "Set the tone: no shame about past paydays, no perfect budget required \u2014 just a repeatable sequence.",
+              "Preview the three moves: see it, split it, schedule it."
+            ],
+            "heading": "Why the First 20 Minutes After Payday Matter",
+            "blockTypes": ["heading", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "Minute 0\u20132: Open your banking app and confirm the deposit amount and date.",
+              "Minute 2\u20135: List every bill due before your next payday, with amount and due date.",
+              "Minute 5\u20138: Mark which bills are fixed (rent, phone) and which are flexible (groceries, subscriptions).",
+              "Minute 8\u201312: Move the fixed-bill money to wherever you pay bills from, or earmark it in your checking register.",
+              "Minute 12\u201315: Decide the amount you will move to savings this payday.",
+              "Minute 15\u201318: Schedule or make that savings transfer now, not later.",
+              "Minute 18\u201320: Write down the one flexible number you will watch until next payday (usually groceries or eating out).",
+              "Provide a table template with columns for Bill, Amount, Due Date, Fixed or Flexible, and Paid? so readers can copy it into a note or spreadsheet."
+            ],
+            "heading": "The 20-Minute Payday Checklist",
+            "blockTypes": ["heading", "list", "table", "callout"]
+          },
+          {
+            "points": [
+              "If your income is the same every payday, choose a fixed dollar amount for bills, savings, and flexible spending.",
+              "If your income changes every payday, choose a percentage-of-this-check split so the routine still works when the number moves.",
+              "Explain the trade-off: fixed dollars are easier to remember; percentages flex with variable pay.",
+              "Show a worked example labeled ILLUSTRATIVE_ASSUMPTION: a $2,400 monthly take-home income split using the 50/30/20 frame, with the note that this is an example, not a rule.",
+              "Point readers to the paycheck-budgeting method that avoids percentages entirely if they prefer dollar buckets."
+            ],
+            "heading": "The Paycheck Split: A Simple Decision Rule",
+            "blockTypes": ["heading", "paragraph", "list", "example", "calculator"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for Payday Date, Deposit Amount, Bills Paid, Amount to Savings, Flexible Spending Left, and Notes.",
+              "Fill in the first row together using a labeled example: Payday Date = the 1st, Deposit Amount = $1,200, Bills Paid = rent and phone, Amount to Savings = $100, Flexible Spending Left = $250.",
+              "Keep the tracker in the same place every payday \u2014 notes app, notes page, or a single index card.",
+              "At the bottom of the tracker, add a one-line reminder of your next payday date so the routine has a visible finish line."
+            ],
+            "heading": "Your Payday Tracker (Fill This In)",
+            "blockTypes": ["heading", "table", "example", "callout"]
+          },
+          {
+            "points": [
+              "If you are paid weekly, choose the same 20-minute routine every week but keep the bill list focused only on the next seven days.",
+              "If you are paid biweekly, choose to treat each check as half of a monthly plan, or alternate bills by check \u2014 pick one and write it down.",
+              "If you are paid monthly, choose to do the full 20-minute routine once and then a 5-minute mid-month check-in.",
+              "If your pay schedule changes often, choose the percentage split and keep the tracker as your anchor."
+            ],
+            "heading": "If You Get Paid on a Different Schedule",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Prioritize the four walls first: housing, utilities, food, and transportation.",
+              "If there is nothing left to save this payday, still do the routine \u2014 mark savings as $0 and write down the next amount you will try.",
+              "Use a small, specific savings target instead of a big round number to keep momentum.",
+              "Point readers to a starter emergency fund plan if they want a first milestone."
+            ],
+            "heading": "What to Do When Payday Feels Tight",
+            "blockTypes": ["heading", "list", "paragraph"]
+          },
+          {
+            "points": [
+              "Set a phone reminder for payday morning with the words '20-minute reset'.",
+              "Keep the checklist and tracker in one place so you never rebuild it from scratch.",
+              "Pair the routine with something you already do on payday, like your first coffee or commute.",
+              "Review the tracker once a month and change one number if it was unrealistic."
+            ],
+            "heading": "Making the Payday Routine Stick",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Do I need a spreadsheet for this? No \u2014 a note, a page, or a single index card works.",
+              "What if I get paid in cash? Do the same routine with an envelope or a written tally.",
+              "How long until this feels automatic? The goal is a repeatable sequence, not a perfect record.",
+              "Can I do this with a partner? Yes \u2014 split the checklist so one person confirms the deposit and the other confirms the bills."
+            ],
+            "heading": "Frequently Asked Questions",
+            "blockTypes": ["heading", "faq", "list"]
+          }
+        ],
+        "keywords": [
+          "payday routine",
+          "payday checklist",
+          "what to do on payday",
+          "paycheck routine",
+          "payday budget routine",
+          "paycheck planning",
+          "payday money management",
+          "first 20 minutes after payday",
+          "payday reset",
+          "paycheck split"
+        ],
+        "wordTarget": 1900,
+        "calculationRequests": [
+          {
+            "kind": "fifty-thirty-twenty",
+            "inputs": { "income": 2400 },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 2
+          },
+          {
+            "kind": "savings-goal",
+            "inputs": { "months": 10, "goalDollars": 1000 },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 5
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.7",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "calculationRequests.0",
+          "reason": "Calculation inputs could not be resolved to canonical formula keys"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.8",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

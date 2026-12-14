@@ -1,0 +1,151 @@
+[
+  {
+    "templateKey": "savings-challenge.challenge-card",
+    "family": "SAVINGS_CHALLENGE",
+    "hookType": "CHALLENGE",
+    "layout": "challenge-card",
+    "headline": "$96.15 a Week: The 52-Deposit $5,000 Challenge",
+    "subtitle": "One transfer every week for 52 weeks. Fill in a box each time \u2014 that's the whole plan.",
+    "cta": "Start month one",
+    "data": {
+      "density": "MEDIUM",
+      "numbers": [
+        {
+          "label": "per month",
+          "value": "$416.67"
+        },
+        {
+          "label": "or per week",
+          "value": "$96.15"
+        }
+      ],
+      "visualMode": "CODE",
+      "visualStrategy": "CODE_CHART",
+      "scrollStopMechanism": "PROGRESS"
+    },
+    "palette": "forest"
+  },
+  {
+    "templateKey": "number-hook.hero-timeline",
+    "family": "NUMBER_HOOK",
+    "hookType": "QUESTION",
+    "layout": "hero-timeline",
+    "headline": "Could You Save $13.70 a Day for a Year?",
+    "subtitle": "$13.70 \u00d7 365 days = $5,000. The smallest version of the same goal.",
+    "cta": "Get the plan",
+    "data": {
+      "density": "LOW",
+      "numbers": [
+        {
+          "label": "per month",
+          "value": "$416.67"
+        },
+        {
+          "label": "per paycheck",
+          "value": "$192.31"
+        },
+        {
+          "label": "per week",
+          "value": "$96.15"
+        },
+        {
+          "label": "per day",
+          "value": "$13.70"
+        }
+      ],
+      "bigValue": "$5,000.00",
+      "visualMode": "CODE",
+      "visualStrategy": "CODE_BIG_NUMBER",
+      "scrollStopMechanism": "PROGRESS"
+    },
+    "palette": "sage"
+  },
+  {
+    "templateKey": "savings-challenge.challenge-card",
+    "family": "SAVINGS_CHALLENGE",
+    "hookType": "CHALLENGE",
+    "layout": "challenge-card",
+    "headline": "$0 to $5,000: A 12-Month Roadmap",
+    "subtitle": "Month-by-month milestones with your exact per-period target on each track.",
+    "cta": "Start month one",
+    "data": {
+      "density": "MEDIUM",
+      "numbers": [
+        {
+          "label": "per month",
+          "value": "$416.67"
+        },
+        {
+          "label": "or per week",
+          "value": "$96.15"
+        }
+      ],
+      "visualMode": "CODE",
+      "visualStrategy": "CODE_STEP_PLAN",
+      "scrollStopMechanism": "PROGRESS"
+    },
+    "palette": "forest"
+  },
+  {
+    "templateKey": "editorial.photo-cover",
+    "family": "EDITORIAL",
+    "hookType": "CURIOSITY",
+    "layout": "photo-cover",
+    "headline": "The 10-Minute Payday Move That Saves $192.31",
+    "subtitle": "Payday lands, transfer goes out. 26 times this year.",
+    "cta": "Read the plan",
+    "data": {
+      "badge": "SAVE THIS",
+      "caption": "Payday lands, transfer goes out. 26 times this year.",
+      "density": "LOW",
+      "sceneMeta": {
+        "props": "sticky notes on the table edge",
+        "framing": "wide lifestyle scene with natural depth",
+        "lighting": "morning daylight through a window",
+        "composition": "quiet negative space across the top third for typography",
+        "environment": "tidy home office corner"
+      },
+      "visualMode": "RUNWAY",
+      "visualStrategy": "RUNWAY_LIFESTYLE",
+      "backgroundImage": "__FIXTURE_PHOTO__",
+      "scrollStopMechanism": "SURPRISING_REFRAME"
+    },
+    "palette": "sage",
+    "__photoFixture": true
+  },
+  {
+    "templateKey": "number-hook.hero-timeline",
+    "family": "NUMBER_HOOK",
+    "hookType": "NUMBER",
+    "layout": "hero-timeline",
+    "headline": "Paid Every 2 Weeks? Save $192.31 Per Paycheck",
+    "subtitle": "26 paychecks \u00d7 $192.31 = $5,000 in 12 months. One transfer per payday.",
+    "cta": "Get the plan",
+    "data": {
+      "density": "MEDIUM",
+      "numbers": [
+        {
+          "label": "per month",
+          "value": "$416.67"
+        },
+        {
+          "label": "per paycheck",
+          "value": "$192.31"
+        },
+        {
+          "label": "per week",
+          "value": "$96.15"
+        },
+        {
+          "label": "per day",
+          "value": "$13.70"
+        }
+      ],
+      "bigValue": "$5,000.00",
+      "visualMode": "CODE",
+      "visualStrategy": "CODE_BIG_NUMBER",
+      "scrollStopMechanism": "PROGRESS"
+    },
+    "palette": "sage"
+  }
+]

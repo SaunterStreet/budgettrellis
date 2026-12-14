@@ -1,0 +1,606 @@
+{
+  "sourceRun": "content-factory20-flash-03",
+  "genuineCases": [
+    {
+      "id": "package-dev-08",
+      "title": "A Monthly Routine for Reviewing Family Activity Fees",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Be clear about what this routine can and cannot do. It tracks your records and your decisions. It does not assert cancellation terms on your behalf, and it does not promise that any particular change will free up money. If a possible refund exists, record it as owed, not received, until the money actually arrives. If a category amount is buried in a mixed bill, keep the known whole-bill total separate rather than allocating the full amount to activities."
+        },
+        {
+          "sourceObjectId": "9f2baa4f699ee86498816263112a2998ccdc82c5a7c254c1fbf3bc1d65f433a7",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Confirm any charge basis you cannot trace to your own records",
+            "Compare planned amounts only on the same time basis",
+            "Record a decision outcome without assuming savings",
+            "Note a possible refund as owed until received"
+          ]
+        }
+      ],
+      "objects": []
+    },
+    {
+      "id": "package-dev-17",
+      "title": "Your First Road Race: A Race-Day Budget Worksheet",
+      "blocks": [
+        {
+          "sourceObjectId": "18960d0041dc5f46049db22c5c0fd57ef9ffd81e25d230cd501573f12859c52e",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Check the race's official entry page for the registration fee and any processing charge it lists.",
+            "Confirm whether parking at the start area is charged, free, or not stated by the organizer.",
+            "Decide how you will get there and look up that route's actual fare, toll, or fuel cost for your vehicle.",
+            "Note any deadline after which the organizer lists a different registration price.",
+            "Mark every amount you cannot yet confirm as an estimate in the worksheet, never as paid."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Why this checklist helps",
+          "text": "The checklist maps each worksheet line to its real source, so every figure you enter afterward has a place it came from \u2014 and anything still unknown is marked as an estimate instead of silently guessed."
+        }
+      ],
+      "objects": []
+    },
+    {
+      "id": "package-dev-18",
+      "title": "Haircare Spending: A 3-Month Cost Tracker",
+      "blocks": [
+        {
+          "sourceObjectId": "673a217b2914d3ae478ef3fe833de609439e4cdb6ba42830ce0ce2f4aff95bd1",
+          "type": "table",
+          "caption": "Record what you actually paid each month. Leave a cell blank until you know the paid amount; write zero only when you confirm nothing was paid.",
+          "columns": ["Month", "Service total paid", "Product total paid", "Notes on variation"],
+          "rows": [
+            ["Month 1", "", "", ""],
+            ["Month 2", "", "", ""],
+            ["Month 3", "", "", ""]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A few rules keep the numbers honest. Leave a cell blank until you know the paid amount \u2014 a blank means unrecorded, not zero. Write zero only when you have confirmed nothing was paid that month in that column. If you get one combined bill that covers both a service and products, record it once in a single column and note that it was combined, so nothing gets counted twice."
+        },
+        {
+          "sourceObjectId": "b65f7920468614f25b1afb1ec1e9b90e7524bc9bbc6d587d77c26e946b6c4944",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Find the receipt or statement line that shows the combined bill.",
+            "Record only the item amounts the document actually shows; leave undocumented splits unknown.",
+            "Enter a service-and-product bill once in one column, and note in the Notes column that it was combined.",
+            "Do not copy the same paid amount into both columns; double entry inflates your totals.",
+            "If the bill includes a tip or fee the document shows, record it where the document assigns it; if unassigned, note it as unknown."
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What if I only buy products, or only use services?",
+              "a": "That is fine. The tracker has separate columns so you can use the one that applies to you and leave the other blank. Blank does not mean zero \u2014 it just means nothing applies or nothing was recorded."
+            },
+            {
+              "q": "What do I do with a bill that covers both a service and products?",
+              "a": "Record it once, in one column, and note in the Notes column that it was combined. Do not copy the amount into both columns, and only use a category split if the receipt or statement actually documents one."
+            },
+            {
+              "q": "Should I write zero for months with no haircare spending?",
+              "a": "Only if you have confirmed nothing was paid that month. If you are not sure, leave the cell blank. A blank means unrecorded; a zero is a confirmed no-spend."
+            },
+            {
+              "q": "Can I include amounts I plan to spend next month?",
+              "a": "No. Planned, expected, and owed amounts are not paid. Keep them out of the tracker's paid totals \u2014 they will show up in your own record soon enough."
+            }
+          ]
+        }
+      ],
+      "objects": []
+    },
+    {
+      "id": "package-dev-20",
+      "title": "Group Gift Contributions: A Payment Follow-Up Routine",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two habits keep the card honest. First, write a zero only when a participant has explicitly confirmed they will pay nothing; otherwise leave the cell blank so the record stays truthful about what is unknown. Second, if someone says \"I'll probably do around fifteen,\" that is an estimate \u2014 label it as such and keep it out of your received column until the real amount is confirmed and paid. Estimates can shape planning conversations, but they are not receipts."
+        }
+      ],
+      "objects": []
+    },
+    {
+      "id": "package-dev-16",
+      "title": "Annual Pool Pass or Pay Per Visit? A Cost Decision",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A quick checklist makes sure you've gathered everything the map needs before you commit. It covers the same ground as this article in a form you can take to the front desk: confirm the pass covers every planned visit with no excluded dates, get the written annual pass price on the same per-season basis as your visit total, compute the per-visit total for exactly your planned visits using posted admission prices, compare the two amounts on the same basis where a tie means pay per visit, and if coverage or either price is unknown, confirm coverage and prices before deciding."
+        },
+        {
+          "sourceObjectId": "9e64da27a8dcf4246698f00fc3c579d7c2e441c17d230955eefbcad0e3ea493f",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Ask the facility whether the pass covers every visit you plan, with no excluded dates on your list.",
+            "Get the written annual pass price on the same per-season basis as your visit total.",
+            "Compute the per-visit total for exactly your planned visits using posted admission prices.",
+            "Compare the two amounts on the same basis; a tie means pay per visit under the defined rule.",
+            "If coverage or either price is unknown, confirm coverage and prices before deciding."
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "65c1a42f86be67df2e548bc7a157e18b6ee34c3a335af41d43d5120f1ac1995c",
+          "name": "Canonical DECISION_RULE: Use the Decision Map: Annual Pool Pass or Pay Per Visit",
+          "sourceSections": [1],
+          "verification": "SOURCE_AUTHORED",
+          "block": {
+            "type": "table",
+            "caption": "First match; else unresolved.",
+            "columns": ["If", "Choose"],
+            "rows": [
+              [
+                "The annual pool pass covers all planned visits: Yes AND The annual pass costs less than paying per visit for those visits: Yes",
+                "Choose the annual pool pass"
+              ],
+              [
+                "(The annual pass costs less than paying per visit for those visits: No) OR (The annual pool pass covers all planned visits: No)",
+                "Pay per visit"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "3afe7321a19a4055d6998b113cda7b7d2a4f23c1a0503dd6667e52c390ddc772",
+          "name": "Secondary reader utility: Pool Pass Cost Decision Planning Card",
+          "sourceSections": [5],
+          "verification": "SOURCE_AUTHORED",
+          "block": {
+            "type": "table",
+            "caption": "Fill only with confirmed prices and coverage from the pool facility; leave blanks unknown.",
+            "columns": ["Planning field", "Your entry"],
+            "rows": [
+              ["Planned visits (number)", ""],
+              ["Pass covers all planned visits? (yes/no/unknown)", ""],
+              ["Annual pass price (from facility)", ""],
+              ["Pay-per-visit total for same visits (from facility)", ""],
+              ["Decision map outcome", ""]
+            ]
+          }
+        },
+        {
+          "id": "9e64da27a8dcf4246698f00fc3c579d7c2e441c17d230955eefbcad0e3ea493f",
+          "name": "Secondary reader utility: Before You Choose: Coverage and Price Checklist",
+          "sourceSections": [6],
+          "verification": "SOURCE_AUTHORED",
+          "block": {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Ask the facility whether the pass covers every visit you plan, with no excluded dates on your list.",
+              "Get the written annual pass price on the same per-season basis as your visit total.",
+              "Compute the per-visit total for exactly your planned visits using posted admission prices.",
+              "Compare the two amounts on the same basis; a tie means pay per visit under the defined rule.",
+              "If coverage or either price is unknown, confirm coverage and prices before deciding."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "retainedContrasts": [
+    {
+      "id": "package-dev-05",
+      "callIndex": 0,
+      "blockIndex": 8,
+      "block": {
+        "type": "paragraph",
+        "text": "It is equally fine to leave blanks. If the photographer has not yet confirmed whether travel fees or additional retouching apply, record that as unconfirmed rather than assuming a number. A blank simply means you do not have documentation yet; it does not establish zero cost or zero deliverables."
+      }
+    },
+    {
+      "id": "package-dev-05",
+      "callIndex": 0,
+      "blockIndex": 12,
+      "block": {
+        "type": "callout",
+        "variant": "info",
+        "title": "Time counts as effort, not as money",
+        "text": "Hours you spend shooting and editing are a real cost of the DIY option, but they are not a dollar amount and should not be converted into a made-up cash figure. Track them separately as effort alongside any actual equipment spending."
+      }
+    },
+    {
+      "id": "package-dev-05",
+      "callIndex": 2,
+      "blockIndex": 9,
+      "block": {
+        "type": "info",
+        "variant": "info",
+        "title": "Leave blanks honest",
+        "text": "If a photographer has not confirmed a cost or a deliverable in writing, leave it unrecorded rather than guessing. A blank in your comparison means the item is not yet documented \u2014 it does not mean the cost is zero or that the deliverable does not apply."
+      }
+    },
+    {
+      "id": "package-dev-07",
+      "callIndex": 0,
+      "blockIndex": 7,
+      "block": {
+        "type": "paragraph",
+        "text": "Fill it in for a real example you have in mind: a quote for a block of lessons, a commute you would make, supplies you would buy. As you complete it, keep two habits. First, label anything you have not confirmed as an estimate. Estimates are not paid amounts and they are not guaranteed income; they are your best current guess to plan with. Second, leave a field blank when you have not recorded anything, and only write zero when you have actually confirmed a cost is zero. A blank means unknown, and unknown deserves a follow-up question, not a quiet assumption."
+      }
+    },
+    {
+      "id": "package-dev-07",
+      "callIndex": 0,
+      "blockIndex": 16,
+      "block": {
+        "type": "paragraph",
+        "text": "Because the per-session conversion is where most errors happen, a short check card is worth keeping beside the worksheet. It prompts you to confirm whether the quote covers one session or many, to record the session count or mark it unknown if it was never stated, and to convert travel, materials and other costs to that same basis before comparing anything. It also reminds you to record unconfirmed amounts as estimates rather than as paid or owed amounts, and to leave a field blank when unrecorded instead of writing zero. Run through it once per offer and your comparisons will stay honest."
+      }
+    },
+    {
+      "id": "package-dev-07",
+      "callIndex": 0,
+      "blockIndex": 22,
+      "block": {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What is a tutoring side job cost worksheet?",
+            "a": "A short table you fill in before agreeing a price. It separates the quoted job payment from your own estimated travel, materials and other per-session costs so you can judge the offer on a common basis."
+          },
+          {
+            "q": "Why do I need the number of sessions the quote covers?",
+            "a": "A whole-job quote is not automatically a per-session quote. Without the session count you cannot compare the quoted payment against your per-session costs fairly."
+          },
+          {
+            "q": "What if I do not know a cost yet?",
+            "a": "Leave the field blank and follow up. A blank means unrecorded, not zero. Only write zero when you have confirmed the cost really is zero, and mark anything unconfirmed as an estimate."
+          },
+          {
+            "q": "Does filling in the worksheet guarantee I will make money?",
+            "a": "No. Estimates are planning figures, not paid amounts or guaranteed income. They simply help you decide whether a price is acceptable before you agree to it."
+          },
+          {
+            "q": "What if materials change after I agree?",
+            "a": "Recheck the worksheet. If the session count, location or materials change, your earlier estimates may no longer reflect the job, so update them before relying on the comparison."
+          }
+        ]
+      }
+    },
+    {
+      "id": "package-dev-07",
+      "callIndex": 2,
+      "blockIndex": 8,
+      "block": {
+        "type": "paragraph",
+        "text": "Two habits make the worksheet reliable. First, keep estimates clearly labelled as estimates. An estimated travel cost is a planning figure, not a paid amount, and the whole exercise is an estimate until you have documented evidence for actual amounts. Second, leave a field blank when you have not recorded anything, and write zero only when you have confirmed the cost really is zero. A blank means \"I haven't checked yet\"; a zero means \"I checked and there is no cost.\" Those are different facts, and mixing them up is how small costs go missing."
+      }
+    },
+    {
+      "id": "package-dev-07",
+      "callIndex": 2,
+      "blockIndex": 9,
+      "block": {
+        "type": "paragraph",
+        "text": "A practical example of the difference: if a parent says sessions are online and no travel is needed, you can write zero for travel with confidence. If you have not yet asked where the sessions happen, leave travel blank and make it a question to resolve before agreeing the price."
+      }
+    },
+    {
+      "id": "package-dev-07",
+      "callIndex": 2,
+      "blockIndex": 21,
+      "block": {
+        "type": "paragraph",
+        "text": "Because the per-session conversion is where most mistakes happen, a short check card helps the same reader task. Run through it whenever you move from a whole-job quote to per-session figures, and it will catch the usual errors \u2014 dividing before you know the session count, treating estimates as confirmed, or reading a blank as a zero. The check card itself follows this section."
+      }
+    },
+    {
+      "id": "package-dev-07",
+      "callIndex": 2,
+      "blockIndex": 28,
+      "block": {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What should I do if the client hasn't said how many sessions the quote covers?",
+            "a": "Ask before doing any maths. Until the session count is known, you cannot convert a whole-job quote to a per-session basis or compare it with your per-session costs."
+          },
+          {
+            "q": "Can I write zero for costs I think I won't have?",
+            "a": "Only write zero when you have confirmed there is no cost, such as fully online sessions with no travel. If you simply haven't checked, leave the field blank and treat it as a question to resolve."
+          },
+          {
+            "q": "Does the worksheet tell me how much I'll actually earn?",
+            "a": "No. It organises estimates and a quoted payment so you can judge whether a price is acceptable. Actual amounts and actual income are only known once documented and paid."
+          },
+          {
+            "q": "Should I include tax or National Insurance-style considerations?",
+            "a": "This worksheet is practical cost planning only and does not cover tax or employment-status questions. For those, consult an appropriate professional source for your situation."
+          }
+        ]
+      }
+    },
+    {
+      "id": "package-dev-11",
+      "callIndex": 0,
+      "blockIndex": 16,
+      "block": {
+        "type": "paragraph",
+        "text": "The gaps are just as informative as the amounts. A receipt you did not capture is unknown, and unknown is different from zero. Writing nothing is not the same as spending nothing \u2014 a blank simply means the evidence is missing. That distinction keeps the record honest and prevents a forgotten receipt from quietly making a day look cheaper than it was."
+      }
+    },
+    {
+      "id": "package-dev-11",
+      "callIndex": 0,
+      "blockIndex": 23,
+      "block": {
+        "type": "paragraph",
+        "text": "To make the capture and review steps easier to run, use a simple one-page card for the three days. It gives each day a row, tracks whether a receipt was kept, and holds the documented amount. Fill in only what a receipt or record actually shows, and leave blanks exactly as they are \u2014 a blank marks an unknown, not a zero."
+      }
+    },
+    {
+      "id": "package-dev-11",
+      "callIndex": 0,
+      "blockIndex": 29,
+      "block": {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Do I have to buy anything to do the challenge?",
+            "a": "No. You capture receipts for what you already buy. A day with no personal purchases simply has no receipts to capture."
+          },
+          {
+            "q": "What if I lose a receipt?",
+            "a": "Record it as unknown. Unknown is different from zero \u2014 a blank in the record means the evidence is missing, not that nothing was spent."
+          },
+          {
+            "q": "Can I photograph receipts instead of keeping the paper?",
+            "a": "Yes. The system is the same either way: one dedicated spot, every receipt, captured the day of purchase."
+          },
+          {
+            "q": "What can I conclude from three days of receipts?",
+            "a": "Not much beyond the capture habit itself. Three days is a small sample, not a spending pattern or a savings figure. It is a record-keeping practice first."
+          },
+          {
+            "q": "Do I have to start on a specific day of the week?",
+            "a": "No. Pick any three consecutive days. If your spending differs between weekdays and weekends, choosing a mix can give the record a slightly wider view."
+          }
+        ]
+      }
+    },
+    {
+      "id": "package-dev-11",
+      "callIndex": 1,
+      "blockIndex": 7,
+      "block": {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Keep the blanks honest",
+        "text": "A blank on your capture card means you have no documented evidence yet. Blank is not zero, and it is not 'not applicable' \u2014 it is simply unknown, and that is a perfectly fine answer."
+      }
+    },
+    {
+      "id": "package-dev-11",
+      "callIndex": 1,
+      "blockIndex": 13,
+      "block": {
+        "type": "paragraph",
+        "text": "On day 3, lay out everything you captured. Group the receipts by the day of purchase, list each documented amount exactly as printed, and mark any purchases you did not capture as unknown. Unknown is not the same as zero, and it is not the same as a purchase that does not apply \u2014 it is evidence you simply do not have yet."
+      }
+    },
+    {
+      "id": "package-dev-11",
+      "callIndex": 1,
+      "blockIndex": 23,
+      "block": {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Do I need to buy anything to do the challenge?",
+            "a": "No. You capture receipts for purchases you were already making. The challenge requires no new spending at all."
+          },
+          {
+            "q": "What if I lose a receipt?",
+            "a": "Note it as unknown. Unknown is different from zero \u2014 you simply have no documented amount for that purchase."
+          },
+          {
+            "q": "Can I photograph receipts instead of keeping paper?",
+            "a": "Yes. Photographing the receipt the day of purchase is a fine capture method as long as the image stays findable."
+          },
+          {
+            "q": "Will this save me money?",
+            "a": "The challenge records what you document; it does not promise savings. Any conclusions about spending come later, from a complete record."
+          },
+          {
+            "q": "What about online purchases without a paper receipt?",
+            "a": "An order confirmation or account record that documents the purchase can serve as your captured record for that day."
+          }
+        ]
+      }
+    },
+    {
+      "id": "package-dev-13",
+      "callIndex": 0,
+      "blockIndex": 14,
+      "block": {
+        "type": "paragraph",
+        "text": "Blank fields deserve a note too. A field you haven't filled in is simply unrecorded\u2014it doesn't mean the cost is zero, and it doesn't mean the category doesn't apply. Write zero only when a category genuinely has no cost for this stay. That discipline matters later, when you look back and want to know whether a number was a real answer or just an empty box."
+      }
+    },
+    {
+      "id": "package-dev-13",
+      "callIndex": 0,
+      "blockIndex": 17,
+      "block": {
+        "type": "paragraph",
+        "text": "The language you use on and around the card shapes how it lands. An estimate is a personal planning guess you write now\u2014not an agreed contribution, and not a claim on anyone. The limit you choose is a ceiling you set for yourself, not an amount anyone else owes. A blank entry just means you haven't recorded anything yet; it doesn't mean zero or that the category is irrelevant. Reserve the word zero for categories that genuinely have no cost. And keep the phrase agreed contribution for decisions made in an explicit conversation\u2014no card entry can create one on its own."
+      }
+    },
+    {
+      "id": "package-dev-13",
+      "callIndex": 0,
+      "blockIndex": 22,
+      "block": {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Is the Stay Cost Card something I show my relative?",
+            "a": "It's up to you. The card records your personal planning, so you can keep it private as a ceiling-checking tool or share it to invite a discussion. Either way, it creates no agreement and decides nothing about who owes whom."
+          },
+          {
+            "q": "What goes in the 'Other costs' field?",
+            "a": "Anything the stay may cost you that isn't travel or meals\u2014activities, outings, or incidental purchases you expect because someone is visiting. It's still an estimate, not an amount already spent."
+          },
+          {
+            "q": "Do I have to fill in all five fields?",
+            "a": "The card is most useful when complete, but a blank field simply means unrecorded. Write zero only when a category genuinely has no cost for this stay."
+          },
+          {
+            "q": "Does filling in the card mean my relative owes me money?",
+            "a": "No. Every entry is an estimate or a self-chosen limit\u2014your planning inputs. Only an explicit conversation can create any agreement about contributions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "package-dev-13",
+      "callIndex": 2,
+      "blockIndex": 13,
+      "block": {
+        "type": "paragraph",
+        "text": "Anything that does not fit the first two: tickets for a day out, an extra laundry load, a gift, parking. Keep it broad and honest. If a category does not apply to your visit, leave it blank rather than writing zero \u2014 a blank simply means not recorded yet, and that is a different thing from a confirmed zero."
+      }
+    },
+    {
+      "id": "package-dev-13",
+      "callIndex": 2,
+      "blockIndex": 24,
+      "block": {
+        "type": "paragraph",
+        "text": "Be careful with blanks, too. A field left empty means the entry is unrecorded; it does not mean the cost is zero, and it does not mean the category is irrelevant. Write zero only when you have genuinely confirmed there is no cost in that category for this stay. And keep a receipt honest to what it shows: a grocery receipt proves the groceries you bought, not how much of them was \"for the visit.\""
+      }
+    },
+    {
+      "id": "package-dev-13",
+      "callIndex": 2,
+      "blockIndex": 27,
+      "block": {
+        "type": "paragraph",
+        "text": "An estimate is a personal planning guess you write now; nobody has agreed to it. A limit is a ceiling you set for yourself; nobody owes it. A blank entry is simply unrecorded. Zero is reserved for categories you have genuinely confirmed cost nothing this stay. And an agreed contribution is an entirely separate thing: only an explicit conversation between people creates one. No entry on the card makes that decision for you, which is exactly what keeps hosting feeling like hosting."
+      }
+    },
+    {
+      "id": "package-dev-13",
+      "callIndex": 2,
+      "blockIndex": 33,
+      "block": {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Is the Stay Cost Card a way to ask my relative to pay?",
+            "a": "No. The card records your own planning estimates and a limit you choose for yourself. It creates no agreement and decides nothing about who owes whom. If you want to discuss contributions, that is a separate conversation you can start with or without the card."
+          },
+          {
+            "q": "What should I put in a field I am not sure about?",
+            "a": "Leave it blank and revisit it later. A blank means the entry is not recorded yet \u2014 it does not mean the cost is zero or that the category does not apply. Only write zero once you have genuinely confirmed there is no cost in that category for this stay."
+          },
+          {
+            "q": "Do I track what I actually spent on the card?",
+            "a": "No. The card holds estimates and your chosen limit only. Actual spending belongs in your usual records, kept separate from the card's forward-looking numbers so the two never get confused."
+          },
+          {
+            "q": "Should I share the card with my guest?",
+            "a": "It is your choice. Sharing it can open a calm conversation about the stay; keeping it private works just as well as a personal ceiling-checking tool. Either way, it records your planning, not a bill."
+          }
+        ]
+      }
+    },
+    {
+      "id": "package-dev-14",
+      "callIndex": 0,
+      "blockIndex": 13,
+      "block": {
+        "type": "paragraph",
+        "text": "Lockers, phone charging, merchandise and insurance are choices, not fixed charges. Nobody is billed for a locker they did not rent or a t-shirt they did not buy. That makes them the easiest part of the budget to control, but also the easiest to drift on once you are on site, tired, and your phone is at three percent."
+      }
+    },
+    {
+      "id": "package-dev-14",
+      "callIndex": 0,
+      "blockIndex": 19,
+      "block": {
+        "type": "paragraph",
+        "text": "The reverse caution applies too: if a festival's information does not mention a charge, that silence does not prove a hidden fee exists. Missing evidence is not the same as a confirmed cost or a confirmed zero. If something is genuinely unclear, the practical move is to contact the organiser or mark the item unknown so far and check again before purchase."
+      }
+    },
+    {
+      "id": "package-dev-15",
+      "callIndex": 0,
+      "blockIndex": 19,
+      "block": {
+        "type": "paragraph",
+        "text": "The checklist gives you the sequence; the planning card gives you the workspace. It's a simple card you fill out once per shopping trip, with a field for each of the key numbers: what you're making, what you already have, what's left to buy, your limit, and the running amount left as you confirm each purchase. Leaving a field blank until you've recorded it is deliberate \u2014 a blank means unrecorded, not zero. Print or copy one card per trip and keep them together; after a few group bakes you'll have your own record of what these trips actually cost you, which makes every future limit easier to set."
+      }
+    },
+    {
+      "id": "package-dev-15",
+      "callIndex": 0,
+      "blockIndex": 22,
+      "block": {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Do I need to fill out the whole checklist for a small group bake?",
+            "a": "No \u2014 scale it to the trip. The sequence stays the same, but for a small bake the inventory step may take two minutes and the purchase list may be three items. The value is in doing each step, not in how long it takes."
+          },
+          {
+            "q": "What if I don't know the price of an item before I shop?",
+            "a": "Leave the estimate blank rather than guessing a firm number, or write a clearly marked rough range. A blank field means the price is unrecorded \u2014 it doesn't mean the item costs zero."
+          },
+          {
+            "q": "Where do shared costs fit in?",
+            "a": "Record the full receipt first, since it documents the whole purchase. Then, separately, note any arrangement you've made with others. The receipt itself doesn't establish anyone's individual share."
+          },
+          {
+            "q": "Does this checklist include recipe quantities?",
+            "a": "No. You decide what and how much to bake for your group. The checklist covers the planning and cost side: quantity chosen, what's on hand, what's needed, and your own spending limit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "package-dev-15",
+      "callIndex": 2,
+      "blockIndex": 23,
+      "block": {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Do I need to fill in every field on the planning card?",
+            "a": "No. Leave a field blank until you have actually recorded it. A blank means the entry has not been made yet, not that the amount is zero or not applicable."
+          },
+          {
+            "q": "How do I set a spending limit for a group bake?",
+            "a": "Choose a number you are comfortable with before you shop, based on your own budget. The checklist's job is to show how your planned buys fit within that number, not to tell you what it should be."
+          },
+          {
+            "q": "What if my estimates were wrong?",
+            "a": "That is useful information. Record the actual paid amounts from your receipt next to your estimates and use the difference to improve your estimates on the next trip."
+          },
+          {
+            "q": "Does this checklist include recipe quantities?",
+            "a": "No. You choose the quantity you want to make. The checklist covers planning the shopping trip around whatever quantity you decide on."
+          }
+        ]
+      }
+    }
+  ]
+}

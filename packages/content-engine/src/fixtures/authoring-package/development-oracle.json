@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ap-counted_list-1",
+    "kind": "COUNTED_LIST",
+    "cardinality": 11,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-counted_list-3",
+    "kind": "COUNTED_LIST",
+    "cardinality": 13,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-checklist-1",
+    "kind": "CHECKLIST",
+    "cardinality": 6,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-checklist-3",
+    "kind": "CHECKLIST",
+    "cardinality": 8,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-category_set-1",
+    "kind": "CATEGORY_SET",
+    "cardinality": 10,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-category_set-3",
+    "kind": "CATEGORY_SET",
+    "cardinality": 12,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-decision_rule-1",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-decision_rule-3",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-comparison-1",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-comparison-3",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-worksheet-1",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-worksheet-3",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-tracker-1",
+    "kind": "TRACKER",
+    "cardinality": 7,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-tracker-3",
+    "kind": "TRACKER",
+    "cardinality": 10,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-calculation-1",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-calculation-3",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-schedule-1",
+    "kind": "SCHEDULE",
+    "cardinality": 5,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-schedule-3",
+    "kind": "SCHEDULE",
+    "cardinality": 4,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-challenge-1",
+    "kind": "CHALLENGE",
+    "cardinality": 6,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-challenge-3",
+    "kind": "CHALLENGE",
+    "cardinality": 8,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-step_process-1",
+    "kind": "STEP_PROCESS",
+    "cardinality": 4,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-step_process-3",
+    "kind": "STEP_PROCESS",
+    "cardinality": 6,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-reference-1",
+    "kind": "REFERENCE",
+    "cardinality": 9,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-reference-3",
+    "kind": "REFERENCE",
+    "cardinality": 10,
+    "utilityRequired": true
+  },
+  {
+    "id": "ap-artifact_optional-1",
+    "kind": "ARTIFACT_OPTIONAL",
+    "cardinality": null,
+    "utilityRequired": false
+  },
+  {
+    "id": "ap-artifact_optional-3",
+    "kind": "ARTIFACT_OPTIONAL",
+    "cardinality": null,
+    "utilityRequired": false
+  },
+  {
+    "id": "ap-ambiguous-1",
+    "kind": "AMBIGUOUS",
+    "cardinality": null,
+    "utilityRequired": false
+  },
+  {
+    "id": "ap-ambiguous-3",
+    "kind": "AMBIGUOUS",
+    "cardinality": null,
+    "utilityRequired": false
+  }
+]

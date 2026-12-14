@@ -1,0 +1,214 @@
+# BudgetTrellis production stack: Cloudflare -> Caddy -> web, postgres,
+# worker (Playwright), n8n (orchestration only), one-shot migrations.
+#
+# Copy .env.example to .env on the host and fill real values first.
+# See docs/CODEX_AUDIT.md for executed rehearsal evidence and limitations.
+#
+#   docker compose up -d --build
+
+name: budgettrellis
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: budgettrellis
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: budgettrellis
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    # NOT published: reachable only on the internal compose network.
+    # To run psql from the host: docker compose exec postgres psql -U budgettrellis
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U budgettrellis -d budgettrellis']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks: [internal]
+
+  migrate:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.migrate
+    environment:
+      DATABASE_URL: postgresql://budgettrellis:${POSTGRES_PASSWORD}@postgres:5432/budgettrellis
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: 'no'
+    networks: [internal]
+
+  web:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.web
+      args:
+        NEXT_PUBLIC_SITE_URL: ${SITE_URL:-https://budgettrellis.com}
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://budgettrellis:${POSTGRES_PASSWORD}@postgres:5432/budgettrellis
+      NEXT_PUBLIC_SITE_URL: ${SITE_URL:-https://budgettrellis.com}
+      INTERNAL_API_TOKEN: ${INTERNAL_API_TOKEN:?set INTERNAL_API_TOKEN in .env}
+      STORAGE_DIR: /data/storage
+      GA4_PROPERTY_ID: ${GA4_PROPERTY_ID:-}
+      # AI providers — optional; system boots with mock providers when unset.
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      AI_TEXT_PROVIDER: ${AI_TEXT_PROVIDER:-mock}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash}
+      GEMINI_PRICING_TIER: ${GEMINI_PRICING_TIER:-paid}
+      # AES-256-GCM master key for admin-stored provider credentials.
+      # Same value for web and worker; empty disables DB secret storage
+      # (env-var credential fallback still works).
+      CREDENTIAL_ENCRYPTION_KEY: ${CREDENTIAL_ENCRYPTION_KEY:-}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      ZAI_API_KEY: ${ZAI_API_KEY:-}
+      RUNWAY_API_KEY: ${RUNWAY_API_KEY:-}
+      PINTEREST_ACCESS_TOKEN: ${PINTEREST_ACCESS_TOKEN:-}
+      PINTEREST_APP_ID: ${PINTEREST_APP_ID:-}
+      PINTEREST_APP_SECRET: ${PINTEREST_APP_SECRET:-}
+      PINTEREST_OAUTH_REDIRECT_URI: ${PINTEREST_OAUTH_REDIRECT_URI:-}
+      RUNWAY_MODEL: ${RUNWAY_MODEL:-muse_image}
+    volumes:
+      - storage:/data/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    networks: [internal, edge]
+
+  worker:
+    init: true
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.worker
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://budgettrellis:${POSTGRES_PASSWORD}@postgres:5432/budgettrellis
+      INTERNAL_API_TOKEN: ${INTERNAL_API_TOKEN:?set INTERNAL_API_TOKEN in .env}
+      STORAGE_DIR: /data/storage
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      AI_TEXT_PROVIDER: ${AI_TEXT_PROVIDER:-mock}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash}
+      GEMINI_PRICING_TIER: ${GEMINI_PRICING_TIER:-paid}
+      # AES-256-GCM master key for admin-stored provider credentials.
+      # Same value for web and worker; empty disables DB secret storage
+      # (env-var credential fallback still works).
+      CREDENTIAL_ENCRYPTION_KEY: ${CREDENTIAL_ENCRYPTION_KEY:-}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      ZAI_API_KEY: ${ZAI_API_KEY:-}
+      RUNWAY_API_KEY: ${RUNWAY_API_KEY:-}
+      PINTEREST_ACCESS_TOKEN: ${PINTEREST_ACCESS_TOKEN:-}
+      PINTEREST_APP_ID: ${PINTEREST_APP_ID:-}
+      PINTEREST_APP_SECRET: ${PINTEREST_APP_SECRET:-}
+      PINTEREST_OAUTH_REDIRECT_URI: ${PINTEREST_OAUTH_REDIRECT_URI:-}
+      RUNWAY_MODEL: ${RUNWAY_MODEL:-muse_image}
+    volumes:
+      - storage:/data/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:3100/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks: [internal]
+
+  n8n:
+    image: ${N8N_IMAGE:?set an explicit tested n8n image tag}
+    restart: unless-stopped
+    environment:
+      # n8n is orchestration-only: it never touches the database directly.
+      GENERIC_TIMEZONE: America/New_York
+      TZ: America/New_York
+      N8N_PROXY_HOPS: 1
+      N8N_HOST: n8n.${SITE_HOST:-budgettrellis.com}
+      N8N_PROTOCOL: https
+      N8N_WEBHOOK_URL: https://n8n.${SITE_HOST:-budgettrellis.com}/
+      N8N_UNVERIFIED_PACKAGES_ENABLED: 'false'
+      N8N_ENCRYPTION_KEY: ${N8N_ENCRYPTION_KEY:?set N8N_ENCRYPTION_KEY in .env}
+      N8N_DIAGNOSTICS_ENABLED: 'false'
+      N8N_PERSONALIZATION_ENABLED: 'false'
+      N8N_HIRING_BANNER_ENABLED: 'false'
+      N8N_VERSION_NOTIFICATIONS_ENABLED: 'false'
+      N8N_BLOCK_ENV_ACCESS_IN_NODE: 'false'
+      # workflows read this via \.INTERNAL_API_TOKEN
+      INTERNAL_API_TOKEN: ${INTERNAL_API_TOKEN:?set INTERNAL_API_TOKEN in .env}
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./infrastructure/n8n:/import:ro
+    depends_on:
+      web:
+        condition: service_healthy
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:5678/healthz/readiness').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+    # Import workflows on first boot, then run normally:
+    # Import explicitly after owner setup; never overwrite workflows at boot.
+    networks: [edge, internal]
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - '80:80'
+      - '443:443'
+    volumes:
+      - ./infrastructure/caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    environment:
+      SITE_HOST: ${SITE_HOST:-budgettrellis.com}
+      N8N_USER: ${N8N_USER:?set N8N_USER}
+      N8N_PASSWORD_HASH: ${N8N_PASSWORD_HASH:?set a Caddy bcrypt hash}
+    depends_on:
+      web:
+        condition: service_healthy
+    networks: [edge]
+    healthcheck:
+      test: ['CMD', 'wget', '-q', '-O', '/dev/null', 'http://127.0.0.1:2019/config/']
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  pgdata:
+  storage:
+  n8n_data:
+  caddy_data:
+  caddy_config:
+
+networks:
+  internal: {}
+  edge: {}

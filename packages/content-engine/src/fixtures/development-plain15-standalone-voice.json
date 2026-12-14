@@ -1,0 +1,361 @@
+{
+  "id": "ar2-holdout-06",
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-06",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-06",
+      "briefId": "canary-brief-ar2-holdout-06",
+      "briefIdentity": "5d514ea9a365ef4c1f7a5793dc0c04df367279c80c7ba28083746c8459e6ea3d"
+    },
+    "topicTitle": "9 Community Garden Project Spending Categories",
+    "briefSnapshot": {
+      "angle": "Use 9 Community Garden Project Spending Categories for the reader task: 9 Community Garden Project Spending Categories.",
+      "outline": [
+        {
+          "heading": "Gather your plan and cost records",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use 9 Community Garden Project Spending Categories",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Document your category choices",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": ["9 community garden project spending categories"],
+      "wordTarget": 800,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "narrativeOutput": "plain-slot@15",
+        "promiseId": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5",
+        "topicInputHash": "00933976379f91e139fbecc2ebea69d36066982f241ea5219cf4e863f2da30c0",
+        "readerIntent": "Use 9 Community Garden Project Spending Categories to address 9 Community Garden Project Spending Categories.",
+        "centralUtilityName": "9 Community Garden Project Spending Categories",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Seeds and Seedlings",
+              "Soil and Compost",
+              "Raised Bed Materials",
+              "Tools and Equipment",
+              "Watering Supplies",
+              "Fencing and Gates",
+              "Mulch and Path Materials",
+              "Signage and Labels",
+              "Storage and Sheds"
+            ]
+          }
+        },
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Explain matching the displayed names to reader-owned records without asserting category properties or listing the full set again."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+          }
+        ],
+        "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+        "authoringVersion": "article-skeleton@3"
+      }
+    },
+    "wordTarget": 800,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "198b66274675bba408aa85936da7527a83a98a90890bfc3bb8f29d410a1fdbf4",
+        "name": "Canonical CATEGORY_SET: Use 9 Community Garden Project Spending Categories",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Seeds and Seedlings",
+            "Soil and Compost",
+            "Raised Bed Materials",
+            "Tools and Equipment",
+            "Watering Supplies",
+            "Fencing and Gates",
+            "Mulch and Path Materials",
+            "Signage and Labels",
+            "Storage and Sheds"
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "00933976379f91e139fbecc2ebea69d36066982f241ea5219cf4e863f2da30c0",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "9 Community Garden Project Spending Categories",
+        "primaryKeyword": "9 community garden project spending categories",
+        "secondaryKeywords": [],
+        "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "CATEGORY_SET",
+      "subject": "9 community garden project spending categories",
+      "cardinality": 9,
+      "memberUnit": "categories",
+      "periodRequirement": null,
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": [],
+      "requiredOutcomeSubjects": [],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "Categories",
+          "start": 36,
+          "end": 46,
+          "kind": "CATEGORY_SET",
+          "weight": 12
+        },
+        {
+          "field": "title",
+          "quote": "9 Community Garden Project Spending Categories",
+          "start": 0,
+          "end": 46,
+          "kind": "CATEGORY_SET",
+          "weight": 15
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "categories",
+          "start": 36,
+          "end": 46,
+          "kind": "CATEGORY_SET",
+          "weight": 8
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "9 community garden project spending categories",
+          "start": 0,
+          "end": 46,
+          "kind": "CATEGORY_SET",
+          "weight": 10
+        }
+      ],
+      "reasons": [],
+      "id": "575580365852f3f13e0cabbbb69c3669f9b534e7b19f4ca8bbb040b9a80c84e5"
+    },
+    "selection": {
+      "objectIds": ["f4adebd801bebd2f10ffd343ee1760f8b566f80b64ce827bf6dec9f5fe1d1a0d"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "6805a48235b6e9bdfc8feac63cca6c95f0b59988e2694851c814122d4915c3e0"
+  },
+  "article": {
+    "title": "9 Community Garden Project Spending Categories",
+    "slug": "9-community-garden-project-spending-categories",
+    "excerpt": "While reviewing your community garden project\u2019s cost records, you need to decide which spending category each expense belongs to before you can total the budget.",
+    "seoTitle": "9 Community Garden Project Spending Categories",
+    "seoDescription": "While reviewing your community garden project\u2019s cost records, you need to decide which spending category each expense belongs to before you can total the budget.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "While reviewing your community garden project\u2019s cost records, you need to decide which spending category each expense belongs to before you can total the budget."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Gather your plan and cost records"
+      },
+      {
+        "type": "paragraph",
+        "text": "Begin by locating the plan and cost records you already keep for your community garden project. If you track purchases in a notebook, spreadsheet, or folder of receipts, open the version you currently use. Find the line, row, or receipt that records your seeds and seedlings costs, then inspect the description and amount written there. Check whether that entry names the item clearly and shows the full cost you paid. If you have several such records, set them together so you can review each one. Which plan or cost record are you considering for your community garden project? You can bring the description and amount already written for the seeds and seedlings entry, along with any category name you have chosen for it. That confirmed information lets the guide organize your record without rechecking it."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Use 9 Community Garden Project Spending Categories"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the category names to organize your own cost records, keeping each complete name with the costs you assign to it."
+      },
+      {
+        "sourceObjectId": "198b66274675bba408aa85936da7527a83a98a90890bfc3bb8f29d410a1fdbf4",
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Seeds and Seedlings",
+          "Soil and Compost",
+          "Raised Bed Materials",
+          "Tools and Equipment",
+          "Watering Supplies",
+          "Fencing and Gates",
+          "Mulch and Path Materials",
+          "Signage and Labels",
+          "Storage and Sheds"
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Document your category choices"
+      },
+      {
+        "type": "paragraph",
+        "text": "If your community garden project includes a shed or storage structure, you might treat that expense as its own category rather than folding it into tools or supplies. That choice can help when you later compare planned storage costs against what you actually spent. You may also want to note why you placed a particular receipt there, especially if the purchase covered both shelving and seed trays. Recording that reasoning now keeps your category assignments consistent if someone else reviews the budget with you. Once your categories are set, who will review the budget with you, and what will they need to see? Tell me whether that person is a treasurer, a fellow gardener, or a funder, and what they already know about your project. That context shapes how much explanation each category needs."
+      }
+    ],
+    "claims": []
+  }
+}

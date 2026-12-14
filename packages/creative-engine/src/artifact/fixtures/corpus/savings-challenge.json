@@ -1,0 +1,101 @@
+{
+  "id": "repository-fixture:savings-challenge",
+  "title": "$3,000 Savings Challenge",
+  "content": {
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A $3,000 savings challenge works because it turns a intimidating number into a daily habit: $100 a day for 30 days. You can literally watch the finish line approach one day at a time."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "The daily math"
+      },
+      {
+        "type": "example",
+        "title": "$3,000 in 30 days",
+        "body": "$3,000 ÷ 30 days = $100 per day.",
+        "result": "Save $100 every single day and on day 30 you have exactly $3,000.",
+        "check": {
+          "kind": "challenge-total",
+          "inputs": {
+            "days": 30,
+            "dailyDollars": 100
+          },
+          "expect": {
+            "totalDollars": 3000
+          }
+        }
+      },
+      {
+        "type": "table",
+        "caption": "Your progress checkpoints",
+        "columns": ["Checkpoint", "Daily deposit", "Total saved"],
+        "rows": [
+          ["Day 7", "$100", "$700"],
+          ["Day 14", "$100", "$1,400"],
+          ["Day 21", "$100", "$2,100"],
+          ["Day 30", "$100", "$3,000"]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Prefer weekly check-ins?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Daily transfers annoy some people. The weekly equivalent is $700 — set one automatic weekly transfer and you get identical results with 26 fewer decisions."
+      },
+      {
+        "type": "calculator",
+        "calculatorId": "weekly-savings",
+        "title": "Run your own numbers"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Tips to finish the challenge"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "If you miss a day, double up the next day — never \"restart Monday\".",
+          "Tell one friend. Gentle accountability doubles finish rates.",
+          "Move the money every morning with your coffee — attach the habit to something you already do.",
+          "Put the money where it's slightly annoying to withdraw."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What if you fall behind?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Missing a day is data, not failure. The simplest recovery rule: double the next day's deposit once, then continue as normal. If you miss three or more days, switch to the weekly equivalent ($700) instead of chasing a backlog — momentum matters more than perfection, and a finished-slightly-late challenge still beats an abandoned one."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Don't fund it with debt",
+        "text": "The challenge only works with money you actually have. Skip days rather than carrying a credit card balance to keep the streak alive."
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What if payday doesn't line up with the challenge?",
+            "a": "Save the equivalent lump on payday instead: $1,400 every two weeks keeps you on pace."
+          },
+          {
+            "q": "Can I scale it up or down?",
+            "a": "Yes — the calculator above works for any target and any timeline."
+          }
+        ]
+      }
+    ]
+  }
+}

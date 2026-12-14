@@ -1,0 +1,403 @@
+[
+  {
+    "id": "feq-holdout-counted_list-1",
+    "kind": "COUNTED_LIST",
+    "cardinality": 6,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-counted_list-2",
+    "kind": "COUNTED_LIST",
+    "cardinality": 9,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-counted_list-3",
+    "kind": "COUNTED_LIST",
+    "cardinality": 11,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-counted_list-4",
+    "kind": "COUNTED_LIST",
+    "cardinality": 16,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-checklist-1",
+    "kind": "CHECKLIST",
+    "cardinality": 5,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-checklist-2",
+    "kind": "CHECKLIST",
+    "cardinality": 6,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-checklist-3",
+    "kind": "CHECKLIST",
+    "cardinality": 8,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-checklist-4",
+    "kind": "CHECKLIST",
+    "cardinality": 4,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-category_set-1",
+    "kind": "CATEGORY_SET",
+    "cardinality": 7,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-category_set-2",
+    "kind": "CATEGORY_SET",
+    "cardinality": 10,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-category_set-3",
+    "kind": "CATEGORY_SET",
+    "cardinality": 12,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-category_set-4",
+    "kind": "CATEGORY_SET",
+    "cardinality": 5,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-decision_rule-1",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "minimumOutcomes": 3
+  },
+  {
+    "id": "feq-holdout-decision_rule-2",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "minimumOutcomes": 2
+  },
+  {
+    "id": "feq-holdout-decision_rule-3",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "minimumOutcomes": 3
+  },
+  {
+    "id": "feq-holdout-decision_rule-4",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "minimumOutcomes": 2
+  },
+  {
+    "id": "feq-holdout-comparison-1",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-comparison-2",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-comparison-3",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-comparison-4",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-worksheet-1",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "utilityRequired": true,
+    "requiredNamedMembers": [
+      "Current need",
+      "Existing item",
+      "Proposed item",
+      "Amount available",
+      "Next action"
+    ]
+  },
+  {
+    "id": "feq-holdout-worksheet-2",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "utilityRequired": true,
+    "requiredNamedMembers": [
+      "Student",
+      "Supply",
+      "Have already",
+      "Need to buy",
+      "Spending limit",
+      "Notes"
+    ]
+  },
+  {
+    "id": "feq-holdout-worksheet-3",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "utilityRequired": true,
+    "requiredNamedMembers": ["Cost name", "When needed", "Amount available", "Next check"]
+  },
+  {
+    "id": "feq-holdout-worksheet-4",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "utilityRequired": true,
+    "requiredNamedMembers": ["Item", "Contributors", "Amount committed", "Remaining amount"]
+  },
+  {
+    "id": "feq-holdout-tracker-1",
+    "kind": "TRACKER",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "DAY",
+      "count": 7
+    }
+  },
+  {
+    "id": "feq-holdout-tracker-2",
+    "kind": "TRACKER",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "WEEK",
+      "count": 4
+    }
+  },
+  {
+    "id": "feq-holdout-tracker-3",
+    "kind": "TRACKER",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "MONTH",
+      "count": 3
+    }
+  },
+  {
+    "id": "feq-holdout-tracker-4",
+    "kind": "TRACKER",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "WEEK",
+      "count": 8
+    }
+  },
+  {
+    "id": "feq-holdout-calculation-1",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-calculation-2",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-calculation-3",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-calculation-4",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-schedule-1",
+    "kind": "SCHEDULE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "WEEK",
+      "count": 5
+    }
+  },
+  {
+    "id": "feq-holdout-schedule-2",
+    "kind": "SCHEDULE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "MONTH",
+      "count": 3
+    }
+  },
+  {
+    "id": "feq-holdout-schedule-3",
+    "kind": "SCHEDULE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "DAY",
+      "count": 6
+    }
+  },
+  {
+    "id": "feq-holdout-schedule-4",
+    "kind": "SCHEDULE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "WEEK",
+      "count": 4
+    }
+  },
+  {
+    "id": "feq-holdout-challenge-1",
+    "kind": "CHALLENGE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "DAY",
+      "count": 5
+    }
+  },
+  {
+    "id": "feq-holdout-challenge-2",
+    "kind": "CHALLENGE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "WEEK",
+      "count": 4
+    }
+  },
+  {
+    "id": "feq-holdout-challenge-3",
+    "kind": "CHALLENGE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "DAY",
+      "count": 6
+    }
+  },
+  {
+    "id": "feq-holdout-challenge-4",
+    "kind": "CHALLENGE",
+    "cardinality": null,
+    "utilityRequired": true,
+    "periodRequirement": {
+      "unit": "DAY",
+      "count": 7
+    }
+  },
+  {
+    "id": "feq-holdout-step_process-1",
+    "kind": "STEP_PROCESS",
+    "cardinality": 4,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-step_process-2",
+    "kind": "STEP_PROCESS",
+    "cardinality": 3,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-step_process-3",
+    "kind": "STEP_PROCESS",
+    "cardinality": 5,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-step_process-4",
+    "kind": "STEP_PROCESS",
+    "cardinality": 6,
+    "utilityRequired": true
+  },
+  {
+    "id": "feq-holdout-reference-1",
+    "kind": "REFERENCE",
+    "cardinality": 6,
+    "utilityRequired": true,
+    "requiredNamedMembers": [
+      "Planned",
+      "Actual",
+      "Difference",
+      "Available",
+      "Assigned",
+      "Unassigned"
+    ]
+  },
+  {
+    "id": "feq-holdout-reference-2",
+    "kind": "REFERENCE",
+    "cardinality": 5,
+    "utilityRequired": true,
+    "requiredNamedMembers": ["Due", "Scheduled", "Paid", "Checked", "Query"]
+  },
+  {
+    "id": "feq-holdout-reference-3",
+    "kind": "REFERENCE",
+    "cardinality": 8,
+    "utilityRequired": true,
+    "requiredNamedMembers": [
+      "Target",
+      "Saved",
+      "Needed",
+      "Contribution",
+      "Review date",
+      "Purpose",
+      "Available",
+      "Committed"
+    ]
+  },
+  {
+    "id": "feq-holdout-reference-4",
+    "kind": "REFERENCE",
+    "cardinality": 4,
+    "utilityRequired": true,
+    "requiredNamedMembers": ["Expected", "Received", "Pending", "Recorded"]
+  },
+  {
+    "id": "feq-holdout-artifact_optional-1",
+    "kind": "ARTIFACT_OPTIONAL",
+    "cardinality": null,
+    "utilityRequired": false
+  },
+  {
+    "id": "feq-holdout-artifact_optional-2",
+    "kind": "ARTIFACT_OPTIONAL",
+    "cardinality": null,
+    "utilityRequired": false
+  },
+  {
+    "id": "feq-holdout-ambiguous-1",
+    "kind": "AMBIGUOUS",
+    "cardinality": null,
+    "utilityRequired": false
+  },
+  {
+    "id": "feq-holdout-ambiguous-2",
+    "kind": "AMBIGUOUS",
+    "cardinality": null,
+    "utilityRequired": false
+  }
+]

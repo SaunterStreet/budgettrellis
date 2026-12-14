@@ -1,0 +1,548 @@
+{
+  "id": "ar2-holdout-01",
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-01",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-01",
+      "briefId": "canary-brief-ar2-holdout-01",
+      "briefIdentity": "71bd5210a225cf7339d9ef12b456a34ef6e652881343b58c4e6812e8d5d98b59"
+    },
+    "topicTitle": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+    "briefSnapshot": {
+      "angle": "Use 3 Records for a Shared Appliance Purchase Conversation for the reader task: 3 Records to Bring to a Shared Appliance Purchase Conversation.",
+      "outline": [
+        {
+          "heading": "Prepare your choices and records",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use 3 Records to Bring to a Shared Appliance Purchase Conversation",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use the suggestions in your own task",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": ["3 records to bring to a shared appliance purchase conversation"],
+      "wordTarget": 800,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "narrativeOutput": "plain-slot@24",
+        "promiseId": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb",
+        "topicInputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+        "readerIntent": "Use 3 Records for a Shared Appliance Purchase Conversation to address 3 Records to Bring to a Shared Appliance Purchase Conversation.",
+        "centralUtilityName": "3 Records for a Shared Appliance Purchase Conversation",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Appliance measurements and current model number",
+              "Shared budget and agreed contribution record",
+              "Warranty, repair receipts, and price notes"
+            ]
+          }
+        },
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Explain consulting the displayed suggestions without enumerating them again or inventing their properties."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+          }
+        ],
+        "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+        "authoringVersion": "article-skeleton@3"
+      }
+    },
+    "wordTarget": 800,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "508c3652e582d1c98f0e328f96e27e3d82d744bb3a08661f61840d73971825ad",
+        "name": "Canonical COUNTED_LIST: Use 3 Records to Bring to a Shared Appliance Purchase Conversation",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Appliance measurements and current model number",
+            "Shared budget and agreed contribution record",
+            "Warranty, repair receipts, and price notes"
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+        "primaryKeyword": "3 records to bring to a shared appliance purchase conversation",
+        "secondaryKeywords": [],
+        "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "COUNTED_LIST",
+      "subject": "3 records to bring to a shared appliance purchase conversation",
+      "cardinality": 3,
+      "memberUnit": "records",
+      "periodRequirement": null,
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": [],
+      "requiredOutcomeSubjects": [],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "3 Records",
+          "start": 0,
+          "end": 9,
+          "kind": "COUNTED_LIST",
+          "weight": 15
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "3 records",
+          "start": 0,
+          "end": 9,
+          "kind": "COUNTED_LIST",
+          "weight": 10
+        }
+      ],
+      "reasons": [],
+      "id": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb"
+    },
+    "selection": {
+      "objectIds": ["3b7ab36c3837c190faf661a2858b9ab0db5c2c846648a532f2c19d8902a79c5a"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "74c340b2abc443fada94b649eefde3ab15b33d48f974e2132123778cfabc2bc9"
+  },
+  "narrativeCheckpoint": {
+    "version": "narrative-checkpoint@3",
+    "skeletonId": "fe7d8ab6fe7f06c3714055cef2032d3b0d6f96e6812870c655fcec899fe2b76b",
+    "planIdentity": "4d9d98b5ad17e19bed4fde990f0f68eb1a1cce2024dacdd91924f8811ca27bf3",
+    "valid": {
+      "section-0": [
+        "Before a shared appliance purchase conversation, gather the appliance measurements and current model number that the guide lists. If you have a receipt, product label, or manual, inspect the model number printed there and confirm it matches your appliance. Check the width, height, and depth wording on any measurement record you keep. If a measurement or number is unclear, a precise question to the seller or a household member may clarify it."
+      ],
+      "section-1": [
+        "If you are planning a shared appliance purchase, consult the shared budget and agreed contribution record before you settle on a model. When you and the other buyer have written down a total budget and each person's share, check that record against the price of the appliance you are considering. If the price fits within the agreed total and each contribution covers its stated portion, the purchase stays within what you both arranged. If the price exceeds the recorded budget or one contribution falls short, you can revisit the record together before committing. Does the record reflect the most recent agreement between you?"
+      ]
+    },
+    "pendingReview": {},
+    "rejected": {
+      "section-2": [
+        "If you chose to keep the warranty, repair receipts, and price notes for the appliance you and the other buyer selected, you might file them together with your share of the payment record. When a repair comes up later, those receipts show what was already paid and by whom. If the other buyer asks how a past cost was split, the price notes give the figure you both worked from. Would you keep those notes with the shared budget record or separately?"
+      ]
+    },
+    "attempts": {
+      "section-0": 2,
+      "section-1": 1,
+      "section-2": 3
+    },
+    "failed": {
+      "section-2": {
+        "boundary": "NARRATIVE",
+        "reasons": [
+          "Narrative repeats the canonical member set verbatim. Explain its use and limitations instead of disguising a duplicate list/table as prose."
+        ]
+      }
+    },
+    "calls": [
+      {
+        "id": "bf4b8888fae7ba699e2243adfe4495979c78f0c9596152bb604a77c7df2d93b0",
+        "slotIds": ["section-0"],
+        "status": "RETURNED",
+        "textReturned": true,
+        "rawText": "Before the conversation, gather the appliance measurements and current model number that the guide lists. If you have a receipt, product label, or manual, check the model number printed there and confirm it matches your appliance. Measure the space the appliance must fit, and check the width, height, and depth wording on any record you keep. If a measurement or number is unclear, ask the seller or a household member to confirm it before you rely on it.",
+        "failures": {
+          "section-0": {
+            "boundary": "NARRATIVE",
+            "reasons": [
+              "Source review SOURCE_SCOPE: \"Measure the space the appliance must fit\" \u2014 The canonical entry is limited to appliance measurements and current model number; measuring the installation space adds a separate preparation scope/action not present in the source list."
+            ]
+          }
+        },
+        "meta": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "promptVersion": "article-narrative-plain-slot@24",
+          "timestamp": "2026-10-07T17:23:38.631Z",
+          "inputTokens": 1321,
+          "outputTokens": 90,
+          "totalTokens": 1411,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.000504,
+          "latencyMs": 1499
+        }
+      },
+      {
+        "id": "9ae1e98e6c8b10f8249ef3f5d0c557a70a4e2c7ef2c31602231db7fe64c1c583",
+        "slotIds": ["section-0"],
+        "kind": "SOURCE_REVIEW",
+        "reviewedCopy": {
+          "section-0": "1f67e759e4584131afe97c0a330f278d5dd6d1eaf9f14c6a9ca488a8948c2083"
+        },
+        "status": "RETURNED",
+        "jsonParsed": true,
+        "failures": {
+          "section-0": {
+            "boundary": "NARRATIVE",
+            "reasons": [
+              "Source review SOURCE_SCOPE: \"Measure the space the appliance must fit\" \u2014 The canonical entry is limited to appliance measurements and current model number; measuring the installation space adds a separate preparation scope/action not present in the source list."
+            ]
+          }
+        },
+        "meta": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "promptVersion": "article-source-review@26",
+          "timestamp": "2026-10-07T17:23:54.650Z",
+          "inputTokens": 2237,
+          "outputTokens": 3429,
+          "totalTokens": 5666,
+          "thinkingTokens": 3372,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.004786,
+          "latencyMs": 15977
+        }
+      },
+      {
+        "id": "11722241c9ece6fc682fb4d9da385362cef2b4664678c97c93e60d63bc763b97",
+        "slotIds": ["section-0"],
+        "status": "RETURNED",
+        "textReturned": true,
+        "rawText": "Before a shared appliance purchase conversation, gather the appliance measurements and current model number that the guide lists. If you have a receipt, product label, or manual, inspect the model number printed there and confirm it matches your appliance. Check the width, height, and depth wording on any measurement record you keep. If a measurement or number is unclear, a precise question to the seller or a household member may clarify it.",
+        "failures": {},
+        "meta": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "promptVersion": "article-narrative-plain-slot@24",
+          "timestamp": "2026-10-07T17:23:55.958Z",
+          "inputTokens": 1460,
+          "outputTokens": 83,
+          "totalTokens": 1543,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.000538,
+          "latencyMs": 1295
+        }
+      },
+      {
+        "id": "9e2aa14d8379db45f57124bbc2b0e9e1241ed6ec4dd308ace66df6957d677ab1",
+        "slotIds": ["section-0"],
+        "kind": "SOURCE_REVIEW",
+        "reviewedCopy": {
+          "section-0": "c01482bf9aa7562925078fcfc8065f8dbf04314d514e9afe395c4fb1bd8cde2a"
+        },
+        "status": "RETURNED",
+        "jsonParsed": true,
+        "failures": {},
+        "meta": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "promptVersion": "article-source-review@26",
+          "timestamp": "2026-10-07T17:24:21.038Z",
+          "inputTokens": 2230,
+          "outputTokens": 5585,
+          "totalTokens": 7815,
+          "thinkingTokens": 5579,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.007371,
+          "latencyMs": 25047
+        }
+      },
+      {
+        "id": "e14f123a8e1557218c977632d17e480676e73d52539f4f44451daa483d374d52",
+        "slotIds": ["section-1"],
+        "status": "RETURNED",
+        "textReturned": true,
+        "rawText": "If you are planning a shared appliance purchase, consult the shared budget and agreed contribution record before you settle on a model. When you and the other buyer have written down a total budget and each person's share, check that record against the price of the appliance you are considering. If the price fits within the agreed total and each contribution covers its stated portion, the purchase stays within what you both arranged. If the price exceeds the recorded budget or one contribution falls short, you can revisit the record together before committing. Does the record reflect the most recent agreement between you?",
+        "failures": {},
+        "meta": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "promptVersion": "article-narrative-plain-slot@24",
+          "timestamp": "2026-10-07T17:24:22.566Z",
+          "inputTokens": 1690,
+          "outputTokens": 113,
+          "totalTokens": 1803,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.000643,
+          "latencyMs": 1517
+        }
+      },
+      {
+        "id": "49a4d76d35aee76eed44d3b6b99b671f738aff59843c80149e905c2e203df5dc",
+        "slotIds": ["section-1"],
+        "kind": "SOURCE_REVIEW",
+        "reviewedCopy": {
+          "section-1": "1415059c0f27a0f42e2dc40d7e4df5390eaf4a69174102af44aaa58758f50da2"
+        },
+        "status": "RETURNED",
+        "jsonParsed": true,
+        "failures": {},
+        "meta": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "promptVersion": "article-source-review@26",
+          "timestamp": "2026-10-07T17:24:42.650Z",
+          "inputTokens": 2496,
+          "outputTokens": 4129,
+          "totalTokens": 6625,
+          "thinkingTokens": 4123,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.005704,
+          "latencyMs": 20031
+        }
+      },
+      {
+        "id": "457c4f4d19257f44cd8111175952b7132bcea8c2b0b284198c2e9a72e06a5be2",
+        "slotIds": ["section-2"],
+        "status": "RETURNED",
+        "textReturned": true,
+        "rawText": "If you chose to keep the warranty, repair receipts, and price notes for the appliance you and the other buyer selected, you might file them together with your share of the payment record. When a repair comes up later, those receipts show what was already paid and by whom. If the other buyer asks how a past cost was split, the price notes give the figure you both worked from. Would you keep those notes with the shared budget record or separately?",
+        "failures": {
+          "section-2": {
+            "boundary": "NARRATIVE",
+            "reasons": [
+              "Narrative repeats the canonical member set verbatim. Explain its use and limitations instead of disguising a duplicate list/table as prose."
+            ]
+          }
+        },
+        "meta": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "promptVersion": "article-narrative-plain-slot@24",
+          "timestamp": "2026-10-07T17:24:44.424Z",
+          "inputTokens": 1890,
+          "outputTokens": 91,
+          "totalTokens": 1981,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.000676,
+          "latencyMs": 1745
+        }
+      },
+      {
+        "id": "41d8bb443636b12eb0d28640bb11407e0245d7b7068cd7afbc50cef0b6dbd9c2",
+        "slotIds": ["section-2"],
+        "status": "RETURNED",
+        "textReturned": true,
+        "rawText": "If you chose to keep the warranty, repair receipts, and price notes for the appliance you and the other buyer selected, you might file them together with your share of the payment record. When a repair comes up later, those receipts show what was already paid and by whom. If the other buyer asks how a past cost was split, the price notes give the figure you both worked from. Would you keep those notes with the shared budget record or separately?",
+        "failures": {
+          "section-2": {
+            "boundary": "NARRATIVE",
+            "reasons": [
+              "Narrative repeats the canonical member set verbatim. Explain its use and limitations instead of disguising a duplicate list/table as prose."
+            ]
+          }
+        },
+        "meta": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "promptVersion": "article-narrative-plain-slot@24",
+          "timestamp": "2026-10-07T17:24:45.733Z",
+          "inputTokens": 2008,
+          "outputTokens": 91,
+          "totalTokens": 2099,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.000712,
+          "latencyMs": 1259
+        }
+      },
+      {
+        "id": "d5e124f20a4fb1e7b69d61b8a514f5d53559a89bc99c756e3d7a25db0cf2cef8",
+        "slotIds": ["section-2"],
+        "status": "RETURNED",
+        "textReturned": true,
+        "rawText": "If you chose to keep the warranty, repair receipts, and price notes for the appliance you and the other buyer selected, you might file them together with your share of the payment record. When a repair comes up later, those receipts show what was already paid and by whom. If the other buyer asks how a past cost was split, the price notes give the figure you both worked from. Would you keep those notes with the shared budget record or separately?",
+        "meta": {
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "promptVersion": "article-narrative-plain-slot@24",
+          "timestamp": "2026-10-07T17:24:46.625Z",
+          "inputTokens": 2008,
+          "outputTokens": 91,
+          "totalTokens": 2099,
+          "imageEvaluations": 0,
+          "tokenUsageSource": "provider",
+          "estimatedCostUsd": 0.000712,
+          "latencyMs": 845
+        },
+        "failures": {
+          "section-2": {
+            "boundary": "NARRATIVE",
+            "reasons": [
+              "Narrative repeats the canonical member set verbatim. Explain its use and limitations instead of disguising a duplicate list/table as prose."
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "revision": "756a26b",
+  "purpose": "Exact complete-set-copy failure after separate paragraphs each focused a different sealed member; not a human acceptance claim."
+}

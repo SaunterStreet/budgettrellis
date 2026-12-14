@@ -1,0 +1,777 @@
+{
+  "id": "730f6178-dd94-470e-a4ed-399b0b35516d",
+  "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+  "content": {
+    "blocks": [
+      {
+        "text": "You know the feeling. You're cruising through a normal month, and then it hits: the car registration renewal, the annual insurance premium, the subscription you forgot you had. Suddenly your carefully planned budget has a hole in it, and you're scrambling to cover a bill you knew about deep down but didn't plan for. These aren't emergencies. They're just bills that don't arrive every month. And that's exactly why they trip us up.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The fix isn't more willpower or a stricter budget. It's a simple tool that lets you see these expenses coming: an annual bills calendar. Think of it as a map of your year's irregular costs, so you can spread them out and pay them without stress. In this article, we'll walk through how to build one, how to fund it, and how to keep it working for you.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Why Annual Bills Feel Like Surprises (Even When They Aren't)",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "rows": [
+          [
+            "you can name the expense and roughly when it's due",
+            "put it on the annual bills calendar."
+          ],
+          [
+            "you can't predict whether or when it will happen",
+            "keep it in your emergency fund instead."
+          ]
+        ],
+        "type": "table",
+        "caption": "Decision Rule: What Goes on the Calendar vs. What Goes in Your Emergency Fund",
+        "columns": ["If", "Choose"],
+        "sourceObjectId": "6db96f27d0dceb871666f683f6e712e6e92c31a44b8adb6ef14c41693139d9a7"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Write each one on the calendar template with its due month and amount.",
+          "Open or designate a sinking fund for these expenses.",
+          "Schedule the monthly transfer for the day after payday.",
+          "Set a quarterly reminder to review and update the calendar."
+        ],
+        "ordered": true,
+        "sourceObjectId": "7b44ab1089aaff1ab15136dc2a96b099e75fe47db45c624e1e8616634e8ef76b"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Set a recurring quarterly review: check off funded expenses, update amounts, and add any new non-monthly costs you've spotted."
+        ],
+        "ordered": true,
+        "sourceObjectId": "51a86b9db6d4512ce70efabe75fcf6e20c1944e70e24d2990eac65710771603e"
+      },
+      {
+        "type": "list",
+        "items": ["Review the calendar once a quarter and update any amounts that changed."],
+        "ordered": true,
+        "sourceObjectId": "90c4ccc49f84fee792cabf17444feae4d5626c1a2e88d48ca3b95351f410b4f5"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 2220; months = 12.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": { "monthlyDollars": 185 },
+          "inputs": { "months": 12, "goalDollars": 2220 },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 12,
+            "amountDollars": 185
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$2220 \u00f7 12 = $185.00 per month (rounded to cents).",
+        "sourceObjectId": "e86ca531b0370896d96d960417f5183a92445c9153b413918473c2e8b45a28c7"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: total = 2220; value = 185.",
+        "type": "example",
+        "check": {
+          "kind": "percent",
+          "expect": { "percent": 8.33 },
+          "inputs": { "total": 2220, "value": 185 }
+        },
+        "title": "Illustrative calculation",
+        "result": "percentage: 8.33%",
+        "sourceObjectId": "416c80a66a1c4f86dd3f89d575755cfecdfb5fe09f3ba0276bb0846bb41b5037"
+      },
+      {
+        "text": "Most of us budget month to month. We list rent, groceries, utilities, and maybe a few other regular expenses. Those are predictable. But a lot of life's costs don't fit that monthly rhythm. Insurance premiums might be quarterly or annual. Car maintenance, back-to-school shopping, holiday gifts, and annual memberships all come around once a year. They're not random, but because they don't appear on our monthly radar, they feel sudden.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The problem isn't the bills themselves. It's the timing. When a large bill lands in a month that's already tight, it can push you into debt or force you to cut back on things you actually need. And if you have several of these bills in the same month, it can feel overwhelming. An annual bills calendar solves this by making the invisible visible. You write down what's coming and when, so you can prepare instead of react.",
+        "type": "paragraph"
+      },
+      { "text": "What Belongs on Your Annual Bills Calendar", "type": "heading", "level": 2 },
+      {
+        "text": "The first step is to gather all the expenses that don't happen every month. Go through your bank statements, credit card bills, and emails from the past year. Look for anything that shows up less often than monthly. Common ones include:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Insurance premiums (auto, renters, health, life)",
+          "Car registration and inspection fees",
+          "Property taxes (if you pay them directly)",
+          "Annual subscriptions and memberships",
+          "School fees, supplies, and activities",
+          "Holiday gifts and travel",
+          "Tax preparation fees",
+          "Medical expenses that aren't monthly, like dental cleanings or prescriptions",
+          "Pet vaccinations and vet visits",
+          "Home maintenance like HVAC servicing or gutter cleaning"
+        ],
+        "ordered": false
+      },
+      {
+        "text": "You might also have irregular but predictable expenses, like quarterly water bills or biannual car insurance. Include those too. The goal is to capture anything that isn't part of your normal monthly spending.",
+        "type": "paragraph"
+      },
+      {
+        "text": "It's easy to remember the big annual bills, but small ones add up. That annual cloud storage fee or the domain name you renew every year can still throw off your budget if you forget them.",
+        "type": "callout",
+        "title": "Tip: Don't forget the small ones",
+        "variant": "tip"
+      },
+      { "text": "How to Build Your Annual Bills Calendar", "type": "heading", "level": 2 },
+      {
+        "text": "You don't need fancy software. A simple spreadsheet, a paper calendar, or a notes app will do. The key is to list each expense with its due month and amount. If you don't know the exact amount, estimate high. It's better to save a little extra than to come up short.",
+        "type": "paragraph"
+      },
+      { "text": "Here's a straightforward process:", "type": "paragraph" },
+      {
+        "type": "list",
+        "items": [
+          "Write each one on the calendar template with its due month and amount.",
+          "Open or designate a sinking fund for these expenses.",
+          "Schedule the monthly transfer for the day after payday.",
+          "Set a quarterly reminder to review and update the calendar."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "A sinking fund is just a savings account you set aside for a specific purpose. You can have one sinking fund for all annual bills, or separate ones for different categories. The important thing is that the money is there when the bill arrives. If you're new to sinking funds, our guide on how to start a sinking fund can help you set one up.",
+        "type": "paragraph"
+      },
+      { "text": "A Simple Example of Spreading Costs", "type": "heading", "level": 3 },
+      {
+        "text": "Let's say you add up all your annual bills and they total a certain amount. Instead of paying them all at once, you divide that total by the number of months you have to save. For instance, if your annual bills add up to a round figure, you can set aside a fixed monthly amount. That way, when the bills come due, the money is already waiting.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Here's an illustrative calculation to show how this works. Suppose your total annual bills come to $2220.00. If you save for them over 12 months, you'd set aside $185.00 per month. That's the same as saying each monthly contribution covers about 8.33% of the total goal. These are just example numbers to illustrate the math\u2014your own totals will be different.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The exact numbers don't matter as much as the habit. By breaking a large annual total into smaller monthly pieces, you make it manageable. And because you're saving a little at a time, you don't feel the pinch when the bill arrives.",
+        "type": "paragraph"
+      },
+      {
+        "text": "What Goes on the Calendar vs. What Goes in Your Emergency Fund",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Not every unexpected expense belongs on your annual bills calendar. The calendar is for expenses you can predict\u2014you know they're coming, even if you don't know the exact amount. True emergencies, like a sudden car repair or a medical emergency, are different. Those are unpredictable and often urgent. That's what your emergency fund is for.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          [
+            "you can name the expense and roughly when it's due",
+            "put it on the annual bills calendar."
+          ],
+          [
+            "you can't predict whether or when it will happen",
+            "keep it in your emergency fund instead."
+          ]
+        ],
+        "type": "table",
+        "caption": "Decision Rule: What Goes on the Calendar vs. What Goes in Your Emergency Fund",
+        "columns": ["If", "Choose"]
+      },
+      {
+        "text": "For example, you know your car registration is due in June, so it goes on the calendar. But you don't know when your car will need a new transmission, so that's an emergency fund expense. If you're building your emergency fund, our article on how to build a $1,000 emergency fund without feeling broke can help you get started.",
+        "type": "paragraph"
+      },
+      { "text": "How to Fund Your Annual Bills Calendar", "type": "heading", "level": 2 },
+      {
+        "text": "Once you have your list, you need a plan to save for it. The simplest method is to add up all the annual bills, divide by 12, and transfer that amount to your sinking fund each month. But if your income varies, you might need a more flexible approach.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you get paid irregularly, you can still make this work. Instead of a fixed monthly transfer, you can set aside a portion of each paycheck. Our article on how to plan your bills when your paycheck changes every time has strategies for that. The key is to prioritize these savings just like you would a monthly bill. Schedule the transfer for the day after payday, so the money is out of sight before you can spend it.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Set up an automatic transfer from your checking to your sinking fund. That way, you don't have to remember to do it, and you're less tempted to skip it.",
+        "type": "callout",
+        "title": "Tip: Automate the transfer",
+        "variant": "tip"
+      },
+      { "text": "Adjusting When Your Income Is Irregular", "type": "heading", "level": 3 },
+      {
+        "text": "If your income fluctuates, a fixed monthly transfer might feel impossible. Instead, try saving a set amount from each paycheck, or use a percentage of your income. For example, you could save a small percentage of every payment you receive. Our article on paycheck budgeting: how to split your paycheck without using percentages explains how to divide your pay without getting bogged down in math.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Another option is to save more in months when you have extra income. If you get a bonus or a side gig payment, put a chunk of it toward your annual bills fund. That way, you're not relying solely on monthly transfers.",
+        "type": "paragraph"
+      },
+      { "text": "Keeping Your Calendar Alive: Review and Update", "type": "heading", "level": 2 },
+      {
+        "text": "An annual bills calendar isn't a one-time project. Life changes, and so do your bills. You might add a new subscription, your insurance premium might go up, or you might pay off a loan. To stay accurate, review your calendar regularly.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Set a recurring quarterly review: check off funded expenses, update amounts, and add any new non-monthly costs you've spotted."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "During your review, ask yourself: Did any bills change? Are there new ones? Did I forget anything? Update the amounts and due dates. If you've already paid some bills, mark them as done. This keeps your calendar relevant and prevents surprises.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Tie your review to something you already do, like paying your quarterly taxes or changing your air filters. That way, it becomes a natural part of your routine.",
+        "type": "callout",
+        "title": "Make it a habit",
+        "variant": "info"
+      },
+      { "text": "Common Mistakes and How to Avoid Them", "type": "heading", "level": 2 },
+      {
+        "text": "Even with a calendar, it's easy to slip up. Here are a few common pitfalls and how to steer clear:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Forgetting to include small bills. Add them up\u2014they can total more than you think.",
+          "Underestimating amounts. Always round up when estimating. It's better to have extra than to scramble.",
+          "Not saving enough each month. If you divide your total by 12, make sure that amount fits your budget. If not, adjust by cutting other expenses or saving over a longer period.",
+          "Using the money for something else. Keep your sinking fund separate from your everyday checking account. Label it clearly so you're not tempted to dip into it.",
+          "Ignoring irregular income. If your income varies, use a flexible savings plan instead of a fixed monthly amount."
+        ],
+        "ordered": false
+      },
+      {
+        "text": "If you find yourself constantly short, you might need to revisit your overall budget. Our article on the 7-day no-spend reset can help you cut impulse spending and free up cash for your annual bills fund.",
+        "type": "paragraph"
+      },
+      {
+        "text": "How an Annual Bills Calendar Fits Into Your Bigger Financial Picture",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "An annual bills calendar is just one piece of a healthy financial system. It works alongside your monthly budget, your emergency fund, and your savings goals. By planning for irregular expenses, you free up mental energy and reduce financial stress. You're no longer caught off guard, and you can make decisions from a place of calm rather than panic.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're working toward a bigger goal, like saving a certain amount in a year, your annual bills calendar can help you stay on track. Our article on how to save $5,000 in 12 months offers monthly, biweekly, and weekly plans that can be adapted to include your annual bills. And if you want to build a more robust sinking fund system, our guide on how much to put in a sinking fund will help you tailor it to your needs.",
+        "type": "paragraph"
+      },
+      { "text": "Frequently Asked Questions", "type": "heading", "level": 2 },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "Estimate high. Look at last year's bill or call the company to ask. It's better to save a little extra than to come up short.",
+            "q": "What if I don't know the exact amount of an annual bill?"
+          },
+          {
+            "a": "As many as you need. Some people prefer one big fund for all annual bills, while others like separate funds for different categories. Choose what helps you stay organized.",
+            "q": "How many sinking funds should I have?"
+          },
+          {
+            "a": "Start small. Even saving a portion each month is better than nothing. You can also look for ways to cut expenses or increase income. Our article on how to build a $1,000 emergency fund without feeling broke has tips that can apply to any savings goal.",
+            "q": "What if I can't afford to save the full monthly amount?"
+          },
+          {
+            "a": "You can, but it's not necessary. Focus on the next 12 months. You can add longer-term expenses later as they get closer.",
+            "q": "Should I include bills that are due more than a year from now?"
+          },
+          {
+            "a": "Quarterly is a good rhythm. That gives you a chance to update amounts, add new bills, and check your progress.",
+            "q": "How often should I review my annual bills calendar?"
+          }
+        ]
+      },
+      { "text": "Your Next Step", "type": "heading", "level": 2 },
+      {
+        "text": "Building an annual bills calendar doesn't take long, but it can change how you feel about your money. Instead of dreading certain months, you'll know exactly what's coming and that you're prepared. Start by listing your non-monthly expenses. Then set up a sinking fund and automate your savings. Review it every few months. That's it. You've turned surprises into planned expenses\u2014and that's a powerful shift.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're ready to take the next step, our article on the payday reset: what to do in the first 20 minutes after you get paid can help you build a routine that includes funding your annual bills. And for a deeper dive into sinking funds, check out how to start a sinking fund: a simple system for expenses you know are coming.",
+        "type": "paragraph"
+      }
+    ],
+    "contentPlan": {
+      "id": "50d7b193887a69d5bb449c3e796ec70aff6159ba246f9830dc1ace301319d7b5",
+      "owner": {
+        "briefId": "cmuo7mwo1002mlg07vpcq4hyp",
+        "topicId": "cmuo7mecs000pt301zk72ruf1",
+        "articleId": "730f6178-dd94-470e-a4ed-399b0b35516d",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "d8c67428815f818df38d11f035b2cc842328e94f1f9a810a3e759d18790cd07f"
+      },
+      "claims": [
+        {
+          "claim": "Savings calculation: $2220 \u00f7 12 = $185.00 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        },
+        {
+          "claim": "Percentage calculation: percentage 8.33%.",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        }
+      ],
+      "objects": [
+        {
+          "id": "6db96f27d0dceb871666f683f6e712e6e92c31a44b8adb6ef14c41693139d9a7",
+          "name": "Decision rules 6",
+          "block": {
+            "rows": [
+              [
+                "you can name the expense and roughly when it's due",
+                "put it on the annual bills calendar."
+              ],
+              [
+                "you can't predict whether or when it will happen",
+                "keep it in your emergency fund instead."
+              ]
+            ],
+            "type": "table",
+            "caption": "Decision Rule: What Goes on the Calendar vs. What Goes in Your Emergency Fund",
+            "columns": ["If", "Choose"]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [5]
+        },
+        {
+          "id": "7b44ab1089aaff1ab15136dc2a96b099e75fe47db45c624e1e8616634e8ef76b",
+          "name": "Suggested steps 8",
+          "block": {
+            "type": "list",
+            "items": [
+              "Write each one on the calendar template with its due month and amount.",
+              "Open or designate a sinking fund for these expenses.",
+              "Schedule the monthly transfer for the day after payday.",
+              "Set a quarterly reminder to review and update the calendar."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [7]
+        },
+        {
+          "id": "51a86b9db6d4512ce70efabe75fcf6e20c1944e70e24d2990eac65710771603e",
+          "name": "Suggested steps 7",
+          "block": {
+            "type": "list",
+            "items": [
+              "Set a recurring quarterly review: check off funded expenses, update amounts, and add any new non-monthly costs you've spotted."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [6]
+        },
+        {
+          "id": "90c4ccc49f84fee792cabf17444feae4d5626c1a2e88d48ca3b95351f410b4f5",
+          "name": "Suggested steps 3",
+          "block": {
+            "type": "list",
+            "items": ["Review the calendar once a quarter and update any amounts that changed."],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [2]
+        },
+        {
+          "id": "e86ca531b0370896d96d960417f5183a92445c9153b413918473c2e8b45a28c7",
+          "name": "Illustrative calculation 1",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 2220; months = 12.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": { "monthlyDollars": 185 },
+              "inputs": { "months": 12, "goalDollars": 2220 },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 12,
+                "amountDollars": 185
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$2220 \u00f7 12 = $185.00 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [4]
+        },
+        {
+          "id": "416c80a66a1c4f86dd3f89d575755cfecdfb5fe09f3ba0276bb0846bb41b5037",
+          "name": "Illustrative calculation 2",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: total = 2220; value = 185.",
+            "type": "example",
+            "check": {
+              "kind": "percent",
+              "expect": { "percent": 8.33 },
+              "inputs": { "total": 2220, "value": 185 }
+            },
+            "title": "Illustrative calculation",
+            "result": "percentage: 8.33%"
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [4]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "fd533c7c68c493ba5b6729727a200fc8eb4e936bd96deb91f98b61fe7ad42f3a",
+          "efab19fd296e6a8fc7ff0c569fc7bea97a8f14fea1bbd265c10830ac41fd50cb",
+          "7f3e078002de1e0a593e34ee7bb3486894dab00183aec4451c3613914d236e48",
+          "759c5cce17d48e7705109d4c72c8f45383e4e97698cc654c19f10d9a55dce6f7",
+          "e22d3d7f3d85111d4cc6d70401032231e17d33f9247139b8804ad087090ad9c7",
+          "0a7c2e73d1cb5ce455a33d7ba01e2ca16fe6b802e9c76bf3c470c4b3c898224d"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+      "wordTarget": 2000,
+      "briefSnapshot": {
+        "angle": "Most budgets only track bills that show up every month, so once-a-year costs like insurance premiums, car registration, and holiday spending feel like emergencies even though they were never actually surprises. This article reframes those costs as a planning problem: build a single annual bills calendar that lists every predictable non-monthly expense, converts each one into a monthly set-aside amount, and slots it into a sinking fund so the money is already there when the due date arrives. The reader leaves with a fillable calendar template and a simple decision rule for what belongs on it.",
+        "claims": [
+          {
+            "claim": "Listing every non-monthly expense on a single calendar and converting each to a monthly set-aside makes annual bills easier to absorb than paying them in full when they arrive.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should build their annual expenses list by reviewing the last 12 months of bank and card statements for charges that appeared only once or twice.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "A predictable expense with a known due date belongs on the annual bills calendar, while an unpredictable expense belongs in an emergency fund.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Readers should review their annual bills calendar quarterly and update any amounts that have changed.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Automating the monthly set-aside transfer for the day after payday reduces the chance of spending the money before it reaches the sinking fund.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Illustrative scenario: a reader with a $1,200 annual car insurance premium, a $180 vehicle registration, a $240 yearly subscription, and $600 for holiday gifts would set aside $185 per month across all four expenses.",
+            "claimType": "EXAMPLE"
+          },
+          {
+            "claim": "Illustrative scenario: funding a $2,220 annual total over 12 months requires a monthly set-aside of $185.",
+            "claimType": "EXAMPLE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Frame the core problem: a monthly budget only captures monthly bills, leaving yearly expenses invisible until the due date.",
+              "Distinguish predictable expenses (you know they exist and roughly when they land) from true emergencies (you couldn't have planned for them).",
+              "Explain that the fix is timing, not willpower: the cost is the same either way, but the calendar moves it from a shock to a line item.",
+              "Note that this article covers predictable non-monthly costs only; genuine emergencies are a separate topic with their own fund."
+            ],
+            "heading": "Why Annual Bills Feel Like Emergencies (Even Though They Aren't)",
+            "blockTypes": ["heading", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "Walk through the categories to check: insurance premiums, vehicle registration and inspections, subscriptions billed yearly, professional or membership dues, tax prep costs, holiday and birthday spending, travel, back-to-school costs, and annual health or dental out-of-pocket costs.",
+              "Flag that some costs are quarterly or semi-annual rather than yearly, and they belong on the same calendar.",
+              "Provide a reference taxonomy table with columns for Category, Example Expense, Typical Frequency, and Whether the Amount Is Fixed or Variable.",
+              "Note that variable-amount expenses (like holiday gifts) still belong on the calendar; you estimate the amount and adjust as the date approaches."
+            ],
+            "heading": "What Counts as an Annual or Non-Monthly Expense?",
+            "blockTypes": ["heading", "paragraph", "list", "table"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for Expense Name, Due Month, Amount, Frequency, Monthly Set-Aside, and Funded? (Y/N).",
+              "List every non-monthly expense you can identify: start with the last 12 months of bank and card statements and scan for charges that appeared only once or twice.",
+              "Mark each expense's due month; if the exact date is unknown, use the month you last paid it.",
+              "Divide each annual amount by 12 and write that number in the Monthly Set-Aside column (for quarterly costs, divide by 3).",
+              "Total the Monthly Set-Aside column to see the full monthly cost of your non-monthly expenses.",
+              "Review the calendar once a quarter and update any amounts that changed."
+            ],
+            "heading": "Build Your Annual Bills Calendar: A Fill-In Template",
+            "blockTypes": ["heading", "list", "table", "callout"]
+          },
+          {
+            "points": [
+              "Explain the set-aside method: instead of paying the full annual bill when it arrives, you move a small monthly amount into a dedicated sinking fund so the money is waiting.",
+              "Show how a single sinking fund can hold multiple annual expenses if you track each one's balance separately, or how to use one fund per large expense.",
+              "Walk through the transfer mechanics: automate a monthly transfer on payday, or add the set-aside total to your paycheck split.",
+              "Link to the sinking fund system article for readers who want the full setup: How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming.",
+              "Link to the payday timing article for readers who want the transfer to happen automatically: The Payday Reset: What to Do in the First 20 Minutes After You Get Paid."
+            ],
+            "heading": "Turn the Calendar Into Monthly Set-Asides",
+            "blockTypes": ["heading", "paragraph", "list"]
+          },
+          {
+            "points": [
+              "Set up an illustrative scenario with clearly labeled assumptions: a reader with an annual car insurance premium of $1,200, a $180 vehicle registration, a $240 yearly subscription, and $600 set aside for holiday gifts.",
+              "Show the monthly set-aside for each line and the combined monthly total.",
+              "Use a calculator block to show the savings-goal math for funding the full annual total over 12 months.",
+              "Note that the numbers are illustrative only and readers should substitute their own amounts."
+            ],
+            "heading": "Worked Example: One Reader's Annual Bills Calendar",
+            "blockTypes": ["heading", "paragraph", "example", "calculator"]
+          },
+          {
+            "points": [
+              "If you can name the expense and roughly when it's due, put it on the annual bills calendar.",
+              "If you can't predict whether or when it will happen, keep it in your emergency fund instead.",
+              "If an expense is predictable but you don't know the exact amount, put your best estimate on the calendar and adjust the set-aside when the bill arrives.",
+              "Link to the emergency fund article for the unpredictable side of the split: How to Build a $1,000 Emergency Fund Without Feeling Broke."
+            ],
+            "heading": "Decision Rule: What Goes on the Calendar vs. What Goes in Your Emergency Fund",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Set a recurring quarterly review: check off funded expenses, update amounts, and add any new non-monthly costs you've spotted.",
+              "When an annual bill is paid, reset that line's set-aside to zero and start refilling for next year.",
+              "Add a note to your calendar for the month before each due date so you can confirm the amount and transfer any shortfall.",
+              "Link to the broader list of costs worth planning for: 15 Expenses You Should Plan for Before They Become Emergencies."
+            ],
+            "heading": "Keep the Calendar Working All Year",
+            "blockTypes": ["heading", "list", "paragraph"]
+          },
+          {
+            "points": [
+              "Pull the last 12 months of statements and highlight every charge that didn't repeat monthly.",
+              "Write each one on the calendar template with its due month and amount.",
+              "Divide each annual amount by 12 and total the monthly set-asides.",
+              "Open or designate a sinking fund for these expenses.",
+              "Schedule the monthly transfer for the day after payday.",
+              "Set a quarterly reminder to review and update the calendar."
+            ],
+            "heading": "Quick-Start Checklist",
+            "blockTypes": ["heading", "list"]
+          }
+        ],
+        "keywords": [
+          "annual bills calendar",
+          "annual expenses list",
+          "yearly expenses",
+          "annual bills planner",
+          "yearly bills calendar",
+          "irregular expenses",
+          "predictable expenses",
+          "non monthly expenses",
+          "sinking fund for annual bills",
+          "annual expense tracker"
+        ],
+        "wordTarget": 2000,
+        "calculationRequests": [
+          {
+            "kind": "savings-goal",
+            "inputs": { "months": 12, "goalDollars": 2220 },
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 4
+          },
+          {
+            "kind": "percent",
+            "inputs": { "total": 2220, "value": 185 },
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 4
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "directions": [
+    {
+      "id": "annual_goal_editorial",
+      "hookType": "BENEFIT",
+      "creativeIntent": "frame the yearly goal as a calm editorial starting point",
+      "headlineTemplate": "A year-long savings goal, minus the guesswork",
+      "supportingFactIds": ["annual_goal"],
+      "informationPattern": "reference",
+      "preferredArchetypes": ["EDITORIAL_MAGAZINE"],
+      "density": "LOW",
+      "backgroundMode": "CODE",
+      "cta": "Start the yearly plan",
+      "promise": {
+        "kind": "EDITORIAL",
+        "cadence": "ANNUAL",
+        "factIds": ["annual_goal"]
+      }
+    },
+    {
+      "id": "saving_actions_checklist",
+      "hookType": "LIST",
+      "creativeIntent": "give a general checklist of saving actions to try",
+      "headlineTemplate": "Saving habits worth copying this year",
+      "supportingFactIds": ["annual_goal"],
+      "informationPattern": "checklist",
+      "preferredArchetypes": ["CHECKLIST"],
+      "density": "HIGH",
+      "backgroundMode": "CODE",
+      "cta": "Save the checklist",
+      "promise": {
+        "kind": "CHECKLIST",
+        "cadence": "UNSPECIFIED",
+        "factIds": ["annual_goal"]
+      }
+    },
+    {
+      "id": "monthly_step_sequence",
+      "hookType": "HOW_TO",
+      "creativeIntent": "make the monthly transfer a repeatable procedure",
+      "headlineTemplate": "Build a monthly savings routine step by step",
+      "supportingFactIds": ["annual_goal", "monthly_target"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["STEP_SEQUENCE"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the monthly steps",
+      "promise": {
+        "kind": "PROCESS",
+        "cadence": "MONTHLY",
+        "factIds": ["annual_goal", "monthly_target"]
+      }
+    },
+    {
+      "id": "paycycle_decision_tree",
+      "hookType": "PROBLEM",
+      "creativeIntent": "help viewers match a plan to their pay cycle",
+      "headlineTemplate": "Which pay cycle fits your savings plan?",
+      "supportingFactIds": ["annual_goal", "monthly_target", "biweekly_target"],
+      "informationPattern": "decision",
+      "preferredArchetypes": ["DECISION_TREE"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Find your pay cycle",
+      "promise": {
+        "kind": "DECISION",
+        "cadence": "MIXED_ALTERNATIVES",
+        "factIds": ["annual_goal", "monthly_target", "biweekly_target"]
+      }
+    },
+    {
+      "id": "biweekly_paycheck_plan",
+      "hookType": "HOW_TO",
+      "creativeIntent": "turn each paycheck into a steady transfer habit",
+      "headlineTemplate": "Set a per-paycheck transfer toward the yearly goal",
+      "supportingFactIds": ["annual_goal", "biweekly_target"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["PAYCHECK_CARD"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Try the paycheck plan",
+      "promise": {
+        "kind": "PROCESS",
+        "cadence": "BIWEEKLY",
+        "factIds": ["annual_goal", "biweekly_target"]
+      }
+    },
+    {
+      "id": "milestone_progress_challenge",
+      "hookType": "CHALLENGE",
+      "creativeIntent": "preview illustrative milestones toward the yearly goal",
+      "headlineTemplate": "Illustrative milestones on the way to the goal",
+      "supportingFactIds": ["annual_goal"],
+      "informationPattern": "progress",
+      "preferredArchetypes": ["PROGRESS_TRACKER"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Follow the milestones",
+      "promise": {
+        "kind": "PROGRESS",
+        "cadence": "ANNUAL",
+        "factIds": ["annual_goal"],
+        "progress": "ILLUSTRATIVE"
+      }
+    },
+    {
+      "id": "monthly_ledger_breakdown",
+      "hookType": "LIST",
+      "creativeIntent": "lay out a month-by-month deposit ledger",
+      "headlineTemplate": "A month-by-month savings ledger to copy",
+      "supportingFactIds": ["annual_goal", "monthly_target"],
+      "informationPattern": "reference",
+      "preferredArchetypes": ["RECEIPT_BREAKDOWN"],
+      "density": "HIGH",
+      "backgroundMode": "CODE",
+      "cta": "Copy the monthly ledger",
+      "promise": {
+        "kind": "BREAKDOWN",
+        "cadence": "MONTHLY",
+        "factIds": ["annual_goal", "monthly_target"]
+      }
+    },
+    {
+      "id": "monthly_equation_explainer",
+      "hookType": "NUMBER",
+      "creativeIntent": "show how the monthly amount adds up over the year",
+      "headlineTemplate": "How the monthly amount adds up over a year",
+      "supportingFactIds": ["annual_goal", "monthly_target"],
+      "informationPattern": "equation",
+      "preferredArchetypes": ["CALCULATOR_CARD"],
+      "density": "LOW",
+      "backgroundMode": "CODE",
+      "cta": "See the math",
+      "promise": {
+        "kind": "EQUATION",
+        "cadence": "MONTHLY",
+        "factIds": ["annual_goal", "monthly_target"]
+      }
+    },
+    {
+      "id": "weekly_cadence_question",
+      "hookType": "QUESTION",
+      "creativeIntent": "ask whether a weekly rhythm suits the viewer better",
+      "headlineTemplate": "Could a weekly transfer be easier to keep?",
+      "supportingFactIds": ["annual_goal", "weekly_target"],
+      "informationPattern": "question",
+      "preferredArchetypes": ["DECISION_TREE"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Compare weekly saving",
+      "promise": {
+        "kind": "DECISION",
+        "cadence": "MIXED_ALTERNATIVES",
+        "factIds": ["annual_goal", "weekly_target"]
+      }
+    },
+    {
+      "id": "twice_monthly_reference",
+      "hookType": "NUMBER",
+      "creativeIntent": "offer a twice-a-month reference point for transfers",
+      "headlineTemplate": "A twice-a-month transfer, mapped to the goal",
+      "supportingFactIds": ["annual_goal", "twice_monthly_target"],
+      "informationPattern": "reference",
+      "preferredArchetypes": ["RECEIPT_BREAKDOWN"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "See the twice-monthly split",
+      "promise": {
+        "kind": "REFERENCE",
+        "cadence": "TWICE_MONTHLY",
+        "factIds": ["annual_goal", "twice_monthly_target"]
+      }
+    },
+    {
+      "id": "daily_small_steps",
+      "hookType": "HOW_TO",
+      "creativeIntent": "break the goal into small daily transfers",
+      "headlineTemplate": "Small daily transfers toward the yearly goal",
+      "supportingFactIds": ["annual_goal", "daily_target"],
+      "informationPattern": "sequence",
+      "preferredArchetypes": ["STEP_SEQUENCE"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Try the daily habit",
+      "promise": {
+        "kind": "PROCESS",
+        "cadence": "DAILY",
+        "factIds": ["annual_goal", "daily_target"]
+      }
+    },
+    {
+      "id": "missed_period_recovery",
+      "hookType": "PROBLEM",
+      "creativeIntent": "give a no-guilt way to resume after a missed period",
+      "headlineTemplate": "Missed a savings period? Here is how to resume",
+      "supportingFactIds": ["annual_goal", "monthly_target"],
+      "informationPattern": "decision",
+      "preferredArchetypes": ["CHECKLIST"],
+      "density": "MEDIUM",
+      "backgroundMode": "CODE",
+      "cta": "Reset without the guilt",
+      "promise": {
+        "kind": "CHECKLIST",
+        "cadence": "UNSPECIFIED",
+        "factIds": ["annual_goal", "monthly_target"]
+      }
+    }
+  ]
+}

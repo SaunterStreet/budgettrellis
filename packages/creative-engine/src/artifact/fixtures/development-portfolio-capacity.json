@@ -1,0 +1,2697 @@
+{
+  "kind": "retained-development-source-no-plan-or-prose-rewrite",
+  "cases": [
+    {
+      "id": "ar2-holdout-01",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-01",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-01",
+          "briefId": "canary-brief-ar2-holdout-01",
+          "briefIdentity": "46a6f0afa7612bd92c8e73d14c3db7bbacc0316e2a30631cc59c92dffffca70b"
+        },
+        "topicTitle": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+        "briefSnapshot": {
+          "angle": "Use 3 Records for a Shared Appliance Purchase Talk for the reader task: 3 Records to Bring to a Shared Appliance Purchase Conversation.",
+          "outline": [
+            {
+              "heading": "Read the suggested scope and uses",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Apply it to your own records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["3 records to bring to a shared appliance purchase conversation"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@35",
+            "promiseId": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb",
+            "topicInputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+            "readerIntent": "Use 3 Records for a Shared Appliance Purchase Talk to address 3 Records to Bring to a Shared Appliance Purchase Conversation.",
+            "centralUtilityName": "3 Records for a Shared Appliance Purchase Talk",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Appliance price quote record",
+                  "Purchase date and receipt copy",
+                  "Maintenance and warranty history record"
+                ]
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 0,
+                "block": {
+                  "type": "table",
+                  "columns": ["Member", "Suggested use"],
+                  "rows": [
+                    [
+                      "Appliance price quote record",
+                      "If the quote shows price, terms and dates, they can anchor the shared cost discussion"
+                    ],
+                    [
+                      "Purchase date and receipt copy",
+                      "If the receipt shows the amount paid and purchase date, it clarifies who contributed what"
+                    ],
+                    [
+                      "Maintenance and warranty history record",
+                      "If service entries are present, they show upkeep context supporting the conversation"
+                    ]
+                  ],
+                  "caption": "Optional examples and uses for the complete named set."
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "SECONDARY",
+                "explanationGoal": "Prepare the reader-owned information needed by the exact displayed object."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Read the complete source object as displayed without repeating its members in prose."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Apply the displayed object using reader-owned records and keep unknown details open for checking."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3",
+            "narrativeComposition": "coherent-draft@1"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "11ddee1d3c91d21936453e70e4bf24c97d728b0983187ba1afd1be09999e0a3a",
+            "name": "Canonical COUNTED_LIST: 3 Records to Bring to a Shared Appliance Purchase Conversation",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Appliance price quote record",
+                "Purchase date and receipt copy",
+                "Maintenance and warranty history record"
+              ]
+            }
+          },
+          {
+            "id": "6b3f3b6f6bff9a76d500337eee2aa87728f0ba68563711074ff7f4c49d7fbcf5",
+            "name": "Secondary reader utility: Read the suggested scope and uses",
+            "sourceSections": [0],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Optional examples and uses for the complete named set.",
+              "columns": ["Member", "Suggested use"],
+              "rows": [
+                [
+                  "Appliance price quote record",
+                  "If the quote shows price, terms and dates, they can anchor the shared cost discussion"
+                ],
+                [
+                  "Purchase date and receipt copy",
+                  "If the receipt shows the amount paid and purchase date, it clarifies who contributed what"
+                ],
+                [
+                  "Maintenance and warranty history record",
+                  "If service entries are present, they show upkeep context supporting the conversation"
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+            "primaryKeyword": "3 records to bring to a shared appliance purchase conversation",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COUNTED_LIST",
+          "subject": "3 records to bring to a shared appliance purchase conversation",
+          "cardinality": 3,
+          "memberUnit": "records",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "3 Records",
+              "start": 0,
+              "end": 9,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "3 records",
+              "start": 0,
+              "end": 9,
+              "kind": "COUNTED_LIST",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb"
+        },
+        "selection": {
+          "objectIds": [
+            "e28d02323e90f17e74e6fd196a74a7123107b2c30d6475fa3cc8be6372049f26",
+            "e3902efef2fc04350a7a29ebc28772a348cb2511c4b427b270fcada84909dc74"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "ceb4ffcb0e1a11cc148d5cd1df5f6c2037c72a5912477dcf6adf08ff449ccef8"
+      },
+      "article": {
+        "title": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+        "slug": "3-records-to-bring-to-a-shared-appliance-purchase-conversation",
+        "excerpt": "Use \u201c3 Records for a Shared Appliance Purchase Talk\u201d below with your own confirmed information.",
+        "seoTitle": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+        "seoDescription": "Use \u201c3 Records for a Shared Appliance Purchase Talk\u201d below with your own confirmed information.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use \u201c3 Records for a Shared Appliance Purchase Talk\u201d below with your own confirmed information. Read its complete suggestions together, including every displayed qualification."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Read the suggested scope and uses"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before the conversation, gather your own copy of any appliance price quote you hold. If a store or seller sent you one, look it over where you saved it, whether that is an email, a printed sheet, or a photo. Check what the quote actually covers: the stated price, any delivery or installation wording, the dates it is valid for, and whether it names the specific model. If a line is unclear, write a precise question about that wording so the seller can answer it before you sit down with the others."
+          },
+          {
+            "sourceObjectId": "6b3f3b6f6bff9a76d500337eee2aa87728f0ba68563711074ff7f4c49d7fbcf5",
+            "type": "table",
+            "caption": "Optional examples and uses for the complete named set.",
+            "columns": ["Member", "Suggested use"],
+            "rows": [
+              [
+                "Appliance price quote record",
+                "If the quote shows price, terms and dates, they can anchor the shared cost discussion"
+              ],
+              [
+                "Purchase date and receipt copy",
+                "If the receipt shows the amount paid and purchase date, it clarifies who contributed what"
+              ],
+              [
+                "Maintenance and warranty history record",
+                "If service entries are present, they show upkeep context supporting the conversation"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "3 Records to Bring to a Shared Appliance Purchase Conversation"
+          },
+          {
+            "type": "paragraph",
+            "text": "Consult the complete suggestions below for your task. Keep each suggestion\u2019s qualifications with it when making your own choice."
+          },
+          {
+            "sourceObjectId": "11ddee1d3c91d21936453e70e4bf24c97d728b0983187ba1afd1be09999e0a3a",
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Appliance price quote record",
+              "Purchase date and receipt copy",
+              "Maintenance and warranty history record"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "One suggested record to bring is a purchase date and receipt copy. If the receipt you hold shows the amount paid and the purchase date, it can clarify who contributed what in a shared purchase discussion. For instance, if a household member paid for a previous appliance and kept the receipt, that dated amount could serve as a concrete reference point when the group discusses each person's share. The suggestion depends on what the receipt actually shows, so its value comes from the figures printed on it rather than from recollection."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Apply it to your own records"
+          },
+          {
+            "type": "paragraph",
+            "text": "Applying this to your own records means attaching a concrete detail to the record you chose to bring. You might note, for instance, that your receipt came from an online order, so the date on it reflects when the order was placed rather than when the appliance arrived. If your copy is a screenshot, check that the date is legible before the conversation. If any detail on your copy is uncertain, such as a faded date or a truncated total, ask the seller for a corrected or full copy instead of guessing what it says."
+          }
+        ],
+        "claims": []
+      },
+      "promise": {
+        "version": "reader-promise@7",
+        "inputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+        "origin": "TOPIC",
+        "topicSnapshot": {
+          "title": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+          "primaryKeyword": "3 records to bring to a shared appliance purchase conversation",
+          "secondaryKeywords": [],
+          "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+          "searchIntent": "informational practical guidance",
+          "pinterestIntent": "PINTEREST_ORIENTED",
+          "briefIntent": ""
+        },
+        "kind": "COUNTED_LIST",
+        "subject": "3 records to bring to a shared appliance purchase conversation",
+        "cardinality": 3,
+        "memberUnit": "records",
+        "periodRequirement": null,
+        "minimumOutcomes": 0,
+        "requiredNamedMembers": [],
+        "requiredOutcomeSubjects": [],
+        "standalone": true,
+        "provenance": "CERTIFIED_SOURCE_ONLY",
+        "evidence": [
+          {
+            "field": "title",
+            "quote": "3 Records",
+            "start": 0,
+            "end": 9,
+            "kind": "COUNTED_LIST",
+            "weight": 15
+          },
+          {
+            "field": "primaryKeyword",
+            "quote": "3 records",
+            "start": 0,
+            "end": 9,
+            "kind": "COUNTED_LIST",
+            "weight": 10
+          }
+        ],
+        "reasons": [],
+        "id": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb"
+      }
+    },
+    {
+      "id": "ar2-holdout-02",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-02",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-02",
+          "briefId": "canary-brief-ar2-holdout-02",
+          "briefIdentity": "fa7c96f1b380e84afd1c83202d74a08f3fbb4593b3e73119fc6742d7092f806c"
+        },
+        "topicTitle": "6 Receipts to File in a Wedding Outfit Expense List",
+        "briefSnapshot": {
+          "angle": "Use Wedding Outfit Receipt Filing List for the reader task: 6 Receipts to File in a Wedding Outfit Expense List.",
+          "outline": [
+            {
+              "heading": "Read the suggested scope and uses",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "6 Receipts to File in a Wedding Outfit Expense List",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Apply it to your own records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["6 receipts to file in a wedding outfit expense list"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "f598d429d37a037288f7c9cc5d65701660fd75f3c954892e654f9cd0599d5821",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@35",
+            "promiseId": "f598d429d37a037288f7c9cc5d65701660fd75f3c954892e654f9cd0599d5821",
+            "topicInputHash": "3b3c35037ece6186eae4379c370b0d1cf1c7db2493f62b49dece1aeb7589f2d6",
+            "readerIntent": "Use Wedding Outfit Receipt Filing List to address 6 Receipts to File in a Wedding Outfit Expense List.",
+            "centralUtilityName": "Wedding Outfit Receipt Filing List",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Dress or suit purchase receipt",
+                  "Tailoring and alteration invoice",
+                  "Veil, headpiece or accessory receipt",
+                  "Shoes purchase receipt",
+                  "Undergarments and shapewear receipt",
+                  "Cleaning and preservation receipt"
+                ]
+              }
+            },
+            "secondarySources": [
+              {
+                "sectionIndex": 0,
+                "block": {
+                  "type": "table",
+                  "columns": ["Member", "Suggested use"],
+                  "rows": [
+                    [
+                      "Dress or suit purchase receipt",
+                      "The main garment line item, so if shown record the purchase date and store name on your list"
+                    ],
+                    [
+                      "Tailoring and alteration invoice",
+                      "If present, note the alteration type and whether the charge was per fitting or a flat fee"
+                    ],
+                    [
+                      "Veil, headpiece or accessory receipt",
+                      "Use this for jewelry, belt or veil purchases if the item shows whether it was bought with the outfit or separately"
+                    ],
+                    [
+                      "Shoes purchase receipt",
+                      "If the receipt shows a return window, note that date alongside the shoe price in your expense list"
+                    ],
+                    [
+                      "Undergarments and shapewear receipt",
+                      "Record these smaller purchases if shown, since they are often filed separately from the main garment receipt"
+                    ],
+                    [
+                      "Cleaning and preservation receipt",
+                      "If present after the wedding, note the service date and whether preservation was included in the cleaning charge"
+                    ]
+                  ],
+                  "caption": "Optional examples and uses for the complete named set."
+                }
+              }
+            ],
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "SECONDARY",
+                "explanationGoal": "Prepare the reader-owned information needed by the exact displayed object."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Read the complete source object as displayed without repeating its members in prose."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Apply the displayed object using reader-owned records and keep unknown details open for checking."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3",
+            "narrativeComposition": "coherent-draft@1"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "6b74aa546e2968320bda90cce23e6d9bf4ad207901fc84678138a4993abfcfde",
+            "name": "Canonical COUNTED_LIST: 6 Receipts to File in a Wedding Outfit Expense List",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Dress or suit purchase receipt",
+                "Tailoring and alteration invoice",
+                "Veil, headpiece or accessory receipt",
+                "Shoes purchase receipt",
+                "Undergarments and shapewear receipt",
+                "Cleaning and preservation receipt"
+              ]
+            }
+          },
+          {
+            "id": "dc4de0f6f94ee186cd32dfaa2b695a1e077959b4941bb66d82f2cca69ba9478d",
+            "name": "Secondary reader utility: Read the suggested scope and uses",
+            "sourceSections": [0],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Optional examples and uses for the complete named set.",
+              "columns": ["Member", "Suggested use"],
+              "rows": [
+                [
+                  "Dress or suit purchase receipt",
+                  "The main garment line item, so if shown record the purchase date and store name on your list"
+                ],
+                [
+                  "Tailoring and alteration invoice",
+                  "If present, note the alteration type and whether the charge was per fitting or a flat fee"
+                ],
+                [
+                  "Veil, headpiece or accessory receipt",
+                  "Use this for jewelry, belt or veil purchases if the item shows whether it was bought with the outfit or separately"
+                ],
+                [
+                  "Shoes purchase receipt",
+                  "If the receipt shows a return window, note that date alongside the shoe price in your expense list"
+                ],
+                [
+                  "Undergarments and shapewear receipt",
+                  "Record these smaller purchases if shown, since they are often filed separately from the main garment receipt"
+                ],
+                [
+                  "Cleaning and preservation receipt",
+                  "If present after the wedding, note the service date and whether preservation was included in the cleaning charge"
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "3b3c35037ece6186eae4379c370b0d1cf1c7db2493f62b49dece1aeb7589f2d6",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "6 Receipts to File in a Wedding Outfit Expense List",
+            "primaryKeyword": "6 receipts to file in a wedding outfit expense list",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COUNTED_LIST",
+          "subject": "6 receipts to file in a wedding outfit expense list",
+          "cardinality": 6,
+          "memberUnit": "receipts",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "List",
+              "start": 47,
+              "end": 51,
+              "kind": "REFERENCE",
+              "weight": 6
+            },
+            {
+              "field": "title",
+              "quote": "6 Receipts",
+              "start": 0,
+              "end": 10,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "list",
+              "start": 47,
+              "end": 51,
+              "kind": "REFERENCE",
+              "weight": 4
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "6 receipts",
+              "start": 0,
+              "end": 10,
+              "kind": "COUNTED_LIST",
+              "weight": 10
+            }
+          ],
+          "reasons": [],
+          "id": "f598d429d37a037288f7c9cc5d65701660fd75f3c954892e654f9cd0599d5821"
+        },
+        "selection": {
+          "objectIds": [
+            "5c696d5ccd8cce936254f5bdc0b2de63b597c72fd0e956177a90f159bc92d924",
+            "e0ffa5e8a901749dc9adccde36386ddca5d7a92f273bda55ceeb6d2693cf834b"
+          ],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "3bc0e45ca7f8f2466fd7a2e8584f4b6543810afef3b5a70100a7e8875461aa2b"
+      },
+      "article": {
+        "title": "6 Receipts to File in a Wedding Outfit Expense List",
+        "slug": "6-receipts-to-file-in-a-wedding-outfit-expense-list",
+        "excerpt": "Use \u201cWedding Outfit Receipt Filing List\u201d below with your own confirmed information.",
+        "seoTitle": "6 Receipts to File in a Wedding Outfit Expense List",
+        "seoDescription": "Use \u201cWedding Outfit Receipt Filing List\u201d below with your own confirmed information.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use \u201cWedding Outfit Receipt Filing List\u201d below with your own confirmed information. Read its complete suggestions together, including every displayed qualification."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Read the suggested scope and uses"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you rely on the main garment entry, find the receipt for your dress or suit if you kept one. Look at where you stored it, whether in a shoebox, a folder, or an email confirmation from the shop. Check what the paper actually covers: the garment itself, or alterations and extras listed on the same slip. Note the wording the store used, since it tells you which line the receipt belongs on. If any part is unclear, such as whether a deposit shows separately, you can ask the shop a precise question before you record it."
+          },
+          {
+            "sourceObjectId": "dc4de0f6f94ee186cd32dfaa2b695a1e077959b4941bb66d82f2cca69ba9478d",
+            "type": "table",
+            "caption": "Optional examples and uses for the complete named set.",
+            "columns": ["Member", "Suggested use"],
+            "rows": [
+              [
+                "Dress or suit purchase receipt",
+                "The main garment line item, so if shown record the purchase date and store name on your list"
+              ],
+              [
+                "Tailoring and alteration invoice",
+                "If present, note the alteration type and whether the charge was per fitting or a flat fee"
+              ],
+              [
+                "Veil, headpiece or accessory receipt",
+                "Use this for jewelry, belt or veil purchases if the item shows whether it was bought with the outfit or separately"
+              ],
+              [
+                "Shoes purchase receipt",
+                "If the receipt shows a return window, note that date alongside the shoe price in your expense list"
+              ],
+              [
+                "Undergarments and shapewear receipt",
+                "Record these smaller purchases if shown, since they are often filed separately from the main garment receipt"
+              ],
+              [
+                "Cleaning and preservation receipt",
+                "If present after the wedding, note the service date and whether preservation was included in the cleaning charge"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "6 Receipts to File in a Wedding Outfit Expense List"
+          },
+          {
+            "type": "paragraph",
+            "text": "Consult the complete suggestions below for your task. Keep each suggestion\u2019s qualifications with it when making your own choice."
+          },
+          {
+            "sourceObjectId": "6b74aa546e2968320bda90cce23e6d9bf4ad207901fc84678138a4993abfcfde",
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Dress or suit purchase receipt",
+              "Tailoring and alteration invoice",
+              "Veil, headpiece or accessory receipt",
+              "Shoes purchase receipt",
+              "Undergarments and shapewear receipt",
+              "Cleaning and preservation receipt"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The list also includes a veil, headpiece or accessory receipt. If you bought a veil at a bridal shop, its own receipt is the proof for that line, separate from the garment slip. The same applies to a headpiece or other accessory you chose for the day, if you bought it separately from the garment. If the shop printed one combined receipt for several items, you can still file it here and let the item names on it show what it covers. Keep each receipt with whatever wording the seller gave it."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Apply it to your own records"
+          },
+          {
+            "type": "paragraph",
+            "text": "Once your veil or accessory receipt sits on its line, the place you keep it matters for later questions. A folder with your outfit planning papers works well if you are the one tracking the budget, while a shared file makes sense when a parent or partner also needs to check what was spent."
+          }
+        ],
+        "claims": []
+      },
+      "promise": {
+        "version": "reader-promise@7",
+        "inputHash": "3b3c35037ece6186eae4379c370b0d1cf1c7db2493f62b49dece1aeb7589f2d6",
+        "origin": "TOPIC",
+        "topicSnapshot": {
+          "title": "6 Receipts to File in a Wedding Outfit Expense List",
+          "primaryKeyword": "6 receipts to file in a wedding outfit expense list",
+          "secondaryKeywords": [],
+          "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+          "searchIntent": "informational practical guidance",
+          "pinterestIntent": "PINTEREST_ORIENTED",
+          "briefIntent": ""
+        },
+        "kind": "COUNTED_LIST",
+        "subject": "6 receipts to file in a wedding outfit expense list",
+        "cardinality": 6,
+        "memberUnit": "receipts",
+        "periodRequirement": null,
+        "minimumOutcomes": 0,
+        "requiredNamedMembers": [],
+        "requiredOutcomeSubjects": [],
+        "standalone": true,
+        "provenance": "CERTIFIED_SOURCE_ONLY",
+        "evidence": [
+          {
+            "field": "title",
+            "quote": "List",
+            "start": 47,
+            "end": 51,
+            "kind": "REFERENCE",
+            "weight": 6
+          },
+          {
+            "field": "title",
+            "quote": "6 Receipts",
+            "start": 0,
+            "end": 10,
+            "kind": "COUNTED_LIST",
+            "weight": 15
+          },
+          {
+            "field": "primaryKeyword",
+            "quote": "list",
+            "start": 47,
+            "end": 51,
+            "kind": "REFERENCE",
+            "weight": 4
+          },
+          {
+            "field": "primaryKeyword",
+            "quote": "6 receipts",
+            "start": 0,
+            "end": 10,
+            "kind": "COUNTED_LIST",
+            "weight": 10
+          }
+        ],
+        "reasons": [],
+        "id": "f598d429d37a037288f7c9cc5d65701660fd75f3c954892e654f9cd0599d5821"
+      }
+    },
+    {
+      "id": "ar2-holdout-16",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-16",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-16",
+          "briefId": "canary-brief-ar2-holdout-16",
+          "briefIdentity": "d1ab6e80fd83ca7f5460d56fc283831a5c9d2ea7827c4aa28f7a36334e44cf25"
+        },
+        "topicTitle": "Buy, Borrow, or Wait? A Camping Equipment Spending Decision Rule",
+        "briefSnapshot": {
+          "angle": "Use Buy, Borrow, or Wait Camping Equipment Decision Rule for the reader task: Buy, Borrow, or Wait? A Camping Equipment Spending Decision Rule.",
+          "outline": [
+            {
+              "heading": "Check the decision inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use Buy, Borrow, or Wait? A Camping Equipment Spending Decision Rule",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Keep your confirmed input context",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["buy, borrow, or wait? a camping equipment spending decision rule"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "aeeef99e66fb318427a4cf44bb2e7d23afef1c7f5797f4996d9b7774dc3f0503",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@35",
+            "promiseId": "aeeef99e66fb318427a4cf44bb2e7d23afef1c7f5797f4996d9b7774dc3f0503",
+            "topicInputHash": "5ec8ae31af4c7a708d7df23fa211cef305d07e1020fff6dcb6859d352a557265",
+            "readerIntent": "Use Buy, Borrow, or Wait Camping Equipment Decision Rule to address Buy, Borrow, or Wait? A Camping Equipment Spending Decision Rule.",
+            "centralUtilityName": "Buy, Borrow, or Wait Camping Equipment Decision Rule",
+            "decisionMap": {
+              "version": "decision-map@2",
+              "inputs": [
+                "A usable item is available to borrow",
+                "The purchase fits your planned spending"
+              ],
+              "cases": [
+                {
+                  "answers": [true, true],
+                  "choice": "Borrow"
+                },
+                {
+                  "answers": [true, false],
+                  "choice": "Borrow"
+                },
+                {
+                  "answers": [false, true],
+                  "choice": "Buy"
+                },
+                {
+                  "answers": [false, false],
+                  "choice": "Wait"
+                }
+              ]
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the ordered source rule once without assigning or redefining branches."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["DECISION_BRANCHES"],
+            "authoringVersion": "article-skeleton@3",
+            "narrativeComposition": "coherent-draft@1",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["If", "Choose"],
+                "rows": [
+                  ["A usable item is available to borrow: Yes", "Borrow"],
+                  [
+                    "A usable item is available to borrow: No AND The purchase fits your planned spending: Yes",
+                    "Buy"
+                  ],
+                  [
+                    "A usable item is available to borrow: No AND The purchase fits your planned spending: No",
+                    "Wait"
+                  ]
+                ],
+                "caption": "First match; else unresolved."
+              }
+            }
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "afb36b4aacca8ba3e3bce73ef52a490097e53174af627725a186729a22b3b4f1",
+            "name": "Canonical DECISION_RULE: Use Buy, Borrow, or Wait? A Camping Equipment Spending Decision Rule",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "First match; else unresolved.",
+              "columns": ["If", "Choose"],
+              "rows": [
+                ["A usable item is available to borrow: Yes", "Borrow"],
+                [
+                  "A usable item is available to borrow: No AND The purchase fits your planned spending: Yes",
+                  "Buy"
+                ],
+                [
+                  "A usable item is available to borrow: No AND The purchase fits your planned spending: No",
+                  "Wait"
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "5ec8ae31af4c7a708d7df23fa211cef305d07e1020fff6dcb6859d352a557265",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Buy, Borrow, or Wait? A Camping Equipment Spending Decision Rule",
+            "primaryKeyword": "buy, borrow, or wait? a camping equipment spending decision rule",
+            "secondaryKeywords": [],
+            "notes": "Outcomes: Buy; Borrow; Wait. Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "DECISION_RULE",
+          "subject": "buy, borrow, or wait? a camping equipment spending decision rule",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 3,
+          "requiredNamedMembers": ["Buy", "Borrow", "Wait"],
+          "requiredOutcomeSubjects": [["buy"], ["borrow"], ["wait"]],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Decision Rule",
+              "start": 51,
+              "end": 64,
+              "kind": "DECISION_RULE",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "decision rule",
+              "start": 51,
+              "end": 64,
+              "kind": "DECISION_RULE",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "aeeef99e66fb318427a4cf44bb2e7d23afef1c7f5797f4996d9b7774dc3f0503"
+        },
+        "selection": {
+          "objectIds": ["3d6cb0a2bc01e4de92221039da793c1c5a3ad0e26d27eeb155b9093bb8eeb139"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "e01af1c6d786ab07408185ace0ac1d889f85d66ed6176e173eb98170a294af49"
+      },
+      "article": {
+        "title": "Buy, Borrow, or Wait? A Camping Equipment Spending Decision Rule",
+        "slug": "buy-borrow-or-wait-a-camping-equipment-spending-decision-rule",
+        "excerpt": "Use \u201cBuy, Borrow, or Wait Camping Equipment Decision Rule\u201d below with your own confirmed information.",
+        "seoTitle": "Buy, Borrow, or Wait? A Camping Equipment Spending Decision Rule",
+        "seoDescription": "Use \u201cBuy, Borrow, or Wait Camping Equipment Decision Rule\u201d below with your own confirmed information.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use \u201cBuy, Borrow, or Wait Camping Equipment Decision Rule\u201d below with your own confirmed information. Read its complete conditions and outcomes together, including every displayed qualification."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Check the decision inputs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before using the rule, gather the two inputs it relies on: whether a usable item is available to borrow, and whether the purchase fits your planned spending. If you keep a camping gear list or a lending arrangement with friends or a club, check that record for the exact item you need and note its condition and availability wording. If you keep a budget, look at the planned amount for camping equipment and what it covers. If a detail is unclear, ask a precise question, such as which trips the planned amount was meant to cover."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Use Buy, Borrow, or Wait? A Camping Equipment Spending Decision Rule"
+          },
+          {
+            "type": "paragraph",
+            "text": "Use confirmed inputs to read the rule from top to bottom. Choose the first condition you confirm as true only after earlier conditions are known not to match. If a needed input is unknown, leave the decision unresolved and check that input; an unknown answer is not a false answer. If none of the visible conditions match, the rule does not select a choice. Keep that case unresolved instead of inventing a fallback."
+          },
+          {
+            "sourceObjectId": "afb36b4aacca8ba3e3bce73ef52a490097e53174af627725a186729a22b3b4f1",
+            "type": "table",
+            "caption": "First match; else unresolved.",
+            "columns": ["If", "Choose"],
+            "rows": [
+              ["A usable item is available to borrow: Yes", "Borrow"],
+              [
+                "A usable item is available to borrow: No AND The purchase fits your planned spending: Yes",
+                "Buy"
+              ],
+              [
+                "A usable item is available to borrow: No AND The purchase fits your planned spending: No",
+                "Wait"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The second line turns on your own planned spending figure, and it only matters once borrowing is ruled out for your trip. Suppose you need a two-burner stove and no lender has one: compare the price you would actually pay against the camping equipment amount you confirmed in your budget. If that price sits within the planned amount, the condition holds; if the stove costs more than that line covers, it does not. Judge the fit against the figure you recorded, not a rough sense of affordability, so the comparison rests on the same number you noted earlier."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Keep your confirmed input context"
+          },
+          {
+            "type": "paragraph",
+            "text": "Whatever choice you record, note the confirmed inputs next to it so the context stays with the result. For example, if your answer rests on a borrowed tent offer for specific dates, write down those dates and the lender, since the choice only holds while that availability is real. If it rests on a planned spending amount, record which budget line and period you checked. If a condition later changes, such as the loan falling through, you can return to the rule with the updated input rather than guessing at what you assumed before."
+          }
+        ],
+        "claims": []
+      },
+      "promise": {
+        "version": "reader-promise@7",
+        "inputHash": "5ec8ae31af4c7a708d7df23fa211cef305d07e1020fff6dcb6859d352a557265",
+        "origin": "TOPIC",
+        "topicSnapshot": {
+          "title": "Buy, Borrow, or Wait? A Camping Equipment Spending Decision Rule",
+          "primaryKeyword": "buy, borrow, or wait? a camping equipment spending decision rule",
+          "secondaryKeywords": [],
+          "notes": "Outcomes: Buy; Borrow; Wait. Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+          "searchIntent": "informational practical guidance",
+          "pinterestIntent": "PINTEREST_ORIENTED",
+          "briefIntent": ""
+        },
+        "kind": "DECISION_RULE",
+        "subject": "buy, borrow, or wait? a camping equipment spending decision rule",
+        "cardinality": null,
+        "memberUnit": null,
+        "periodRequirement": null,
+        "minimumOutcomes": 3,
+        "requiredNamedMembers": ["Buy", "Borrow", "Wait"],
+        "requiredOutcomeSubjects": [["buy"], ["borrow"], ["wait"]],
+        "standalone": true,
+        "provenance": "CERTIFIED_SOURCE_ONLY",
+        "evidence": [
+          {
+            "field": "title",
+            "quote": "Decision Rule",
+            "start": 51,
+            "end": 64,
+            "kind": "DECISION_RULE",
+            "weight": 12
+          },
+          {
+            "field": "primaryKeyword",
+            "quote": "decision rule",
+            "start": 51,
+            "end": 64,
+            "kind": "DECISION_RULE",
+            "weight": 8
+          }
+        ],
+        "reasons": [],
+        "id": "aeeef99e66fb318427a4cf44bb2e7d23afef1c7f5797f4996d9b7774dc3f0503"
+      }
+    },
+    {
+      "id": "ar2-holdout-20",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-20",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-20",
+          "briefId": "canary-brief-ar2-holdout-20",
+          "briefIdentity": "2e85383ed3d431cfc777a54a779f722056591657aa8010b0778a70114023e7c7"
+        },
+        "topicTitle": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+        "briefSnapshot": {
+          "angle": "Use Receipt Folder vs Expense Spreadsheet Comparison for the reader task: Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison.",
+          "outline": [
+            {
+              "heading": "Prepare the choices you want to compare",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record your own comparison preference",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["receipt folder vs expense spreadsheet: a purchase record comparison"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@35",
+            "promiseId": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6",
+            "topicInputHash": "4ef7e2dd4f919404d5279a0e9b70530298627815246dea2386a327f6b1c2afbf",
+            "readerIntent": "Use Receipt Folder vs Expense Spreadsheet Comparison to address Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison.",
+            "centralUtilityName": "Receipt Folder vs Expense Spreadsheet Comparison",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["Dimension", "Receipt folder", "Expense spreadsheet"],
+                "rows": [
+                  [
+                    "Record format",
+                    "Original purchase receipts kept as records",
+                    "Purchase entries typed into rows"
+                  ],
+                  [
+                    "Finding a purchase",
+                    "Browses or sorts saved receipts",
+                    "Filters or searches entered rows"
+                  ],
+                  [
+                    "Totals",
+                    "No totals unless separately compiled",
+                    "Reader-built formulas can sum entries"
+                  ]
+                ],
+                "caption": "Receipt folder vs expense spreadsheet"
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the exact displayed comparison dimensions without adding option properties."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["SIDE_BY_SIDE"],
+            "authoringVersion": "article-skeleton@3",
+            "narrativeComposition": "coherent-draft@1"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "7a9616c0145496dbfa4f52ffdba3bc3cdae9e1f174773bd636c6c5fb11e38ea5",
+            "name": "Canonical COMPARISON: Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Receipt folder vs expense spreadsheet",
+              "columns": ["Dimension", "Receipt folder", "Expense spreadsheet"],
+              "rows": [
+                [
+                  "Record format",
+                  "Original purchase receipts kept as records",
+                  "Purchase entries typed into rows"
+                ],
+                [
+                  "Finding a purchase",
+                  "Browses or sorts saved receipts",
+                  "Filters or searches entered rows"
+                ],
+                [
+                  "Totals",
+                  "No totals unless separately compiled",
+                  "Reader-built formulas can sum entries"
+                ]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "4ef7e2dd4f919404d5279a0e9b70530298627815246dea2386a327f6b1c2afbf",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+            "primaryKeyword": "receipt folder vs expense spreadsheet: a purchase record comparison",
+            "secondaryKeywords": [],
+            "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context. Compare only reader-owned recording functions. No prices, fees or claims about third-party products.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COMPARISON",
+          "subject": "receipt folder vs expense spreadsheet: a purchase record comparison",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 2,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [
+            ["receipt", "folder"],
+            ["expense", "spreadsheet"]
+          ],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "vs",
+              "start": 15,
+              "end": 17,
+              "kind": "COMPARISON",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "Comparison",
+              "start": 57,
+              "end": 67,
+              "kind": "COMPARISON",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "vs",
+              "start": 15,
+              "end": 17,
+              "kind": "COMPARISON",
+              "weight": 8
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "comparison",
+              "start": 57,
+              "end": 67,
+              "kind": "COMPARISON",
+              "weight": 8
+            },
+            {
+              "field": "notes",
+              "quote": "Compare",
+              "start": 169,
+              "end": 176,
+              "kind": "COMPARISON",
+              "weight": 12
+            }
+          ],
+          "reasons": [],
+          "id": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6"
+        },
+        "selection": {
+          "objectIds": ["3c877c8ba37bccecbf32493efaf222dc96ca2cd41f7f83071c978fb40a28e371"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "0c772a87b273bb65f093c20713c301516e0c8d7fef904b71825be18d89c43d3f"
+      },
+      "article": {
+        "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+        "slug": "receipt-folder-vs-expense-spreadsheet-a-purchase-record-comparison",
+        "excerpt": "Use \u201cReceipt Folder vs Expense Spreadsheet Comparison\u201d below with your own confirmed information.",
+        "seoTitle": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+        "seoDescription": "Use \u201cReceipt Folder vs Expense Spreadsheet Comparison\u201d below with your own confirmed information.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use \u201cReceipt Folder vs Expense Spreadsheet Comparison\u201d below with your own confirmed information. Read its complete options and dimensions together, including every displayed qualification."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Prepare the choices you want to compare"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before comparing record formats, gather the purchase records you already keep. If you hold paper receipts, open the folder or envelope where they are stored and note how they are arranged, whether by date, store, or not sorted at all. If you use a spreadsheet, open the file and check the actual column headings on your purchase rows, such as date, seller, or amount. If a heading is unclear, ask yourself what specific wording appears in that column. Work only from records that exist."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Use Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison"
+          },
+          {
+            "type": "paragraph",
+            "text": "Read across the same named dimension to compare the alternatives. Keep each option heading beside its values."
+          },
+          {
+            "sourceObjectId": "7a9616c0145496dbfa4f52ffdba3bc3cdae9e1f174773bd636c6c5fb11e38ea5",
+            "type": "table",
+            "caption": "Receipt folder vs expense spreadsheet",
+            "columns": ["Dimension", "Receipt folder", "Expense spreadsheet"],
+            "rows": [
+              [
+                "Record format",
+                "Original purchase receipts kept as records",
+                "Purchase entries typed into rows"
+              ],
+              [
+                "Finding a purchase",
+                "Browses or sorts saved receipts",
+                "Filters or searches entered rows"
+              ],
+              [
+                "Totals",
+                "No totals unless separately compiled",
+                "Reader-built formulas can sum entries"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "One difference the comparison shows is how you find a past purchase. With a receipt folder, you browse or sort the saved paper receipts until the one you need appears in hand. With an expense spreadsheet, you filter or search the entered rows, so a lookup can happen on screen without touching the papers. If you want to confirm this difference for yourself, try locating one specific purchase under each approach you actually use and notice where the search effort falls."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Record your own comparison preference"
+          },
+          {
+            "type": "paragraph",
+            "text": "A preference worth recording is how you want totals handled. Under the comparison, a receipt folder shows no totals unless you compile them separately, while a spreadsheet lets you build your own formulas that sum the entered purchase entries. Note which situation matches what you want when you review spending: a stack of individual receipts you total by hand if needed, or rows whose sum a formula produces. Write that choice down so your stored records match the totaling style you prefer."
+          }
+        ],
+        "claims": []
+      },
+      "promise": {
+        "version": "reader-promise@7",
+        "inputHash": "4ef7e2dd4f919404d5279a0e9b70530298627815246dea2386a327f6b1c2afbf",
+        "origin": "TOPIC",
+        "topicSnapshot": {
+          "title": "Receipt Folder vs Expense Spreadsheet: A Purchase Record Comparison",
+          "primaryKeyword": "receipt folder vs expense spreadsheet: a purchase record comparison",
+          "secondaryKeywords": [],
+          "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context. Compare only reader-owned recording functions. No prices, fees or claims about third-party products.",
+          "searchIntent": "informational practical guidance",
+          "pinterestIntent": "PINTEREST_ORIENTED",
+          "briefIntent": ""
+        },
+        "kind": "COMPARISON",
+        "subject": "receipt folder vs expense spreadsheet: a purchase record comparison",
+        "cardinality": null,
+        "memberUnit": null,
+        "periodRequirement": null,
+        "minimumOutcomes": 2,
+        "requiredNamedMembers": [],
+        "requiredOutcomeSubjects": [
+          ["receipt", "folder"],
+          ["expense", "spreadsheet"]
+        ],
+        "standalone": true,
+        "provenance": "CERTIFIED_SOURCE_ONLY",
+        "evidence": [
+          {
+            "field": "title",
+            "quote": "vs",
+            "start": 15,
+            "end": 17,
+            "kind": "COMPARISON",
+            "weight": 12
+          },
+          {
+            "field": "title",
+            "quote": "Comparison",
+            "start": 57,
+            "end": 67,
+            "kind": "COMPARISON",
+            "weight": 12
+          },
+          {
+            "field": "primaryKeyword",
+            "quote": "vs",
+            "start": 15,
+            "end": 17,
+            "kind": "COMPARISON",
+            "weight": 8
+          },
+          {
+            "field": "primaryKeyword",
+            "quote": "comparison",
+            "start": 57,
+            "end": 67,
+            "kind": "COMPARISON",
+            "weight": 8
+          },
+          {
+            "field": "notes",
+            "quote": "Compare",
+            "start": 169,
+            "end": 176,
+            "kind": "COMPARISON",
+            "weight": 12
+          }
+        ],
+        "reasons": [],
+        "id": "87bfe778eb8c5ec284ddcdce9b82a63a0a11bd7d5e4452390c64e997522b3fa6"
+      }
+    },
+    {
+      "id": "ar2-holdout-33",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-33",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-33",
+          "briefId": "canary-brief-ar2-holdout-33",
+          "briefIdentity": "ffb9f9c43c582c797c4b3efe7f3b2d034d907dff604d49e87313b9f6528f23b2"
+        },
+        "topicTitle": "Calculate a Monthly Telescope Purchase Savings Goal",
+        "briefSnapshot": {
+          "angle": "Use Monthly Telescope Purchase Savings Goal Calculation for the reader task: Calculate a Monthly Telescope Purchase Savings Goal.",
+          "outline": [
+            {
+              "heading": "Check your calculation inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Calculate a Monthly Telescope Purchase Savings Goal",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record your calculation context",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["calculate a monthly telescope purchase savings goal"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@35",
+            "promiseId": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd",
+            "topicInputHash": "4f4c95b35217606da8e866c97ee8f9c86432f8ca81e869277804615773c96100",
+            "readerIntent": "Use Monthly Telescope Purchase Savings Goal Calculation to address Calculate a Monthly Telescope Purchase Savings Goal.",
+            "centralUtilityName": "Monthly Telescope Purchase Savings Goal Calculation",
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the named inputs and checked result qualitatively, without recomputing or adding arithmetic."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["CHECKED_CALCULATION"],
+            "authoringVersion": "article-skeleton@3",
+            "narrativeComposition": "coherent-draft@1"
+          },
+          "calculationRequests": [
+            {
+              "kind": "savings-goal",
+              "purpose": "ILLUSTRATIVE_ASSUMPTION",
+              "sourceSection": 1,
+              "inputs": {
+                "goalDollars": 720,
+                "months": 9
+              },
+              "cadence": "MONTHLY"
+            }
+          ]
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "5205c556d92f66710e5018002f5549954d42afb11b4155c70ec5794fa3757198",
+            "name": "Illustrative calculation 1",
+            "sourceSections": [1],
+            "verification": "MATH_VERIFIED",
+            "block": {
+              "type": "example",
+              "title": "Illustrative calculation",
+              "body": "Illustrative assumptions, not typical or recommended figures: goal = 720; months = 9.",
+              "result": "$720 \u00f7 9 = $80.00 per month (rounded to cents).",
+              "check": {
+                "kind": "savings-goal",
+                "inputs": {
+                  "goalDollars": 720,
+                  "months": 9
+                },
+                "expect": {
+                  "monthlyDollars": 80
+                },
+                "operation": {
+                  "name": "Illustrative savings goal",
+                  "cadence": "MONTHLY",
+                  "periods": 9,
+                  "amountDollars": 80
+                }
+              }
+            }
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Savings calculation: $720 \u00f7 9 = $80.00 per month (rounded to cents).",
+            "title": "Checked calculation"
+          }
+        ],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "4f4c95b35217606da8e866c97ee8f9c86432f8ca81e869277804615773c96100",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Calculate a Monthly Telescope Purchase Savings Goal",
+            "primaryKeyword": "calculate a monthly telescope purchase savings goal",
+            "secondaryKeywords": [],
+            "notes": "Use one code-checked illustrative assumption: goalDollars=720, months=9. Do not invent additional inputs, typical figures, rates or recommendations.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CALCULATION",
+          "subject": "calculate a monthly telescope purchase savings goal",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd"
+        },
+        "selection": {
+          "objectIds": ["249927c7a8c89f5dab78960d0adb38afe5f045ba194d64d17c369f695f2045ce"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "f2103abc6945482aabba437059600a06c26b46a78b8bd690d921c10cc6c335b6"
+      },
+      "article": {
+        "title": "Calculate a Monthly Telescope Purchase Savings Goal",
+        "slug": "calculate-a-monthly-telescope-purchase-savings-goal",
+        "excerpt": "Use \u201cMonthly Telescope Purchase Savings Goal Calculation\u201d below with your own confirmed information.",
+        "seoTitle": "Calculate a Monthly Telescope Purchase Savings Goal",
+        "seoDescription": "Use \u201cMonthly Telescope Purchase Savings Goal Calculation\u201d below with your own confirmed information.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use \u201cMonthly Telescope Purchase Savings Goal Calculation\u201d below with your own confirmed information. Read its complete inputs, operation and checked result together, including every displayed qualification."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Check your calculation inputs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before relying on the worked example, gather your own inputs. If you have noted a telescope target amount somewhere, such as a wishlist, a saved product page, or a note in your budgeting app, check the exact figure and wording there. Confirm whether the amount covers only the instrument or also accessories you intend to buy with it. If the record is unclear or outdated, a precise question like 'does this total include the mount?' can settle it before you calculate."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Calculate a Monthly Telescope Purchase Savings Goal"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is a static worked example: its checked result belongs to the displayed inputs. Use a separate calculator or spreadsheet for your own figures."
+          },
+          {
+            "sourceObjectId": "5205c556d92f66710e5018002f5549954d42afb11b4155c70ec5794fa3757198",
+            "type": "example",
+            "title": "Illustrative calculation",
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 720; months = 9.",
+            "result": "$720 \u00f7 9 = $80.00 per month (rounded to cents).",
+            "check": {
+              "kind": "savings-goal",
+              "inputs": {
+                "goalDollars": 720,
+                "months": 9
+              },
+              "expect": {
+                "monthlyDollars": 80
+              },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 9,
+                "amountDollars": 80
+              }
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "In the example, two inputs drive the result: the savings goal and the number of months you plan to spread it over. The goal is the total you want set aside, not the sticker price of a specific telescope and not a general budget line. The months field sets how long you give yourself. Change either one and the monthly figure changes with it, so the checked result only matches the displayed pair of inputs."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Record your calculation context"
+          },
+          {
+            "type": "paragraph",
+            "text": "Beside your own monthly figure, record what the figure is for. Write the telescope or setup you intend to buy, the total you chose, and the number of months you selected, so the annotation matches the calculation that produced the result. Note the scope too, for example whether accessories are part of the total you used. Keep the note with the figure itself rather than in a separate place. If any of these details are still undecided, a precise question such as \"which model did I base this on?\" can pin it down."
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Savings calculation: $720 \u00f7 9 = $80.00 per month (rounded to cents).",
+            "title": "Checked calculation"
+          }
+        ]
+      },
+      "promise": {
+        "version": "reader-promise@7",
+        "inputHash": "4f4c95b35217606da8e866c97ee8f9c86432f8ca81e869277804615773c96100",
+        "origin": "TOPIC",
+        "topicSnapshot": {
+          "title": "Calculate a Monthly Telescope Purchase Savings Goal",
+          "primaryKeyword": "calculate a monthly telescope purchase savings goal",
+          "secondaryKeywords": [],
+          "notes": "Use one code-checked illustrative assumption: goalDollars=720, months=9. Do not invent additional inputs, typical figures, rates or recommendations.",
+          "searchIntent": "informational practical guidance",
+          "pinterestIntent": "PINTEREST_ORIENTED",
+          "briefIntent": ""
+        },
+        "kind": "CALCULATION",
+        "subject": "calculate a monthly telescope purchase savings goal",
+        "cardinality": null,
+        "memberUnit": null,
+        "periodRequirement": null,
+        "minimumOutcomes": 0,
+        "requiredNamedMembers": [],
+        "requiredOutcomeSubjects": [],
+        "standalone": true,
+        "provenance": "CERTIFIED_SOURCE_ONLY",
+        "evidence": [
+          {
+            "field": "title",
+            "quote": "Calculate",
+            "start": 0,
+            "end": 9,
+            "kind": "CALCULATION",
+            "weight": 12
+          },
+          {
+            "field": "primaryKeyword",
+            "quote": "calculate",
+            "start": 0,
+            "end": 9,
+            "kind": "CALCULATION",
+            "weight": 8
+          }
+        ],
+        "reasons": [],
+        "id": "ac96709a1e1c9fe2bf38d3fefe898349a9b3edc276811758d339dc87cca810fd"
+      }
+    },
+    {
+      "id": "ar2-holdout-34",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "ar2-holdout-34",
+          "projectId": "isolated-live-canary",
+          "topicId": "ar2-holdout-34",
+          "briefId": "canary-brief-ar2-holdout-34",
+          "briefIdentity": "fd56d20fac5d16ab84d0bbe5fb142877492787fdba07d0537df91a878103b187"
+        },
+        "topicTitle": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+        "briefSnapshot": {
+          "angle": "Use Monthly Sewing Machine Replacement Savings Goal Calculation for the reader task: Calculate a Monthly Sewing Machine Replacement Savings Goal.",
+          "outline": [
+            {
+              "heading": "Check your calculation inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Record your calculation context",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["calculate a monthly sewing machine replacement savings goal"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "9144b2ddf197469425526eae9cc824b38c5530cb9617e6aca0bde898c063e323",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "narrativeOutput": "plain-slot@35",
+            "promiseId": "9144b2ddf197469425526eae9cc824b38c5530cb9617e6aca0bde898c063e323",
+            "topicInputHash": "4b62764a07516d2a93612b9d24533b1b4cc82d55e983702728d7bd11e68d36c0",
+            "readerIntent": "Use Monthly Sewing Machine Replacement Savings Goal Calculation to address Calculate a Monthly Sewing Machine Replacement Savings Goal.",
+            "centralUtilityName": "Monthly Sewing Machine Replacement Savings Goal Calculation",
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the named inputs and checked result qualitatively, without recomputing or adding arithmetic."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Explain a distinct optional annotation, preference or handoff of completed information, guided by the code-owned reader operation. Do not repeat locating/checking another record, invent a definition, assume an unresolved entry or change a source cell."
+              }
+            ],
+            "creativeRepresentations": ["CHECKED_CALCULATION"],
+            "authoringVersion": "article-skeleton@3",
+            "narrativeComposition": "coherent-draft@1"
+          },
+          "calculationRequests": [
+            {
+              "kind": "savings-goal",
+              "purpose": "ILLUSTRATIVE_ASSUMPTION",
+              "sourceSection": 1,
+              "inputs": {
+                "goalDollars": 560,
+                "months": 8
+              },
+              "cadence": "MONTHLY"
+            }
+          ]
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "9fcfa7d1e92fc24e056b9a786575d775e17c436930232035fed227fd0827b777",
+            "name": "Illustrative calculation 1",
+            "sourceSections": [1],
+            "verification": "MATH_VERIFIED",
+            "block": {
+              "type": "example",
+              "title": "Illustrative calculation",
+              "body": "Illustrative assumptions, not typical or recommended figures: goal = 560; months = 8.",
+              "result": "$560 \u00f7 8 = $70.00 per month (rounded to cents).",
+              "check": {
+                "kind": "savings-goal",
+                "inputs": {
+                  "goalDollars": 560,
+                  "months": 8
+                },
+                "expect": {
+                  "monthlyDollars": 70
+                },
+                "operation": {
+                  "name": "Illustrative savings goal",
+                  "cadence": "MONTHLY",
+                  "periods": 8,
+                  "amountDollars": 70
+                }
+              }
+            }
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Savings calculation: $560 \u00f7 8 = $70.00 per month (rounded to cents).",
+            "title": "Checked calculation"
+          }
+        ],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "4b62764a07516d2a93612b9d24533b1b4cc82d55e983702728d7bd11e68d36c0",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+            "primaryKeyword": "calculate a monthly sewing machine replacement savings goal",
+            "secondaryKeywords": [],
+            "notes": "Use one code-checked illustrative assumption: goalDollars=560, months=8. Do not invent additional inputs, typical figures, rates or recommendations.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CALCULATION",
+          "subject": "calculate a monthly sewing machine replacement savings goal",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 8
+            }
+          ],
+          "reasons": [],
+          "id": "9144b2ddf197469425526eae9cc824b38c5530cb9617e6aca0bde898c063e323"
+        },
+        "selection": {
+          "objectIds": ["dbe766d83d6b7b75abeaa4a208a05a3c7e4278ae705526540531ea9ea3a16124"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "f98db992ef76f184a30382f45352f87e06ebfca476af95be1d08383903431f34"
+      },
+      "article": {
+        "title": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+        "slug": "calculate-a-monthly-sewing-machine-replacement-savings-goal",
+        "excerpt": "Use \u201cMonthly Sewing Machine Replacement Savings Goal Calculation\u201d below with your own confirmed information.",
+        "seoTitle": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+        "seoDescription": "Use \u201cMonthly Sewing Machine Replacement Savings Goal Calculation\u201d below with your own confirmed information.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use \u201cMonthly Sewing Machine Replacement Savings Goal Calculation\u201d below with your own confirmed information. Read its complete inputs, operation and checked result together, including every displayed qualification."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Check your calculation inputs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Start by settling the savings target your monthly amount will be built from. This is the total you personally want set aside toward replacing your sewing machine, so it reflects your chosen scope rather than any listed price. If you keep a savings note or wishlist, look there for the line describing this purchase and check whether it names a specific model or covers a general range, and whether accessories belong in the same target. If the wording leaves that open, a precise question to yourself about which machine and extras the target should include can resolve it before you move on."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Calculate a Monthly Sewing Machine Replacement Savings Goal"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is a static worked example: its checked result belongs to the displayed inputs. Use a separate calculator or spreadsheet for your own figures."
+          },
+          {
+            "sourceObjectId": "9fcfa7d1e92fc24e056b9a786575d775e17c436930232035fed227fd0827b777",
+            "type": "example",
+            "title": "Illustrative calculation",
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 560; months = 8.",
+            "result": "$560 \u00f7 8 = $70.00 per month (rounded to cents).",
+            "check": {
+              "kind": "savings-goal",
+              "inputs": {
+                "goalDollars": 560,
+                "months": 8
+              },
+              "expect": {
+                "monthlyDollars": 70
+              },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 8,
+                "amountDollars": 70
+              }
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": "The months entry is the timeframe you choose for reaching your replacement savings goal. In your own calculation it sets how long you want to take, so a shorter span means setting aside more each month and a longer span spreads the same target thinner. It should reflect your own deadline, such as wanting the machine replaced before a class or season starts. It is not a price figure or a budget cap; only your prepared goal total pairs with it to shape the monthly amount."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Record your calculation context"
+          },
+          {
+            "type": "paragraph",
+            "text": "Beside the result, note the purpose you chose, such as saving toward a specific upgrade or a backup machine, along with the deadline that shaped your months entry. If your purpose could shift, a short question like whether this target still matches the machine you now want is worth revisiting before you act on the amount."
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Savings calculation: $560 \u00f7 8 = $70.00 per month (rounded to cents).",
+            "title": "Checked calculation"
+          }
+        ]
+      },
+      "promise": {
+        "version": "reader-promise@7",
+        "inputHash": "4b62764a07516d2a93612b9d24533b1b4cc82d55e983702728d7bd11e68d36c0",
+        "origin": "TOPIC",
+        "topicSnapshot": {
+          "title": "Calculate a Monthly Sewing Machine Replacement Savings Goal",
+          "primaryKeyword": "calculate a monthly sewing machine replacement savings goal",
+          "secondaryKeywords": [],
+          "notes": "Use one code-checked illustrative assumption: goalDollars=560, months=8. Do not invent additional inputs, typical figures, rates or recommendations.",
+          "searchIntent": "informational practical guidance",
+          "pinterestIntent": "PINTEREST_ORIENTED",
+          "briefIntent": ""
+        },
+        "kind": "CALCULATION",
+        "subject": "calculate a monthly sewing machine replacement savings goal",
+        "cardinality": null,
+        "memberUnit": null,
+        "periodRequirement": null,
+        "minimumOutcomes": 0,
+        "requiredNamedMembers": [],
+        "requiredOutcomeSubjects": [],
+        "standalone": true,
+        "provenance": "CERTIFIED_SOURCE_ONLY",
+        "evidence": [
+          {
+            "field": "title",
+            "quote": "Calculate",
+            "start": 0,
+            "end": 9,
+            "kind": "CALCULATION",
+            "weight": 12
+          },
+          {
+            "field": "primaryKeyword",
+            "quote": "calculate",
+            "start": 0,
+            "end": 9,
+            "kind": "CALCULATION",
+            "weight": 8
+          }
+        ],
+        "reasons": [],
+        "id": "9144b2ddf197469425526eae9cc824b38c5530cb9617e6aca0bde898c063e323"
+      }
+    }
+  ]
+}

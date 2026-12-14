@@ -1,0 +1,708 @@
+{
+  "incident": "First untouched live-provider holdout: unowned half-price threshold added outside sealed decision source",
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ap-decision_rule-4",
+      "projectId": "isolated-live-canary",
+      "topicId": "ap-decision_rule-4",
+      "briefId": "canary-brief-ap-decision_rule-4",
+      "briefIdentity": "c6ce274c7729bbc1c35e20c156b5fc9cd3f32ce484fe0f5d27c3b2afb6e1206e"
+    },
+    "topicTitle": "Wait, Repair, or Replace? A Decision Rule for a Broken Chair",
+    "briefSnapshot": {
+      "angle": "A practical, standalone decision rule that tells a young adult renter or first-time furniture owner exactly when to wait, when to repair, and when to replace a broken chair, using only the reader's own observations and a few simple checks.",
+      "outline": [
+        {
+          "heading": "Start Here: The Chair Repair Decision Rule",
+          "points": [
+            "Introduce the three outcomes: Wait, Repair, Replace.",
+            "Explain that the rule is designed to work without the article: read the two conditions and choose the matching outcome.",
+            "State the two decision conditions clearly: one for Wait or Repair, one for Replace.",
+            "Keep this section short and scannable for Pinterest saves."
+          ],
+          "blockTypes": ["heading", "paragraph", "table", "callout"]
+        },
+        {
+          "heading": "Why a Broken Chair Is a Budget Decision, Not Just a Repair Question",
+          "points": [
+            "Frame the chair as a household item with a replacement cost, a repair cost, and a time cost.",
+            "Explain that the goal is not to fix everything or replace everything, but to avoid overspending on a chair that no longer fits your budget or safety needs.",
+            "Mention that the same rule can apply to other furniture, but keep the focus on chairs."
+          ],
+          "blockTypes": ["heading", "paragraph", "callout"]
+        },
+        {
+          "heading": "The Two Conditions That Decide Everything",
+          "points": [
+            "Condition 1: The chair is safe to use or store while you decide, and the problem is limited to a loose joint, worn pad, minor wobble, or cosmetic damage.",
+            "Condition 2: The chair is unsafe, structurally cracked, missing a leg, or the repair cost is close to or higher than the cost of a comparable replacement.",
+            "Explain that if Condition 1 is true, the outcome is Wait or Repair; if Condition 2 is true, the outcome is Replace.",
+            "Clarify that these are the only two branches in the rule."
+          ],
+          "blockTypes": ["heading", "paragraph", "table", "callout"]
+        },
+        {
+          "heading": "Wait: When Doing Nothing for Now Is the Smart Money Move",
+          "points": [
+            "Define Wait as the outcome when the chair is not urgent, the problem is minor, and you want to avoid spending before you have a plan.",
+            "Give examples: a wobbly dining chair you can set aside, a chair with a torn seat cover you can live with for a few weeks, a spare chair that is not used daily.",
+            "Suggest a simple wait action: move the chair out of daily use, note the problem, and set a review date.",
+            "Do not turn Wait into a permanent choice; it is a pause, not a fix."
+          ],
+          "blockTypes": ["heading", "paragraph", "list", "example"]
+        },
+        {
+          "heading": "Repair: When a Small Fix Saves You From Buying New",
+          "points": [
+            "Define Repair as the outcome when the chair is safe, the damage is limited, and a simple fix is available.",
+            "List common repairable issues: loose screws, worn glides, a squeaky joint, a minor fabric tear, a wobbly leg that can be tightened.",
+            "Suggest a repair action: tighten or replace the specific hardware, use a furniture repair kit, or ask a handy friend or local repair shop for a quote.",
+            "Remind readers to compare the repair cost to the replacement cost before committing."
+          ],
+          "blockTypes": ["heading", "paragraph", "list", "example"]
+        },
+        {
+          "heading": "Replace: When the Chair Has Reached the End of Its Useful Life",
+          "points": [
+            "Define Replace as the outcome when the chair is unsafe, the frame is cracked or broken, or the repair cost is not worth it.",
+            "Give examples: a chair with a snapped leg, a chair that collapses under weight, a chair where the repair quote is higher than a new basic chair.",
+            "Suggest a replace action: remove the chair from use, measure your space, set a replacement budget, and look for a comparable chair.",
+            "Mention that replacing does not have to mean buying new; a used or budget option can work."
+          ],
+          "blockTypes": ["heading", "paragraph", "list", "example"]
+        },
+        {
+          "heading": "How to Use the Rule in Under Two Minutes",
+          "points": [
+            "Walk through the two conditions as a quick yes/no check.",
+            "If Condition 1 is true, choose Wait or Repair based on whether you can fix it now or need to pause.",
+            "If Condition 2 is true, choose Replace.",
+            "Encourage readers to save or screenshot the decision table for their next broken chair."
+          ],
+          "blockTypes": ["heading", "paragraph", "table", "callout"]
+        },
+        {
+          "heading": "A Simple Cost Check Before You Decide",
+          "points": [
+            "Suggest writing down the repair quote, the replacement price, and the time the repair will take.",
+            "If the repair cost is more than half the price of a comparable replacement, lean toward Replace.",
+            "If the repair cost is low and the chair is safe, lean toward Repair.",
+            "If you are not sure, lean toward Wait and set a review date."
+          ],
+          "blockTypes": ["heading", "paragraph", "list", "example"]
+        },
+        {
+          "heading": "What to Do After You Decide",
+          "points": [
+            "For Wait: move the chair, set a reminder, and avoid spending until the review date.",
+            "For Repair: gather tools or get a quote, then set a small repair budget.",
+            "For Replace: remove the chair from use, set a replacement budget, and shop within that number.",
+            "For all outcomes: update your household budget if the decision changes your spending."
+          ],
+          "blockTypes": ["heading", "paragraph", "list"]
+        },
+        {
+          "heading": "Quick FAQ",
+          "points": [
+            "What if the chair is sentimental? The rule still applies, but you may choose Repair even if Replace is cheaper.",
+            "What if I rent and the chair came with the place? Check with your landlord before repairing or replacing.",
+            "What if I cannot afford a replacement right now? Wait is a valid outcome; use the time to save.",
+            "Can I use this rule for other furniture? Yes, the same two conditions can apply to small furniture."
+          ],
+          "blockTypes": ["heading", "faq"]
+        }
+      ],
+      "keywords": [
+        "chair repair decision rule",
+        "chair repair decision rule practical guide",
+        "repair or replace chair",
+        "broken chair budget",
+        "wait repair replace chair",
+        "household budgeting chair"
+      ],
+      "wordTarget": 1200,
+      "claims": [
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "Use the two-condition decision rule to choose Wait, Repair, or Replace for a broken chair."
+        },
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "If the chair is safe and the problem is minor, Wait or Repair is the likely outcome."
+        },
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "If the chair is unsafe or the repair cost is close to or higher than a comparable replacement, Replace is the likely outcome."
+        },
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "Compare the repair quote to the replacement price before deciding."
+        },
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "Wait is a pause, not a permanent fix; set a review date."
+        },
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "Replacing does not have to mean buying new; a used or budget option can work."
+        },
+        {
+          "claimType": "EDITORIAL_ADVICE",
+          "claim": "Check with your landlord before repairing or replacing a chair that came with a rental."
+        }
+      ],
+      "utilityPlan": {
+        "promiseId": "33dc487c014bc19f88839c6c1b9781bdea7bb0aa14dd8584e7139db660f3bf17",
+        "sourceSections": [0]
+      },
+      "contentPackage": {
+        "version": "content-package@1",
+        "promiseId": "33dc487c014bc19f88839c6c1b9781bdea7bb0aa14dd8584e7139db660f3bf17",
+        "topicInputHash": "06c7e3635bcb06906c2597bd9b593e832a73d37f663d8566d7409e3a55bef73c",
+        "readerIntent": "A practical, standalone decision rule that tells a reader exactly when to wait, repair, or replace a broken chair using two clear conditions.",
+        "centralUtilityName": "Wait, Repair, or Replace? Chair Decision Rule",
+        "centralSource": {
+          "sectionIndex": 0,
+          "block": {
+            "type": "table",
+            "columns": ["If", "Choose"],
+            "rows": [
+              [
+                "The chair is safe to use or store while you decide AND the problem is limited to a loose joint, worn pad, minor wobble, or cosmetic damage",
+                "Wait or Repair"
+              ],
+              [
+                "The chair is unsafe, structurally cracked, missing a leg, OR the repair cost is close to or higher than the cost of a comparable replacement",
+                "Replace"
+              ]
+            ],
+            "caption": "Wait, Repair, or Replace? Chair Decision Rule"
+          }
+        },
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "CENTRAL",
+            "explanationGoal": "Present the complete two-condition decision rule as a standalone table so the reader can choose Wait, Repair, or Replace without reading the rest of the article."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain why a broken chair is a household budget decision and how the rule helps avoid overspending."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "EXPLANATION",
+            "explanationGoal": "Clarify the two conditions in plain language and show that they are the only branches in the rule."
+          },
+          {
+            "sectionIndex": 3,
+            "role": "APPLICATION",
+            "explanationGoal": "Define the Wait outcome and give practical examples of when waiting is the smart money move."
+          },
+          {
+            "sectionIndex": 4,
+            "role": "APPLICATION",
+            "explanationGoal": "Define the Repair outcome and list common repairable chair problems with suggested repair actions."
+          },
+          {
+            "sectionIndex": 5,
+            "role": "APPLICATION",
+            "explanationGoal": "Define the Replace outcome and give examples of when replacement is the better choice."
+          },
+          {
+            "sectionIndex": 6,
+            "role": "APPLICATION",
+            "explanationGoal": "Walk through the rule as a quick two-minute check and encourage saving the decision table."
+          },
+          {
+            "sectionIndex": 7,
+            "role": "SECONDARY",
+            "explanationGoal": "Provide a simple cost check to compare repair quotes with replacement prices before deciding."
+          },
+          {
+            "sectionIndex": 8,
+            "role": "APPLICATION",
+            "explanationGoal": "List next actions for each outcome so the reader can follow through after deciding."
+          },
+          {
+            "sectionIndex": 9,
+            "role": "EXPLANATION",
+            "explanationGoal": "Answer common questions about sentimental value, rentals, affordability, and using the rule for other furniture."
+          }
+        ],
+        "creativeRepresentations": ["DECISION_BRANCHES"]
+      }
+    },
+    "wordTarget": 1500,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "390d7fcc76245f60ccbe61462aba6866aa98a1321519ce282a0832a94d164968",
+        "name": "Canonical DECISION_RULE: Start Here: The Chair Repair Decision Rule",
+        "sourceSections": [0],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "table",
+          "caption": "Wait, Repair, or Replace? Chair Decision Rule",
+          "columns": ["If", "Choose"],
+          "rows": [
+            [
+              "The chair is safe to use or store while you decide AND the problem is limited to a loose joint, worn pad, minor wobble, or cosmetic damage",
+              "Wait or Repair"
+            ],
+            [
+              "The chair is unsafe, structurally cracked, missing a leg, OR the repair cost is close to or higher than the cost of a comparable replacement",
+              "Replace"
+            ]
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@2",
+      "inputHash": "06c7e3635bcb06906c2597bd9b593e832a73d37f663d8566d7409e3a55bef73c",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "Wait, Repair, or Replace? A Decision Rule for a Broken Chair",
+        "primaryKeyword": "chair repair decision rule",
+        "secondaryKeywords": ["chair repair decision rule practical guide"],
+        "notes": "Design a useful article and a complete central decision rule. Supporting examples and maintenance are secondary. Show all distinct named outcomes in the title, with explicit conditions. The complete rule must work without the article.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "DECISION_RULE",
+      "subject": "chair repair decision rule",
+      "cardinality": null,
+      "memberUnit": null,
+      "periodRequirement": null,
+      "minimumOutcomes": 2,
+      "requiredNamedMembers": [],
+      "requiredOutcomeSubjects": [["wait", "repair"], ["replace"]],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "Decision Rule",
+          "start": 28,
+          "end": 41,
+          "kind": "DECISION_RULE",
+          "weight": 12
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "decision rule",
+          "start": 13,
+          "end": 26,
+          "kind": "DECISION_RULE",
+          "weight": 8
+        },
+        {
+          "field": "secondaryKeywords.0",
+          "quote": "decision rule",
+          "start": 13,
+          "end": 26,
+          "kind": "DECISION_RULE",
+          "weight": 2
+        },
+        {
+          "field": "notes",
+          "quote": "decision rule",
+          "start": 47,
+          "end": 60,
+          "kind": "DECISION_RULE",
+          "weight": 18
+        },
+        {
+          "field": "notes",
+          "quote": "rule",
+          "start": 199,
+          "end": 203,
+          "kind": "DECISION_RULE",
+          "weight": 12
+        }
+      ],
+      "reasons": [],
+      "id": "33dc487c014bc19f88839c6c1b9781bdea7bb0aa14dd8584e7139db660f3bf17"
+    },
+    "selection": {
+      "objectIds": ["f4772174dece1666d295c9fcb4a4cc4eeb525eb2a11206f445ec206d968d3c6a"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [
+      {
+        "path": "claims.0",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      },
+      {
+        "path": "claims.1",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      },
+      {
+        "path": "claims.2",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      },
+      {
+        "path": "claims.3",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      },
+      {
+        "path": "claims.4",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      },
+      {
+        "path": "claims.5",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      },
+      {
+        "path": "claims.6",
+        "reason": "Brief claim labels are not evidence; not admitted to the plan"
+      }
+    ],
+    "id": "f91b8e6f73dac356f725bc15689fb1e4800ccf29fa993560e0d7076c6b86557d"
+  },
+  "article": {
+    "title": "Wait, Repair, or Replace? A Decision Rule for a Broken Chair",
+    "slug": "wait-repair-or-replace-a-decision-rule-for-a-broken-chair",
+    "excerpt": "A broken chair is a budget decision, not just a repair question. Use this simple two-condition rule to decide whether to wait, repair, or replace without overspending.",
+    "seoTitle": "Wait, Repair, or Replace? A Decision Rule for a Broken Chair",
+    "seoDescription": "Use this simple two-condition decision rule to decide whether to wait, repair, or replace a broken chair based on safety and cost.",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Start Here: The Chair Repair Decision Rule"
+      },
+      {
+        "type": "table",
+        "caption": "Wait, Repair, or Replace? Chair Decision Rule",
+        "columns": ["If", "Choose"],
+        "rows": [
+          [
+            "The chair is safe to use or store while you decide AND the problem is limited to a loose joint, worn pad, minor wobble, or cosmetic damage",
+            "Wait or Repair"
+          ],
+          [
+            "The chair is unsafe, structurally cracked, missing a leg, OR the repair cost is close to or higher than the cost of a comparable replacement",
+            "Replace"
+          ]
+        ],
+        "sourceObjectId": "390d7fcc76245f60ccbe61462aba6866aa98a1321519ce282a0832a94d164968"
+      },
+      {
+        "type": "paragraph",
+        "text": "When a chair breaks, the money question is simple: do you wait, repair, or replace? The table below gives you the complete rule in two conditions. Read the left column. If the first condition matches your situation, your answer is wait or repair. If the second condition matches, your answer is replace. That is the whole rule. You can use it right now, before you read anything else."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why a Broken Chair Is a Budget Decision, Not Just a Repair Question"
+      },
+      {
+        "type": "paragraph",
+        "text": "A broken chair is easy to treat as a one-off problem. You either fix it or you don't. But every chair in your home has three costs attached to it: what you paid for it, what it would cost to replace, and what it costs to repair. When it breaks, you are not just solving a furniture problem. You are deciding where a small amount of money goes."
+      },
+      {
+        "type": "paragraph",
+        "text": "The goal is not to fix everything or replace everything. The goal is to avoid spending on a chair that no longer fits your budget or your safety needs. A chair that wobbles but holds you is different from a chair that collapses. A chair with a torn seat cover is different from a chair with a cracked frame. The rule helps you tell the difference quickly, so you can make a money decision instead of an emotional one."
+      },
+      {
+        "type": "paragraph",
+        "text": "The same two conditions can apply to other small furniture, but chairs are a good place to start because they are common, replaceable, and often repairable. If you want a broader version of this kind of thinking, the repair-it-or-replace-it guide covers the same logic for other household items."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "The Two Conditions That Decide Everything"
+      },
+      {
+        "type": "paragraph",
+        "text": "The rule has only two branches. The first condition is about safety and scope. If the chair is safe to use or store while you decide, and the problem is limited to a loose joint, a worn pad, a minor wobble, or cosmetic damage, then your outcome is wait or repair. That means the chair is not an emergency. You have time to think, save, or fix it yourself."
+      },
+      {
+        "type": "paragraph",
+        "text": "The second condition is about danger and cost. If the chair is unsafe, structurally cracked, missing a leg, or the repair cost is close to or higher than the cost of a comparable replacement, then your outcome is replace. That means the chair is either a safety risk or a bad financial bet. In both cases, putting money into it does not make sense."
+      },
+      {
+        "type": "paragraph",
+        "text": "There are no other branches. You do not need to weigh sentimental value, match a set, or guess what a repair shop might say. You check the two conditions, and the rule gives you your answer. If you are between the two, the safe move is to treat the chair as unsafe until you know more, which puts you in the replace branch or the wait branch depending on what you find."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Keep the rule visible",
+        "text": "Save or screenshot the decision table. The next time a chair breaks, you can run the two conditions in under a minute without rereading the whole article."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Wait: When Doing Nothing for Now Is the Smart Money Move"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wait is the outcome when the chair is not urgent, the problem is minor, and you want to avoid spending before you have a plan. Waiting is not the same as ignoring. It is a deliberate pause. You are giving yourself time to save, gather quotes, or decide whether the chair still earns its place in your home."
+      },
+      {
+        "type": "paragraph",
+        "text": "A wobbly dining chair you can set aside for a few weeks is a wait. A chair with a torn seat cover you can live with until you find a replacement cover is a wait. A spare chair that is not used daily and has a minor issue is a wait. In each case, the chair is safe enough to store, and the problem is small enough that it does not force your hand."
+      },
+      {
+        "type": "paragraph",
+        "text": "A simple wait action is to move the chair out of daily use, note the problem somewhere you will see it, and set a review date. That date is when you will decide again. Waiting should not become permanent. If the review date comes and you still have not acted, treat that as a signal to either repair or replace, not to wait again."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Repair: When a Small Fix Saves You From Buying New"
+      },
+      {
+        "type": "paragraph",
+        "text": "Repair is the outcome when the chair is safe, the damage is limited, and a simple fix is available. This is the branch where a small amount of money or effort keeps a usable chair in your home. The key word is limited. If the frame is sound and the problem is hardware, padding, or surface damage, repair is usually on the table."
+      },
+      {
+        "type": "paragraph",
+        "text": "Common repairable issues include loose screws, worn glides, a squeaky joint, a minor fabric tear, and a wobbly leg that can be tightened. These are not structural failures. They are maintenance problems. A furniture repair kit, a screwdriver, or a replacement glide can often solve them without a trip to a professional."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before you commit, compare the repair cost to the replacement cost. If the fix is cheap and the chair is safe, repair is the money-smart choice. If the quote is high or the repair will take weeks, the cost check below will help you decide whether to lean toward replace instead."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Replace: When the Chair Has Reached the End of Its Useful Life"
+      },
+      {
+        "type": "paragraph",
+        "text": "Replace is the outcome when the chair is unsafe, the frame is cracked or broken, or the repair cost is not worth it. This is not a failure. It is a budget decision. Some chairs reach a point where the money you would put into them is better spent on a replacement that will last longer and keep you safe."
+      },
+      {
+        "type": "paragraph",
+        "text": "Examples include a chair with a snapped leg, a chair that collapses under weight, or a chair where the repair quote is higher than a new basic chair. In each case, the chair has crossed from repairable to replaceable. The rule does not ask you to feel bad about that. It asks you to stop spending on a chair that cannot be made safe or worth the cost."
+      },
+      {
+        "type": "paragraph",
+        "text": "A replace action starts with removing the chair from use so no one gets hurt. Then measure your space, set a replacement budget, and look for a comparable chair. Replacing does not have to mean buying new. A used or budget option can work if it is safe and fits your space. The point is to replace within a number you choose, not to upgrade by default."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to Use the Rule in Under Two Minutes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Run the two conditions as a quick yes-or-no check. First, ask whether the chair is safe to use or store and whether the problem is limited to a loose joint, worn pad, minor wobble, or cosmetic damage. If yes, your outcome is wait or repair. Choose wait if you cannot fix it now or want to save first. Choose repair if you can fix it now and the cost is low."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the first condition is not true, check the second. Is the chair unsafe, structurally cracked, missing a leg, or is the repair cost close to or higher than a comparable replacement? If yes, your outcome is replace. If neither condition fits cleanly, treat the chair as unsafe until you know more, which means replace or wait with the chair out of use."
+      },
+      {
+        "type": "paragraph",
+        "text": "That is the whole check. It takes less time than reading a product page. Save or screenshot the decision table so you can run it again the next time a chair breaks. If you want to make the money side easier, a sinking fund for household repairs can turn a surprise into a planned expense."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A Simple Cost Check Before You Decide"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before you commit to repair or replace, write down three things: the repair quote, the replacement price, and the time the repair will take. These three numbers turn a vague decision into a clear one. If the repair cost is more than half the price of a comparable replacement, lean toward replace. If the repair cost is low and the chair is safe, lean toward repair. If you are not sure, lean toward wait and set a review date."
+      },
+      {
+        "type": "paragraph",
+        "text": "This check is not about being cheap. It is about being honest. A repair that costs almost as much as a new chair is not a saving. A repair that costs a little and keeps a safe chair out of the landfill is a good use of money. The cost check simply makes that trade-off visible before you spend."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "When in doubt, wait",
+        "text": "If the chair is safe to store and you are unsure about the cost, wait. Use the time to get a second quote or save toward a replacement. Waiting is a valid budget move, not a delay tactic."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What to Do After You Decide"
+      },
+      {
+        "type": "paragraph",
+        "text": "For wait, move the chair out of daily use, set a reminder for your review date, and avoid spending until then. For repair, gather the tools or get a quote, then set a small repair budget so the cost does not creep. For replace, remove the chair from use, set a replacement budget, and shop within that number."
+      },
+      {
+        "type": "paragraph",
+        "text": "For all three outcomes, update your household budget if the decision changes your spending. A repair or replacement is a real expense, even if it is small. If you track your spending, this is a good moment to check whether you need a small sinking fund for home repairs. If you are building savings, the emergency fund guide can help you decide how much buffer to keep for surprises like this."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Quick FAQ"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What if the chair is sentimental?",
+            "a": "The rule still applies, but you may choose repair even if replace is cheaper. Sentimental value is a real reason to spend money, as long as you are honest that it is an emotional choice, not a financial one."
+          },
+          {
+            "q": "What if I rent and the chair came with the place?",
+            "a": "Check with your landlord before you repair or replace it. The chair may not be yours to change, and the cost may be the landlord's responsibility."
+          },
+          {
+            "q": "What if I cannot afford a replacement right now?",
+            "a": "Wait is a valid outcome. Move the chair out of use, set a review date, and use the time to save. A small sinking fund can make the replacement easier when the date arrives."
+          },
+          {
+            "q": "Can I use this rule for other furniture?",
+            "a": "Yes. The same two conditions, safety and cost, can apply to small furniture like side tables, stools, and shelves. The rule is not limited to chairs."
+          }
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "claimType": "EDITORIAL_ADVICE",
+        "claim": "If the repair cost is more than half the price of a comparable replacement, lean toward replace."
+      },
+      {
+        "claimType": "EDITORIAL_ADVICE",
+        "claim": "If the repair cost is low and the chair is safe, lean toward repair."
+      },
+      {
+        "claimType": "EDITORIAL_ADVICE",
+        "claim": "If you are not sure, lean toward wait and set a review date."
+      }
+    ]
+  }
+}

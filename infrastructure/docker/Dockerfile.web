@@ -1,0 +1,64 @@
+# BudgetTrellis web app (Next.js standalone).
+# Build context is the repo root:
+#   docker build -f infrastructure/docker/Dockerfile.web -t budgettrellis-web .
+#
+# Executed rehearsal evidence and limitations: docs/CODEX_AUDIT.md.
+
+FROM node:22-bookworm-slim AS base
+ENV PNPM_HOME=/pnpm
+ENV PATH="$PNPM_HOME:$PATH"
+RUN apt-get update && apt-get install -y --no-install-recommends openssl ca-certificates && rm -rf /var/lib/apt/lists/*
+RUN corepack enable
+
+# ---- deps: install workspace with lockfile ----
+FROM base AS deps
+WORKDIR /repo
+COPY package.json pnpm-workspace.yaml pnpm-lock.yaml ./
+COPY apps/web/package.json apps/web/
+COPY apps/worker/package.json apps/worker/
+COPY packages/config/package.json packages/config/
+COPY packages/shared/package.json packages/shared/
+COPY packages/finance/package.json packages/finance/
+COPY packages/ai/package.json packages/ai/
+COPY packages/database/package.json packages/database/
+COPY packages/content-engine/package.json packages/content-engine/
+COPY packages/creative-engine/package.json packages/creative-engine/
+COPY packages/analytics/package.json packages/analytics/
+COPY packages/queue/package.json packages/queue/
+COPY packages/services/package.json packages/services/
+RUN pnpm install --frozen-lockfile
+
+# ---- build: prisma client + next build (no DB required at build time) ----
+FROM deps AS build
+WORKDIR /repo
+COPY . .
+# prisma generate outputs to packages/database/src/generated (gitignored)
+RUN pnpm --filter @budgettrellis/database generate
+ARG NEXT_PUBLIC_SITE_URL=https://budgettrellis.com
+ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL
+ENV NEXT_TELEMETRY_DISABLED=1
+RUN pnpm --filter @budgettrellis/web build
+# React Client Manifest tripwire (incident 4227155966): a "successful" build
+# that emits a page manifest missing a client component 500s every SSR at
+# runtime. Fail the image build loudly instead.
+COPY scripts/verify-client-manifest.mjs /tmp/verify-client-manifest.mjs
+RUN node /tmp/verify-client-manifest.mjs /repo/apps/web
+
+# ---- runtime: standalone output only ----
+FROM node:22-bookworm-slim AS runtime
+WORKDIR /app
+ENV NODE_ENV=production
+ENV NEXT_TELEMETRY_DISABLED=1
+ENV PORT=3000
+ENV HOSTNAME=0.0.0.0
+RUN apt-get update && apt-get install -y --no-install-recommends openssl ca-certificates && rm -rf /var/lib/apt/lists/*
+RUN mkdir -p /data/storage && chown node:node /data/storage
+COPY --from=build --chown=node:node /repo/apps/web/.next/standalone ./
+# Next's tracing does not retain this workspace client's native query engine.
+# Prisma's bundled runtime resolves this path relative to apps/web at runtime.
+COPY --from=build --chown=node:node /repo/packages/database/src/generated/prisma ./apps/web/src/generated/prisma
+COPY --from=build --chown=node:node /repo/apps/web/.next/static ./apps/web/.next/static
+COPY --from=build --chown=node:node /repo/apps/web/public ./apps/web/public
+USER node
+EXPOSE 3000
+CMD ["node", "apps/web/server.js"]

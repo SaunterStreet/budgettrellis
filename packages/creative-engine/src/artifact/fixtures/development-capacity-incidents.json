@@ -1,0 +1,1081 @@
+{
+  "scope": "Exact retained source objects from frozen 75fab9f DEVELOPMENT run. Fresh-plan presentation regression only; not a real-provider yield claim.",
+  "cases": [
+    {
+      "id": "feq-holdout-reference-3",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "feq-holdout-reference-3",
+          "projectId": "isolated-live-canary",
+          "topicId": "feq-holdout-reference-3",
+          "briefId": "canary-brief-feq-holdout-reference-3",
+          "briefIdentity": "a2f03e362811bff0688f5b93a140637146618fac6e3322e37e1ee0903a5947b5"
+        },
+        "topicTitle": "An 8-Term Reference Guide to Household Reserve Notes",
+        "briefSnapshot": {
+          "angle": "Use 8 Household Reserve Terms: A Reference Guide for the reader task: An 8-Term Reference Guide to Household Reserve Notes.",
+          "outline": [
+            {
+              "heading": "Prepare the question you want to check",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use An 8-Term Reference Guide to Household Reserve Notes",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Match the reference to your own records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": ["household reserve terms", "household reserve terms practical guide"],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "fe8f1dfb0ee6b6ffb068e8f4e4d644efb63ed11fe7fa7ecde0a0a179ac26c659",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "fe8f1dfb0ee6b6ffb068e8f4e4d644efb63ed11fe7fa7ecde0a0a179ac26c659",
+            "topicInputHash": "c23b01dc442b1a070c3e27aab07b1b3f3ee7ea3a1e836b6b5dc6b451bff5bb1a",
+            "readerIntent": "Use 8 Household Reserve Terms: A Reference Guide to address An 8-Term Reference Guide to Household Reserve Notes.",
+            "centralUtilityName": "8 Household Reserve Terms: A Reference Guide",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["Term", "Meaning"],
+                "rows": [
+                  ["Target", "The reserve amount you aim to hold."],
+                  ["Saved", "The reserve amount you have set aside so far."],
+                  ["Needed", "The gap between target and saved."],
+                  ["Contribution", "The amount you add to the reserve each period."],
+                  ["Review date", "The date you next check the reserve record."],
+                  ["Purpose", "The stated use the reserve is held for."],
+                  ["Available", "The reserve portion you can draw on now."],
+                  ["Committed", "The reserve portion already assigned to a use."]
+                ],
+                "caption": "Eight household reserve terms and their meanings in a reader-owned record."
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain looking up a term in the displayed reference without reconstructing its definitions."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Help the reader act on the specific information they found: keep an unresolved entry open, verify a detail against its record, or use their completed personal copy for the task. Choose a concrete action supported by this source. Avoid article-purpose framing and do not repeat preparation or recite the object."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "bd865f2d49c3f59f3812ea8d13b08d014c4f2fc27ea9eeeb12e04f1da74acd56",
+            "name": "Canonical REFERENCE: Use An 8-Term Reference Guide to Household Reserve Notes",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Eight household reserve terms and their meanings in a reader-owned record.",
+              "columns": ["Term", "Meaning"],
+              "rows": [
+                ["Target", "The reserve amount you aim to hold."],
+                ["Saved", "The reserve amount you have set aside so far."],
+                ["Needed", "The gap between target and saved."],
+                ["Contribution", "The amount you add to the reserve each period."],
+                ["Review date", "The date you next check the reserve record."],
+                ["Purpose", "The stated use the reserve is held for."],
+                ["Available", "The reserve portion you can draw on now."],
+                ["Committed", "The reserve portion already assigned to a use."]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "c23b01dc442b1a070c3e27aab07b1b3f3ee7ea3a1e836b6b5dc6b451bff5bb1a",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "An 8-Term Reference Guide to Household Reserve Notes",
+            "primaryKeyword": "household reserve terms",
+            "secondaryKeywords": ["household reserve terms practical guide"],
+            "notes": "Required members: Target | Saved | Needed | Contribution | Review date | Purpose | Available | Committed. Define each term in this reader-owned record; do not invent eligibility, legal rights or guarantees.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "REFERENCE",
+          "subject": "household reserve terms",
+          "cardinality": 8,
+          "memberUnit": "term",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [
+            "Target",
+            "Saved",
+            "Needed",
+            "Contribution",
+            "Review date",
+            "Purpose",
+            "Available",
+            "Committed"
+          ],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Reference",
+              "start": 10,
+              "end": 19,
+              "kind": "REFERENCE",
+              "weight": 6
+            },
+            {
+              "field": "title",
+              "quote": "8-Term",
+              "start": 3,
+              "end": 9,
+              "kind": "REFERENCE",
+              "weight": 15
+            }
+          ],
+          "reasons": [],
+          "id": "fe8f1dfb0ee6b6ffb068e8f4e4d644efb63ed11fe7fa7ecde0a0a179ac26c659"
+        },
+        "selection": {
+          "objectIds": ["9d48ff9d8e4fdd6d8ec4b593603c1aaa4ff93ecc45e4a90ad8255d8529d2ad40"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "dac74f6611de4f84cb445a47a5842886413f882446b61518c296be432e973d31"
+      },
+      "article": {
+        "title": "An 8-Term Reference Guide to Household Reserve Notes",
+        "slug": "an-8-term-reference-guide-to-household-reserve-notes",
+        "excerpt": "You may be reviewing a household reserve record and need a shared vocabulary for what you see.",
+        "seoTitle": "An 8-Term Reference Guide to Household Reserve Notes",
+        "seoDescription": "You may be reviewing a household reserve record and need a shared vocabulary for what you see.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You may be reviewing a household reserve record and need a shared vocabulary for what you see. Perhaps you are describing a reserve to a partner, checking whether a figure matches the label you have in mind, or preparing notes before a review. The reference guide gives you eight terms and their meanings, so you can compare each definition with the entry you are working on and decide whether the label fits."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Prepare the question you want to check"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you open the reference, gather the records that describe your reserve: the note or statement showing what you aim to hold, what you have set aside, what you add each period, the date you next check the record, the stated use, and the portions you can draw on now or have already assigned. Keep these together so you can compare each definition with the matching entry. If a record is missing, note which detail you still need rather than guessing. The guide defines terms; it does not tell you which records you must keep or how often to review them."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Use An 8-Term Reference Guide to Household Reserve Notes"
+          },
+          {
+            "type": "paragraph",
+            "text": "Find the term you want to check and read its meaning in the same row. Compare that definition with the entry or situation you are describing, keeping the term and meaning together in any personal notes. Use the definition as written. If you cannot confirm the detail needed to apply a term, keep that question open and check the relevant record before assigning the label."
+          },
+          {
+            "sourceObjectId": "bd865f2d49c3f59f3812ea8d13b08d014c4f2fc27ea9eeeb12e04f1da74acd56",
+            "type": "table",
+            "caption": "Eight household reserve terms and their meanings in a reader-owned record.",
+            "columns": ["Term", "Meaning"],
+            "rows": [
+              ["Target", "The reserve amount you aim to hold."],
+              ["Saved", "The reserve amount you have set aside so far."],
+              ["Needed", "The gap between target and saved."],
+              ["Contribution", "The amount you add to the reserve each period."],
+              ["Review date", "The date you next check the reserve record."],
+              ["Purpose", "The stated use the reserve is held for."],
+              ["Available", "The reserve portion you can draw on now."],
+              ["Committed", "The reserve portion already assigned to a use."]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Match the reference to your own records"
+          },
+          {
+            "type": "paragraph",
+            "text": "After you compare a definition with your record, write down what you found beside the relevant entry in your own copy. If the definition and the entry do not match, leave that question open and check the underlying record before you assign the term. For a detail you have not confirmed, such as the date you next check the reserve, verify it against the record and update your note. You can also mark which term you used so a later review starts from the same comparison."
+          }
+        ],
+        "claims": []
+      }
+    },
+    {
+      "id": "aq-holdout-additional-1",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "aq-holdout-additional-1",
+          "projectId": "isolated-live-canary",
+          "topicId": "aq-holdout-additional-1",
+          "briefId": "canary-brief-aq-holdout-additional-1",
+          "briefIdentity": "f4e11624817a3286c7c7854ac8a14e3e9cc7a5784927b24539814dc47c275ccc"
+        },
+        "topicTitle": "12 Simple Alternatives to Buying New Storage Containers",
+        "briefSnapshot": {
+          "angle": "Use 12 Simple Storage Container Alternatives for the reader task: 12 Simple Alternatives to Buying New Storage Containers.",
+          "outline": [
+            {
+              "heading": "Prepare your choices and records",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use 12 Simple Alternatives to Buying New Storage Containers",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Apply the suggestions to your own situation",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": [
+            "storage container alternatives",
+            "storage container alternatives practical guide"
+          ],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "316e9dbf9d17caa3f0cc362bab900c8f68ea92e7297fc489afc936d6819b800c",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "316e9dbf9d17caa3f0cc362bab900c8f68ea92e7297fc489afc936d6819b800c",
+            "topicInputHash": "dd4c039ea5ae087f0d835acd35b2ed9e15b66202e26a72f121e24b65da76d318",
+            "readerIntent": "Use 12 Simple Storage Container Alternatives to address 12 Simple Alternatives to Buying New Storage Containers.",
+            "centralUtilityName": "12 Simple Storage Container Alternatives",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Cardboard boxes with cut-down sides",
+                  "Shoe boxes and boot boxes",
+                  "Glass jars with screw lids",
+                  "Plastic takeout tubs",
+                  "Metal tins and biscuit tins",
+                  "Woven baskets and wicker trays",
+                  "Fabric tote bags and pouches",
+                  "Wooden crates and wine boxes",
+                  "Drawer dividers from cardboard",
+                  "Zip-top bags in labelled sizes",
+                  "Buckets and pails with lids",
+                  "Repurposed gift boxes and lids"
+                ]
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain consulting the displayed suggestions without enumerating them again or inventing their properties."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Help the reader act on the specific information they found: keep an unresolved entry open, verify a detail against its record, or use their completed personal copy for the task. Choose a concrete action supported by this source. Avoid article-purpose framing and do not repeat preparation or recite the object."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+            "authoringVersion": "article-skeleton@3"
+          }
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "15d4b8ec11f0ed142f2d44dfc4783d201c8cad892e994c91dfbdcd0e91a80b93",
+            "name": "Canonical COUNTED_LIST: Use 12 Simple Alternatives to Buying New Storage Containers",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Cardboard boxes with cut-down sides",
+                "Shoe boxes and boot boxes",
+                "Glass jars with screw lids",
+                "Plastic takeout tubs",
+                "Metal tins and biscuit tins",
+                "Woven baskets and wicker trays",
+                "Fabric tote bags and pouches",
+                "Wooden crates and wine boxes",
+                "Drawer dividers from cardboard",
+                "Zip-top bags in labelled sizes",
+                "Buckets and pails with lids",
+                "Repurposed gift boxes and lids"
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "dd4c039ea5ae087f0d835acd35b2ed9e15b66202e26a72f121e24b65da76d318",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "12 Simple Alternatives to Buying New Storage Containers",
+            "primaryKeyword": "storage container alternatives",
+            "secondaryKeywords": ["storage container alternatives practical guide"],
+            "notes": "A complete central source object, with only reader-controlled suggestions; no numerical benefit claims.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "COUNTED_LIST",
+          "subject": "storage container alternatives",
+          "cardinality": 12,
+          "memberUnit": "alternatives",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "12 Simple Alternatives",
+              "start": 0,
+              "end": 22,
+              "kind": "COUNTED_LIST",
+              "weight": 15
+            }
+          ],
+          "reasons": [],
+          "id": "316e9dbf9d17caa3f0cc362bab900c8f68ea92e7297fc489afc936d6819b800c"
+        },
+        "selection": {
+          "objectIds": ["8d6f81839cc4728c92aad62a5bd5922f29ade9de78a0fb9d99ab7b91dcf316ca"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "249a42bbbd50693ab6a3528a6baec42edfc0805fe160ef491dd94c90b52eabe5"
+      },
+      "article": {
+        "title": "12 Simple Alternatives to Buying New Storage Containers",
+        "slug": "12-simple-alternatives-to-buying-new-storage-containers",
+        "excerpt": "You are sorting through a crowded shelf, cupboard, or drawer and want to avoid buying new storage containers.",
+        "seoTitle": "12 Simple Alternatives to Buying New Storage Containers",
+        "seoDescription": "You are sorting through a crowded shelf, cupboard, or drawer and want to avoid buying new storage containers.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You are sorting through a crowded shelf, cupboard, or drawer and want to avoid buying new storage containers. The list gives you a set of simple alternatives to consider, from cardboard boxes with cut-down sides to repurposed gift boxes and lids. Read the names as prompts for what you might already own or could adapt, then decide which ones fit the space and items you are organizing."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Prepare your choices and records"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you match any name to your situation, gather the records that describe what you are storing and where it will go. Measure the available shelf, drawer, or floor space, note the weight and dimensions of the items, and check whether the location is damp, dusty, or exposed to pests. Collect any containers you already have so you can compare them directly with the list. Keep your own notes about which materials suit the conditions you found, because the list supplies names only and does not state capacity, durability, or suitability for a particular environment."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Use 12 Simple Alternatives to Buying New Storage Containers"
+          },
+          {
+            "type": "paragraph",
+            "text": "Read the complete set of names alongside your own plan or records. Use each name as a prompt to check what applies to your situation, keeping any necessary qualification with that name. Make a personal copy if you want to record your choices. When you cannot confirm a detail, note what you need to check beside the relevant entry rather than filling the gap with a guess."
+          },
+          {
+            "sourceObjectId": "15d4b8ec11f0ed142f2d44dfc4783d201c8cad892e994c91dfbdcd0e91a80b93",
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Cardboard boxes with cut-down sides",
+              "Shoe boxes and boot boxes",
+              "Glass jars with screw lids",
+              "Plastic takeout tubs",
+              "Metal tins and biscuit tins",
+              "Woven baskets and wicker trays",
+              "Fabric tote bags and pouches",
+              "Wooden crates and wine boxes",
+              "Drawer dividers from cardboard",
+              "Zip-top bags in labelled sizes",
+              "Buckets and pails with lids",
+              "Repurposed gift boxes and lids"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Apply the suggestions to your own situation"
+          },
+          {
+            "type": "paragraph",
+            "text": "Once you have compared the list with your records, write down the alternatives you can use and the ones you still need to verify. For any entry you cannot confirm, such as whether a lid fits or a material tolerates moisture, leave it unresolved and check that detail against the actual container or its label before committing. Use your completed personal copy to guide what you gather, adapt, or set aside, and revisit an open entry only after you have confirmed the missing fact."
+          }
+        ],
+        "claims": []
+      }
+    },
+    {
+      "id": "aq-holdout-calculation-2",
+      "plan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "aq-holdout-calculation-2",
+          "projectId": "isolated-live-canary",
+          "topicId": "aq-holdout-calculation-2",
+          "briefId": "canary-brief-aq-holdout-calculation-2",
+          "briefIdentity": "5baa1281a5b62d951582a007d22954a4ded4e6f6174d072f549aa3056017e407"
+        },
+        "topicTitle": "Calculate What Share of a Travel Goal You Have Saved",
+        "briefSnapshot": {
+          "angle": "Use Travel Savings Percent Worked Example for the reader task: Calculate What Share of a Travel Goal You Have Saved.",
+          "outline": [
+            {
+              "heading": "Check your calculation inputs",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Calculate What Share of a Travel Goal You Have Saved",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            },
+            {
+              "heading": "Use the result in your own review",
+              "points": [],
+              "blockTypes": ["heading", "paragraph"]
+            }
+          ],
+          "keywords": [
+            "travel savings percent calculation",
+            "travel savings percent calculation practical guide"
+          ],
+          "wordTarget": 800,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "5e6af7c4fb1e2e55f3470fd9e1f25ce6f034c558502bba5af1b6d7e282918506",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "5e6af7c4fb1e2e55f3470fd9e1f25ce6f034c558502bba5af1b6d7e282918506",
+            "topicInputHash": "9447b1d21ba463b797446bd9ec1bb28d5c786ea9948bbd3ad422dfbfc2309cf5",
+            "readerIntent": "Use Travel Savings Percent Worked Example to address Calculate What Share of a Travel Goal You Have Saved.",
+            "centralUtilityName": "Travel Savings Percent Worked Example",
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Explain reading the named inputs and checked result qualitatively, without recomputing or adding arithmetic."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Help the reader act on the specific information they found: keep an unresolved entry open, verify a detail against its record, or use their completed personal copy for the task. Choose a concrete action supported by this source. Avoid article-purpose framing and do not repeat preparation or recite the object."
+              }
+            ],
+            "creativeRepresentations": ["CHECKED_CALCULATION"],
+            "authoringVersion": "article-skeleton@3"
+          },
+          "calculationRequests": [
+            {
+              "kind": "percent",
+              "purpose": "ILLUSTRATIVE_ASSUMPTION",
+              "sourceSection": 1,
+              "inputs": {
+                "value": 150,
+                "total": 600
+              },
+              "labels": {
+                "value": "Amount saved for travel",
+                "total": "Travel goal amount",
+                "percent": "Share of goal saved"
+              }
+            }
+          ]
+        },
+        "wordTarget": 800,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "1aa58041c3471b03b04171e5ee51c5bcea2b4eba4b89565495064597dba09bd3",
+            "name": "Illustrative calculation 1",
+            "sourceSections": [1],
+            "verification": "MATH_VERIFIED",
+            "block": {
+              "type": "example",
+              "title": "Illustrative calculation",
+              "body": "Illustrative assumptions, not typical or recommended figures: Travel goal amount = 600; Amount saved for travel = 150.",
+              "result": "Share of goal saved: 25%",
+              "check": {
+                "kind": "percent",
+                "inputs": {
+                  "value": 150,
+                  "total": 600
+                },
+                "expect": {
+                  "percent": 25
+                }
+              }
+            }
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Percentage calculation: percentage 25%.",
+            "title": "Checked calculation"
+          }
+        ],
+        "readerPromise": {
+          "version": "reader-promise@7",
+          "inputHash": "9447b1d21ba463b797446bd9ec1bb28d5c786ea9948bbd3ad422dfbfc2309cf5",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "Calculate What Share of a Travel Goal You Have Saved",
+            "primaryKeyword": "travel savings percent calculation",
+            "secondaryKeywords": ["travel savings percent calculation practical guide"],
+            "notes": "Worked-example assumptions only: percent value 150 and total 600. Code owns the result.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "CALCULATION",
+          "subject": "travel savings percent calculation",
+          "cardinality": null,
+          "memberUnit": null,
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Calculate",
+              "start": 0,
+              "end": 9,
+              "kind": "CALCULATION",
+              "weight": 12
+            },
+            {
+              "field": "title",
+              "quote": "What Share",
+              "start": 10,
+              "end": 20,
+              "kind": "CALCULATION",
+              "weight": 12
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "calculation",
+              "start": 23,
+              "end": 34,
+              "kind": "CALCULATION",
+              "weight": 8
+            },
+            {
+              "field": "secondaryKeywords.0",
+              "quote": "calculation",
+              "start": 23,
+              "end": 34,
+              "kind": "CALCULATION",
+              "weight": 2
+            }
+          ],
+          "reasons": [],
+          "id": "5e6af7c4fb1e2e55f3470fd9e1f25ce6f034c558502bba5af1b6d7e282918506"
+        },
+        "selection": {
+          "objectIds": ["ef930d29f059c5acd894489a2a9a85c0d684b1152741ee6ba4aed106af3381b7"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "71942c03f5754c923c483ca754b31adb33eec813ae50fe63faec8cdb1aa5b5d6"
+      },
+      "article": {
+        "title": "Calculate What Share of a Travel Goal You Have Saved",
+        "slug": "calculate-what-share-of-a-travel-goal-you-have-saved",
+        "excerpt": "You want to know how much of a travel goal your savings already cover, and the displayed worked example shows that comparison directly.",
+        "seoTitle": "Calculate What Share of a Travel Goal You Have Saved",
+        "seoDescription": "You want to know how much of a travel goal your savings already cover, and the displayed worked example shows that comparison directly.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You want to know how much of a travel goal your savings already cover, and the displayed worked example shows that comparison directly. It pairs a travel goal amount with an amount saved for travel, then reports the share of the goal saved. Use it when you have both figures for your own trip and want to see the relationship between them before deciding what to do next."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Check your calculation inputs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you compare anything, collect the two figures the example relies on: the total cost of the travel goal you are measuring against, and the amount you have actually set aside for that trip. Pull both from the same source or point in time so the comparison stays meaningful. If either figure is still an estimate or you have not confirmed it, note that beside the number rather than treating it as settled. The example itself supplies illustrative figures only, so your own inputs must come from your records, not from its printed values."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Calculate What Share of a Travel Goal You Have Saved"
+          },
+          {
+            "type": "paragraph",
+            "text": "This is a static worked example. Read the named inputs, operation and checked result together; the printed result belongs to those supplied inputs. Keep those labels beside the result when reviewing what it shows. To apply the same operation to different figures, use a separate calculator or spreadsheet you control and verify your own inputs there."
+          },
+          {
+            "sourceObjectId": "1aa58041c3471b03b04171e5ee51c5bcea2b4eba4b89565495064597dba09bd3",
+            "type": "example",
+            "title": "Illustrative calculation",
+            "body": "Illustrative assumptions, not typical or recommended figures: Travel goal amount = 600; Amount saved for travel = 150.",
+            "result": "Share of goal saved: 25%",
+            "check": {
+              "kind": "percent",
+              "inputs": {
+                "value": 150,
+                "total": 600
+              },
+              "expect": {
+                "percent": 25
+              }
+            }
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Use the result in your own review"
+          },
+          {
+            "type": "paragraph",
+            "text": "Once you have the share of your goal saved, write it down next to the goal amount and the amount saved so the three stay together. If the figure rests on an unconfirmed balance or an estimated trip cost, leave that entry open and check the detail against the account or quote before relying on it. You can also enter your own figures into a separate calculator or spreadsheet you control to apply the same operation, then keep that result with your notes for your own review."
+          }
+        ],
+        "claims": [
+          {
+            "claimType": "CALCULATED_FACT",
+            "claim": "Percentage calculation: percentage 25%.",
+            "title": "Checked calculation"
+          }
+        ]
+      }
+    }
+  ]
+}

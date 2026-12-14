@@ -1,0 +1,16 @@
+packages:
+  - apps/*
+  - packages/*
+# Local filesystem paths must be explicitly approved in pnpm 10.
+onlyBuiltDependencies:
+  - '@prisma/client'
+  - '@prisma/engines'
+  - prisma
+  - esbuild
+  - sharp
+  - playwright
+  - unrs-resolver
+
+# Security patch for Next.js's pinned PostCSS 8 dependency.
+overrides:
+  postcss: ^8.5.23

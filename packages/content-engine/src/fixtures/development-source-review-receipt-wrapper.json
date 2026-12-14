@@ -1,0 +1,138 @@
+{
+  "source": "Exact real-provider development incident at1b3d103: source valid, critic receipt malformed",
+  "topic": {
+    "title": "A 4-Term Reference Guide to Group Contribution Labels",
+    "primaryKeyword": "a 4-term reference guide to group contribution labels",
+    "secondaryKeywords": [],
+    "notes": "Required members: Expected contribution | Received contribution | Unconfirmed contribution | Returned contribution. Define these labels only within this reader-owned record. No accounting standards, legal rights or guarantees.",
+    "searchIntent": "informational practical guidance",
+    "pinterestIntent": "PINTEREST_ORIENTED"
+  },
+  "promise": {
+    "version": "reader-promise@7",
+    "inputHash": "eb1fe22cee6d2de45b6eb5e8e2941750f594eb7e1873b8cbe1b3b3f8969cac48",
+    "origin": "TOPIC",
+    "topicSnapshot": {
+      "title": "A 4-Term Reference Guide to Group Contribution Labels",
+      "primaryKeyword": "a 4-term reference guide to group contribution labels",
+      "secondaryKeywords": [],
+      "notes": "Required members: Expected contribution | Received contribution | Unconfirmed contribution | Returned contribution. Define these labels only within this reader-owned record. No accounting standards, legal rights or guarantees.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED",
+      "briefIntent": ""
+    },
+    "kind": "REFERENCE",
+    "subject": "a 4-term reference guide to group contribution labels",
+    "cardinality": 4,
+    "memberUnit": "term",
+    "periodRequirement": null,
+    "minimumOutcomes": 0,
+    "requiredNamedMembers": [
+      "Expected contribution",
+      "Received contribution",
+      "Unconfirmed contribution",
+      "Returned contribution"
+    ],
+    "requiredOutcomeSubjects": [],
+    "standalone": true,
+    "provenance": "CERTIFIED_SOURCE_ONLY",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Reference",
+        "start": 9,
+        "end": 18,
+        "kind": "REFERENCE",
+        "weight": 6
+      },
+      {
+        "field": "title",
+        "quote": "4-Term",
+        "start": 2,
+        "end": 8,
+        "kind": "REFERENCE",
+        "weight": 15
+      },
+      {
+        "field": "primaryKeyword",
+        "quote": "reference",
+        "start": 9,
+        "end": 18,
+        "kind": "REFERENCE",
+        "weight": 4
+      },
+      {
+        "field": "primaryKeyword",
+        "quote": "4-term",
+        "start": 2,
+        "end": 8,
+        "kind": "REFERENCE",
+        "weight": 10
+      }
+    ],
+    "reasons": [],
+    "id": "9aeb27712cd1287e7f09178714b29107766c126be70450c7ba2e8314d6da7914"
+  },
+  "sourceResponse": {
+    "id": 278,
+    "topicId": "ar2-holdout-40",
+    "task": "brief.generate",
+    "promptVersion": "brief-source-design@19",
+    "startedAt": "2026-10-07T05:53:32.868Z",
+    "state": "IN_FLIGHT",
+    "meta": {
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "promptVersion": "brief-source-design@19",
+      "timestamp": "2026-10-07T05:53:36.559Z",
+      "inputTokens": 2218,
+      "outputTokens": 755,
+      "totalTokens": 2973,
+      "thinkingTokens": 655,
+      "imageEvaluations": 0,
+      "tokenUsageSource": "provider",
+      "estimatedCostUsd": 0.001571,
+      "latencyMs": 3690
+    },
+    "data": {
+      "centralUtilityName": "4-Term Reference Guide to Group Contribution Labels",
+      "centralSource": {
+        "type": "table",
+        "columns": ["Term", "Meaning"],
+        "rows": [
+          ["Expected contribution", "Planned amount a participant intends to give."],
+          ["Received contribution", "Amount actually given and recorded as received."],
+          ["Unconfirmed contribution", "Amount mentioned or expected but not yet received."],
+          ["Returned contribution", "Amount given back to the original contributor."]
+        ],
+        "caption": "Reader-owned labels for tracking group contributions."
+      }
+    }
+  },
+  "receiptResponse": {
+    "id": 279,
+    "topicId": "ar2-holdout-40",
+    "task": "brief.source-review",
+    "promptVersion": "source-utility-review@13",
+    "startedAt": "2026-10-07T05:53:36.577Z",
+    "state": "IN_FLIGHT",
+    "meta": {
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "promptVersion": "source-utility-review@13",
+      "timestamp": "2026-10-07T05:53:40.107Z",
+      "inputTokens": 1347,
+      "outputTokens": 600,
+      "totalTokens": 1947,
+      "thinkingTokens": 589,
+      "imageEvaluations": 0,
+      "tokenUsageSource": "provider",
+      "estimatedCostUsd": 0.001124,
+      "latencyMs": 3528
+    },
+    "data": {
+      "type": "json_object",
+      "issue": null
+    }
+  }
+}

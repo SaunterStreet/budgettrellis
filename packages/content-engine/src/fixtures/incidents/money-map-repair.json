@@ -1,0 +1,816 @@
+{
+  "id": "d72c382f-e872-4d56-9aa2-59dbdeb90e7c",
+  "title": "How to Build a One-Page Monthly Money Map",
+  "content": {
+    "blocks": [
+      {
+        "text": "Budgeting apps are great, but sometimes they add more noise than clarity. If you've ever opened a spreadsheet, felt your eyes glaze over, and closed it without changing a thing, you're not alone. The problem usually isn't you \u2014 it's the format. A one-page money map strips away the clutter and gives you a single, honest snapshot of your month. It's not about restriction. It's about knowing where things stand so you can make calm decisions instead of panicked ones.",
+        "type": "paragraph"
+      },
+      {
+        "text": "This guide walks you through building your own one-page map from scratch. You'll set up three simple zones, fill in a few numbers, and use the page as a living tool you update in minutes each week. No fancy software required. A notebook page, a whiteboard, or a single digital note all work.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Why a One-Page Map Beats a Complicated Spreadsheet",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "list",
+        "items": [
+          "List what belongs in Fixed Bills: rent or mortgage, utilities, insurance, phone, subscriptions, loan minimums, and anything with a due date.",
+          "List what belongs in Flexible Buckets: groceries, gas or transit, eating out, personal spending, household supplies.",
+          "List what belongs in Goals & Buffer: emergency fund, sinking funds, and any short-term savings target.",
+          "List what to leave off the page: investment account balances, net worth tracking, and long-term retirement projections."
+        ],
+        "ordered": true,
+        "sourceObjectId": "d5983bd34e595c5ba4960222abcfbdd8a95434c6c56755d1cfdf372c4b41d75a"
+      },
+      {
+        "rows": [
+          ["Zone", ""],
+          ["Line Item", ""],
+          ["Amount", ""],
+          ["Due Date", ""],
+          ["Status", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Zone", "Line Item", "Amount", "Due Date", "Status"],
+        "sourceObjectId": "3d4591b1deef93857618bbaaebd1936844cfe9132b7b6cb6c22fcb9044bdeb55"
+      },
+      {
+        "rows": [
+          ["Zone", ""],
+          ["Line Item", ""],
+          ["Planned Amount", ""],
+          ["Actual Amount", ""],
+          ["Difference", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Zone", "Line Item", "Planned Amount", "Actual Amount", "Difference"],
+        "sourceObjectId": "4abcc146c1919c578d51928ba628aa920ba98f600d6cdf20944313c4c864b078"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Day 1: Open the page and write the actual amount spent in each bucket so far this month.",
+          "Day 2: Circle any bucket where actual is already above planned.",
+          "Day 3: Move money from the buffer line into the over-budget bucket, or cut the next planned spend in that bucket.",
+          "Day 4: Confirm the next seven days of bills are covered by what is still in the account.",
+          "Day 5: Write one adjustment for the coming week on the sheet itself."
+        ],
+        "ordered": true,
+        "sourceObjectId": "b8838edc30141f08e9a43cc9aa79c893a25ae96802f19fb9859d70db8cd1efd8"
+      },
+      {
+        "body": "Illustrative assumptions, not typical or recommended figures: goal = 3000; months = 12.",
+        "type": "example",
+        "check": {
+          "kind": "savings-goal",
+          "expect": { "monthlyDollars": 250 },
+          "inputs": { "months": 12, "goalDollars": 3000 },
+          "operation": {
+            "name": "Illustrative savings goal",
+            "cadence": "MONTHLY",
+            "periods": 12,
+            "amountDollars": 250
+          }
+        },
+        "title": "Illustrative calculation",
+        "result": "$3000 \u00f7 12 = $250.00 per month (rounded to cents).",
+        "sourceObjectId": "0881866d370e32d491ac608c5966f8467a4c40342be2ce49e65830b12d7fee1d"
+      },
+      {
+        "text": "Complex budgets fail for a simple reason: they ask too much of you on days when you have the least to give. A one-page map flips that. It shows only what you need to make the next decision \u2014 what's coming in, what's going out, and what you're setting aside. Everything else lives somewhere else.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The map also works with real life. If your income changes or an expense pops up, you adjust one line instead of rebuilding a whole system. That flexibility is what keeps you coming back to it. For a deeper look at handling variable pay, see our guide on planning bills when your paycheck changes every time.",
+        "type": "paragraph"
+      },
+      { "text": "The Three Zones of Your Money Map", "type": "heading", "level": 2 },
+      {
+        "text": "Every dollar you plan to spend or save belongs in one of three zones. Keeping them separate helps you see which costs are locked in, which you control, and which are building your future.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Fixed Bills: rent or mortgage, utilities, insurance, phone, subscriptions, loan minimums, and anything with a due date.",
+          "Flexible Buckets: groceries, gas or transit, eating out, personal spending, household supplies.",
+          "Goals & Buffer: emergency fund, sinking funds, and any short-term savings target."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "Leave investment account balances, net worth tracking, and long-term retirement projections off the page. Those belong in a separate review you do a few times a year, not in your monthly decision-making tool.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Put your money map somewhere you'll see it daily \u2014 the fridge, a bulletin board, or the notes app on your phone's home screen. Out of sight really is out of mind.",
+        "type": "callout",
+        "title": "Keep it visible",
+        "variant": "tip"
+      },
+      { "text": "Step 1: List Your Fixed Bills", "type": "heading", "level": 2 },
+      {
+        "text": "Start with the costs that don't change much and have a due date. Write each one on a single line. Include the amount and the day it's due. If a bill varies \u2014 like a utility \u2014 use your best guess from recent months. You can refine it later.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The goal here isn't perfection. It's to see the full picture of what's already committed before you decide anything else. This is the foundation of your map.",
+        "type": "paragraph"
+      },
+      { "text": "Step 2: Set Flexible Buckets", "type": "heading", "level": 2 },
+      {
+        "text": "Flexible spending is where most budgets get fuzzy. Instead of tracking every coffee, group your spending into a few broad buckets. Common ones: groceries, transportation, eating out, and personal spending. Give each bucket a target amount for the month \u2014 a number you'd feel good about, not a number that makes you miserable.",
+        "type": "paragraph"
+      },
+      {
+        "text": "These targets are guesses at first. That's fine. The map is a living document. After a month or two, you'll see which buckets are realistic and which need adjusting. For a focused approach to cutting impulse spending, try our 7-day no-spend reset.",
+        "type": "paragraph"
+      },
+      { "text": "Step 3: Add Goals and a Buffer", "type": "heading", "level": 2 },
+      {
+        "text": "Goals are the fun part \u2014 the things you're saving toward. A buffer is the quiet hero. It's a small, flexible amount you leave unassigned each month to absorb surprises: a higher electric bill, a friend's birthday, a minor car repair. Without a buffer, every surprise becomes a crisis.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're building an emergency fund, start there. Even a small buffer changes how your month feels. For a step-by-step plan, see how to build an emergency fund without feeling broke.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 4: Do the Math (It's Simpler Than You Think)",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Add up your fixed bills, your flexible bucket targets, and your goal contributions. Compare that total to your expected income. If you're over, you have three levers: reduce a flexible bucket, pause a goal temporarily, or find more income. If you're under, great \u2014 send the extra to a goal or your buffer.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For savings goals, the math is straightforward. Suppose you're saving toward a specific target over a set number of months. You divide the goal by the months. That gives you a monthly contribution. Here's an illustrative example:",
+        "type": "paragraph"
+      },
+      {
+        "text": "In this illustrative plan, $3000.00 divided across 12 contributions is $250.00 per month, rounded to cents. Each contribution represents approximately 8.33% of the goal before currency rounding. The cents-level amount is $250.00. These are illustrative assumptions, not typical or recommended figures \u2014 your own goal and timeline will be different.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Breaking a big goal into monthly pieces makes it feel possible. You're not saving 'a lot' \u2014 you're saving one manageable amount each month.",
+        "type": "callout",
+        "title": "Why this matters",
+        "variant": "info"
+      },
+      { "text": "Step 5: Lay It Out on One Page", "type": "heading", "level": 2 },
+      {
+        "text": "Now you're ready to format. You can use a simple table with columns for zone, line item, amount, due date, and status. Here's a template you can copy by hand or into a note:",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["Zone", "", "", "", "", ""],
+          ["Line Item", "", "", "", "", ""],
+          ["Amount", "", "", "", "", ""],
+          ["Due Date", "", "", "", "", ""],
+          ["Status", "", "", "", "", ""]
+        ],
+        "type": "table",
+        "caption": "One-page money map template",
+        "columns": ["Field", "Zone", "Line Item", "Amount", "Due Date", "Status"]
+      },
+      {
+        "text": "The 'Status' column is for a quick mark: paid, pending, or skipped. That's it. No color-coding, no formulas. Just a clear line for each item.",
+        "type": "paragraph"
+      },
+      { "text": "Step 6: Track Actual vs. Planned", "type": "heading", "level": 2 },
+      {
+        "text": "A map you never update is just a wish list. The real power comes from comparing what you planned to what actually happened. Add a second small table for this \u2014 or use the same page with a few extra columns.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["Zone", "", "", "", "", ""],
+          ["Line Item", "", "", "", "", ""],
+          ["Planned Amount", "", "", "", "", ""],
+          ["Actual Amount", "", "", "", "", ""],
+          ["Difference", "", "", "", "", ""]
+        ],
+        "type": "table",
+        "caption": "Actual vs. planned tracker",
+        "columns": ["Field", "Zone", "Line Item", "Planned Amount", "Actual Amount", "Difference"]
+      },
+      {
+        "text": "You don't need to fill this in daily. A few minutes each week is enough. The goal is awareness, not accounting. If a bucket is consistently over, either adjust the target or change your behavior \u2014 both are valid.",
+        "type": "paragraph"
+      },
+      { "text": "A Simple Weekly Check-In", "type": "heading", "level": 2 },
+      {
+        "text": "Set aside a few minutes once a week to update your map. Here's a five-day sequence you can follow if you're just starting out:",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Day 1: Open the page and write the actual amount spent in each bucket so far this month.",
+          "Day 2: Circle any bucket where actual is already above planned.",
+          "Day 3: Move money from the buffer line into the over-budget bucket, or cut the next planned spend in that bucket.",
+          "Day 4: Confirm the next seven days of bills are covered by what is still in the account.",
+          "Day 5: Write one adjustment for the coming week on the sheet itself."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "This rhythm keeps you from drifting. It also turns budgeting into a quick habit instead of a monthly chore. For a deeper dive into paycheck timing, see our paycheck budgeting guide.",
+        "type": "paragraph"
+      },
+      { "text": "Making It Yours", "type": "heading", "level": 2 },
+      {
+        "text": "Your money map should fit your life. If you get paid weekly, your map might be weekly. If you have irregular income, you might build it around a low-end estimate and adjust upward when extra comes in. The structure stays the same \u2014 only the timing changes.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're saving for something specific, like a trip or a car repair, a sinking fund is a perfect fit for the Goals zone. Our guide on how to start a sinking fund walks through the details. And if you're aiming for a bigger goal, see how to save a larger amount over 12 months with monthly, biweekly, and weekly plans.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The best money map is the one you'll actually use. If a fancy layout stresses you out, simplify. A few lines on a sticky note can be more powerful than a perfect spreadsheet you never open.",
+        "type": "callout",
+        "title": "Don't over-optimize",
+        "variant": "warning"
+      },
+      { "text": "Common Questions", "type": "heading", "level": 2 },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "No. A piece of paper, a notes app, or a whiteboard all work. The format matters less than the habit of checking in.",
+            "q": "Do I need a spreadsheet for this?"
+          },
+          {
+            "a": "Build your map around your lowest expected income, then add extra to goals or buffer when more comes in. Our article on planning bills with a changing paycheck goes deeper.",
+            "q": "What if my income changes every month?"
+          },
+          {
+            "a": "A quick weekly check-in is ideal. It takes just a few minutes and keeps you from being surprised at month's end.",
+            "q": "How often should I update my map?"
+          },
+          {
+            "a": "No big deal. Just pick up where you are. The map is a tool, not a test. Missing a week doesn't ruin anything.",
+            "q": "What if I forget to track for a week?"
+          },
+          {
+            "a": "No. Group small purchases into flexible buckets. The map is for decisions, not forensic accounting.",
+            "q": "Should I include every single purchase?"
+          }
+        ]
+      },
+      { "text": "Your Next Step", "type": "heading", "level": 2 },
+      {
+        "text": "Grab a piece of paper or open a blank note. Write three headings: Fixed Bills, Flexible Buckets, Goals & Buffer. Fill in what you know. That's your first money map. It won't be perfect, and it doesn't need to be. The simple act of putting it on one page already puts you ahead of where you were yesterday.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you want to go further, explore our guides on sinking funds, emergency funds, and paycheck planning. Each one builds on the same simple idea: know what's coming, decide ahead of time, and adjust without guilt.",
+        "type": "paragraph"
+      }
+    ],
+    "contentPlan": {
+      "id": "3e4fdee27428a996522aa4dcf405561f7a701903fceefd82f155677f941228c4",
+      "owner": {
+        "briefId": "cmuo7ptga0039lg07sctouch8",
+        "topicId": "cmuo7phx9000yt301nzqq0f9e",
+        "articleId": "d72c382f-e872-4d56-9aa2-59dbdeb90e7c",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "a0fda9f698796b2a9324ba454ccb15e24ce4a8c697337066f654b89793ab6a95"
+      },
+      "claims": [
+        {
+          "claim": "Savings calculation: $3000 \u00f7 12 = $250.00 per month (rounded to cents).",
+          "title": "Checked calculation",
+          "claimType": "CALCULATED_FACT"
+        }
+      ],
+      "objects": [
+        {
+          "id": "d5983bd34e595c5ba4960222abcfbdd8a95434c6c56755d1cfdf372c4b41d75a",
+          "name": "Suggested steps 2",
+          "block": {
+            "type": "list",
+            "items": [
+              "List what belongs in Fixed Bills: rent or mortgage, utilities, insurance, phone, subscriptions, loan minimums, and anything with a due date.",
+              "List what belongs in Flexible Buckets: groceries, gas or transit, eating out, personal spending, household supplies.",
+              "List what belongs in Goals & Buffer: emergency fund, sinking funds, and any short-term savings target.",
+              "List what to leave off the page: investment account balances, net worth tracking, and long-term retirement projections."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "3d4591b1deef93857618bbaaebd1936844cfe9132b7b6cb6c22fcb9044bdeb55",
+          "name": "Tracking table 3",
+          "block": {
+            "rows": [
+              ["Zone", ""],
+              ["Line Item", ""],
+              ["Amount", ""],
+              ["Due Date", ""],
+              ["Status", ""]
+            ],
+            "type": "table",
+            "columns": ["Field", "Zone", "Line Item", "Amount", "Due Date", "Status"]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [2]
+        },
+        {
+          "id": "4abcc146c1919c578d51928ba628aa920ba98f600d6cdf20944313c4c864b078",
+          "name": "Tracking table 4",
+          "block": {
+            "rows": [
+              ["Zone", ""],
+              ["Line Item", ""],
+              ["Planned Amount", ""],
+              ["Actual Amount", ""],
+              ["Difference", ""]
+            ],
+            "type": "table",
+            "columns": [
+              "Field",
+              "Zone",
+              "Line Item",
+              "Planned Amount",
+              "Actual Amount",
+              "Difference"
+            ]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "b8838edc30141f08e9a43cc9aa79c893a25ae96802f19fb9859d70db8cd1efd8",
+          "name": "Day-by-day plan 7",
+          "block": {
+            "type": "list",
+            "items": [
+              "Day 1: Open the page and write the actual amount spent in each bucket so far this month.",
+              "Day 2: Circle any bucket where actual is already above planned.",
+              "Day 3: Move money from the buffer line into the over-budget bucket, or cut the next planned spend in that bucket.",
+              "Day 4: Confirm the next seven days of bills are covered by what is still in the account.",
+              "Day 5: Write one adjustment for the coming week on the sheet itself."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [6]
+        },
+        {
+          "id": "0881866d370e32d491ac608c5966f8467a4c40342be2ce49e65830b12d7fee1d",
+          "name": "Illustrative calculation 2",
+          "block": {
+            "body": "Illustrative assumptions, not typical or recommended figures: goal = 3000; months = 12.",
+            "type": "example",
+            "check": {
+              "kind": "savings-goal",
+              "expect": { "monthlyDollars": 250 },
+              "inputs": { "months": 12, "goalDollars": 3000 },
+              "operation": {
+                "name": "Illustrative savings goal",
+                "cadence": "MONTHLY",
+                "periods": 12,
+                "amountDollars": 250
+              }
+            },
+            "title": "Illustrative calculation",
+            "result": "$3000 \u00f7 12 = $250.00 per month (rounded to cents)."
+          },
+          "verification": "MATH_VERIFIED",
+          "sourceSections": [4]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "6b411ec97477f4876a54c31daff6e033ed8370206d740d427b15b78e6293adaa",
+          "8861063cac8a1d831e392b6348d4a5e3cbc470c3148e57ed37b55828fc724bbe",
+          "db877688e511740d1ffa0e0e20fb424eb5c365be7567b2eb56ba4137634a327f",
+          "4536ac92adee6a2f6d119b69689dbfb6061c52138df27cfd9408184fd88368a0",
+          "4f94ccab6b01ab4e0ef11f8c2ac06462c58d6fd608c2c68008e17efe26324d97"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "How to Build a One-Page Monthly Money Map",
+      "wordTarget": 1900,
+      "briefSnapshot": {
+        "angle": "A one-page money map replaces percentage rules and spreadsheet anxiety with a single sheet you fill in and follow: fixed bills first, then a small set of named buckets, then a weekly check-in. The article walks the reader through building the page itself, with a copyable template, so the finished product is the takeaway they can save and reuse every month.",
+        "claims": [
+          {
+            "claim": "Keep the entire monthly money plan on a single page so it can be reviewed at a glance.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Assign dollar amounts to bills and buckets rather than percentage splits of income.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Plan from take-home pay, not gross pay, because gross pay is not the amount that reaches your account.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Build the page from fixed bills first, then fund flexible buckets, then goals and buffer.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Include a buffer line so a bill that comes in higher than planned does not break the rest of the page.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Review the page once a week for about ten minutes rather than rebuilding it every month.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If your income changes month to month, use a low column and a high column on the same page and fund flexible buckets only up to the low end.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Delete any bucket line that has had no transactions for two months.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Save the filled-in page as a template and duplicate it at the start of each month instead of starting over.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Illustrative assumption for a worked example: $3,200 take-home pay, $1,450 in fixed bills, $900 in flexible buckets, $250 toward goals, and $600 left as an unassigned buffer.",
+            "claimType": "EXAMPLE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Frame the problem: a monthly money plan fails when it lives in five tabs, three apps, and your head.",
+              "State the one-page rule: if it does not fit on one sheet you can see at a glance, it will not get used.",
+              "Note that this approach drops percentage splits entirely \u2014 you assign real dollar amounts to real bills instead.",
+              "Callout: percentages are a starting suggestion, not a requirement; dollar amounts matched to your actual due dates are what make a plan survive the month."
+            ],
+            "heading": "Why One Page Beats a Full Spreadsheet",
+            "blockTypes": ["heading", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "Provide a reference taxonomy of the four zones: Money In, Fixed Bills, Flexible Buckets, and Goals & Buffer.",
+              "List what belongs in Fixed Bills: rent or mortgage, utilities, insurance, phone, subscriptions, loan minimums, and anything with a due date.",
+              "List what belongs in Flexible Buckets: groceries, gas or transit, eating out, personal spending, household supplies.",
+              "List what belongs in Goals & Buffer: emergency fund, sinking funds, and any short-term savings target.",
+              "List what to leave off the page: investment account balances, net worth tracking, and long-term retirement projections.",
+              "Callout: one page does not mean one number \u2014 it means one view."
+            ],
+            "heading": "What Goes on the Page (and What Doesn't)",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Step 1: Write your take-home pay for the month at the top of the page, using the amount that actually lands in your account.",
+              "Step 2: List every bill with a fixed due date, and write the dollar amount next to each one.",
+              "Step 3: Subtract the fixed bills total from your take-home pay to get the amount left for flexible spending and goals.",
+              "Step 4: Split that remainder across your flexible buckets by writing a dollar cap next to each bucket name.",
+              "Step 5: Assign whatever is left to your buffer and goal lines, even if the number is small.",
+              "Step 6: Write the date you will review the page \u2014 pick one day each week and put it on the sheet.",
+              "Provide a table template with columns for Zone, Line Item, Amount, Due Date, and Status."
+            ],
+            "heading": "Build Your One-Page Money Map: Step by Step",
+            "blockTypes": ["heading", "list", "table", "calculator"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for Zone, Line Item, Planned Amount, Actual Amount, and Difference.",
+              "Provide a second small table template with columns for Week, Review Date, Bucket Over/Under, and One Adjustment.",
+              "Instruct the reader to copy both tables into a notes app, a spreadsheet, or a single sheet of paper before filling anything in.",
+              "Instruct the reader to fill the Planned Amount column first and leave Actual Amount blank until the money moves."
+            ],
+            "heading": "The Copyable One-Page Template",
+            "blockTypes": ["heading", "table", "list"]
+          },
+          {
+            "points": [
+              "Worked example, labeled as an illustrative assumption: assume $3,200 take-home pay, $1,450 in fixed bills, $900 in flexible buckets, and $250 toward goals, leaving $600 as an unassigned buffer.",
+              "Show how the reader substitutes their own three numbers \u2014 take-home pay, fixed bills total, and flexible bucket total \u2014 into the same layout.",
+              "Note that the buffer line is not leftover money to spend; it is the line that absorbs a bill that came in higher than planned.",
+              "Callout: if the buffer line is zero or negative, the fix is on the flexible bucket side, not the fixed bill side."
+            ],
+            "heading": "Filling It In With Real Numbers",
+            "blockTypes": ["heading", "example", "paragraph", "callout", "calculator"]
+          },
+          {
+            "points": [
+              "Instruct the reader to build the page from fixed bills first, then add flexible buckets only up to the lowest paycheck they have seen in the last few months.",
+              "Instruct the reader to write a second column for the higher-paycheck version and note which lines get funded first when income is above the low end.",
+              "Decision rule: If your income is steady and predictable, build one page per month. If your income changes month to month, build one page with a low column and a high column.",
+              "Point to the paycheck-splitting approach for readers whose pay lands on irregular dates."
+            ],
+            "heading": "Handling a Paycheck That Changes Every Month",
+            "blockTypes": ["heading", "list", "paragraph"]
+          },
+          {
+            "points": [
+              "Day 1: Open the page and write the actual amount spent in each bucket so far this month.",
+              "Day 2: Circle any bucket where actual is already above planned.",
+              "Day 3: Move money from the buffer line into the over-budget bucket, or cut the next planned spend in that bucket.",
+              "Day 4: Confirm the next seven days of bills are covered by what is still in the account.",
+              "Day 5: Write one adjustment for the coming week on the sheet itself.",
+              "Callout: the check-in is a ten-minute habit, not a re-plan; if it takes longer, the page has too many lines."
+            ],
+            "heading": "The Weekly 10-Minute Check-In",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Too many lines: if a bucket has not had a transaction in two months, delete it.",
+              "No buffer line: without one, the first surprise bill breaks the whole page.",
+              "Planning from gross pay instead of take-home pay: the plan will be short every single month.",
+              "Rebuilding the page from scratch each month instead of updating the same one.",
+              "Skipping the weekly check-in and only looking at the page when money runs out."
+            ],
+            "heading": "Common Ways the Page Falls Apart",
+            "blockTypes": ["heading", "list"]
+          },
+          {
+            "points": [
+              "Instruct the reader to save the filled-in page as a template and duplicate it at the start of each month.",
+              "Point to planning for known irregular expenses so they get a line on the page instead of breaking the buffer.",
+              "Point to building a small emergency fund as the buffer line's longer-term partner."
+            ],
+            "heading": "Keep It Going",
+            "blockTypes": ["heading", "list", "paragraph"]
+          }
+        ],
+        "keywords": [
+          "monthly money plan",
+          "monthly budget worksheet",
+          "simple monthly budget",
+          "money map",
+          "monthly spending plan",
+          "budget without percentages",
+          "one page budget",
+          "monthly financial planning"
+        ],
+        "wordTarget": 1900,
+        "calculationRequests": [
+          {
+            "kind": "fifty-thirty-twenty",
+            "inputs": { "income": 3200 },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 4
+          },
+          {
+            "kind": "savings-goal",
+            "inputs": { "months": 12, "goalDollars": 3000 },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 4
+          },
+          {
+            "kind": "emergency-fund",
+            "inputs": { "months": 3, "monthlyEssentials": 2350, "monthlyContribution": 150 },
+            "cadence": "MONTHLY",
+            "purpose": "ILLUSTRATIVE_ASSUMPTION",
+            "sourceSection": 8
+          }
+        ]
+      },
+      "internalLinks": [
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "calculationRequests.0",
+          "reason": "Calculation inputs could not be resolved to canonical formula keys"
+        },
+        {
+          "path": "calculationRequests.2",
+          "reason": "Calculation inputs could not be resolved to canonical formula keys"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.8",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.9",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

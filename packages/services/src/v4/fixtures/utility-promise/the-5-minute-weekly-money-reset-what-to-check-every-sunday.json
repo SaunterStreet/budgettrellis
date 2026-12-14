@@ -1,0 +1,976 @@
+{
+  "id": "42dbff40-c645-4a3f-8282-82e21b230ea7",
+  "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+  "content": {
+    "blocks": [
+      {
+        "text": "Money stress rarely comes from one big problem. It comes from a hundred small unknowns piling up \u2014 a bill you forgot, a balance you didn't check, a purchase you meant to review. The fix isn't a complicated budget. It's a short, regular check-in that keeps those unknowns from stacking up.",
+        "type": "paragraph"
+      },
+      {
+        "text": "That's what the weekly money reset is. Five minutes, once a week, ideally on Sunday. You look at a few things, make a couple of quick decisions, and close the loop. Then you go live your life.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Why Sunday, and Why Five Minutes",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "list",
+        "items": [
+          "Open your banking app or account balances.",
+          "Open your bill list or calendar of upcoming due dates.",
+          "Open wherever you track spending (app, spreadsheet, or notes)."
+        ],
+        "ordered": true,
+        "sourceObjectId": "9e1a6fdb025efdae0f67314c3e468fa2efba6e75ae6e6556ecf80404694ac2a3"
+      },
+      {
+        "rows": [
+          ["Bill", ""],
+          ["Amount", ""],
+          ["Due Date", ""],
+          ["Account", ""],
+          ["Covered? (Yes/No)", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Bill", "Amount", "Due Date", "Account", "Covered? (Yes/No)"],
+        "sourceObjectId": "24753a9d7fe259385e745698d30beddfe457a1fd5523a63dde4e95af5debc7c3"
+      },
+      {
+        "type": "list",
+        "items": [
+          "List every bill or payment due in the next seven days.",
+          "Mark each one as 'already covered' or 'needs money moved'.",
+          "Check for anything that auto-pays from an account you just looked at."
+        ],
+        "ordered": true,
+        "sourceObjectId": "e853f3eac204420ae950b4d2312321ca42a6186187a480daa93d2a671464ae21"
+      },
+      {
+        "type": "list",
+        "items": ["Compare the total to what you expected to spend last week."],
+        "ordered": true,
+        "sourceObjectId": "262afd9a3959e242c669304719aa42e9367b12d522d0d9dd916f11e9904f4745"
+      },
+      {
+        "type": "list",
+        "items": ["Confirm your next Sunday check-in time."],
+        "ordered": true,
+        "sourceObjectId": "f1c0c87fa2ac9b51e9d260b67750a87bceaeb18a0ff10dadaf2ba9af46d96448"
+      },
+      {
+        "rows": [
+          ["Step", ""],
+          ["What to Check", ""],
+          ["Time", ""],
+          ["Done? (checkbox)", ""],
+          ["Notes", ""]
+        ],
+        "type": "table",
+        "columns": ["Field", "Step", "What to Check", "Time", "Done? (checkbox)", "Notes"],
+        "sourceObjectId": "51c3c014d42fac6f46c3d15f9b463cf62a960a1e5c86d5b024b1df6b76269f98"
+      },
+      {
+        "text": "Sunday works because it sits at the seam between one week and the next. Most bills haven't hit yet, most paychecks have landed, and you're not in the middle of a workday scramble. You get a natural pause to look forward instead of reacting.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Five minutes works because it's short enough that you'll actually do it. A two-hour budget session feels productive once and then never happens again. A five-minute glance feels almost too easy \u2014 which is exactly why it sticks.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're the type who spirals into spreadsheets, set a five-minute timer. When it goes off, you're done. The point is consistency, not completeness.",
+        "type": "callout",
+        "title": "Set a timer",
+        "variant": "tip"
+      },
+      {
+        "text": "Before You Start: Open Three Things",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "You don't need a special app or a printed binder. You need three windows open \u2014 on your phone, laptop, or both.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Open your banking app or account balances.",
+          "Open your bill list or calendar of upcoming due dates.",
+          "Open wherever you track spending (app, spreadsheet, or notes)."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "That's the whole setup. If you use a single app for all three, even better. If you use a notes app and a banking app, that's fine too. The goal is to see your money in one sitting, not to build a system.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 1: Check Your Balances (About a Minute)",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Start with the number that matters most: what's actually in your accounts right now. Not what you think is there. Not what should be there after that transfer clears. What's there.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Glance at your checking account, your savings, and any account you use for bills. You're not judging the numbers. You're just confirming they match your mental picture. If something looks off \u2014 a charge you don't recognize, a deposit that hasn't landed \u2014 that's your one thing to investigate this week.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you only have time to check one balance, check the account your bills come out of. That's the one where a surprise hurts most.",
+        "type": "callout",
+        "title": "One number is enough",
+        "variant": "info"
+      },
+      {
+        "text": "Step 2: Look at the Week Ahead (About Two Minutes)",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Now look forward. What's coming in the next seven days? Bills, subscriptions, automatic transfers, a friend's birthday, a grocery run you know is coming. You're building a short list, not a forecast.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For each item, ask one question: is the money already in the right place? If yes, you're done with it. If no, that's a move you need to make \u2014 either transfer money, delay the purchase, or adjust something else.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": [
+          "List every bill or payment due in the next seven days.",
+          "Mark each one as 'already covered' or 'needs money moved'.",
+          "Check for anything that auto-pays from an account you just looked at."
+        ],
+        "ordered": true
+      },
+      {
+        "text": "That third item catches more people than any other. Autopay is convenient right up until it pulls from an account you forgot to fund. A ten-second scan of your autopay list prevents a lot of overdraft fees.",
+        "type": "paragraph"
+      },
+      {
+        "rows": [
+          ["Bill", "", "", "", "", ""],
+          ["Amount", "", "", "", "", ""],
+          ["Due Date", "", "", "", "", ""],
+          ["Account", "", "", "", "", ""],
+          ["Covered? (Yes/No)", "", "", "", "", ""]
+        ],
+        "type": "table",
+        "caption": "Weekly bill check",
+        "columns": ["Field", "Bill", "Amount", "Due Date", "Account", "Covered? (Yes/No)"]
+      },
+      {
+        "text": "If you like having a place to write this down, the table above works. If you'd rather just eyeball your calendar, that works too. The format doesn't matter. The scan does.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 3: Skim Last Week's Spending (About a Minute)",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "This is the part people skip, and it's the part that teaches you the most. Open your spending tracker \u2014 or your card statement \u2014 and skim the last seven days. You're not auditing every coffee. You're looking for patterns.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": ["Compare the total to what you expected to spend last week."],
+        "ordered": true
+      },
+      {
+        "text": "If the total is close to what you expected, great. If it's higher, ask why \u2014 not to beat yourself up, but to notice. Was it a one-time thing, like a car repair? Or is it a pattern, like delivery creeping up? One is a blip. The other is a signal.",
+        "type": "paragraph"
+      },
+      {
+        "text": "You don't need to remember every purchase. You need to notice the ones that keep showing up. Repeats are where your money actually goes.",
+        "type": "callout",
+        "title": "Look for repeats, not amounts",
+        "variant": "tip"
+      },
+      {
+        "text": "Step 4: Make One Small Decision (About a Minute)",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "By now you've seen your balances, your upcoming bills, and your recent spending. Something probably stood out. Maybe a subscription you forgot about. Maybe a bill that's tighter than you'd like. Maybe a spending category that's been quietly climbing.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Pick one thing. Just one. Decide what you'll do about it this week. Cancel the subscription. Move a little money to savings. Plan a no-spend day. Set a reminder to call about a bill. Small, specific, done.",
+        "type": "paragraph"
+      },
+      {
+        "text": "If you're working on a bigger goal \u2014 building an emergency fund, saving for a trip, paying down a card \u2014 this is where you check whether you're still on track. If you want a structured way to think about that, our guide on building an emergency fund without feeling broke walks through a gentle approach. And if you're saving toward something specific, the sinking fund system is a good fit for expenses you know are coming.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Step 5: Close the Loop (About Thirty Seconds)",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "Before you close your apps, do one last thing: confirm your next check-in. Put it on your calendar. Sunday, same time, five minutes. That's it.",
+        "type": "paragraph"
+      },
+      {
+        "type": "list",
+        "items": ["Confirm your next Sunday check-in time."],
+        "ordered": true
+      },
+      {
+        "text": "The reason this works is that it's a loop, not a task. You're not trying to finish your finances. You're just staying in touch with them. A weekly glance beats a yearly panic every time.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The Whole Reset at a Glance",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "rows": [
+          ["Step", "", "", "", "", ""],
+          ["What to Check", "", "", "", "", ""],
+          ["Time", "", "", "", "", ""],
+          ["Done? (checkbox)", "", "", "", "", ""],
+          ["Notes", "", "", "", "", ""]
+        ],
+        "type": "table",
+        "caption": "Five-minute Sunday reset",
+        "columns": ["Field", "Step", "What to Check", "Time", "Done? (checkbox)", "Notes"]
+      },
+      {
+        "text": "If you want a version of this that fits your pay schedule, the payday reset covers what to do in the first few minutes after you get paid. And if your income changes from week to week, planning bills when your paycheck changes every time is worth a read.",
+        "type": "paragraph"
+      },
+      {
+        "text": "What to Do When You Miss a Week",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "You will miss a week. Maybe two. That's fine. The reset isn't a streak you're trying to protect \u2014 it's a tool you pick back up. When you miss, just do the next one. Don't try to catch up on the missed weeks. There's nothing to catch up on.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The moment your five-minute reset becomes an hour-long deep dive, you've lost the plot. If you find yourself wanting to reorganize everything, write that down and save it for a monthly session. Keep Sunday short.",
+        "type": "callout",
+        "title": "Don't turn it into a project",
+        "variant": "warning"
+      },
+      {
+        "text": "How This Fits With the Rest of Your Money System",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "The weekly reset is the heartbeat. It's not the whole system. Around it, you'll want a few other pieces: a payday routine, a monthly review, and a way to handle expenses that don't fit neatly into a week.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For payday, a simple three-bucket approach \u2014 bills, spending, savings \u2014 keeps your paycheck from disappearing into a blur. If you get paid every other week, the biweekly paycheck budget is a good companion. And if you're working toward a specific number, the twelve-month savings challenge gives you a structure without the pressure.",
+        "type": "paragraph"
+      },
+      {
+        "text": "For the expenses that aren't weekly \u2014 annual renewals, car registration, holidays \u2014 a sinking fund and an annual bills calendar keep them from becoming emergencies. Our list of expenses to plan for before they become emergencies is a good starting point if you're not sure what to include.",
+        "type": "paragraph"
+      },
+      {
+        "text": "And for the spending side, a subscription audit once a quarter and a few spending swaps can quietly free up room in your budget without feeling like deprivation.",
+        "type": "paragraph"
+      },
+      {
+        "text": "Common Questions",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "a": "Pick another day. The point is a regular weekly check-in, not the specific day. Monday morning, Friday afternoon, whenever you have a quiet moment. Sunday is just a convenient default.",
+            "q": "What if I don't have five minutes on Sunday?"
+          },
+          {
+            "a": "No. You can do this with your bank's app and a notes file. Apps can make it faster, but they're not required. The habit matters more than the tool.",
+            "q": "Do I need a budgeting app?"
+          },
+          {
+            "a": "Write it down and handle it during the week, or save it for a longer monthly session. The weekly reset is for noticing, not for solving everything on the spot.",
+            "q": "What if I find a problem I can't fix in five minutes?"
+          },
+          {
+            "a": "The reset still works. You'll just spend more of your time in step two, checking what's coming and what's covered. Our guide on planning bills when your paycheck changes every time goes deeper on that.",
+            "q": "What if my income is irregular?"
+          },
+          {
+            "a": "It's a check-in, not a budget. A budget sets the plan. The weekly reset makes sure the plan is still working. You need both, but they're different jobs.",
+            "q": "Is this the same as a budget?"
+          }
+        ]
+      },
+      {
+        "text": "Start This Sunday",
+        "type": "heading",
+        "level": 2
+      },
+      {
+        "text": "You don't need to overhaul anything. You don't need a new app or a fresh spreadsheet. You just need five minutes, three open windows, and a willingness to look. Do it once this Sunday. Then do it again next Sunday. That's the whole thing.",
+        "type": "paragraph"
+      },
+      {
+        "text": "The goal isn't to feel like you have your money perfectly handled. The goal is to stop being surprised. A short weekly reset gets you there \u2014 one Sunday at a time.",
+        "type": "paragraph"
+      }
+    ],
+    "contentPlan": {
+      "id": "8684314dfaa2bc73de5643d3d07d27896a0e47c833fb697b8b7f9008bc3c2765",
+      "owner": {
+        "briefId": "cmuot2k1t000hp6073p1r5z48",
+        "topicId": "cmuot257p0009pf01odpig38k",
+        "articleId": "42dbff40-c645-4a3f-8282-82e21b230ea7",
+        "projectId": "cmu62inov0000nx0zx5iru2ke",
+        "briefIdentity": "9ff3b8f491417eab50f74912ba8fe864a717dae3a3e19c874de6bd32da1c2a9b"
+      },
+      "claims": [],
+      "objects": [
+        {
+          "id": "9e1a6fdb025efdae0f67314c3e468fa2efba6e75ae6e6556ecf80404694ac2a3",
+          "name": "Suggested steps 2",
+          "block": {
+            "type": "list",
+            "items": [
+              "Open your banking app or account balances.",
+              "Open your bill list or calendar of upcoming due dates.",
+              "Open wherever you track spending (app, spreadsheet, or notes)."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [1]
+        },
+        {
+          "id": "24753a9d7fe259385e745698d30beddfe457a1fd5523a63dde4e95af5debc7c3",
+          "name": "Tracking table 4",
+          "block": {
+            "rows": [
+              ["Bill", ""],
+              ["Amount", ""],
+              ["Due Date", ""],
+              ["Account", ""],
+              ["Covered? (Yes/No)", ""]
+            ],
+            "type": "table",
+            "columns": ["Field", "Bill", "Amount", "Due Date", "Account", "Covered? (Yes/No)"]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "e853f3eac204420ae950b4d2312321ca42a6186187a480daa93d2a671464ae21",
+          "name": "Suggested steps 4",
+          "block": {
+            "type": "list",
+            "items": [
+              "List every bill or payment due in the next seven days.",
+              "Mark each one as 'already covered' or 'needs money moved'.",
+              "Check for anything that auto-pays from an account you just looked at."
+            ],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [3]
+        },
+        {
+          "id": "262afd9a3959e242c669304719aa42e9367b12d522d0d9dd916f11e9904f4745",
+          "name": "Suggested steps 5",
+          "block": {
+            "type": "list",
+            "items": ["Compare the total to what you expected to spend last week."],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [4]
+        },
+        {
+          "id": "f1c0c87fa2ac9b51e9d260b67750a87bceaeb18a0ff10dadaf2ba9af46d96448",
+          "name": "Suggested steps 7",
+          "block": {
+            "type": "list",
+            "items": ["Confirm your next Sunday check-in time."],
+            "ordered": true
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [6]
+        },
+        {
+          "id": "51c3c014d42fac6f46c3d15f9b463cf62a960a1e5c86d5b024b1df6b76269f98",
+          "name": "Tracking table 8",
+          "block": {
+            "rows": [
+              ["Step", ""],
+              ["What to Check", ""],
+              ["Time", ""],
+              ["Done? (checkbox)", ""],
+              ["Notes", ""]
+            ],
+            "type": "table",
+            "columns": ["Field", "Step", "What to Check", "Time", "Done? (checkbox)", "Notes"]
+          },
+          "verification": "SOURCE_AUTHORED",
+          "sourceSections": [7]
+        }
+      ],
+      "version": "content-plan@2",
+      "selection": {
+        "objectIds": [
+          "5ddb249065c703f7c05cf1be167773c1bc71de5997a49a425093151cacc2e141",
+          "d502dda95670983ac51517708d3c15e0467555e4f8726b544c1db8d792402a6e",
+          "5073c2a33b44c14a273fbd8a2492241ce16049327000d13aabf13a8d56409bac",
+          "c3e9f23fb19fb83f775c203cdcb0e3cd189a9bb94718ee988cd7801e2138a90b",
+          "cd378e59471e86b2b98b5566228c652926ba040d88d450853d750adbf62f3b68",
+          "0d6b062b393251e584c8f691312eadcdf4812093477ce3bbf0de8ef152ec9ca3"
+        ],
+        "catalogVersion": 2
+      },
+      "topicTitle": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+      "wordTarget": 1800,
+      "briefSnapshot": {
+        "angle": "A 5-minute Sunday routine that turns 'I should check my money' into a repeatable checklist \u2014 five timed moves (balances, bills due, spending check, one adjustment, next-week preview) with a copyable Sunday reset table and clear decision rules for what to do when the check surfaces a problem.",
+        "claims": [
+          {
+            "claim": "A weekly 5-minute money check-in is easier to sustain than a monthly review because it requires less time and fewer decisions per session.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Keeping the routine to five fixed steps (balances, bills due, spending scan, one adjustment, preview) prevents it from expanding into a full budgeting session.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If a balance looks lower than expected, flag it for the adjustment step rather than investigating immediately, to preserve the 5-minute pace.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If spending was higher than expected for one week, note it and move on; if it happens two weeks in a row, make it the focus of the adjustment step.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If a bill is short this week, move money from a flexible category or delay a non-essential purchase rather than skipping the check-in.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If everything is on track, log a no-change week rather than inventing an adjustment.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Attaching the weekly reset to an existing Sunday habit makes it more likely to become automatic.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "A minimum version of the routine \u2014 balances and bills only \u2014 is acceptable on busy weeks.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Review the routine itself once a month to check whether it still fits in 5 minutes and still feels useful.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Missing a Sunday is fine; the routine is designed to be resumed, not perfected.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "If a tool takes longer than about 30 seconds to open, simplify your setup later so the 5 minutes aren't lost to setup.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "The weekly reset is a smoke detector, not a fire department \u2014 larger money issues should get their own dedicated time block.",
+            "claimType": "EDITORIAL_ADVICE"
+          },
+          {
+            "claim": "Worked-example assumptions for a Sunday reset table: a reader has two accounts (checking and savings), three bills due in the next seven days, and one flexible spending category they want to watch.",
+            "claimType": "EXAMPLE"
+          }
+        ],
+        "outline": [
+          {
+            "points": [
+              "Frame the problem: monthly reviews pile up and get skipped; a tiny weekly touch keeps you current without a big time commitment.",
+              "Set expectations: this is a check-in, not a full budget rebuild \u2014 the goal is noticing, not fixing everything at once.",
+              "Name the five moves the article will walk through, so readers know the shape of the routine before they start.",
+              "Callout: pick one recurring 5-minute slot (Sunday evening works for many people) and treat it as the anchor."
+            ],
+            "heading": "Why a 5-Minute Weekly Reset Beats a Monthly Money Marathon",
+            "blockTypes": ["heading", "paragraph", "callout"]
+          },
+          {
+            "points": [
+              "Open your banking app or account balances.",
+              "Open your bill list or calendar of upcoming due dates.",
+              "Open wherever you track spending (app, spreadsheet, or notes).",
+              "Provide a short pre-flight list so the 5 minutes aren't lost to setup.",
+              "Callout: if a tool takes longer than 30 seconds to open, that's a signal to simplify your setup later."
+            ],
+            "heading": "Before You Start: The 3 Things You Need Open",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Read the current balance on each account you use for bills and spending.",
+              "Note any balance that looks lower than expected \u2014 don't try to explain it yet, just flag it.",
+              "Write the number down or screenshot it so next week's check has a comparison point.",
+              "Decision rule: If a balance is lower than you expected, choose 'flag it for Minute 4' rather than stopping to investigate now.",
+              "Decision rule: If all balances look as expected, choose 'move to Minute 2' and keep the pace."
+            ],
+            "heading": "Minute 1: Check Your Balances",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "List every bill or payment due in the next seven days.",
+              "Mark each one as 'already covered' or 'needs money moved'.",
+              "Check for anything that auto-pays from an account you just looked at.",
+              "Provide a table template with columns for Bill, Amount, Due Date, Account, and Covered? (Yes/No).",
+              "Callout: this is the step that prevents most 'I forgot that was coming out' moments."
+            ],
+            "heading": "Minute 2: Scan What's Due Before Next Sunday",
+            "blockTypes": ["heading", "list", "table", "callout"]
+          },
+          {
+            "points": [
+              "Scroll last week's transactions once \u2014 no categorizing, no judgment.",
+              "Circle or note anything that surprised you.",
+              "Compare the total to what you expected to spend last week.",
+              "Decision rule: If spending was higher than expected and it was a one-off, choose 'note it and move on'.",
+              "Decision rule: If spending was higher than expected and it's the second week in a row, choose 'make it the focus of Minute 4'."
+            ],
+            "heading": "Minute 3: Look at Last Week's Spending (Fast)",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Pick exactly one change for the coming week \u2014 move money, pause a subscription, or set a spending cap.",
+              "Write the adjustment down so next Sunday you can check whether it happened.",
+              "If nothing needs adjusting, say so out loud and close the loop \u2014 a clean week is a valid result.",
+              "Decision rule: If a bill is short, choose 'move money now'.",
+              "Decision rule: If a category is trending high, choose 'set a soft cap for the week'.",
+              "Decision rule: If everything is on track, choose 'skip the adjustment and log a no-change week'."
+            ],
+            "heading": "Minute 4: Make One Adjustment",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Say the one thing you're watching next week (a bill, a purchase, a goal).",
+              "Confirm your next Sunday check-in time.",
+              "Close the app \u2014 the routine is done.",
+              "Callout: the routine is designed to end, not to expand. If it runs long, cut Minute 3 first."
+            ],
+            "heading": "Minute 5: Preview Next Week and Close the Loop",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Provide a table template with columns for Step, What to Check, Time, Done? (checkbox), and Notes.",
+              "Row 1: Balances \u2014 read each account balance \u2014 1 min.",
+              "Row 2: Bills due \u2014 list payments due in the next 7 days \u2014 1 min.",
+              "Row 3: Spending scan \u2014 glance at last week's transactions \u2014 1 min.",
+              "Row 4: One adjustment \u2014 pick a single change \u2014 1 min.",
+              "Row 5: Preview \u2014 name what you're watching next week \u2014 1 min.",
+              "Add a 'This week's one adjustment' line at the bottom of the table so it carries forward."
+            ],
+            "heading": "The Sunday Reset Table (Save This)",
+            "blockTypes": ["heading", "table", "list"]
+          },
+          {
+            "points": [
+              "Decision rule: If you find a bill you can't cover this week, choose 'move money from a flexible category or delay a non-essential purchase'.",
+              "Decision rule: If you find spending you didn't plan for, choose 'flag it for next week's Minute 4 rather than fixing it now'.",
+              "Decision rule: If you find an account you haven't looked at in months, choose 'add it to Minute 1 permanently'.",
+              "Callout: the reset is a smoke detector, not a fire department \u2014 big issues get their own time block."
+            ],
+            "heading": "What to Do When the 5 Minutes Turn Up a Problem",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "Attach the reset to an existing Sunday habit (coffee, laundry, planning the week).",
+              "Keep the checklist visible \u2014 phone note, fridge, or the table above.",
+              "Allow a 'minimum version': balances and bills only, on busy weeks.",
+              "Review the routine itself once a month: is it still 5 minutes? Is it still useful?",
+              "Callout: missing a Sunday is fine; the routine is designed to be resumed, not perfected."
+            ],
+            "heading": "Making the Routine Stick",
+            "blockTypes": ["heading", "list", "callout"]
+          },
+          {
+            "points": [
+              "How is this different from a monthly budget review?",
+              "What if I only have one account?",
+              "Can I do this on a different day?",
+              "What if my income changes week to week?",
+              "Do I need an app, or can I use paper?"
+            ],
+            "heading": "Frequently Asked Questions",
+            "blockTypes": ["heading", "faq"]
+          }
+        ],
+        "keywords": [
+          "weekly money routine",
+          "weekly budget check",
+          "money reset routine",
+          "weekly finances",
+          "budget review checklist",
+          "Sunday money reset",
+          "5-minute budget check",
+          "weekly financial check-in"
+        ],
+        "wordTarget": 1800
+      },
+      "internalLinks": [
+        {
+          "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+          "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+          "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months"
+        },
+        {
+          "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+          "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke"
+        },
+        {
+          "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+          "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming"
+        },
+        {
+          "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+          "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans"
+        },
+        {
+          "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings",
+          "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+          "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings"
+        },
+        {
+          "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+          "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages"
+        },
+        {
+          "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+          "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending"
+        },
+        {
+          "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+          "title": "15 Expenses You Should Plan for Before They Become Emergencies"
+        },
+        {
+          "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+          "title": "How to Plan Your Bills When Your Paycheck Changes Every Time"
+        },
+        {
+          "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+          "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date"
+        },
+        {
+          "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+          "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid"
+        },
+        {
+          "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+          "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived"
+        },
+        {
+          "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+          "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade"
+        },
+        {
+          "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+          "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish"
+        },
+        {
+          "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+          "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You"
+        },
+        {
+          "path": "/article/how-to-build-a-one-page-monthly-money-map",
+          "slug": "how-to-build-a-one-page-monthly-money-map",
+          "title": "How to Build a One-Page Monthly Money Map"
+        },
+        {
+          "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+          "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+          "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For"
+        },
+        {
+          "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide",
+          "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+          "title": "Repair It or Replace It? A Simple Money Decision Guide"
+        },
+        {
+          "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for",
+          "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+          "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For"
+        }
+      ],
+      "excludedSources": [
+        {
+          "path": "outline.0.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.0.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.1.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.2.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.3.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.4.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.5.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.6.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.5",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.7.points.6",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.8.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.9.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.10.points.0",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.10.points.1",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.10.points.2",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.10.points.3",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "outline.10.points.4",
+          "reason": "Not a certified instruction or structured calculation request"
+        },
+        {
+          "path": "claims.0",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.1",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.2",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.3",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.4",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.5",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.6",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.7",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.8",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.9",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.10",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.11",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        },
+        {
+          "path": "claims.12",
+          "reason": "Brief claim labels are not evidence; not admitted to the plan"
+        }
+      ]
+    }
+  }
+}

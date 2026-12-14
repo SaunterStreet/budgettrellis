@@ -1,0 +1,1280 @@
+[
+  {
+    "id": "1dc5bbacf530d5e4",
+    "kind": "COUNTED_LIST",
+    "cardinality": 9,
+    "brief": {
+      "angle": "A source-authored educational treatment of household costs.",
+      "outline": [
+        {
+          "heading": "Household Costs",
+          "points": [
+            "Household Costs member A: Suggested planning category A for the reader to review.",
+            "Household Costs member B: Suggested planning category B for the reader to review.",
+            "Household Costs member C: Suggested planning category C for the reader to review.",
+            "Household Costs member D: Suggested planning category D for the reader to review.",
+            "Household Costs member E: Suggested planning category E for the reader to review.",
+            "Household Costs member F: Suggested planning category F for the reader to review.",
+            "Household Costs member G: Suggested planning category G for the reader to review.",
+            "Household Costs member H: Suggested planning category H for the reader to review.",
+            "Household Costs member I: Suggested planning category I for the reader to review."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["household costs"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Household Costs member A: Suggested planning category A for the reader to review.",
+        "Household Costs member B: Suggested planning category B for the reader to review.",
+        "Household Costs member C: Suggested planning category C for the reader to review.",
+        "Household Costs member D: Suggested planning category D for the reader to review.",
+        "Household Costs member E: Suggested planning category E for the reader to review.",
+        "Household Costs member F: Suggested planning category F for the reader to review.",
+        "Household Costs member G: Suggested planning category G for the reader to review.",
+        "Household Costs member H: Suggested planning category H for the reader to review.",
+        "Household Costs member I: Suggested planning category I for the reader to review."
+      ]
+    }
+  },
+  {
+    "id": "1ae526fb221313b2",
+    "kind": "COUNTED_LIST",
+    "cardinality": 11,
+    "brief": {
+      "angle": "A source-authored educational treatment of travel cash pouch.",
+      "outline": [
+        {
+          "heading": "Travel Cash Pouch",
+          "points": [
+            "Travel Cash Pouch member A: Suggested planning category A for the reader to review.",
+            "Travel Cash Pouch member B: Suggested planning category B for the reader to review.",
+            "Travel Cash Pouch member C: Suggested planning category C for the reader to review.",
+            "Travel Cash Pouch member D: Suggested planning category D for the reader to review.",
+            "Travel Cash Pouch member E: Suggested planning category E for the reader to review.",
+            "Travel Cash Pouch member F: Suggested planning category F for the reader to review.",
+            "Travel Cash Pouch member G: Suggested planning category G for the reader to review.",
+            "Travel Cash Pouch member H: Suggested planning category H for the reader to review.",
+            "Travel Cash Pouch member I: Suggested planning category I for the reader to review.",
+            "Travel Cash Pouch member J: Suggested planning category J for the reader to review.",
+            "Travel Cash Pouch member K: Suggested planning category K for the reader to review."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["travel cash pouch"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Travel Cash Pouch member A: Suggested planning category A for the reader to review.",
+        "Travel Cash Pouch member B: Suggested planning category B for the reader to review.",
+        "Travel Cash Pouch member C: Suggested planning category C for the reader to review.",
+        "Travel Cash Pouch member D: Suggested planning category D for the reader to review.",
+        "Travel Cash Pouch member E: Suggested planning category E for the reader to review.",
+        "Travel Cash Pouch member F: Suggested planning category F for the reader to review.",
+        "Travel Cash Pouch member G: Suggested planning category G for the reader to review.",
+        "Travel Cash Pouch member H: Suggested planning category H for the reader to review.",
+        "Travel Cash Pouch member I: Suggested planning category I for the reader to review.",
+        "Travel Cash Pouch member J: Suggested planning category J for the reader to review.",
+        "Travel Cash Pouch member K: Suggested planning category K for the reader to review."
+      ]
+    }
+  },
+  {
+    "id": "8322b0a94c10ec42",
+    "kind": "COUNTED_LIST",
+    "cardinality": 7,
+    "brief": {
+      "angle": "A source-authored educational treatment of account statement fees.",
+      "outline": [
+        {
+          "heading": "Account Statement Fees",
+          "points": [
+            "Account Statement Fees member A: Suggested planning category A for the reader to review.",
+            "Account Statement Fees member B: Suggested planning category B for the reader to review.",
+            "Account Statement Fees member C: Suggested planning category C for the reader to review.",
+            "Account Statement Fees member D: Suggested planning category D for the reader to review.",
+            "Account Statement Fees member E: Suggested planning category E for the reader to review.",
+            "Account Statement Fees member F: Suggested planning category F for the reader to review.",
+            "Account Statement Fees member G: Suggested planning category G for the reader to review."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["account statement fees"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Account Statement Fees member A: Suggested planning category A for the reader to review.",
+        "Account Statement Fees member B: Suggested planning category B for the reader to review.",
+        "Account Statement Fees member C: Suggested planning category C for the reader to review.",
+        "Account Statement Fees member D: Suggested planning category D for the reader to review.",
+        "Account Statement Fees member E: Suggested planning category E for the reader to review.",
+        "Account Statement Fees member F: Suggested planning category F for the reader to review.",
+        "Account Statement Fees member G: Suggested planning category G for the reader to review."
+      ]
+    }
+  },
+  {
+    "id": "f8cfc610305fdfa9",
+    "kind": "CHECKLIST",
+    "cardinality": 6,
+    "brief": {
+      "angle": "A source-authored educational treatment of subscription renewal.",
+      "outline": [
+        {
+          "heading": "Subscription Renewal",
+          "points": [
+            "Review the subscription renewal detail for reader step A.",
+            "Check the subscription renewal detail for reader step B.",
+            "Record the subscription renewal detail for reader step C.",
+            "Confirm the subscription renewal detail for reader step D.",
+            "Compare the subscription renewal detail for reader step E.",
+            "List the subscription renewal detail for reader step F."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["subscription renewal"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Review the subscription renewal detail for reader step A.",
+        "Check the subscription renewal detail for reader step B.",
+        "Record the subscription renewal detail for reader step C.",
+        "Confirm the subscription renewal detail for reader step D.",
+        "Compare the subscription renewal detail for reader step E.",
+        "List the subscription renewal detail for reader step F."
+      ]
+    }
+  },
+  {
+    "id": "02cd9d9346c81085",
+    "kind": "CHECKLIST",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of checkout preparation.",
+      "outline": [
+        {
+          "heading": "Checkout Preparation",
+          "points": [
+            "Review the checkout preparation detail for reader step A.",
+            "Check the checkout preparation detail for reader step B.",
+            "Record the checkout preparation detail for reader step C.",
+            "Confirm the checkout preparation detail for reader step D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["checkout preparation"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Review the checkout preparation detail for reader step A.",
+        "Check the checkout preparation detail for reader step B.",
+        "Record the checkout preparation detail for reader step C.",
+        "Confirm the checkout preparation detail for reader step D."
+      ]
+    }
+  },
+  {
+    "id": "fda0ee496ac8012d",
+    "kind": "CHECKLIST",
+    "cardinality": 5,
+    "brief": {
+      "angle": "A source-authored educational treatment of household bill checks.",
+      "outline": [
+        {
+          "heading": "Household Bill Checks",
+          "points": [
+            "Review the household bill checks detail for reader step A.",
+            "Check the household bill checks detail for reader step B.",
+            "Record the household bill checks detail for reader step C.",
+            "Confirm the household bill checks detail for reader step D.",
+            "Compare the household bill checks detail for reader step E."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["household bill checks"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Review the household bill checks detail for reader step A.",
+        "Check the household bill checks detail for reader step B.",
+        "Record the household bill checks detail for reader step C.",
+        "Confirm the household bill checks detail for reader step D.",
+        "Compare the household bill checks detail for reader step E."
+      ]
+    }
+  },
+  {
+    "id": "3a1a220d3ea5004b",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of service decisions.",
+      "outline": [
+        {
+          "heading": "Service Decisions",
+          "points": [
+            "If the service decisions condition A applies, choose keep.",
+            "If the service decisions condition B applies, choose reduce.",
+            "If the service decisions condition C applies, choose leave."
+          ],
+          "blockTypes": ["table"]
+        }
+      ],
+      "keywords": ["service decisions"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "table",
+      "columns": ["If", "Choose"],
+      "rows": [
+        ["the service decisions condition A applies", "keep"],
+        ["the service decisions condition B applies", "reduce"],
+        ["the service decisions condition C applies", "leave"]
+      ],
+      "caption": "Service Decisions"
+    }
+  },
+  {
+    "id": "c0845062d9349d66",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of optional purchases.",
+      "outline": [
+        {
+          "heading": "Optional Purchases",
+          "points": [
+            "If the optional purchases condition A applies, choose continue.",
+            "If the optional purchases condition B applies, choose pause."
+          ],
+          "blockTypes": ["table"]
+        }
+      ],
+      "keywords": ["optional purchases"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "table",
+      "columns": ["If", "Choose"],
+      "rows": [
+        ["the optional purchases condition A applies", "continue"],
+        ["the optional purchases condition B applies", "pause"]
+      ],
+      "caption": "Optional Purchases"
+    }
+  },
+  {
+    "id": "127734e313a8a0e4",
+    "kind": "DECISION_RULE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of unexpected bill choices.",
+      "outline": [
+        {
+          "heading": "Unexpected Bill Choices",
+          "points": [
+            "If the unexpected bill choices condition A applies, choose continue.",
+            "If the unexpected bill choices condition B applies, choose pause."
+          ],
+          "blockTypes": ["table"]
+        }
+      ],
+      "keywords": ["unexpected bill choices"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "table",
+      "columns": ["If", "Choose"],
+      "rows": [
+        ["the unexpected bill choices condition A applies", "continue"],
+        ["the unexpected bill choices condition B applies", "pause"]
+      ],
+      "caption": "Unexpected Bill Choices"
+    }
+  },
+  {
+    "id": "12ab90b272186d0a",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of household accounts.",
+      "outline": [
+        {
+          "heading": "Household Accounts",
+          "points": [
+            "Shared accounts vs Separate accounts: retain one shared record; retain individual records for household accounts."
+          ],
+          "blockTypes": ["table"]
+        }
+      ],
+      "keywords": ["household accounts"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "table",
+      "columns": ["Dimension", "Shared accounts", "Separate accounts"],
+      "rows": [
+        [
+          "The difference",
+          "retain one shared record",
+          "retain individual records for household accounts."
+        ]
+      ],
+      "caption": "Shared accounts vs Separate accounts"
+    }
+  },
+  {
+    "id": "4c94a24c4bc399cf",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of expense records comparison.",
+      "outline": [
+        {
+          "heading": "Expense Records Comparison",
+          "points": [
+            "Paper records vs An expense app: retain one shared record; retain individual records for expense records comparison."
+          ],
+          "blockTypes": ["table"]
+        }
+      ],
+      "keywords": ["expense records comparison"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "table",
+      "columns": ["Dimension", "Paper records", "An expense app"],
+      "rows": [
+        [
+          "The difference",
+          "retain one shared record",
+          "retain individual records for expense records comparison."
+        ]
+      ],
+      "caption": "Paper records vs An expense app"
+    }
+  },
+  {
+    "id": "759d342338961780",
+    "kind": "COMPARISON",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of budget notes.",
+      "outline": [
+        {
+          "heading": "Budget Notes",
+          "points": [
+            "A notebook vs A spreadsheet: retain one shared record; retain individual records for budget notes."
+          ],
+          "blockTypes": ["table"]
+        }
+      ],
+      "keywords": ["budget notes"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "table",
+      "columns": ["Dimension", "A notebook", "A spreadsheet"],
+      "rows": [
+        [
+          "The difference",
+          "retain one shared record",
+          "retain individual records for budget notes."
+        ]
+      ],
+      "caption": "A notebook vs A spreadsheet"
+    }
+  },
+  {
+    "id": "6f1875c2806306a3",
+    "kind": "CATEGORY_SET",
+    "cardinality": 4,
+    "brief": {
+      "angle": "A source-authored educational treatment of occasional expense groups.",
+      "outline": [
+        {
+          "heading": "Occasional Expense Groups",
+          "points": [
+            "Occasional Expense Groups member A: Suggested planning category A for the reader to review.",
+            "Occasional Expense Groups member B: Suggested planning category B for the reader to review.",
+            "Occasional Expense Groups member C: Suggested planning category C for the reader to review.",
+            "Occasional Expense Groups member D: Suggested planning category D for the reader to review."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["occasional expense groups"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Occasional Expense Groups member A: Suggested planning category A for the reader to review.",
+        "Occasional Expense Groups member B: Suggested planning category B for the reader to review.",
+        "Occasional Expense Groups member C: Suggested planning category C for the reader to review.",
+        "Occasional Expense Groups member D: Suggested planning category D for the reader to review."
+      ]
+    }
+  },
+  {
+    "id": "26994d6c15f83947",
+    "kind": "CATEGORY_SET",
+    "cardinality": 3,
+    "brief": {
+      "angle": "A source-authored educational treatment of gift budget categories.",
+      "outline": [
+        {
+          "heading": "Gift Budget Categories",
+          "points": [
+            "Gift Budget Categories member A: Suggested planning category A for the reader to review.",
+            "Gift Budget Categories member B: Suggested planning category B for the reader to review.",
+            "Gift Budget Categories member C: Suggested planning category C for the reader to review."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["gift budget categories"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Gift Budget Categories member A: Suggested planning category A for the reader to review.",
+        "Gift Budget Categories member B: Suggested planning category B for the reader to review.",
+        "Gift Budget Categories member C: Suggested planning category C for the reader to review."
+      ]
+    }
+  },
+  {
+    "id": "8e686857c5981d86",
+    "kind": "CATEGORY_SET",
+    "cardinality": 6,
+    "brief": {
+      "angle": "A source-authored educational treatment of moving budget buckets.",
+      "outline": [
+        {
+          "heading": "Moving Budget Buckets",
+          "points": [
+            "Moving Budget Buckets member A: Suggested planning category A for the reader to review.",
+            "Moving Budget Buckets member B: Suggested planning category B for the reader to review.",
+            "Moving Budget Buckets member C: Suggested planning category C for the reader to review.",
+            "Moving Budget Buckets member D: Suggested planning category D for the reader to review.",
+            "Moving Budget Buckets member E: Suggested planning category E for the reader to review.",
+            "Moving Budget Buckets member F: Suggested planning category F for the reader to review."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["moving budget buckets"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Moving Budget Buckets member A: Suggested planning category A for the reader to review.",
+        "Moving Budget Buckets member B: Suggested planning category B for the reader to review.",
+        "Moving Budget Buckets member C: Suggested planning category C for the reader to review.",
+        "Moving Budget Buckets member D: Suggested planning category D for the reader to review.",
+        "Moving Budget Buckets member E: Suggested planning category E for the reader to review.",
+        "Moving Budget Buckets member F: Suggested planning category F for the reader to review."
+      ]
+    }
+  },
+  {
+    "id": "e24c57e434da25a0",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of group meal budget.",
+      "outline": [
+        {
+          "heading": "Group Meal Budget",
+          "points": [
+            "Provide a table template with columns for guest count, food plan, shared cost."
+          ],
+          "blockTypes": ["table"]
+        }
+      ],
+      "keywords": ["group meal budget"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "table",
+      "columns": ["Field", "Your entry"],
+      "rows": [
+        ["guest count", ""],
+        ["food plan", ""],
+        ["shared cost", ""]
+      ]
+    }
+  },
+  {
+    "id": "50b0885b9a549b65",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of rent change worksheet.",
+      "outline": [
+        {
+          "heading": "Rent Change Worksheet",
+          "points": [
+            "Provide a table template with columns for current rent, quoted rent, next step."
+          ],
+          "blockTypes": ["table"]
+        }
+      ],
+      "keywords": ["rent change worksheet"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "table",
+      "columns": ["Field", "Your entry"],
+      "rows": [
+        ["current rent", ""],
+        ["quoted rent", ""],
+        ["next step", ""]
+      ]
+    }
+  },
+  {
+    "id": "0c469e27f741c948",
+    "kind": "WORKSHEET",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of small goal planning.",
+      "outline": [
+        {
+          "heading": "Small Goal Planning",
+          "points": [
+            "Provide a table template with columns for small goal planning name, next action, review period."
+          ],
+          "blockTypes": ["table"]
+        }
+      ],
+      "keywords": ["small goal planning"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "table",
+      "columns": ["Field", "Your entry"],
+      "rows": [
+        ["small goal planning name", ""],
+        ["next action", ""],
+        ["review period", ""]
+      ]
+    }
+  },
+  {
+    "id": "bb50704b9f1a6e05",
+    "kind": "TRACKER",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of grocery spending tracker.",
+      "outline": [
+        {
+          "heading": "Grocery Spending Tracker",
+          "points": [
+            "Week 1: Record the grocery spending tracker action A.",
+            "Week 2: Record the grocery spending tracker action B.",
+            "Week 3: Record the grocery spending tracker action C.",
+            "Week 4: Record the grocery spending tracker action D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["grocery spending tracker"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Week 1: Record the grocery spending tracker action A.",
+        "Week 2: Record the grocery spending tracker action B.",
+        "Week 3: Record the grocery spending tracker action C.",
+        "Week 4: Record the grocery spending tracker action D."
+      ]
+    }
+  },
+  {
+    "id": "8206f59b8848c547",
+    "kind": "TRACKER",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of subscription cancellation log.",
+      "outline": [
+        {
+          "heading": "Subscription Cancellation Log",
+          "points": [
+            "Week 1: Record the subscription cancellation log action A.",
+            "Week 2: Record the subscription cancellation log action B.",
+            "Week 3: Record the subscription cancellation log action C.",
+            "Week 4: Record the subscription cancellation log action D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["subscription cancellation log"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Week 1: Record the subscription cancellation log action A.",
+        "Week 2: Record the subscription cancellation log action B.",
+        "Week 3: Record the subscription cancellation log action C.",
+        "Week 4: Record the subscription cancellation log action D."
+      ]
+    }
+  },
+  {
+    "id": "7631609cd6b24b71",
+    "kind": "TRACKER",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of shared purchase tracker.",
+      "outline": [
+        {
+          "heading": "Shared Purchase Tracker",
+          "points": [
+            "Week 1: Record the shared purchase tracker action A.",
+            "Week 2: Record the shared purchase tracker action B.",
+            "Week 3: Record the shared purchase tracker action C.",
+            "Week 4: Record the shared purchase tracker action D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["shared purchase tracker"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Week 1: Record the shared purchase tracker action A.",
+        "Week 2: Record the shared purchase tracker action B.",
+        "Week 3: Record the shared purchase tracker action C.",
+        "Week 4: Record the shared purchase tracker action D."
+      ]
+    }
+  },
+  {
+    "id": "10dd4c861e4e6be8",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of holiday goal calculation.",
+      "outline": [
+        {
+          "heading": "Holiday Goal Calculation",
+          "points": [
+            "Calculate the holiday goal calculation using the supplied illustrative inputs."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["holiday goal calculation"],
+      "wordTarget": 1000,
+      "claims": [],
+      "calculationRequests": [
+        {
+          "kind": "savings-goal",
+          "purpose": "ILLUSTRATIVE_ASSUMPTION",
+          "sourceSection": 0,
+          "inputs": {
+            "goalDollars": 960,
+            "months": 8
+          }
+        }
+      ]
+    },
+    "expectedBlock": null
+  },
+  {
+    "id": "d1972d8a576f4bad",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of starter reserve calculation.",
+      "outline": [
+        {
+          "heading": "Starter Reserve Calculation",
+          "points": [
+            "Calculate the starter reserve calculation using the supplied illustrative inputs."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["starter reserve calculation"],
+      "wordTarget": 1000,
+      "claims": [],
+      "calculationRequests": [
+        {
+          "kind": "emergency-fund",
+          "purpose": "ILLUSTRATIVE_ASSUMPTION",
+          "sourceSection": 0,
+          "inputs": {
+            "monthlyEssentials": 800,
+            "months": 2,
+            "monthlyContribution": 100
+          }
+        }
+      ]
+    },
+    "expectedBlock": null
+  },
+  {
+    "id": "fb64688125b12fa4",
+    "kind": "CALCULATION",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of covered share calculation.",
+      "outline": [
+        {
+          "heading": "Covered Share Calculation",
+          "points": [
+            "Calculate the covered share calculation using the supplied illustrative inputs."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["covered share calculation"],
+      "wordTarget": 1000,
+      "claims": [],
+      "calculationRequests": [
+        {
+          "kind": "percent",
+          "purpose": "ILLUSTRATIVE_ASSUMPTION",
+          "sourceSection": 0,
+          "inputs": {
+            "value": 25,
+            "total": 100
+          }
+        }
+      ]
+    },
+    "expectedBlock": null
+  },
+  {
+    "id": "3c0897f800a1f2c0",
+    "kind": "SCHEDULE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of household review schedule.",
+      "outline": [
+        {
+          "heading": "Household Review Schedule",
+          "points": [
+            "Week 1: Review the household review schedule action A.",
+            "Week 2: Review the household review schedule action B.",
+            "Week 3: Review the household review schedule action C.",
+            "Week 4: Review the household review schedule action D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["household review schedule"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Week 1: Review the household review schedule action A.",
+        "Week 2: Review the household review schedule action B.",
+        "Week 3: Review the household review schedule action C.",
+        "Week 4: Review the household review schedule action D."
+      ]
+    }
+  },
+  {
+    "id": "b22ae0f93f0f3cc2",
+    "kind": "SCHEDULE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of trip preparation schedule.",
+      "outline": [
+        {
+          "heading": "Trip Preparation Schedule",
+          "points": [
+            "Week 1: Review the trip preparation schedule action A.",
+            "Week 2: Review the trip preparation schedule action B.",
+            "Week 3: Review the trip preparation schedule action C.",
+            "Week 4: Review the trip preparation schedule action D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["trip preparation schedule"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Week 1: Review the trip preparation schedule action A.",
+        "Week 2: Review the trip preparation schedule action B.",
+        "Week 3: Review the trip preparation schedule action C.",
+        "Week 4: Review the trip preparation schedule action D."
+      ]
+    }
+  },
+  {
+    "id": "89e5574c9ed89018",
+    "kind": "SCHEDULE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of subscription review calendar.",
+      "outline": [
+        {
+          "heading": "Subscription Review Calendar",
+          "points": [
+            "Week 1: Review the subscription review calendar action A.",
+            "Week 2: Review the subscription review calendar action B.",
+            "Week 3: Review the subscription review calendar action C.",
+            "Week 4: Review the subscription review calendar action D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["subscription review calendar"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Week 1: Review the subscription review calendar action A.",
+        "Week 2: Review the subscription review calendar action B.",
+        "Week 3: Review the subscription review calendar action C.",
+        "Week 4: Review the subscription review calendar action D."
+      ]
+    }
+  },
+  {
+    "id": "3d57e3a9b160caae",
+    "kind": "CHALLENGE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of pantry challenge.",
+      "outline": [
+        {
+          "heading": "Pantry Challenge",
+          "points": [
+            "Week 1: Review the pantry challenge action A.",
+            "Week 2: Review the pantry challenge action B.",
+            "Week 3: Review the pantry challenge action C.",
+            "Week 4: Review the pantry challenge action D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["pantry challenge"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Week 1: Review the pantry challenge action A.",
+        "Week 2: Review the pantry challenge action B.",
+        "Week 3: Review the pantry challenge action C.",
+        "Week 4: Review the pantry challenge action D."
+      ]
+    }
+  },
+  {
+    "id": "118278a1ebe95ece",
+    "kind": "CHALLENGE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of spending reset challenge.",
+      "outline": [
+        {
+          "heading": "Spending Reset Challenge",
+          "points": [
+            "Week 1: Review the spending reset challenge action A.",
+            "Week 2: Review the spending reset challenge action B.",
+            "Week 3: Review the spending reset challenge action C.",
+            "Week 4: Review the spending reset challenge action D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["spending reset challenge"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Week 1: Review the spending reset challenge action A.",
+        "Week 2: Review the spending reset challenge action B.",
+        "Week 3: Review the spending reset challenge action C.",
+        "Week 4: Review the spending reset challenge action D."
+      ]
+    }
+  },
+  {
+    "id": "70a864ce90005439",
+    "kind": "CHALLENGE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of gift spending challenge.",
+      "outline": [
+        {
+          "heading": "Gift Spending Challenge",
+          "points": [
+            "Week 1: Review the gift spending challenge action A.",
+            "Week 2: Review the gift spending challenge action B.",
+            "Week 3: Review the gift spending challenge action C.",
+            "Week 4: Review the gift spending challenge action D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["gift spending challenge"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Week 1: Review the gift spending challenge action A.",
+        "Week 2: Review the gift spending challenge action B.",
+        "Week 3: Review the gift spending challenge action C.",
+        "Week 4: Review the gift spending challenge action D."
+      ]
+    }
+  },
+  {
+    "id": "78569c205fe95f42",
+    "kind": "STEP_PROCESS",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of receipt organization routine.",
+      "outline": [
+        {
+          "heading": "Receipt Organization Routine",
+          "points": [
+            "Review the receipt organization routine detail for reader step A.",
+            "Check the receipt organization routine detail for reader step B.",
+            "Record the receipt organization routine detail for reader step C.",
+            "Confirm the receipt organization routine detail for reader step D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["receipt organization routine"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Review the receipt organization routine detail for reader step A.",
+        "Check the receipt organization routine detail for reader step B.",
+        "Record the receipt organization routine detail for reader step C.",
+        "Confirm the receipt organization routine detail for reader step D."
+      ]
+    }
+  },
+  {
+    "id": "970740f40bc48f7b",
+    "kind": "STEP_PROCESS",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of month end review routine.",
+      "outline": [
+        {
+          "heading": "Month End Review Routine",
+          "points": [
+            "Review the month end review routine detail for reader step A.",
+            "Check the month end review routine detail for reader step B.",
+            "Record the month end review routine detail for reader step C.",
+            "Confirm the month end review routine detail for reader step D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["month end review routine"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Review the month end review routine detail for reader step A.",
+        "Check the month end review routine detail for reader step B.",
+        "Record the month end review routine detail for reader step C.",
+        "Confirm the month end review routine detail for reader step D."
+      ]
+    }
+  },
+  {
+    "id": "ac830799d0cc4664",
+    "kind": "STEP_PROCESS",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of household bill discussion.",
+      "outline": [
+        {
+          "heading": "Household Bill Discussion",
+          "points": [
+            "Review the household bill discussion detail for reader step A.",
+            "Check the household bill discussion detail for reader step B.",
+            "Record the household bill discussion detail for reader step C.",
+            "Confirm the household bill discussion detail for reader step D."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["household bill discussion"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Review the household bill discussion detail for reader step A.",
+        "Check the household bill discussion detail for reader step B.",
+        "Record the household bill discussion detail for reader step C.",
+        "Confirm the household bill discussion detail for reader step D."
+      ]
+    }
+  },
+  {
+    "id": "9d2c37963d9d8e18",
+    "kind": "REFERENCE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of budget review reference.",
+      "outline": [
+        {
+          "heading": "Budget Review Reference",
+          "points": [
+            "Budget Review Reference member A: Suggested planning category A for the reader to review.",
+            "Budget Review Reference member B: Suggested planning category B for the reader to review.",
+            "Budget Review Reference member C: Suggested planning category C for the reader to review.",
+            "Budget Review Reference member D: Suggested planning category D for the reader to review."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["budget review reference"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Budget Review Reference member A: Suggested planning category A for the reader to review.",
+        "Budget Review Reference member B: Suggested planning category B for the reader to review.",
+        "Budget Review Reference member C: Suggested planning category C for the reader to review.",
+        "Budget Review Reference member D: Suggested planning category D for the reader to review."
+      ]
+    }
+  },
+  {
+    "id": "6bdc02b5dcc6f51f",
+    "kind": "REFERENCE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of moving costs reference.",
+      "outline": [
+        {
+          "heading": "Moving Costs Reference",
+          "points": [
+            "Moving Costs Reference member A: Suggested planning category A for the reader to review.",
+            "Moving Costs Reference member B: Suggested planning category B for the reader to review.",
+            "Moving Costs Reference member C: Suggested planning category C for the reader to review.",
+            "Moving Costs Reference member D: Suggested planning category D for the reader to review."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["moving costs reference"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Moving Costs Reference member A: Suggested planning category A for the reader to review.",
+        "Moving Costs Reference member B: Suggested planning category B for the reader to review.",
+        "Moving Costs Reference member C: Suggested planning category C for the reader to review.",
+        "Moving Costs Reference member D: Suggested planning category D for the reader to review."
+      ]
+    }
+  },
+  {
+    "id": "fb9660b4860d4884",
+    "kind": "REFERENCE",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of household records.",
+      "outline": [
+        {
+          "heading": "Household Records",
+          "points": [
+            "Household Records member A: Suggested planning category A for the reader to review.",
+            "Household Records member B: Suggested planning category B for the reader to review.",
+            "Household Records member C: Suggested planning category C for the reader to review.",
+            "Household Records member D: Suggested planning category D for the reader to review."
+          ],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["household records"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Household Records member A: Suggested planning category A for the reader to review.",
+        "Household Records member B: Suggested planning category B for the reader to review.",
+        "Household Records member C: Suggested planning category C for the reader to review.",
+        "Household Records member D: Suggested planning category D for the reader to review."
+      ]
+    }
+  },
+  {
+    "id": "c34e15e2cfeac75f",
+    "kind": "ARTIFACT_OPTIONAL",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of money and identity.",
+      "outline": [
+        {
+          "heading": "Money And Identity",
+          "points": ["Discuss money and identity as narrative only."],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["money and identity"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": null
+  },
+  {
+    "id": "9336cd085ce45137",
+    "kind": "ARTIFACT_OPTIONAL",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of notebook memories.",
+      "outline": [
+        {
+          "heading": "Notebook Memories",
+          "points": ["Discuss notebook memories as narrative only."],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["notebook memories"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": null
+  },
+  {
+    "id": "c5393700cfc44fb9",
+    "kind": "AMBIGUOUS",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of money.",
+      "outline": [
+        {
+          "heading": "Money",
+          "points": ["Discuss money as narrative only."],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["money"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": null
+  },
+  {
+    "id": "3da504203ce8f1f8",
+    "kind": "AMBIGUOUS",
+    "cardinality": null,
+    "brief": {
+      "angle": "A source-authored educational treatment of planning.",
+      "outline": [
+        {
+          "heading": "Planning",
+          "points": ["Discuss planning as narrative only."],
+          "blockTypes": ["list"]
+        }
+      ],
+      "keywords": ["planning"],
+      "wordTarget": 1000,
+      "claims": []
+    },
+    "expectedBlock": null
+  }
+]

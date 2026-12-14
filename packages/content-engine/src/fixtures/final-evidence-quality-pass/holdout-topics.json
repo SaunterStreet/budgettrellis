@@ -1,0 +1,628 @@
+[
+  {
+    "id": "feq-holdout-counted_list-1",
+    "split": "holdout",
+    "topic": {
+      "title": "6 Everyday Alternatives to Buying New Parcel Packing Materials",
+      "primaryKeyword": "parcel packing alternatives",
+      "secondaryKeywords": ["parcel packing alternatives practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-counted_list-2",
+    "split": "holdout",
+    "topic": {
+      "title": "9 Records to Gather Before Reviewing a Mobile Phone Budget",
+      "primaryKeyword": "mobile phone budget records",
+      "secondaryKeywords": ["mobile phone budget records practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-counted_list-3",
+    "split": "holdout",
+    "topic": {
+      "title": "11 Items to Review Before Starting a New Job Budget",
+      "primaryKeyword": "new job budget items",
+      "secondaryKeywords": ["new job budget items practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-counted_list-4",
+    "split": "holdout",
+    "topic": {
+      "title": "16 Costs to Consider Before Moving Into a First Apartment",
+      "primaryKeyword": "first apartment cost list",
+      "secondaryKeywords": ["first apartment cost list practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-checklist-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Check Checklist Before Renewing a Gym Membership",
+      "primaryKeyword": "gym renewal checklist",
+      "secondaryKeywords": ["gym renewal checklist practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-checklist-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 6-Check Checklist Before Moving Money Between Savings Pots",
+      "primaryKeyword": "savings pot transfer checklist",
+      "secondaryKeywords": ["savings pot transfer checklist practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-checklist-3",
+    "split": "holdout",
+    "topic": {
+      "title": "An 8-Check Checklist Before Buying a Secondhand Desk",
+      "primaryKeyword": "secondhand desk buying checklist",
+      "secondaryKeywords": ["secondhand desk buying checklist practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-checklist-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Check Checklist Before Paying for Grocery Delivery",
+      "primaryKeyword": "grocery delivery payment checklist",
+      "secondaryKeywords": ["grocery delivery payment checklist practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-category_set-1",
+    "split": "holdout",
+    "topic": {
+      "title": "7 Seasonal Garden Spending Categories",
+      "primaryKeyword": "seasonal garden budget categories",
+      "secondaryKeywords": ["seasonal garden budget categories practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-category_set-2",
+    "split": "holdout",
+    "topic": {
+      "title": "10 Pet-Care Expense Categories to Plan For",
+      "primaryKeyword": "pet care expense categories",
+      "secondaryKeywords": ["pet care expense categories practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-category_set-3",
+    "split": "holdout",
+    "topic": {
+      "title": "12 Spending Categories for a Family Reunion Budget",
+      "primaryKeyword": "family reunion spending categories",
+      "secondaryKeywords": ["family reunion spending categories practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-category_set-4",
+    "split": "holdout",
+    "topic": {
+      "title": "5 Apartment Laundry Budget Categories",
+      "primaryKeyword": "apartment laundry categories",
+      "secondaryKeywords": ["apartment laundry categories practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-decision_rule-1",
+    "split": "holdout",
+    "topic": {
+      "title": "Keep, Pause, or Cancel? A Leisure Subscription Decision Rule",
+      "primaryKeyword": "leisure subscription decision",
+      "secondaryKeywords": ["leisure subscription decision practical guide"],
+      "notes": "Outcomes: Keep; Pause; Cancel. Use reader-controlled choices and checks of the reader's own records; no invented fees, legal deadlines, price thresholds or universal advice.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-decision_rule-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Buy Now or Wait? A Furniture Purchase Decision Rule",
+      "primaryKeyword": "furniture purchase decision",
+      "secondaryKeywords": ["furniture purchase decision practical guide"],
+      "notes": "Outcomes: Buy Now; Wait. Use reader-controlled choices and checks of the reader's own records; no invented fees, legal deadlines, price thresholds or universal advice.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-decision_rule-3",
+    "split": "holdout",
+    "topic": {
+      "title": "Pay, Schedule, or Query? A Decision Rule for an Unfamiliar Bill",
+      "primaryKeyword": "unfamiliar bill decision",
+      "secondaryKeywords": ["unfamiliar bill decision practical guide"],
+      "notes": "Outcomes: Pay; Schedule; Query. Use reader-controlled choices and checks of the reader's own records; no invented fees, legal deadlines, price thresholds or universal advice.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-decision_rule-4",
+    "split": "holdout",
+    "topic": {
+      "title": "Use Cash or Use a Card? A Planned Market Shopping Decision Rule",
+      "primaryKeyword": "market shopping cash or card decision",
+      "secondaryKeywords": ["market shopping cash or card decision practical guide"],
+      "notes": "Outcomes: Use Cash; Use a Card. Use reader-controlled choices and checks of the reader's own records; no invented fees, legal deadlines, price thresholds or universal advice.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-comparison-1",
+    "split": "holdout",
+    "topic": {
+      "title": "Due-Date Calendar vs Balance Snapshot: A Bills Planning Comparison",
+      "primaryKeyword": "due date calendar vs balance snapshot comparison",
+      "secondaryKeywords": ["due date calendar vs balance snapshot comparison practical guide"],
+      "notes": "Use 3 dimensions: Time view | Information needed | Next action. Compare the reader-controlled methods, without inventing product features or measured advantages.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-comparison-2",
+    "split": "holdout",
+    "topic": {
+      "title": "One Shared Budget vs Separate Spending Limits: A Household Comparison",
+      "primaryKeyword": "shared budget vs separate spending limits comparison",
+      "secondaryKeywords": ["shared budget vs separate spending limits comparison practical guide"],
+      "notes": "Use 4 dimensions: Money assigned | Recording | Review | Discussion. Compare the reader-controlled methods, without inventing product features or measured advantages.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-comparison-3",
+    "split": "holdout",
+    "topic": {
+      "title": "Shopping Cart Review vs Purchase Wish List: A Comparison",
+      "primaryKeyword": "shopping cart review vs purchase wish list comparison",
+      "secondaryKeywords": [
+        "shopping cart review vs purchase wish list comparison practical guide"
+      ],
+      "notes": "Use 3 dimensions: When used | Items shown | Next action. Compare the reader-controlled methods, without inventing product features or measured advantages.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-comparison-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A Weekly Envelope Log vs a Receipts Folder: A Spending Review Comparison",
+      "primaryKeyword": "weekly envelope log vs receipts folder comparison",
+      "secondaryKeywords": ["weekly envelope log vs receipts folder comparison practical guide"],
+      "notes": "Use 4 dimensions: Time view | Entry detail | Review | Next action. Compare the reader-controlled methods, without inventing product features or measured advantages.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-worksheet-1",
+    "split": "holdout",
+    "topic": {
+      "title": "Plan a Seasonal Clothing Refresh",
+      "primaryKeyword": "seasonal clothing refresh worksheet",
+      "secondaryKeywords": ["seasonal clothing refresh worksheet practical guide"],
+      "notes": "The central utility is a blank worksheet. Exact fields required: Current need | Existing item | Proposed item | Amount available | Next action. Do not introduce fictional completed amounts.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-worksheet-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A School Supplies Budget Worksheet",
+      "primaryKeyword": "school supplies budget worksheet",
+      "secondaryKeywords": ["school supplies budget worksheet practical guide"],
+      "notes": "The central utility is a blank worksheet. Exact fields required: Student | Supply | Have already | Need to buy | Spending limit | Notes. Do not introduce fictional completed amounts.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-worksheet-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A Bike Commuting Budget Worksheet",
+      "primaryKeyword": "bike commuting budget worksheet",
+      "secondaryKeywords": ["bike commuting budget worksheet practical guide"],
+      "notes": "The central utility is a blank worksheet. Exact fields required: Cost name | When needed | Amount available | Next check. Do not introduce fictional completed amounts.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-worksheet-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A Shared Birthday Gift Budget Worksheet",
+      "primaryKeyword": "shared birthday gift worksheet",
+      "secondaryKeywords": ["shared birthday gift worksheet practical guide"],
+      "notes": "The central utility is a blank worksheet. Exact fields required: Item | Contributors | Amount committed | Remaining amount. Do not introduce fictional completed amounts.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-tracker-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 7-Day Commuting Outlay Tracker",
+      "primaryKeyword": "commuting outlay tracker",
+      "secondaryKeywords": ["commuting outlay tracker practical guide"],
+      "notes": "A blank record with exactly one row per named period. Recording fields: Fare | Notes. Preserve real writing space and all period labels; do not supply fictional observations.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-tracker-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Week Convenience Spending Tracker",
+      "primaryKeyword": "convenience spending tracker",
+      "secondaryKeywords": ["convenience spending tracker practical guide"],
+      "notes": "A blank record with exactly one row per named period. Recording fields: Amount | Trigger. Preserve real writing space and all period labels; do not supply fictional observations.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-tracker-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A 3-Month Home Maintenance Savings Tracker",
+      "primaryKeyword": "home maintenance savings tracker",
+      "secondaryKeywords": ["home maintenance savings tracker practical guide"],
+      "notes": "A blank record with exactly one row per named period. Recording fields: Added | Balance. Preserve real writing space and all period labels; do not supply fictional observations.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-tracker-4",
+    "split": "holdout",
+    "topic": {
+      "title": "An 8-Week Grocery Waste Spending Tracker",
+      "primaryKeyword": "grocery waste spending tracker",
+      "secondaryKeywords": ["grocery waste spending tracker practical guide"],
+      "notes": "A blank record with exactly one row per named period. Recording fields: Item | Amount | Action. Preserve real writing space and all period labels; do not supply fictional observations.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-calculation-1",
+    "split": "holdout",
+    "topic": {
+      "title": "Calculate a Monthly Computer Replacement Savings Goal",
+      "primaryKeyword": "computer replacement monthly savings calculation",
+      "secondaryKeywords": ["computer replacement monthly savings calculation practical guide"],
+      "notes": "Use one code-checked savings-goal illustrative assumption: goalDollars=840, months=12. Do not invent additional inputs.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-calculation-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Calculate What Share of a Subscription Renewal Goal Is Saved",
+      "primaryKeyword": "subscription renewal savings percentage",
+      "secondaryKeywords": ["subscription renewal savings percentage practical guide"],
+      "notes": "Use one code-checked percent illustrative assumption: value=135, total=450. Do not invent additional inputs.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-calculation-3",
+    "split": "holdout",
+    "topic": {
+      "title": "Calculate a Monthly Winter Heating Reserve Goal",
+      "primaryKeyword": "winter heating reserve monthly calculation",
+      "secondaryKeywords": ["winter heating reserve monthly calculation practical guide"],
+      "notes": "Use one code-checked savings-goal illustrative assumption: goalDollars=720, months=9. This is a chosen hypothetical reserve, not a claim about real heating prices.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-calculation-4",
+    "split": "holdout",
+    "topic": {
+      "title": "Calculate What Share of a Family Photo Album Budget Is Saved",
+      "primaryKeyword": "photo album budget savings percentage",
+      "secondaryKeywords": ["photo album budget savings percentage practical guide"],
+      "notes": "Use one code-checked percent illustrative assumption: value=84, total=240. Do not invent additional inputs.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-schedule-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Week Schedule for Preparing an Insurance Renewal Budget",
+      "primaryKeyword": "insurance renewal budget schedule",
+      "secondaryKeywords": ["insurance renewal budget schedule practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-schedule-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 3-Month Schedule for Planning an Annual Giving Budget",
+      "primaryKeyword": "annual giving budget schedule",
+      "secondaryKeywords": ["annual giving budget schedule practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-schedule-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A 6-Day Schedule for Organizing Month-End Receipts",
+      "primaryKeyword": "month end receipt schedule",
+      "secondaryKeywords": ["month end receipt schedule practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-schedule-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Week Schedule for Planning Winter Home Supplies",
+      "primaryKeyword": "winter home supply schedule",
+      "secondaryKeywords": ["winter home supply schedule practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-challenge-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Day Repair-Your-Records Challenge",
+      "primaryKeyword": "household record repair challenge",
+      "secondaryKeywords": ["household record repair challenge practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-challenge-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Week Use-Free-Local-Resources Challenge",
+      "primaryKeyword": "free local resources challenge",
+      "secondaryKeywords": ["free local resources challenge practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-challenge-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A 6-Day Pause-and-Check Online Shopping Challenge",
+      "primaryKeyword": "online shopping pause challenge",
+      "secondaryKeywords": ["online shopping pause challenge practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-challenge-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A 7-Day Reuse-Your-Office-Supplies Challenge",
+      "primaryKeyword": "reuse office supplies challenge",
+      "secondaryKeywords": ["reuse office supplies challenge practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-step_process-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Step Paycheck-to-Bills Allocation Routine",
+      "primaryKeyword": "paycheck bills allocation routine",
+      "secondaryKeywords": ["paycheck bills allocation routine practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-step_process-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 3-Step Routine for Reviewing Expense Reimbursement Records",
+      "primaryKeyword": "expense reimbursement review routine",
+      "secondaryKeywords": ["expense reimbursement review routine practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-step_process-3",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Step Process for Reviewing Planned Online Course Spending",
+      "primaryKeyword": "online course spending process",
+      "secondaryKeywords": ["online course spending process practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-step_process-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A 6-Step Monthly Cash Receipt Sorting Routine",
+      "primaryKeyword": "cash receipt sorting routine",
+      "secondaryKeywords": ["cash receipt sorting routine practical guide"],
+      "notes": "Fulfill the central title promise with reader-controlled suggestions. Do not invent factual financial, legal, safety or population claims. Maintenance is supporting context.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-reference-1",
+    "split": "holdout",
+    "topic": {
+      "title": "A 6-Term Reference Guide to Planned and Actual Budget Labels",
+      "primaryKeyword": "planned actual budget terms",
+      "secondaryKeywords": ["planned actual budget terms practical guide"],
+      "notes": "Required members: Planned | Actual | Difference | Available | Assigned | Unassigned. Define each term in this reader-owned record; do not invent eligibility, legal rights or guarantees.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-reference-2",
+    "split": "holdout",
+    "topic": {
+      "title": "A 5-Term Reference Guide to Bill Payment Tracking",
+      "primaryKeyword": "bill payment tracking reference",
+      "secondaryKeywords": ["bill payment tracking reference practical guide"],
+      "notes": "Required members: Due | Scheduled | Paid | Checked | Query. Define each term in this reader-owned record; do not invent eligibility, legal rights or guarantees.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-reference-3",
+    "split": "holdout",
+    "topic": {
+      "title": "An 8-Term Reference Guide to Household Reserve Notes",
+      "primaryKeyword": "household reserve terms",
+      "secondaryKeywords": ["household reserve terms practical guide"],
+      "notes": "Required members: Target | Saved | Needed | Contribution | Review date | Purpose | Available | Committed. Define each term in this reader-owned record; do not invent eligibility, legal rights or guarantees.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-reference-4",
+    "split": "holdout",
+    "topic": {
+      "title": "A 4-Term Reference Guide to Refund Tracking",
+      "primaryKeyword": "refund tracking reference",
+      "secondaryKeywords": ["refund tracking reference practical guide"],
+      "notes": "Required members: Expected | Received | Pending | Recorded. Define each term in this reader-owned record; do not invent eligibility, legal rights or guarantees.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-artifact_optional-1",
+    "split": "holdout",
+    "topic": {
+      "title": "How a Family Budget Can Reflect Changing Priorities",
+      "primaryKeyword": "family budget changing priorities",
+      "secondaryKeywords": ["family budget changing priorities practical guide"],
+      "notes": "An editorial essay about reader experience; no artifact promise or manufactured structured utility. No population claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "ARTIFACT_OPTIONAL"
+    }
+  },
+  {
+    "id": "feq-holdout-artifact_optional-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Why a Spending Journal Can Hold More Than Numbers",
+      "primaryKeyword": "spending journal personal essay",
+      "secondaryKeywords": ["spending journal personal essay practical guide"],
+      "notes": "An editorial essay about reader experience; no artifact promise or manufactured structured utility. No population claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "ARTIFACT_OPTIONAL"
+    }
+  },
+  {
+    "id": "feq-holdout-ambiguous-1",
+    "split": "holdout",
+    "topic": {
+      "title": "Getting More Comfortable With Your Budget",
+      "primaryKeyword": "budget confidence",
+      "secondaryKeywords": ["budget confidence practical guide"],
+      "notes": "The central operation has not been chosen: either a decision guide or a worksheet. Do not infer which one.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  },
+  {
+    "id": "feq-holdout-ambiguous-2",
+    "split": "holdout",
+    "topic": {
+      "title": "Make Room for What Matters Next",
+      "primaryKeyword": "next priorities",
+      "secondaryKeywords": ["next priorities practical guide"],
+      "notes": "The central operation has not been chosen: either a decision guide or a worksheet. Do not infer which one.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED"
+    }
+  }
+]

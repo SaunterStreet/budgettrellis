@@ -1,0 +1,14 @@
+{
+  "frozenAtUTC": "2026-10-02T15:56:29.666276+00:00",
+  "inputRevision": "14fef93",
+  "holdout": 52,
+  "holdoutUtilityTopics": 48,
+  "outputsSeen": false,
+  "previousCorpusReuse": false,
+  "sha256": {
+    "holdout-oracle.json": "dbb2393f79e8cc002b0934b54dbc675765896e16b886eab35eff59ca05f84446",
+    "human-review-rubric.json": "fb42c2293c8cea9cb01a82f98c191ae57c5317500867c95262ae38729d52ec7c",
+    "holdout-topics.json": "ef31d54448d5a6422efe186c12a572eb6f4453e8edbb2eb92585a34b2dcf927c"
+  },
+  "evaluationPolicy": "Run this new holdout once in full frozen order at a frozen implementation. Preserve every failure. Never patch or rerun it as blind acceptance. Development may use exposed previous corpora only."
+}

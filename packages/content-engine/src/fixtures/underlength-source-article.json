@@ -1,0 +1,539 @@
+{
+  "id": "ar2-holdout-31",
+  "topic": {
+    "title": "A House-Sitting Expense Handoff Worksheet",
+    "primaryKeyword": "a house-sitting expense handoff worksheet",
+    "secondaryKeywords": [],
+    "notes": "Central utility is a blank expense handoff worksheet. Required fields: Expense name | Expected cost | Payer | Notes. All entry cells remain blank. No tenant law or deposit-rights claims.",
+    "searchIntent": "informational practical guidance",
+    "pinterestIntent": "PINTEREST_ORIENTED"
+  },
+  "promise": {
+    "version": "reader-promise@5",
+    "inputHash": "ad15f5ff4944d3d185d4b35cc653aed89f445ae9e289bb9e9ef6bc5baf112ce7",
+    "origin": "TOPIC",
+    "topicSnapshot": {
+      "title": "A House-Sitting Expense Handoff Worksheet",
+      "primaryKeyword": "a house-sitting expense handoff worksheet",
+      "secondaryKeywords": [],
+      "notes": "Central utility is a blank expense handoff worksheet. Required fields: Expense name | Expected cost | Payer | Notes. All entry cells remain blank. No tenant law or deposit-rights claims.",
+      "searchIntent": "informational practical guidance",
+      "pinterestIntent": "PINTEREST_ORIENTED",
+      "briefIntent": ""
+    },
+    "kind": "WORKSHEET",
+    "subject": "a house-sitting expense handoff worksheet",
+    "cardinality": null,
+    "memberUnit": null,
+    "periodRequirement": null,
+    "minimumOutcomes": 0,
+    "requiredNamedMembers": ["Expense name", "Expected cost", "Payer", "Notes"],
+    "requiredOutcomeSubjects": [],
+    "standalone": true,
+    "provenance": "CERTIFIED_SOURCE_ONLY",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Worksheet",
+        "start": 32,
+        "end": 41,
+        "kind": "WORKSHEET",
+        "weight": 12
+      },
+      {
+        "field": "primaryKeyword",
+        "quote": "worksheet",
+        "start": 32,
+        "end": 41,
+        "kind": "WORKSHEET",
+        "weight": 8
+      },
+      {
+        "field": "notes",
+        "quote": "worksheet",
+        "start": 43,
+        "end": 52,
+        "kind": "WORKSHEET",
+        "weight": 18
+      }
+    ],
+    "reasons": [],
+    "id": "c3a52ce782b1d70dae6e3511509c7b54698021b6f621c206001df0dda8c84ede"
+  },
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-31",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-31",
+      "briefId": "canary-brief-ar2-holdout-31",
+      "briefIdentity": "64c56e8b69225e70b9a0bb744cb0460d97d2c7f6f32891ff214843241096ead4"
+    },
+    "topicTitle": "A House-Sitting Expense Handoff Worksheet",
+    "briefSnapshot": {
+      "angle": "A blank house-sitting expense handoff worksheet that lets a household and a house sitter agree on which expenses are expected, who pays, and what each note should capture before the stay begins.",
+      "outline": [
+        {
+          "heading": "Gather the information you will enter",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Use A House-Sitting Expense Handoff Worksheet",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Check your entered information",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": [
+        "house-sitting expense handoff worksheet",
+        "house sitting expense worksheet",
+        "expense handoff worksheet",
+        "house-sitting expense tracker",
+        "house sitting cost handoff",
+        "blank expense worksheet for house sitters"
+      ],
+      "wordTarget": 850,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "c3a52ce782b1d70dae6e3511509c7b54698021b6f621c206001df0dda8c84ede",
+        "sourceSections": [1],
+        "missingReasons": []
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "promiseId": "c3a52ce782b1d70dae6e3511509c7b54698021b6f621c206001df0dda8c84ede",
+        "topicInputHash": "ad15f5ff4944d3d185d4b35cc653aed89f445ae9e289bb9e9ef6bc5baf112ce7",
+        "readerIntent": "A household or house sitter wants a blank worksheet to record expected expenses, who pays, and notes before a house-sitting stay begins.",
+        "centralUtilityName": "House-Sitting Expense Handoff Worksheet",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "table",
+            "columns": ["Field", "Your entry"],
+            "rows": [
+              ["Expense name", ""],
+              ["Expected cost", ""],
+              ["Payer", ""],
+              ["Notes", ""]
+            ],
+            "caption": "Blank house-sitting expense handoff worksheet"
+          }
+        },
+        "secondarySources": [],
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "EXPLANATION",
+            "explanationGoal": "Explain gathering the reader-owned inputs or records actually needed by the displayed source. Do not walk through its members or invent requirements."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Explain filling the exact displayed fields from reader-owned records without adding example values or restricting the reader\u2019s personal copy."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Explain recording the reader\u2019s own application result and checking a source-required detail that remains unknown. Add a distinct next action, not another walkthrough, recap or unsupported benefit."
+          }
+        ],
+        "creativeRepresentations": ["FILL_IN_FIELDS"],
+        "authoringVersion": "article-skeleton@3"
+      },
+      "calculationRequests": []
+    },
+    "wordTarget": 850,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "d4cc6389bfc36d03deb8278810d8216af6567cfdb85ecebd816e7b7796527fc0",
+        "name": "Canonical WORKSHEET: Use A House-Sitting Expense Handoff Worksheet",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "table",
+          "caption": "Blank house-sitting expense handoff worksheet",
+          "columns": ["Field", "Your entry"],
+          "rows": [
+            ["Expense name", ""],
+            ["Expected cost", ""],
+            ["Payer", ""],
+            ["Notes", ""]
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@5",
+      "inputHash": "ad15f5ff4944d3d185d4b35cc653aed89f445ae9e289bb9e9ef6bc5baf112ce7",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "A House-Sitting Expense Handoff Worksheet",
+        "primaryKeyword": "a house-sitting expense handoff worksheet",
+        "secondaryKeywords": [],
+        "notes": "Central utility is a blank expense handoff worksheet. Required fields: Expense name | Expected cost | Payer | Notes. All entry cells remain blank. No tenant law or deposit-rights claims.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "WORKSHEET",
+      "subject": "a house-sitting expense handoff worksheet",
+      "cardinality": null,
+      "memberUnit": null,
+      "periodRequirement": null,
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": ["Expense name", "Expected cost", "Payer", "Notes"],
+      "requiredOutcomeSubjects": [],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "Worksheet",
+          "start": 32,
+          "end": 41,
+          "kind": "WORKSHEET",
+          "weight": 12
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "worksheet",
+          "start": 32,
+          "end": 41,
+          "kind": "WORKSHEET",
+          "weight": 8
+        },
+        {
+          "field": "notes",
+          "quote": "worksheet",
+          "start": 43,
+          "end": 52,
+          "kind": "WORKSHEET",
+          "weight": 18
+        }
+      ],
+      "reasons": [],
+      "id": "c3a52ce782b1d70dae6e3511509c7b54698021b6f621c206001df0dda8c84ede"
+    },
+    "selection": {
+      "objectIds": ["ebef85a08c5735f21e1fece833a34ca3049579f84d26a0b5e64570331b5deac3"],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "0581291717ac177dc40c4c8f5d3e3758d08e61582627465f30475478c6b844c7"
+  },
+  "article": {
+    "title": "A House-Sitting Expense Handoff Worksheet",
+    "slug": "a-house-sitting-expense-handoff-worksheet",
+    "excerpt": "You want a blank worksheet to record expected expenses, who pays, and notes before a house-sitting stay begins.",
+    "seoTitle": "A House-Sitting Expense Handoff Worksheet",
+    "seoDescription": "You want a blank worksheet to record expected expenses, who pays, and notes before a house-sitting stay begins.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "You want a blank worksheet to record expected expenses, who pays, and notes before a house-sitting stay begins. A House-Sitting Expense Handoff Worksheet gives you a place to enter those details as you prepare the handoff. Use it to capture what you expect to come up, who has agreed to cover it, and any notes that belong with that entry."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Gather the information you will enter"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before you write anything on the worksheet, gather the records you already hold about the upcoming stay. Collect the expense details you have confirmed, the payer information you can verify, and any notes tied to those items. Keep unresolved items separate rather than guessing. If a record is incomplete, leave it out until you can confirm it, then add it to your own copy of the worksheet."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Use A House-Sitting Expense Handoff Worksheet"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fill each row of the blank worksheet using the records you gathered. Write the expense name, the expected cost, the payer, and any notes in the matching entry column. The printed rows do not limit how many transactions you record; extend your own copy if you need more space. Leave a field blank when you have not confirmed the information, and keep supplemental notes wherever you prefer."
+      },
+      {
+        "sourceObjectId": "d4cc6389bfc36d03deb8278810d8216af6567cfdb85ecebd816e7b7796527fc0",
+        "type": "table",
+        "caption": "Blank house-sitting expense handoff worksheet",
+        "columns": ["Field", "Your entry"],
+        "rows": [
+          ["Expense name", ""],
+          ["Expected cost", ""],
+          ["Payer", ""],
+          ["Notes", ""]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Check your entered information"
+      },
+      {
+        "type": "paragraph",
+        "text": "After entering your information, review each row against the records you gathered. Check that the expense name, expected cost, payer, and notes match what you confirmed, and mark any entry that still depends on an unknown detail. Record your result in your own copy, then follow up on the unresolved item before the stay begins. Use a separate calculator or spreadsheet you control if you need to total anything yourself."
+      }
+    ],
+    "claims": []
+  },
+  "articleQa": {
+    "score": 67,
+    "passed": false,
+    "criticalFailures": 1,
+    "warnings": 1,
+    "checks": [
+      {
+        "id": "title-present",
+        "severity": "critical",
+        "passed": true,
+        "message": "Title must be at least 8 characters."
+      },
+      {
+        "id": "slug-valid",
+        "severity": "critical",
+        "passed": true,
+        "message": "Slug \"a-house-sitting-expense-handoff-worksheet\" must be 1-80 chars of [a-z0-9$%-]."
+      },
+      {
+        "id": "description-present",
+        "severity": "critical",
+        "passed": true,
+        "message": "Excerpt and SEO description must each be at least 50 characters."
+      },
+      {
+        "id": "excerpt-length",
+        "severity": "warning",
+        "passed": true,
+        "message": "Excerpt is 111 chars (recommended <= 165)."
+      },
+      {
+        "id": "content-present",
+        "severity": "critical",
+        "passed": true,
+        "message": "Article must contain at least 3 content blocks."
+      },
+      {
+        "id": "duplicate-headings",
+        "severity": "critical",
+        "passed": true,
+        "message": "Headings must be unique."
+      },
+      {
+        "id": "heading-hierarchy",
+        "severity": "critical",
+        "passed": true,
+        "message": "Heading levels must not skip (h2 -> h3)."
+      },
+      {
+        "id": "length-min",
+        "severity": "critical",
+        "passed": false,
+        "message": "Article has 294 words (minimum 300)."
+      },
+      {
+        "id": "length-max",
+        "severity": "warning",
+        "passed": true,
+        "message": "Article has 294 words (recommended maximum 5000)."
+      },
+      {
+        "id": "empty-sections",
+        "severity": "warning",
+        "passed": true,
+        "message": ""
+      },
+      {
+        "id": "internal-links",
+        "severity": "critical",
+        "passed": true,
+        "message": ""
+      },
+      {
+        "id": "duplicate-slug",
+        "severity": "critical",
+        "passed": true,
+        "message": "Slug \"a-house-sitting-expense-handoff-worksheet\" already exists."
+      },
+      {
+        "id": "duplicate-title",
+        "severity": "warning",
+        "passed": true,
+        "message": "An article with this title already exists."
+      },
+      {
+        "id": "near-duplicate",
+        "severity": "warning",
+        "passed": true,
+        "message": ""
+      },
+      {
+        "id": "image-alt",
+        "severity": "critical",
+        "passed": true,
+        "message": ""
+      },
+      {
+        "id": "claims-valid",
+        "severity": "critical",
+        "passed": true,
+        "message": ""
+      },
+      {
+        "id": "claims-sourced",
+        "severity": "critical",
+        "passed": true,
+        "message": ""
+      },
+      {
+        "id": "calculations",
+        "severity": "critical",
+        "passed": true,
+        "message": ""
+      },
+      {
+        "id": "placeholder-text",
+        "severity": "critical",
+        "passed": true,
+        "message": ""
+      },
+      {
+        "id": "generation-artifacts",
+        "severity": "warning",
+        "passed": false,
+        "message": "Likely generation artifacts: double spaces"
+      }
+    ],
+    "ranAt": "2026-10-03T03:49:35.726Z"
+  }
+}

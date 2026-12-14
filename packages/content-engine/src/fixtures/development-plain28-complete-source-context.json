@@ -1,0 +1,339 @@
+{
+  "id": "ar2-holdout-01",
+  "plan": {
+    "version": "content-plan@2",
+    "owner": {
+      "articleId": "ar2-holdout-01",
+      "projectId": "isolated-live-canary",
+      "topicId": "ar2-holdout-01",
+      "briefId": "canary-brief-ar2-holdout-01",
+      "briefIdentity": "eb642d33bdb9d5422b7ed1ae033b82104d66fd9dd336ef08cce97f63feaa592e"
+    },
+    "topicTitle": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+    "briefSnapshot": {
+      "angle": "Use 3 Records for a Shared Appliance Purchase Conversation for the reader task: 3 Records to Bring to a Shared Appliance Purchase Conversation.",
+      "outline": [
+        {
+          "heading": "Read the suggested scope and uses",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        },
+        {
+          "heading": "Apply it to your own records",
+          "points": [],
+          "blockTypes": ["heading", "paragraph"]
+        }
+      ],
+      "keywords": ["3 records to bring to a shared appliance purchase conversation"],
+      "wordTarget": 800,
+      "claims": [],
+      "utilityPlan": {
+        "promiseId": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb",
+        "sourceSections": [1]
+      },
+      "contentPackage": {
+        "version": "content-package@2",
+        "narrativeOutput": "plain-slot@28",
+        "promiseId": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb",
+        "topicInputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+        "readerIntent": "Use 3 Records for a Shared Appliance Purchase Conversation to address 3 Records to Bring to a Shared Appliance Purchase Conversation.",
+        "centralUtilityName": "3 Records for a Shared Appliance Purchase Conversation",
+        "centralSource": {
+          "sectionIndex": 1,
+          "block": {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Shared budget note with reader-chosen spending limit",
+              "Price quote records for an appliance model under discussion",
+              "Measured space notes for the intended appliance location"
+            ]
+          }
+        },
+        "secondarySources": [
+          {
+            "sectionIndex": 0,
+            "block": {
+              "type": "table",
+              "columns": ["Member", "Suggested use"],
+              "rows": [
+                [
+                  "Shared budget note with reader-chosen spending limit",
+                  "If present, treat this as a discussion baseline only; the note does not confirm affordability or commit payment."
+                ],
+                [
+                  "Price quote records for an appliance model under discussion",
+                  "If present, this can support comparing quoted prices and any stated delivery terms for the same model."
+                ],
+                [
+                  "Measured space notes for the intended appliance location",
+                  "If present, this can support discussing whether the intended space matches the appliance dimensions under consideration."
+                ]
+              ],
+              "caption": "Optional examples and uses for the complete named set."
+            }
+          }
+        ],
+        "articleSections": [
+          {
+            "sectionIndex": 0,
+            "role": "SECONDARY",
+            "explanationGoal": "Prepare the reader-owned information needed by the exact displayed object."
+          },
+          {
+            "sectionIndex": 1,
+            "role": "CENTRAL",
+            "explanationGoal": "Read the complete source object as displayed without repeating its members in prose."
+          },
+          {
+            "sectionIndex": 2,
+            "role": "APPLICATION",
+            "explanationGoal": "Apply the displayed object using reader-owned records and keep unknown details open for checking."
+          }
+        ],
+        "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"],
+        "authoringVersion": "article-skeleton@3"
+      }
+    },
+    "wordTarget": 800,
+    "internalLinks": [
+      {
+        "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+        "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+        "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+      },
+      {
+        "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+        "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+        "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+      },
+      {
+        "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+        "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+        "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+      },
+      {
+        "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+        "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+        "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+      },
+      {
+        "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+        "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+        "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+      },
+      {
+        "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+        "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+        "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+      },
+      {
+        "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+        "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+        "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+      },
+      {
+        "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+        "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+        "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+      },
+      {
+        "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+        "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+        "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+      },
+      {
+        "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+        "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+        "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+      },
+      {
+        "title": "Repair It or Replace It? A Simple Money Decision Guide",
+        "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+        "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+      },
+      {
+        "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+        "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+        "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+      },
+      {
+        "title": "How to Build a One-Page Monthly Money Map",
+        "slug": "how-to-build-a-one-page-monthly-money-map",
+        "path": "/article/how-to-build-a-one-page-monthly-money-map"
+      },
+      {
+        "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+        "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+        "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+      },
+      {
+        "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+        "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+        "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+      },
+      {
+        "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+        "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+        "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+      },
+      {
+        "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+        "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+        "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+      },
+      {
+        "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+        "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+        "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+      },
+      {
+        "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+        "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+        "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+      },
+      {
+        "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+        "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+        "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+      },
+      {
+        "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+        "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+        "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+      },
+      {
+        "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+        "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+        "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+      },
+      {
+        "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+        "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+        "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+      },
+      {
+        "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+        "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+        "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+      },
+      {
+        "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+        "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+        "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+      }
+    ],
+    "objects": [
+      {
+        "id": "8c4c1754e40f09b858385a91133ca35dedf6b4ea52a41b16cdac64c32271e455",
+        "name": "Canonical COUNTED_LIST: 3 Records to Bring to a Shared Appliance Purchase Conversation",
+        "sourceSections": [1],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Shared budget note with reader-chosen spending limit",
+            "Price quote records for an appliance model under discussion",
+            "Measured space notes for the intended appliance location"
+          ]
+        }
+      },
+      {
+        "id": "3fb52760a0b2a9e0dfaf2fe80826a2f88ed31eb79930b85497fb5d848f84da96",
+        "name": "Secondary reader utility: Read the suggested scope and uses",
+        "sourceSections": [0],
+        "verification": "SOURCE_AUTHORED",
+        "block": {
+          "type": "table",
+          "caption": "Optional examples and uses for the complete named set.",
+          "columns": ["Member", "Suggested use"],
+          "rows": [
+            [
+              "Shared budget note with reader-chosen spending limit",
+              "If present, treat this as a discussion baseline only; the note does not confirm affordability or commit payment."
+            ],
+            [
+              "Price quote records for an appliance model under discussion",
+              "If present, this can support comparing quoted prices and any stated delivery terms for the same model."
+            ],
+            [
+              "Measured space notes for the intended appliance location",
+              "If present, this can support discussing whether the intended space matches the appliance dimensions under consideration."
+            ]
+          ]
+        }
+      }
+    ],
+    "claims": [],
+    "readerPromise": {
+      "version": "reader-promise@7",
+      "inputHash": "aa996d3f222631d14e0a0e935a4cb92be37003b942fd5d680cdf8cf1a946b2ec",
+      "origin": "TOPIC",
+      "topicSnapshot": {
+        "title": "3 Records to Bring to a Shared Appliance Purchase Conversation",
+        "primaryKeyword": "3 records to bring to a shared appliance purchase conversation",
+        "secondaryKeywords": [],
+        "notes": "Reader-controlled educational guidance. No invented legal, safety, population or product-feature claims. No new financial thresholds. Maintenance is supporting context.",
+        "searchIntent": "informational practical guidance",
+        "pinterestIntent": "PINTEREST_ORIENTED",
+        "briefIntent": ""
+      },
+      "kind": "COUNTED_LIST",
+      "subject": "3 records to bring to a shared appliance purchase conversation",
+      "cardinality": 3,
+      "memberUnit": "records",
+      "periodRequirement": null,
+      "minimumOutcomes": 0,
+      "requiredNamedMembers": [],
+      "requiredOutcomeSubjects": [],
+      "standalone": true,
+      "provenance": "CERTIFIED_SOURCE_ONLY",
+      "evidence": [
+        {
+          "field": "title",
+          "quote": "3 Records",
+          "start": 0,
+          "end": 9,
+          "kind": "COUNTED_LIST",
+          "weight": 15
+        },
+        {
+          "field": "primaryKeyword",
+          "quote": "3 records",
+          "start": 0,
+          "end": 9,
+          "kind": "COUNTED_LIST",
+          "weight": 10
+        }
+      ],
+      "reasons": [],
+      "id": "ea537e757147b71e7b1ad45d4365c5ab03c1ef75f170304b658441811ec27bbb"
+    },
+    "selection": {
+      "objectIds": [
+        "15c667fea2a8284de1aae0df3a733686b903dc7a0336dd86118e6538b5249aa6",
+        "a6d24af7ca2ca2a02d302133e705b27c89873eee2382c852c4d61451c381eca0"
+      ],
+      "catalogVersion": 7
+    },
+    "excludedSources": [],
+    "id": "c2b81e557d60759c528d43b8fe4f38ea1157b2e6044244cb031616d5c590a30e"
+  },
+  "narrative": {
+    "section-0": [
+      "Before a shared appliance purchase conversation, locate the shared budget note with the spending limit you or your household chose, if you have one. Check the note's actual scope and wording: whose spending it covers, which shared costs it includes, and whether the figure is stated as a discussion baseline. If the note's scope is unclear, ask which shared costs it covers."
+    ],
+    "section-1": [
+      "If you hold price quote records for an appliance model under discussion, you can use them to compare quoted prices and any stated delivery terms for that same model. Suppose two quotes name the same model but list different delivery terms; the records let you set those terms side by side. If a quote covers a different model or a bundle, it falls outside that comparison. Do your records show quotes for the same model?"
+    ],
+    "section-2": [
+      "If you chose to use measured space notes for the intended appliance location, your own notes may reflect a particular spot you have in mind, such as a gap beside a counter or a recess under a shelf. Suppose those notes record the width, height and depth you measured there; you can then discuss whether the appliance dimensions under consideration fit that space. If the notes cover a different location than the one now intended, they fall outside that discussion. Do your notes state which location they describe?"
+    ]
+  }
+}

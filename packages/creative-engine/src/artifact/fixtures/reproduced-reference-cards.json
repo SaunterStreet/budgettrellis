@@ -1,0 +1,438 @@
+{
+  "origin": "Exposed previous holdout, real configured provider replay at 14fef93; development regression only",
+  "observedFailure": {
+    "stage": "PRESENTATION",
+    "type": "Error",
+    "pipelineReason": "PLAN_INVALID: node detail0 has zero extent"
+  },
+  "article": {
+    "id": "aq-holdout-reference-1",
+    "title": "A 7-Term Reference Guide to Gift Budget Labels",
+    "content": {
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gift spending has a habit of hiding inside a general shopping category until the receipts pile up. A small shared set of labels fixes that: it makes the plan visible before you buy anything, and it lets one person set the amounts while another person follows them without a fresh explanation. This guide defines seven gift budget labels, shows how to use them on a real gift list, and names one honest limitation."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why Gift Budget Labels Make Holiday and Event Spending Easier"
+        },
+        {
+          "type": "paragraph",
+          "text": "Most budgets have a shopping line, and gifts quietly disappear into it. By the time you add up what you actually spent, the season is over and the number is a surprise. Labels change that by giving each part of gift spending its own name, so the total, the per-person amount, the timing, the source, the cap, the overflow, and the record are all visible in one place."
+        },
+        {
+          "type": "paragraph",
+          "text": "The practical benefit is shared understanding. When you and a partner, a roommate, or a family member use the same words, nobody has to re-explain the rules mid-shopping-trip. You can use the labels as column headers on a single gift list rather than building a separate system, which keeps the whole thing light enough to actually maintain."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The 7 Gift Budget Terms and What Each One Means"
+        },
+        {
+          "type": "paragraph",
+          "text": "The table below is the reference itself. Each label covers one part of the gift-money cycle, from the overall total down to the written record. Read it once to get oriented, then keep it nearby when you build your list."
+        },
+        {
+          "type": "table",
+          "caption": "Seven gift budget labels with their plain-language meanings.",
+          "columns": ["Term", "Meaning"],
+          "rows": [
+            ["Gift budget", "Total amount set aside for gifts in a period."],
+            ["Per-person amount", "Spending limit assigned to each gift recipient."],
+            ["Gift fund", "Money reserved ahead of time for planned gift expenses."],
+            ["Gift cap", "Maximum amount allowed for a single gift."],
+            ["Gift overflow", "Amount spent above the planned gift limit."],
+            ["Gift timing", "When gift money is set aside or spent."],
+            ["Gift record", "Written log of gifts bought and amounts spent."]
+          ],
+          "sourceObjectId": "21d3047d11094346f76f97d71e63c528e6d858ee136ad241685fa054f3f3bd8f"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How to Apply the Labels to a Real Gift List"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start with the gift budget total, then divide it across the people and occasions already on your calendar. Assigning a per-person amount before you shop gives the cap something to enforce; assigning it afterward just describes what already happened. If a gift costs more than planned, use the overflow label and write the overage down, so the next cycle starts from reality instead of from a number you wish were true."
+        },
+        {
+          "type": "paragraph",
+          "text": "It also helps to mark which gifts come from regular income and which come from a set-aside fund, because the two behave differently when the month gets tight. A sinking fund is the natural home for gifts you know are coming, and the mechanics are covered in How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming. If your gift spending tends to spike around the same events each year, the annual planning approach in The Annual Bills Calendar: Plan for Expenses Before They Surprise You is worth a look."
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Keep the list short",
+          "text": "One gift list with the seven labels as column headers is easier to maintain than a spreadsheet with tabs. If you can see the total, the per-person amount, and the overflow at a glance, the labels are doing their job."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "One Limitation: Labels Do Not Set the Amount"
+        },
+        {
+          "type": "paragraph",
+          "text": "The terms organize gift spending, but they do not decide what any household can afford. A label like gift cap only works if the number inside it comes from your actual monthly plan. If the gift total competes with bills or an emergency fund, the priority order matters more than the label; see Build Savings or Pay Down Debt First? A Practical Decision Guide for that comparison. Keep the labels visible and the amounts honest, and the reference stays useful instead of becoming decoration."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do I need all seven labels to start?",
+              "a": "No. Start with the gift budget total and a per-person amount, then add the others as they become useful. The labels are a vocabulary, not a checklist."
+            },
+            {
+              "q": "Where does the gift fund money come from?",
+              "a": "Usually from a set-aside fund you build ahead of time, rather than from whatever is left in your checking account when the event arrives."
+            },
+            {
+              "q": "What if I forget to record a gift?",
+              "a": "Add it when you notice. The gift record is a log, not a test, and a late entry still keeps the next cycle honest."
+            }
+          ]
+        }
+      ],
+      "contentPlan": {
+        "version": "content-plan@2",
+        "owner": {
+          "articleId": "aq-holdout-reference-1",
+          "projectId": "isolated-live-canary",
+          "topicId": "aq-holdout-reference-1",
+          "briefId": "canary-brief-aq-holdout-reference-1",
+          "briefIdentity": "46bd3014e94c40d01109ed34650e2d347e38b6a6a59689d1300a89f617043af0"
+        },
+        "topicTitle": "A 7-Term Reference Guide to Gift Budget Labels",
+        "briefSnapshot": {
+          "angle": "A plain-language glossary that names the seven gift-budget labels a household actually uses, defines each one in a single useful line, and shows how to apply the labels to a real gift list without turning the budget into a spreadsheet project.",
+          "outline": [
+            {
+              "heading": "Why Gift Budget Labels Make Holiday and Event Spending Easier",
+              "points": [
+                "Gift spending often hides inside a general shopping category, so the amount is never visible until the receipts are added up.",
+                "A small shared vocabulary lets one person set the plan and another person follow it without re-explaining the rules.",
+                "The seven labels below cover the whole gift-money cycle: the total, the per-person amount, the timing, the source, the cap, the overflow, and the record.",
+                "Use the labels as column headers on a single gift list rather than as a separate system."
+              ],
+              "blockTypes": ["heading", "paragraph", "list"]
+            },
+            {
+              "heading": "The 7 Gift Budget Terms and What Each One Means",
+              "points": [
+                "Each term is short enough to write at the top of a column and clear enough to use without a footnote.",
+                "Definitions describe the money behavior, not a product or a store.",
+                "The table is the reference: read the term, read the meaning, then apply it to the next gift you plan."
+              ],
+              "blockTypes": ["heading", "table", "paragraph"]
+            },
+            {
+              "heading": "How to Apply the Labels to a Real Gift List",
+              "points": [
+                "Start with the gift budget total, then divide it across the people and occasions already on the calendar.",
+                "Assign a per-person amount before shopping, not after, so the cap has something to enforce.",
+                "Mark which gifts come from regular income and which come from a set-aside fund, because the two behave differently when the month gets tight.",
+                "Use the overflow label when a gift costs more than planned, and record the overage so the next cycle starts from reality.",
+                "A sinking fund is the natural home for gifts you know are coming; the mechanics are covered in How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming."
+              ],
+              "blockTypes": ["heading", "paragraph", "list", "example"]
+            },
+            {
+              "heading": "One Limitation: Labels Do Not Set the Amount",
+              "points": [
+                "The terms organize gift spending but they do not decide what any household can afford.",
+                "A label like gift cap only works if the number inside it comes from the household's actual monthly plan.",
+                "If the gift total competes with bills or an emergency fund, the priority order matters more than the label; see Build Savings or Pay Down Debt First? A Practical Decision Guide for that comparison.",
+                "Keep the labels visible and the amounts honest, and the reference stays useful instead of becoming decoration."
+              ],
+              "blockTypes": ["heading", "paragraph", "callout"]
+            }
+          ],
+          "keywords": [
+            "gift budget terms reference",
+            "gift budget terms reference practical guide",
+            "gift budget labels",
+            "gift budget glossary",
+            "gift spending categories",
+            "holiday gift budget terms",
+            "gift cap meaning",
+            "gift fund definition"
+          ],
+          "wordTarget": 850,
+          "claims": [],
+          "utilityPlan": {
+            "promiseId": "8200acdfebfa98b13f0517b2e0208a59b8608bded45962b792526bb8242ec1a3",
+            "sourceSections": [1]
+          },
+          "contentPackage": {
+            "version": "content-package@2",
+            "promiseId": "8200acdfebfa98b13f0517b2e0208a59b8608bded45962b792526bb8242ec1a3",
+            "topicInputHash": "181be5688e2e1c24f615c38414df5950ebe94374cc53dd2359b5e77e6d39f1b9",
+            "readerIntent": "A reader planning gifts for holidays, birthdays, or events wants a short, plain-language list of the budget labels used for gift spending so they can set amounts, track them, and explain the plan to another person without building a custom spreadsheet.",
+            "centralUtilityName": "7 Gift Budget Terms and Their Meanings",
+            "centralSource": {
+              "sectionIndex": 1,
+              "block": {
+                "type": "table",
+                "columns": ["Term", "Meaning"],
+                "rows": [
+                  ["Gift budget", "Total amount set aside for gifts in a period."],
+                  ["Per-person amount", "Spending limit assigned to each gift recipient."],
+                  ["Gift fund", "Money reserved ahead of time for planned gift expenses."],
+                  ["Gift cap", "Maximum amount allowed for a single gift."],
+                  ["Gift overflow", "Amount spent above the planned gift limit."],
+                  ["Gift timing", "When gift money is set aside or spent."],
+                  ["Gift record", "Written log of gifts bought and amounts spent."]
+                ],
+                "caption": "Seven gift budget labels with their plain-language meanings."
+              }
+            },
+            "articleSections": [
+              {
+                "sectionIndex": 0,
+                "role": "EXPLANATION",
+                "explanationGoal": "Explain why a shared set of gift budget labels reduces confusion and makes gift spending visible before the receipts arrive."
+              },
+              {
+                "sectionIndex": 1,
+                "role": "CENTRAL",
+                "explanationGoal": "Present the complete seven-term reference table so every term and its useful definition is visible in one place."
+              },
+              {
+                "sectionIndex": 2,
+                "role": "APPLICATION",
+                "explanationGoal": "Show how to apply the seven labels to a real gift list, including assigning amounts, separating regular income from a set-aside fund, and recording overflow."
+              },
+              {
+                "sectionIndex": 3,
+                "role": "SECONDARY",
+                "explanationGoal": "Name the limitation that labels organize gift spending but do not determine what a household can afford, and point to priority-order guidance when gifts compete with other goals."
+              }
+            ],
+            "creativeRepresentations": ["COMPLETE_LIST", "GROUPED_REFERENCE"]
+          }
+        },
+        "wordTarget": 850,
+        "internalLinks": [
+          {
+            "title": "How to Build a $1,000 Emergency Fund Without Feeling Broke",
+            "slug": "how-to-build-a-1000-emergency-fund-without-feeling-broke",
+            "path": "/article/how-to-build-a-1000-emergency-fund-without-feeling-broke"
+          },
+          {
+            "title": "How to Start a Sinking Fund: A Simple System for Expenses You Know Are Coming",
+            "slug": "how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming",
+            "path": "/article/how-to-start-a-sinking-fund-a-simple-system-for-expenses-you-know-are-coming"
+          },
+          {
+            "title": "Save $5,000 in 12 Months: Monthly, Biweekly, and Weekly Savings Plans",
+            "slug": "save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans",
+            "path": "/article/save-5000-in-12-months-monthly-biweekly-and-weekly-savings-plans"
+          },
+          {
+            "title": "Paycheck Budgeting: How to Split Your Paycheck Without Using Percentages",
+            "slug": "paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages",
+            "path": "/article/paycheck-budgeting-how-to-split-your-paycheck-without-using-percentages"
+          },
+          {
+            "title": "15 Expenses You Should Plan for Before They Become Emergencies",
+            "slug": "15-expenses-you-should-plan-for-before-they-become-emergencies",
+            "path": "/article/15-expenses-you-should-plan-for-before-they-become-emergencies"
+          },
+          {
+            "title": "How Much Should You Put in a Sinking Fund? Build a Plan From Cost and Due Date",
+            "slug": "how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date",
+            "path": "/article/how-much-should-you-put-in-a-sinking-fund-build-a-plan-from-cost-and-due-date"
+          },
+          {
+            "title": "7-Day No-Spend Reset: A Practical Plan for Cutting Impulse Spending",
+            "slug": "7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending",
+            "path": "/article/7-day-no-spend-reset-a-practical-plan-for-cutting-impulse-spending"
+          },
+          {
+            "title": "How to Plan Your Bills When Your Paycheck Changes Every Time",
+            "slug": "how-to-plan-your-bills-when-your-paycheck-changes-every-time",
+            "path": "/article/how-to-plan-your-bills-when-your-paycheck-changes-every-time"
+          },
+          {
+            "title": "The Payday Reset: What to Do in the First 20 Minutes After You Get Paid",
+            "slug": "the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid",
+            "path": "/article/the-payday-reset-what-to-do-in-the-first-20-minutes-after-you-get-paid"
+          },
+          {
+            "title": "12-Month Savings Challenge: Build a Goal You Can Actually Finish",
+            "slug": "12-month-savings-challenge-build-a-goal-you-can-actually-finish",
+            "path": "/article/12-month-savings-challenge-build-a-goal-you-can-actually-finish"
+          },
+          {
+            "title": "Repair It or Replace It? A Simple Money Decision Guide",
+            "slug": "repair-it-or-replace-it-a-simple-money-decision-guide",
+            "path": "/article/repair-it-or-replace-it-a-simple-money-decision-guide"
+          },
+          {
+            "title": "The Annual Bills Calendar: Plan for Expenses Before They Surprise You",
+            "slug": "the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you",
+            "path": "/article/the-annual-bills-calendar-plan-for-expenses-before-they-surprise-you"
+          },
+          {
+            "title": "How to Build a One-Page Monthly Money Map",
+            "slug": "how-to-build-a-one-page-monthly-money-map",
+            "path": "/article/how-to-build-a-one-page-monthly-money-map"
+          },
+          {
+            "title": "10 Spending Swaps That Help You Spend Less Without Feeling Deprived",
+            "slug": "10-spending-swaps-that-help-you-spend-less-without-feeling-deprived",
+            "path": "/article/10-spending-swaps-that-help-you-spend-less-without-feeling-deprived"
+          },
+          {
+            "title": "What Should You Do With Extra Money? A Simple Priority Plan",
+            "slug": "what-should-you-do-with-extra-money-a-simple-priority-plan",
+            "path": "/article/what-should-you-do-with-extra-money-a-simple-priority-plan"
+          },
+          {
+            "title": "The Subscription Audit: What to Keep, Cancel, or Downgrade",
+            "slug": "the-subscription-audit-what-to-keep-cancel-or-downgrade",
+            "path": "/article/the-subscription-audit-what-to-keep-cancel-or-downgrade"
+          },
+          {
+            "title": "Build Savings or Pay Down Debt First? A Practical Decision Guide",
+            "slug": "build-savings-or-pay-down-debt-first-a-practical-decision-guide",
+            "path": "/article/build-savings-or-pay-down-debt-first-a-practical-decision-guide"
+          },
+          {
+            "title": "The 3-Bucket Payday Plan: Bills, Spending, and Savings",
+            "slug": "the-3-bucket-payday-plan-bills-spending-and-savings",
+            "path": "/article/the-3-bucket-payday-plan-bills-spending-and-savings"
+          },
+          {
+            "title": "How Much Emergency Fund Do You Actually Need? Build Your Target Step by Step",
+            "slug": "how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step",
+            "path": "/article/how-much-emergency-fund-do-you-actually-need-build-your-target-step-by-step"
+          },
+          {
+            "title": "Monthly Bills Checklist: What to Pay, Review, and Plan For",
+            "slug": "monthly-bills-checklist-what-to-pay-review-and-plan-for",
+            "path": "/article/monthly-bills-checklist-what-to-pay-review-and-plan-for"
+          },
+          {
+            "title": "10 Things to Check Before You Buy Something You Didn\u2019t Plan For",
+            "slug": "10-things-to-check-before-you-buy-something-you-didnt-plan-for",
+            "path": "/article/10-things-to-check-before-you-buy-something-you-didnt-plan-for"
+          },
+          {
+            "title": "Biweekly Paycheck Budget: A Simple Plan for Two-Paycheck Months",
+            "slug": "biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months",
+            "path": "/article/biweekly-paycheck-budget-a-simple-plan-for-two-paycheck-months"
+          },
+          {
+            "title": "Needs vs Wants: A Simple Spending Filter for Everyday Purchases",
+            "slug": "needs-vs-wants-a-simple-spending-filter-for-everyday-purchases",
+            "path": "/article/needs-vs-wants-a-simple-spending-filter-for-everyday-purchases"
+          },
+          {
+            "title": "The 5-Minute Weekly Money Reset: What to Check Every Sunday",
+            "slug": "the-5-minute-weekly-money-reset-what-to-check-every-sunday",
+            "path": "/article/the-5-minute-weekly-money-reset-what-to-check-every-sunday"
+          },
+          {
+            "title": "Sinking Fund Categories: 12 Expenses Worth Planning For Ahead of Time",
+            "slug": "sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time",
+            "path": "/article/sinking-fund-categories-12-expenses-worth-planning-for-ahead-of-time"
+          }
+        ],
+        "objects": [
+          {
+            "id": "21d3047d11094346f76f97d71e63c528e6d858ee136ad241685fa054f3f3bd8f",
+            "name": "Canonical REFERENCE: The 7 Gift Budget Terms and What Each One Means",
+            "sourceSections": [1],
+            "verification": "SOURCE_AUTHORED",
+            "block": {
+              "type": "table",
+              "caption": "Seven gift budget labels with their plain-language meanings.",
+              "columns": ["Term", "Meaning"],
+              "rows": [
+                ["Gift budget", "Total amount set aside for gifts in a period."],
+                ["Per-person amount", "Spending limit assigned to each gift recipient."],
+                ["Gift fund", "Money reserved ahead of time for planned gift expenses."],
+                ["Gift cap", "Maximum amount allowed for a single gift."],
+                ["Gift overflow", "Amount spent above the planned gift limit."],
+                ["Gift timing", "When gift money is set aside or spent."],
+                ["Gift record", "Written log of gifts bought and amounts spent."]
+              ]
+            }
+          }
+        ],
+        "claims": [],
+        "readerPromise": {
+          "version": "reader-promise@4",
+          "inputHash": "181be5688e2e1c24f615c38414df5950ebe94374cc53dd2359b5e77e6d39f1b9",
+          "origin": "TOPIC",
+          "topicSnapshot": {
+            "title": "A 7-Term Reference Guide to Gift Budget Labels",
+            "primaryKeyword": "gift budget terms reference",
+            "secondaryKeywords": ["gift budget terms reference practical guide"],
+            "notes": "Every term and its useful definition must be visible.",
+            "searchIntent": "informational practical guidance",
+            "pinterestIntent": "PINTEREST_ORIENTED",
+            "briefIntent": ""
+          },
+          "kind": "REFERENCE",
+          "subject": "gift budget terms reference",
+          "cardinality": 7,
+          "memberUnit": "term",
+          "periodRequirement": null,
+          "minimumOutcomes": 0,
+          "requiredNamedMembers": [],
+          "requiredOutcomeSubjects": [],
+          "standalone": true,
+          "provenance": "CERTIFIED_SOURCE_ONLY",
+          "evidence": [
+            {
+              "field": "title",
+              "quote": "Reference",
+              "start": 9,
+              "end": 18,
+              "kind": "REFERENCE",
+              "weight": 6
+            },
+            {
+              "field": "title",
+              "quote": "7-Term",
+              "start": 2,
+              "end": 8,
+              "kind": "REFERENCE",
+              "weight": 15
+            },
+            {
+              "field": "primaryKeyword",
+              "quote": "reference",
+              "start": 18,
+              "end": 27,
+              "kind": "REFERENCE",
+              "weight": 4
+            },
+            {
+              "field": "secondaryKeywords.0",
+              "quote": "reference",
+              "start": 18,
+              "end": 27,
+              "kind": "REFERENCE",
+              "weight": 1
+            }
+          ],
+          "reasons": [],
+          "id": "8200acdfebfa98b13f0517b2e0208a59b8608bded45962b792526bb8242ec1a3"
+        },
+        "selection": {
+          "objectIds": ["cfd93f3da27e8e326b85cbcfef9657cb32ed3a3c1bbcfd2bebb509bc3ba8aa8b"],
+          "catalogVersion": 7
+        },
+        "excludedSources": [],
+        "id": "8c0c6b6ce7ec5ce42f1fa37d93b0fb83f00ecddc19c8259bbf5ebf29eeb12404"
+      }
+    }
+  }
+}
